@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:00:23.786Z",
+ "updated": "2026-11-28T23:05:19.706Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1795906776000,
+   "updated": 1795907016000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1795906776000,
+   "updated": 1795907016000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1795906776000,
+   "updated": 1795907016000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -68,12 +68,28 @@
  ],
  "conditions": [
   {
+   "id": "327",
+   "road": "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln",
+   "cond": "Dry",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1795881453000
+  },
+  {
    "id": "330",
    "road": "US-89 From Lagoon to Jct. SR-193",
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1795861077000
+   "updated": 1795881453000
+  },
+  {
+   "id": "331",
+   "road": "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate",
+   "cond": "Dry",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1795881453000
   },
   {
    "id": "332",
@@ -81,47 +97,55 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1795861077000
+   "updated": 1795881453000
   },
   {
    "id": "333",
    "road": "SR-39 Ogden to Jct. SR-167 Trappers Loop",
-   "cond": "wet",
-   "weather": "rain",
+   "cond": "Dry",
+   "weather": "Fair",
    "restriction": "none",
-   "updated": 1795861077000
+   "updated": 1795881453000
   },
   {
    "id": "334",
    "road": "SR-158 to Powder Mountain",
-   "cond": "wet",
-   "weather": "snow",
+   "cond": "Dry",
+   "weather": "Fair",
    "restriction": "none",
-   "updated": 1795861077000
+   "updated": 1795881453000
+  },
+  {
+   "id": "335",
+   "road": "SR-167 Trappers Loop I-84 to Huntsville",
+   "cond": "Dry",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1795881453000
   },
   {
    "id": "336",
    "road": "SR-226 to Snowbasin",
-   "cond": "wet",
-   "weather": "mixed rain and snow",
+   "cond": "Dry",
+   "weather": "Fair",
    "restriction": "none",
-   "updated": 1795861077000
+   "updated": 1795881453000
   },
   {
    "id": "337",
    "road": "I-84 SR-167 at Mountain Green to Morgan",
-   "cond": "wet",
+   "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1795861077000
+   "updated": 1795881453000
   },
   {
    "id": "338",
    "road": "I-84 Uintah Jct to Jct SR-167 at Mountain Green",
-   "cond": "wet",
+   "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1795861077000
+   "updated": 1795881453000
   },
   {
    "id": "426",
@@ -129,31 +153,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1795861077000
-  },
-  {
-   "id": "327",
-   "road": "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln",
-   "cond": "Dry",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1795861077000
-  },
-  {
-   "id": "331",
-   "road": "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate",
-   "cond": "wet",
-   "weather": "mixed rain and snow",
-   "restriction": "none",
-   "updated": 1795861077000
-  },
-  {
-   "id": "335",
-   "road": "SR-167 Trappers Loop I-84 to Huntsville",
-   "cond": "wet",
-   "weather": "rain",
-   "restriction": "none",
-   "updated": 1795861077000
+   "updated": 1795881453000
   }
  ],
  "alerts": [],
@@ -277,7 +277,7 @@
    "elev": 5315,
    "surface": 47,
    "status": "Dry",
-   "air": 41,
+   "air": 42,
    "closures": [],
    "seasonal": ""
   },
@@ -287,7 +287,7 @@
    "elev": 5295,
    "surface": 47,
    "status": "Dry",
-   "air": 42,
+   "air": 43,
    "closures": [],
    "seasonal": ""
   },
@@ -325,7 +325,7 @@
    "name": "SR-226 Snowbasin",
    "road": "SR-226 to Snowbasin",
    "elev": 6600,
-   "surface": 39,
+   "surface": 38,
    "status": "Dry",
    "air": 36,
    "closures": [],
@@ -335,7 +335,7 @@
    "name": "SR-167 Trappers Loop Summit",
    "road": "SR-167 Trappers Loop I-84 to Huntsville",
    "elev": 6050,
-   "surface": 39,
+   "surface": 38,
    "status": "Dry",
    "air": 36,
    "closures": [],
