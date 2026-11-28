@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:17:16.477Z",
+ "updated": "2026-11-28T23:17:14.762Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -833,16 +833,6 @@
      "allDay": false,
      "desc": "The Christmas Tree Jubilee is the ultimate kick off to the Holiday Season and a treasured tradition for our community! This is the largest fundraising event for Weber School Foundation and proceeds fund class and school grants, field trips, enhanced educational programs and opportunities, special needs adaptive equipment and so much more.",
      "url": "https://www.wsd.net/o/foundation/page/christmas-tree-jubilee",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1795813200000,
-     "e": 1795818600000,
-     "t": "Ballet West's The Nutcracker",
-     "loc": "Val A. Browning Center, 3848 Harrison Blvd, Ogden, UT 84403",
-     "allDay": false,
-     "desc": "Ballet West’s Nutcracker returns to Ogden for Thanksgiving weekend, America’s first and longest-running production of the holiday classic. Willam Christensen choreographed it in 1944 for San Francisco Ballet, developed in consultation with George Balanchine and Alexandra Danilova. For ten years his was the only complete Nutcracker in the country, and Ballet West has danced it every year since 1963.\n\nFRIDAY, NOVEMBER 27 | 2 PM & 7 PM",
-     "url": "https://www.onstageogden.org/show-item/nutcracker-2026/",
      "src": "Ogden Area Events (Visit Ogden)"
     },
     {
@@ -3021,16 +3011,6 @@
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
-    "s": 1795813200000,
-    "e": 1795818600000,
-    "t": "Ballet West's The Nutcracker",
-    "loc": "Val A. Browning Center, 3848 Harrison Blvd, Ogden, UT 84403",
-    "allDay": false,
-    "desc": "Ballet West’s Nutcracker returns to Ogden for Thanksgiving weekend, America’s first and longest-running production of the holiday classic. Willam Christensen choreographed it in 1944 for San Francisco Ballet, developed in consultation with George Balanchine and Alexandra Danilova. For ten years his was the only complete Nutcracker in the country, and Ballet West has danced it every year since 1963.\n\nFRIDAY, NOVEMBER 27 | 2 PM & 7 PM",
-    "url": "https://www.onstageogden.org/show-item/nutcracker-2026/",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
     "s": 1795833000000,
     "e": 1795842000000,
     "t": "Ogden Musical Theatre Presents: A Christmas Carol",
@@ -3892,16 +3872,6 @@
    }
   ],
   "treehouse": [
-   {
-    "s": 1795813200000,
-    "e": 1795820400000,
-    "t": "Ballet West: Nutcracker - Austad",
-    "loc": "",
-    "allDay": false,
-    "desc": "",
-    "url": "",
-    "src": "Treehouse Children's Museum"
-   },
    {
     "s": 1795831200000,
     "e": 1795838400000,
