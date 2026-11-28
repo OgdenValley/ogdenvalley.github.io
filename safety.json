@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T19:10:15.794Z",
+ "updated": "2026-11-28T22:05:18.402Z",
  "weather": [],
  "fires": [],
  "city": [
@@ -8,14 +8,6 @@
    "link": "https://www.ogdencity.gov/AlertCenter.aspx?AID=2099",
    "date": 1795892777000,
    "text": "Emergency Water Shutdown",
-   "source": "Ogden City Alerts",
-   "sourceLink": "https://www.ogdencity.gov/AlertCenter.aspx"
-  },
-  {
-   "title": "College Dr from Taylor Ave to Taylor Ave",
-   "link": "https://www.ogdencity.gov/AlertCenter.aspx?AID=2098",
-   "date": 1795884712000,
-   "text": "Emergency Water Shutdowown",
    "source": "Ogden City Alerts",
    "sourceLink": "https://www.ogdencity.gov/AlertCenter.aspx"
   }
