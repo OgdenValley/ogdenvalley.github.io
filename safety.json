@@ -1,8 +1,16 @@
 {
- "updated": "2026-11-28T16:55:17.458Z",
+ "updated": "2026-11-28T19:10:15.794Z",
  "weather": [],
  "fires": [],
  "city": [
+  {
+   "title": "West side of Washington Blvd from Park Blvd to 20th St",
+   "link": "https://www.ogdencity.gov/AlertCenter.aspx?AID=2099",
+   "date": 1795892777000,
+   "text": "Emergency Water Shutdown",
+   "source": "Ogden City Alerts",
+   "sourceLink": "https://www.ogdencity.gov/AlertCenter.aspx"
+  },
   {
    "title": "College Dr from Taylor Ave to Taylor Ave",
    "link": "https://www.ogdencity.gov/AlertCenter.aspx?AID=2098",
