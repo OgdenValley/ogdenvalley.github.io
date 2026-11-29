@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T08:17:20.692Z",
+ "updated": "2026-11-29T08:45:45.491Z",
  "meetings": [
   {
    "body": "Ogden Valley City Council",
@@ -36,11 +36,11 @@
    "elev": 7690,
    "depth": {
     "value": 10,
-    "date": "2026-11-27"
+    "date": "2026-11-28"
    },
    "water": {
-    "value": 3.3,
-    "date": "2026-11-27"
+    "value": 3.4,
+    "date": "2026-11-28"
    },
    "link": "https://wcc.sc.egov.usda.gov/nwcc/site?sitenum=332",
    "source": "USDA NRCS SNOTEL"
@@ -49,12 +49,12 @@
    "name": "Ben Lomond Trail",
    "elev": 5970,
    "depth": {
-    "value": 8,
-    "date": "2026-11-27"
+    "value": 7,
+    "date": "2026-11-28"
    },
    "water": {
     "value": 2.2,
-    "date": "2026-11-27"
+    "date": "2026-11-28"
    },
    "link": "https://wcc.sc.egov.usda.gov/nwcc/site?sitenum=333",
    "source": "USDA NRCS SNOTEL"
@@ -63,12 +63,12 @@
    "name": "Monte Cristo",
    "elev": 8930,
    "depth": {
-    "value": 15,
-    "date": "2026-11-27"
+    "value": 17,
+    "date": "2026-11-28"
    },
    "water": {
-    "value": 3.5,
-    "date": "2026-11-27"
+    "value": 3.8,
+    "date": "2026-11-28"
    },
    "link": "https://wcc.sc.egov.usda.gov/nwcc/site?sitenum=634",
    "source": "USDA NRCS SNOTEL"
@@ -86,7 +86,7 @@
   "Ogden Valley Planning Commission": "ok",
   "Huntsville Town Council": "ok",
   "Weber County Commission": "ok",
-  "Huntsville Town website": "failed",
+  "Huntsville Town website": "ok",
   "snow": "ok",
   "pineview": "ok"
  }
