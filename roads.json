@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T01:17:24.326Z",
+ "updated": "2026-11-29T01:20:18.101Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1795914995000,
+   "updated": 1795915176000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1795914995000,
+   "updated": 1795915176000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1795914995000,
+   "updated": 1795915176000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -159,10 +159,10 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "338",
-   "lat": 41.45745,
-   "lng": -111.502599,
-   "updated": 1795914885000
+   "bearing": "32",
+   "lat": 41.47058,
+   "lng": -111.490878,
+   "updated": 1795915065000
   }
  ],
  "stations": [
