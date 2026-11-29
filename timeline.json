@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T06:00:25.876Z",
+ "updated": "2026-11-29T10:25:19.208Z",
  "items": [
   {
    "t": 1795932025876,
@@ -76,55 +76,6 @@
    "src": "UDOT road sensor",
    "text": "SR-158 @ MP 11.5 Powder Mountain: pavement 27°F, snow. Watch for ice.",
    "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1795861369152,
-   "src": "UDOT",
-   "text": "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate: wet · none (rain)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1795861369152,
-   "src": "UDOT",
-   "text": "SR-39 Ogden to Jct. SR-167 Trappers Loop: wet · none (rain)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1795861369152,
-   "src": "UDOT",
-   "text": "SR-158 to Powder Mountain: wet · none (mixed rain and snow)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1795861369152,
-   "src": "UDOT",
-   "text": "SR-226 to Snowbasin: wet · none (rain)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1795861369152,
-   "src": "UDOT",
-   "text": "I-84 SR-167 at Mountain Green to Morgan: wet · none (rain)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1795861369152,
-   "src": "UDOT",
-   "text": "I-84 Uintah Jct to Jct SR-167 at Mountain Green: wet · none (rain)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1795861369152,
-   "src": "UDOT",
-   "text": "SR-167 Trappers Loop I-84 to Huntsville: wet · none (rain)",
-   "kind": "road",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
