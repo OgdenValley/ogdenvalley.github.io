@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:00:24.940Z",
+ "updated": "2026-11-29T19:05:16.895Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1795978716000,
+   "updated": 1795979076000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1795978716000,
+   "updated": 1795979076000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1795978716000,
+   "updated": 1795979076000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -277,7 +277,7 @@
    "elev": 5315,
    "surface": 43,
    "status": "Dry",
-   "air": 39,
+   "air": 40,
    "closures": [],
    "seasonal": ""
   },
@@ -297,7 +297,7 @@
    "elev": 9000,
    "surface": null,
    "status": "",
-   "air": 30,
+   "air": 31,
    "closures": [],
    "seasonal": ""
   },
@@ -325,9 +325,9 @@
    "name": "SR-226 Snowbasin",
    "road": "SR-226 to Snowbasin",
    "elev": 6600,
-   "surface": 39,
+   "surface": 41,
    "status": "Dry",
-   "air": 34,
+   "air": 36,
    "closures": [],
    "seasonal": ""
   },
@@ -335,9 +335,9 @@
    "name": "SR-167 Trappers Loop Summit",
    "road": "SR-167 Trappers Loop I-84 to Huntsville",
    "elev": 6050,
-   "surface": 39,
+   "surface": 41,
    "status": "Dry",
-   "air": 34,
+   "air": 36,
    "closures": [],
    "seasonal": ""
   }
