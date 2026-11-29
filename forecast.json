@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T05:15:16.210Z",
+ "updated": "2026-11-29T05:35:17.924Z",
  "place": "Eden, Liberty and Huntsville area",
  "days": [
   {
@@ -12,7 +12,7 @@
    "short": "Partly Cloudy",
    "both": "Partly Cloudy",
    "snow": false,
-   "wind": "1 to 5 mph"
+   "wind": "2 mph"
   },
   {
    "date": "2026-11-29",
@@ -87,7 +87,7 @@
    "wind": "2 mph"
   }
  ],
- "today": "Tonight: Partly cloudy, with a low around 19. Southeast wind 1 to 5 mph.",
+ "today": "Tonight: Partly cloudy, with a low around 19. Southeast wind around 2 mph.",
  "valleySnowDays": [
   "Sun",
   "Mon",
