@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:40:31.509Z",
+ "updated": "2026-11-29T17:20:23.836Z",
  "items": [
   {
    "t": 1795969052251,
@@ -70,13 +70,6 @@
    "text": "I-84 Uintah Jct to Jct SR-167 at Mountain Green: Dry · none (Fair)",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1795886265609,
-   "src": "Utah Air Quality",
-   "text": "Weber County forecast: Saturday good · Sunday good · Monday good",
-   "kind": "air",
-   "link": "https://air.utah.gov/forecast.php?id=hv"
   }
  ],
  "seen": {
