@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T22:17:19.297Z",
+ "updated": "2026-11-29T23:17:16.761Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -824,26 +824,6 @@
      "desc": "Ogden City’s Christmas Village illuminates downtown Ogden with its magnificent festive lights every year from the Saturday after Thanksgiving through January 1st.\n\nLights are turned on daily at 5 p.m. They are turned off at 10 p.m. Sunday through Thursday and at midnight on Friday and Saturday. Lights are on Christmas Eve, Christmas Day, and New Years.Enjoy the stage entertainment Monday- Saturday 6-8 pm\nSanta visits the Christmas Village Monday through Friday from 6pm to 9pm, and on Saturday from 5pm to 9pm. Starting November 28th through December 23rd.\n*Opening Day, Santa will be in his cast",
      "url": "https://www.ogdencity.com/452/Christmas-Village",
      "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1795899600000,
-     "e": 1795906800000,
-     "t": "Ballet West: Nutcracker - Austad",
-     "loc": "",
-     "allDay": false,
-     "desc": "",
-     "url": "",
-     "src": "Treehouse Children's Museum"
-    },
-    {
-     "s": 1795899600000,
-     "e": 1795906800000,
-     "t": "Craft n Cry",
-     "loc": "Kaffe Mercantile, 1221 26th St., Ogden",
-     "allDay": false,
-     "desc": "Bring a craft project and chat with other creatives. Free, every Saturday.",
-     "url": "",
-     "src": "Weekly regular"
     },
     {
      "s": 1795906800000,
@@ -4042,16 +4022,6 @@
    }
   ],
   "treehouse": [
-   {
-    "s": 1795899600000,
-    "e": 1795906800000,
-    "t": "Ballet West: Nutcracker - Austad",
-    "loc": "",
-    "allDay": false,
-    "desc": "",
-    "url": "",
-    "src": "Treehouse Children's Museum"
-   },
    {
     "s": 1795917600000,
     "e": 1795924800000,
