@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:17:14.762Z",
+ "updated": "2026-11-29T01:17:15.176Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -823,16 +823,6 @@
      "allDay": true,
      "desc": "Community Art Show is hosted quarterly at Ogden’s Historic Union Station, welcoming artists of all skill levels and people of all backgrounds.\n\nThis initiative is designed to build the confidence and resumes of local creatives. Community members will have the opportunity to experience art in a safe and comfortable setting.\n\nCommunity Art Show focuses will rotate, highlighting a new genre and/or theme with each new show.",
      "url": "https://www.ogdencity.gov/2581/Community-Art-Show",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1795798800000,
-     "e": 1795827600000,
-     "t": "Christmas Tree Jubilee",
-     "loc": "Ogden Eccles Conference Center, 2415 Washington Blvd, Ogden, UT 84401",
-     "allDay": false,
-     "desc": "The Christmas Tree Jubilee is the ultimate kick off to the Holiday Season and a treasured tradition for our community! This is the largest fundraising event for Weber School Foundation and proceeds fund class and school grants, field trips, enhanced educational programs and opportunities, special needs adaptive equipment and so much more.",
-     "url": "https://www.wsd.net/o/foundation/page/christmas-tree-jubilee",
      "src": "Ogden Area Events (Visit Ogden)"
     },
     {
@@ -2998,16 +2988,6 @@
     "allDay": true,
     "desc": "Community Art Show is hosted quarterly at Ogden’s Historic Union Station, welcoming artists of all skill levels and people of all backgrounds.\n\nThis initiative is designed to build the confidence and resumes of local creatives. Community members will have the opportunity to experience art in a safe and comfortable setting.\n\nCommunity Art Show focuses will rotate, highlighting a new genre and/or theme with each new show.",
     "url": "https://www.ogdencity.gov/2581/Community-Art-Show",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1795798800000,
-    "e": 1795827600000,
-    "t": "Christmas Tree Jubilee",
-    "loc": "Ogden Eccles Conference Center, 2415 Washington Blvd, Ogden, UT 84401",
-    "allDay": false,
-    "desc": "The Christmas Tree Jubilee is the ultimate kick off to the Holiday Season and a treasured tradition for our community! This is the largest fundraising event for Weber School Foundation and proceeds fund class and school grants, field trips, enhanced educational programs and opportunities, special needs adaptive equipment and so much more.",
-    "url": "https://www.wsd.net/o/foundation/page/christmas-tree-jubilee",
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
