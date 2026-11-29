@@ -1,17 +1,8 @@
 {
- "updated": "2026-11-28T22:05:18.402Z",
+ "updated": "2026-11-29T00:05:17.470Z",
  "weather": [],
  "fires": [],
- "city": [
-  {
-   "title": "West side of Washington Blvd from Park Blvd to 20th St",
-   "link": "https://www.ogdencity.gov/AlertCenter.aspx?AID=2099",
-   "date": 1795892777000,
-   "text": "Emergency Water Shutdown",
-   "source": "Ogden City Alerts",
-   "sourceLink": "https://www.ogdencity.gov/AlertCenter.aspx"
-  }
- ],
+ "city": [],
  "status": {
   "weather": "ok",
   "fires": "ok",
