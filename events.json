@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:17:17.474Z",
+ "updated": "2026-11-30T04:17:14.954Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -825,26 +825,6 @@
      "desc": "Free. Lighted cottages and displays around the Municipal Building, Nov. 28 through Jan. 1.",
      "url": "https://visitogden.com/events/signature/christmas-village",
      "src": "Visit Ogden Christmas Village page and Ogden City Christmas Village page, checked Nov. 27, 2026"
-    },
-    {
-     "s": 1795917600000,
-     "e": 1795924800000,
-     "t": "Ballet West: Nutcracker - Austad",
-     "loc": "",
-     "allDay": false,
-     "desc": "",
-     "url": "",
-     "src": "Treehouse Children's Museum"
-    },
-    {
-     "s": 1795917600000,
-     "e": 1795924800000,
-     "t": "Singles Mingle",
-     "loc": "Grounds for Coffee, 111 25th Street, Ogden",
-     "allDay": false,
-     "desc": "Free. Every Saturday.",
-     "url": "",
-     "src": "Weekly regular"
     },
     {
      "s": 1795921200000,
@@ -2947,6 +2927,16 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1801193400000,
+     "e": 1801206000000,
+     "t": "Country Dancing",
+     "loc": "Neptune Skating Center, 2770 Washington Blvd., Ogden",
+     "allDay": false,
+     "desc": "Swing and line dancing, lessons 8:30-9 p.m., $6, all ages. Every Monday, Wednesday and Thursday.",
+     "url": "",
+     "src": "Weekly regular"
+    },
+    {
      "s": 1806712200000,
      "e": 1806719400000,
      "t": "Music @ the Collective with Alli Brown",
@@ -3973,16 +3963,6 @@
    }
   ],
   "treehouse": [
-   {
-    "s": 1795917600000,
-    "e": 1795924800000,
-    "t": "Ballet West: Nutcracker - Austad",
-    "loc": "",
-    "allDay": false,
-    "desc": "",
-    "url": "",
-    "src": "Treehouse Children's Museum"
-   },
    {
     "s": 1795978800000,
     "e": 1795986000000,
