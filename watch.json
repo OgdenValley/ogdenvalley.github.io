@@ -1,29 +1,29 @@
 {
- "updated": "2026-11-30T14:17:31.310Z",
+ "updated": "2026-11-30T19:17:28.351Z",
  "needed": true,
  "since": "2026-11-10T23:20:28.151Z",
  "reasons": [
   {
    "kind": "snow",
-   "key": "snow:2026-11-30,2026-12-01,2026-12-04,2026-12-05,2026-12-06",
-   "text": "Snow is in the Valley forecast for Monday, Tuesday, Friday, Saturday, Sunday."
+   "key": "snow:2026-12-01,2026-12-03,2026-12-04,2026-12-05,2026-12-06",
+   "text": "Snow is in the Valley forecast for Tuesday, Thursday, Friday, Saturday, Sunday."
   },
   {
    "kind": "freeze",
-   "key": "freeze:2026-12-02,2026-12-06",
-   "text": "Hard freeze: lows of 25° or colder on 2 nights, as cold as 21° Sunday night."
+   "key": "freeze:2026-12-06",
+   "text": "Hard freeze: lows of 25° or colder on 1 night, as cold as 23° Sunday night."
   },
   {
    "kind": "wet",
    "key": "wet:2026-11-30",
-   "text": "Two wet days in a row: Monday 85% and Tuesday 90%."
+   "text": "Two wet days in a row: Monday 76% and Tuesday 83%."
   }
  ],
- "forecastIssued": "2026-11-30T09:46:38+00:00",
+ "forecastIssued": "2026-11-30T18:31:27+00:00",
  "draft": {
-  "made": "2026-11-30T14:17:31.310Z",
-  "why": "New reason for a briefing: Hard freeze: lows of 25° or colder on 2 nights, as cold as 21° Sunday night.",
+  "made": "2026-11-30T19:17:28.351Z",
+  "why": "New reason for a briefing: Snow is in the Valley forecast for Tuesday, Thursday, Friday, Saturday, Sunday. Hard freeze: lows of 25° or colder on 1 night, as cold as 23° Sunday night.",
   "image": "weather-draft.png",
-  "forecastIssued": "2026-11-30T09:46:38+00:00"
+  "forecastIssued": "2026-11-30T18:31:27+00:00"
  }
 }
