@@ -1,17 +1,8 @@
 {
- "updated": "2026-11-30T17:35:18.469Z",
+ "updated": "2026-11-30T22:35:15.721Z",
  "weather": [],
  "fires": [],
- "city": [
-  {
-   "title": "28th St. from Monroe Blvd. to Jackson Ave., Quincy Ave. from 27th St. to 29th St., Gramercy Ave. from 27th St to 28th St. Updated on 2026-11-30",
-   "link": "https://www.ogdencity.gov/AlertCenter.aspx?AID=2101",
-   "date": 1796059939000,
-   "text": "Emergency Water Outage Update: &lt;p fr-original-style=\"\" style=\"margin: 0px 0px 6px; box-sizing: inherit;\"&gt;Outage has been extended to include; Gramercy Ave. from 27th St to 28th St.&lt;/p&gt;",
-   "source": "Ogden City Alerts",
-   "sourceLink": "https://www.ogdencity.gov/AlertCenter.aspx"
-  }
- ],
+ "city": [],
  "status": {
   "weather": "ok",
   "fires": "ok",
