@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T20:17:19.985Z",
+ "updated": "2026-11-30T21:17:13.320Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -844,16 +844,6 @@
      "desc": "Free. Lighted cottages and displays around the Municipal Building, Nov. 28 through Jan. 1.",
      "url": "https://visitogden.com/events/signature/christmas-village",
      "src": "Visit Ogden Christmas Village page and Ogden City Christmas Village page, checked Nov. 27, 2026"
-    },
-    {
-     "s": 1795978800000,
-     "e": 1795984200000,
-     "t": "Ballet West's The Nutcracker",
-     "loc": "Val A. Browning Center, 3848 Harrison Blvd, Ogden, UT 84403",
-     "allDay": false,
-     "desc": "Ballet West’s Nutcracker returns to Ogden for Thanksgiving weekend, America’s first and longest-running production of the holiday classic. Willam Christensen choreographed it in 1944 for San Francisco Ballet, developed in consultation with George Balanchine and Alexandra Danilova. For ten years his was the only complete Nutcracker in the country, and Ballet West has danced it every year since 1963.",
-     "url": "https://www.onstageogden.org/show-item/nutcracker-2026/",
-     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1795978800000,
@@ -3012,16 +3002,6 @@
    },
    {
     "s": 1795978800000,
-    "e": 1795984200000,
-    "t": "Ballet West's The Nutcracker",
-    "loc": "Val A. Browning Center, 3848 Harrison Blvd, Ogden, UT 84403",
-    "allDay": false,
-    "desc": "Ballet West’s Nutcracker returns to Ogden for Thanksgiving weekend, America’s first and longest-running production of the holiday classic. Willam Christensen choreographed it in 1944 for San Francisco Ballet, developed in consultation with George Balanchine and Alexandra Danilova. For ten years his was the only complete Nutcracker in the country, and Ballet West has danced it every year since 1963.",
-    "url": "https://www.onstageogden.org/show-item/nutcracker-2026/",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1795978800000,
     "e": 1796004000000,
     "t": "Grinchmas 2026 – 2nd Annual Holiday Market",
     "loc": "Copper Nickel, 2450 Grant ave, Ogden, UT 84401",
@@ -3972,16 +3952,6 @@
    }
   ],
   "treehouse": [
-   {
-    "s": 1795978800000,
-    "e": 1795986000000,
-    "t": "Ballet West: Nutcracker - Austad",
-    "loc": "",
-    "allDay": false,
-    "desc": "",
-    "url": "",
-    "src": "Treehouse Children's Museum"
-   },
    {
     "s": 1796178600000,
     "e": 1796184000000,
