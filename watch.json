@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-29T19:17:35.470Z",
+ "updated": "2026-11-30T07:17:30.618Z",
  "needed": true,
  "since": "2026-11-10T23:20:28.151Z",
  "reasons": [
   {
    "kind": "snow",
-   "key": "snow:2026-11-29,2026-11-30,2026-12-04,2026-12-05",
-   "text": "Snow is in the Valley forecast for Sunday, Monday, Friday, Saturday."
+   "key": "snow:2026-11-30,2026-12-01,2026-12-04,2026-12-05,2026-12-06",
+   "text": "Snow is in the Valley forecast for Monday, Tuesday, Friday, Saturday, Sunday."
   },
   {
    "kind": "freeze",
@@ -16,14 +16,14 @@
   {
    "kind": "wet",
    "key": "wet:2026-11-30",
-   "text": "Two wet days in a row: Monday 84% and Tuesday 84%."
+   "text": "Two wet days in a row: Monday 85% and Tuesday 90%."
   }
  ],
- "forecastIssued": "2026-11-29T18:31:27+00:00",
+ "forecastIssued": "2026-11-30T06:31:27+00:00",
  "draft": {
-  "made": "2026-11-29T19:17:35.470Z",
-  "why": "New reason for a briefing: Snow is in the Valley forecast for Sunday, Monday, Friday, Saturday. Hard freeze: lows of 25° or colder on 1 night, as cold as 25° Wednesday night. Two wet days in a row: Monday 84% and Tuesday 84%.",
+  "made": "2026-11-30T07:17:30.618Z",
+  "why": "New reason for a briefing: Snow is in the Valley forecast for Monday, Tuesday, Friday, Saturday, Sunday.",
   "image": "weather-draft.png",
-  "forecastIssued": "2026-11-29T18:31:27+00:00"
+  "forecastIssued": "2026-11-30T06:31:27+00:00"
  }
 }
