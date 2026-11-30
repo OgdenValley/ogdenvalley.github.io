@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:17:25.002Z",
+ "updated": "2026-11-30T02:17:16.344Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -815,26 +815,6 @@
      "desc": "Ogden City’s Christmas Village illuminates downtown Ogden with its magnificent festive lights every year from the Saturday after Thanksgiving through January 1st.\n\nLights are turned on daily at 5 p.m. They are turned off at 10 p.m. Sunday through Thursday and at midnight on Friday and Saturday. Lights are on Christmas Eve, Christmas Day, and New Years.Enjoy the stage entertainment Monday- Saturday 6-8 pm\nSanta visits the Christmas Village Monday through Friday from 6pm to 9pm, and on Saturday from 5pm to 9pm. Starting November 28th through December 23rd.\n*Opening Day, Santa will be in his cast",
      "url": "https://www.ogdencity.com/452/Christmas-Village",
      "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1795910400000,
-     "e": 1795917600000,
-     "t": "Krampus 801 @ Ogden Light Parade",
-     "loc": "Downtown Ogden",
-     "allDay": false,
-     "desc": "Krampus group at the Holiday Electric Light Parade.",
-     "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
-     "src": "OVE events sweep, Nov. 4, 2026"
-    },
-    {
-     "s": 1795912200000,
-     "e": 1795915800000,
-     "t": "Ogden Holiday Electric Light Parade",
-     "loc": "Washington Blvd., 22nd St. to 27th St., Ogden",
-     "allDay": false,
-     "desc": "Free. Lighted floats down Washington Blvd. from 22nd St. to 27th St. The Santa Run starts on Washington Blvd. at 4:30 p.m., before the parade. Dress warm and come early for a curb spot.",
-     "url": "https://visitogden.com/events/signature/christmas-village",
-     "src": "Visit Ogden Christmas Village page and Ogden City Christmas Village page, checked Nov. 27, 2026"
     },
     {
      "s": 1795914000000,
