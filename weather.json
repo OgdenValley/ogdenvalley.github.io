@@ -2,6 +2,15 @@
  "note": "Valley weather briefings and updates shown on the Safety page. Newest first. Items older than 14 days stop showing on their own. type is weekly or update. An update with an \"ends\" time stops showing once that time passes.",
  "items": [
   {
+   "type": "weekly",
+   "date": "2026-11-29T22:30:00-07:00",
+   "title": "Ogden Valley weather: week of Nov. 30",
+   "summary": "A wet start, a dry break midweek, then rain and snow chances again for the weekend in Eden, Liberty and Huntsville. Monday: snow possible early, a rain and snow mix midday, rain after 2 p.m. (40%), high near 45°, little or no snow sticking. Monday night: brief rain, then snow (80%), less than half an inch, low near 27°. Tuesday: snow early, then rain (80%), less than half an inch of snow, high near 45°; rain Tuesday night, 0.10 to 0.25 inch, low near 30°. Wednesday: small chance of rain before 11 a.m., then drying out, high near 47°, low near 24° that night, the coldest of the week. Thursday: high near 43°, low near 26°. Friday through Sunday: rain and snow chances, likely Saturday, highs 41° to 45°. Watch for icy spots Tuesday and Wednesday mornings. Forecast as of Nov. 29; forecasts change, and updates go up here when they do.",
+   "image": "ogden-valley-weather-forecast-week-of-nov-30-2026.png",
+   "alt": "Ben's Weather Desk, week of Nov. 30: Ben the moose at the news desk, with the forecast below: Monday 45, rain and snow mix 40%, low 27; Tuesday 45, mix 80%, low 30; Wednesday 47, rain 20%, low 24; Thursday 43 and dry, low 26; Friday 45, chance of a mix; Saturday 42, mix likely; Sunday 41, chance of a mix.",
+   "source": "National Weather Service Salt Lake City forecast for Huntsville, issued 11:31 a.m. MST Nov. 29, 2026"
+  },
+  {
    "type": "update",
    "date": "2026-11-27T11:40:00-07:00",
    "ends": "2026-11-30T06:00:00-07:00",
