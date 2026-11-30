@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T04:17:14.954Z",
+ "updated": "2026-11-30T05:17:15.140Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -825,16 +825,6 @@
      "desc": "Free. Lighted cottages and displays around the Municipal Building, Nov. 28 through Jan. 1.",
      "url": "https://visitogden.com/events/signature/christmas-village",
      "src": "Visit Ogden Christmas Village page and Ogden City Christmas Village page, checked Nov. 27, 2026"
-    },
-    {
-     "s": 1795921200000,
-     "e": 1795928400000,
-     "t": "Club Obscura",
-     "loc": "2404 Adams Ave., Ogden",
-     "allDay": false,
-     "desc": "Night event at 2404 Adams Ave.",
-     "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
-     "src": "OVE events sweep, Nov. 4, 2026"
     },
     {
      "s": 1795978800000,
