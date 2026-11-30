@@ -1,8 +1,17 @@
 {
- "updated": "2026-11-29T17:30:22.909Z",
+ "updated": "2026-11-30T02:50:15.031Z",
  "weather": [],
  "fires": [],
- "city": [],
+ "city": [
+  {
+   "title": "Kershaw St from Monroe Blvd to Quincy Ave",
+   "link": "https://www.ogdencity.gov/AlertCenter.aspx?AID=2100",
+   "date": 1796007011000,
+   "text": "Emergency Water Shutdown",
+   "source": "Ogden City Alerts",
+   "sourceLink": "https://www.ogdencity.gov/AlertCenter.aspx"
+  }
+ ],
  "status": {
   "weather": "ok",
   "fires": "ok",
