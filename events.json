@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:17:15.534Z",
+ "updated": "2026-12-01T20:17:16.421Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -41,15 +41,6 @@
      "desc": "Opening a week early, Dec. 4 instead of Dec. 11. Check powdermountain.com for lifts, hours and tickets before you go.",
      "url": "https://www.powdermountain.com/",
      "src": "powdermountain.com, checked Nov. 27, 2026"
-    },
-    {
-     "s": 1796407200000,
-     "e": 1796414400000,
-     "t": "Eden 1st Ward Christmas celebration",
-     "loc": "Eden, UT",
-     "allDay": false,
-     "desc": "Ward Christmas celebration. Source: Facebook event.",
-     "url": ""
     },
     {
      "s": 1796414400000,
@@ -130,19 +121,19 @@
     {
      "s": 1796950800000,
      "e": 1796958000000,
-     "t": "Wolf Creek Water & Sewer Improvement District: board meeting and public hearing",
-     "loc": "Eden Park Community Center (Bowery), 2100 N 5600 E, Eden, UT 84310",
+     "t": "Huntsville Planning Commission: Powder Beach rezone public hearing",
+     "loc": "Huntsville Town Hall, 7474 E 200 S, Huntsville, UT 84317",
      "allDay": false,
-     "desc": "Board meeting and public hearing. Agenda not posted yet (last December's hearing covered the next year's budget and annual report). In person or by Zoom - call the district office for the link. Source: Wolf Creek Water & Sewer Improvement District Facebook event; utah.gov/pmn.",
+     "desc": "Public hearing on rezoning the Powder Beach parcels from Residential to Recreation. The Planning Commission recommends; the Town Council votes later. Zoom link at huntsvilleutah.gov when available. Source: Huntsville Town.",
      "url": ""
     },
     {
      "s": 1796950800000,
      "e": 1796958000000,
-     "t": "Huntsville Planning Commission: Powder Beach rezone public hearing",
-     "loc": "Huntsville Town Hall, 7474 E 200 S, Huntsville, UT 84317",
+     "t": "Wolf Creek Water & Sewer Improvement District: board meeting and public hearing",
+     "loc": "Eden Park Community Center (Bowery), 2100 N 5600 E, Eden, UT 84310",
      "allDay": false,
-     "desc": "Public hearing on rezoning the Powder Beach parcels from Residential to Recreation. The Planning Commission recommends; the Town Council votes later. Zoom link at huntsvilleutah.gov when available. Source: Huntsville Town.",
+     "desc": "Board meeting and public hearing. Agenda not posted yet (last December's hearing covered the next year's budget and annual report). In person or by Zoom - call the district office for the link. Source: Wolf Creek Water & Sewer Improvement District Facebook event; utah.gov/pmn.",
      "url": ""
     },
     {
@@ -493,6 +484,16 @@
     {
      "s": 1801252800000,
      "e": 1801260000000,
+     "t": "New World Distillery tasting tour",
+     "loc": "New World Distillery, Eden",
+     "allDay": false,
+     "desc": "Tours at 1 and 3 p.m., $20. Every Friday, Saturday and Sunday.",
+     "url": "",
+     "src": "Weekly regular"
+    },
+    {
+     "s": 1801339200000,
+     "e": 1801346400000,
      "t": "New World Distillery tasting tour",
      "loc": "New World Distillery, Eden",
      "allDay": false,
@@ -2456,6 +2457,15 @@
      "desc": "Free. Every Saturday.",
      "url": "",
      "src": "Weekly regular"
+    },
+    {
+     "s": 1798340400000,
+     "e": 1798354740000,
+     "t": "Busy",
+     "loc": "",
+     "allDay": false,
+     "desc": "",
+     "url": ""
     },
     {
      "s": 1798506000000,
