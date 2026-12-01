@@ -137,7 +137,7 @@ window.OVE = {
     { title: "Huntsville's First Annual Christmas Parade", date: "2026-12-01", time: "6:30 PM",
       town: "Huntsville",
       image: "ove-huntsville-christmas-parade-2026-flyer.jpg",
-      line: "A brand-new holiday tradition from the Huntsville Town Traditions Committee. Businesses, families, church groups and neighbors are invited to decorate a float or dress up a vehicle. Or come cheer along the route. Source: Huntsville Town, Nov. 3.",
+      line: "Tonight! A brand-new holiday tradition from the Huntsville Town Traditions Committee. The parade starts in front of the Valley House Inn at 6:30 PM. Forecast for 6–8 PM: 39–42°F with a 35–44% chance of rain (National Weather Service, Nov. 30). The ground is wet, so bring a camp chair, a rain jacket and warm layers. Source: Huntsville Town Traditions Committee.",
       link: "https://www.signupgenius.com/go/20F0C4DACA722A3FBCE9-67168627-huntsville", linkText: "Sign up to be in the parade",
       from: "2026-11-09" }
   ],
