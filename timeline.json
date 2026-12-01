@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-01T22:35:18.042Z",
+ "updated": "2026-12-01T23:17:30.637Z",
  "items": [
+  {
+   "t": 1796167050636,
+   "src": "UDOT",
+   "text": "SR-226 to Snowbasin: Dry · none (Fair)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1796167050636,
+   "src": "UDOT",
+   "text": "I-84 SR-167 at Mountain Green to Morgan: wet · none (rain)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1796167050636,
+   "src": "UDOT",
+   "text": "I-84 Uintah Jct to Jct SR-167 at Mountain Green: wet · none (rain)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1796167050636,
+   "src": "UDOT",
+   "text": "I-84 I-15 Jct at Riverdale to SR-89: wet · none (rain)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1796167050636,
+   "src": "Utah Air Quality",
+   "text": "Weber County forecast: Tuesday good · Wednesday good · Thursday good",
+   "kind": "air",
+   "link": "https://air.utah.gov/forecast.php?id=hv"
+  },
   {
    "t": 1796141849307,
    "src": "Utah Air Quality",
@@ -60,16 +95,16 @@
   "al": {},
   "cond": {
    "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln#327": "Dry · none",
-   "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate#331": "Dry · none",
-   "SR-158 to Powder Mountain#334": "wet · none",
-   "SR-167 Trappers Loop I-84 to Huntsville#335": "Dry · none",
-   "I-84 SR-167 at Mountain Green to Morgan#337": "Dry · none",
-   "I-84 Uintah Jct to Jct SR-167 at Mountain Green#338": "Dry · none",
-   "I-84 I-15 Jct at Riverdale to SR-89#426": "Dry · none",
    "US-89 From Lagoon to Jct. SR-193#330": "Dry · none",
+   "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate#331": "Dry · none",
    "US-89 From Jct. SR-193 to I-84#332": "Dry · none",
    "SR-39 Ogden to Jct. SR-167 Trappers Loop#333": "wet · none",
-   "SR-226 to Snowbasin#336": "wet · none"
+   "SR-158 to Powder Mountain#334": "wet · none",
+   "SR-167 Trappers Loop I-84 to Huntsville#335": "Dry · none",
+   "SR-226 to Snowbasin#336": "Dry · none",
+   "I-84 SR-167 at Mountain Green to Morgan#337": "wet · none",
+   "I-84 Uintah Jct to Jct SR-167 at Mountain Green#338": "wet · none",
+   "I-84 I-15 Jct at Riverdale to SR-89#426": "wet · none"
   },
   "pass": {},
   "ice": {
@@ -85,6 +120,6 @@
    "US-89 @ MP 406 Weber River": 0
   },
   "nws": {},
-  "air": "December 1, 2026 8:23 AM|Good/Unrestricted,Good/Unrestricted,Good/Unrestricted"
+  "air": "December 1, 2026 3:31 PM|Good/Unrestricted,Good/Unrestricted,Good/Unrestricted"
  }
 }
