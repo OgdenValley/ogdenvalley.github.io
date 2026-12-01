@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T22:17:17.407Z",
+ "updated": "2026-12-01T09:17:19.680Z",
  "meetings": [
   {
    "body": "Weber County Commission",
@@ -42,12 +42,12 @@
    "name": "Ben Lomond Peak",
    "elev": 7690,
    "depth": {
-    "value": 10,
-    "date": "2026-11-29"
+    "value": 11,
+    "date": "2026-11-30"
    },
    "water": {
-    "value": 3.4,
-    "date": "2026-11-29"
+    "value": 3.5,
+    "date": "2026-11-30"
    },
    "link": "https://wcc.sc.egov.usda.gov/nwcc/site?sitenum=332",
    "source": "USDA NRCS SNOTEL"
@@ -56,12 +56,12 @@
    "name": "Ben Lomond Trail",
    "elev": 5970,
    "depth": {
-    "value": 8,
-    "date": "2026-11-29"
+    "value": 7,
+    "date": "2026-11-30"
    },
    "water": {
-    "value": 2,
-    "date": "2026-11-29"
+    "value": 2.3,
+    "date": "2026-11-30"
    },
    "link": "https://wcc.sc.egov.usda.gov/nwcc/site?sitenum=333",
    "source": "USDA NRCS SNOTEL"
@@ -71,11 +71,11 @@
    "elev": 8930,
    "depth": {
     "value": 17,
-    "date": "2026-11-29"
+    "date": "2026-11-30"
    },
    "water": {
-    "value": 3.8,
-    "date": "2026-11-29"
+    "value": 4,
+    "date": "2026-11-30"
    },
    "link": "https://wcc.sc.egov.usda.gov/nwcc/site?sitenum=634",
    "source": "USDA NRCS SNOTEL"
