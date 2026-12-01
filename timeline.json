@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:15:19.728Z",
+ "updated": "2026-12-01T11:40:19.084Z",
  "items": [
   {
    "t": 1796097022954,
@@ -111,13 +111,6 @@
    "src": "UDOT",
    "text": "I-84 I-15 Jct at Riverdale to SR-89: wet · none (rain)",
    "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796038818798,
-   "src": "UDOT road sensor",
-   "text": "SR-39 @ MP 14 Pineview Dam: pavement 32°F, wet. Watch for ice.",
-   "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
