@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T13:17:20.678Z",
+ "updated": "2026-12-01T14:17:19.458Z",
  "meetings": [
   {
    "body": "Weber County Commission",
@@ -94,7 +94,7 @@
   "Huntsville Town Council": "ok",
   "Weber County Commission": "ok",
   "Huntsville Town website": "ok",
-  "snow": "failed",
+  "snow": "ok",
   "pineview": "ok"
  }
 }
