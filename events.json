@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:17:17.249Z",
+ "updated": "2026-12-01T19:17:15.534Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -43,6 +43,15 @@
      "src": "powdermountain.com, checked Nov. 27, 2026"
     },
     {
+     "s": 1796407200000,
+     "e": 1796414400000,
+     "t": "Eden 1st Ward Christmas celebration",
+     "loc": "Eden, UT",
+     "allDay": false,
+     "desc": "Ward Christmas celebration. Source: Facebook event.",
+     "url": ""
+    },
+    {
      "s": 1796414400000,
      "e": 1796421600000,
      "t": "New World Distillery tasting tour",
@@ -51,6 +60,15 @@
      "desc": "Tours at 1 and 3 p.m., $20. Every Friday, Saturday and Sunday.",
      "url": "",
      "src": "Weekly regular"
+    },
+    {
+     "s": 1796432400000,
+     "e": 1796443200000,
+     "t": "Marshall Lee Live",
+     "loc": "American Legion Post 129 Ogden Valley, Huntsville, UT",
+     "allDay": false,
+     "desc": "Live music at American Legion Post 129 Ogden Valley. Source: Facebook event.",
+     "url": ""
     },
     {
      "s": 1796493600000,
@@ -110,6 +128,24 @@
      "url": "https://www.meetup.com/webercountyoutdoors/"
     },
     {
+     "s": 1796950800000,
+     "e": 1796958000000,
+     "t": "Wolf Creek Water & Sewer Improvement District: board meeting and public hearing",
+     "loc": "Eden Park Community Center (Bowery), 2100 N 5600 E, Eden, UT 84310",
+     "allDay": false,
+     "desc": "Board meeting and public hearing. Agenda not posted yet (last December's hearing covered the next year's budget and annual report). In person or by Zoom - call the district office for the link. Source: Wolf Creek Water & Sewer Improvement District Facebook event; utah.gov/pmn.",
+     "url": ""
+    },
+    {
+     "s": 1796950800000,
+     "e": 1796958000000,
+     "t": "Huntsville Planning Commission: Powder Beach rezone public hearing",
+     "loc": "Huntsville Town Hall, 7474 E 200 S, Huntsville, UT 84317",
+     "allDay": false,
+     "desc": "Public hearing on rezoning the Powder Beach parcels from Residential to Recreation. The Planning Commission recommends; the Town Council votes later. Zoom link at huntsvilleutah.gov when available. Source: Huntsville Town.",
+     "url": ""
+    },
+    {
      "s": 1797019200000,
      "e": 1797026400000,
      "t": "New World Distillery tasting tour",
@@ -136,6 +172,15 @@
      "loc": "Ogden Valley Library @ 131 S 7400 E, Huntsville, UT 84317",
      "allDay": false,
      "desc": "Kids, bring your parents Saturdays and come watch recent Cinema, family friendly, films.",
+     "url": ""
+    },
+    {
+     "s": 1797127200000,
+     "e": 1797132600000,
+     "t": "High Vibe Breathwork & Halo Sound Bath",
+     "loc": "5471 E 2300 N, Eden, UT 84310",
+     "allDay": false,
+     "desc": "Breathwork and sound bath. Source: Facebook event.",
      "url": ""
     },
     {
@@ -1197,6 +1242,15 @@
     },
     {
      "s": 1796436000000,
+     "e": 1796446800000,
+     "t": "Busy",
+     "loc": "",
+     "allDay": false,
+     "desc": "",
+     "url": ""
+    },
+    {
+     "s": 1796436000000,
      "e": 1796443200000,
      "t": "Friday Night Jazz",
      "loc": "Two Bit Bistro, 2510 Washington Blvd., Ogden",
@@ -1806,6 +1860,15 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1797120000000,
+     "e": 1797125400000,
+     "t": "Busy",
+     "loc": "",
+     "allDay": false,
+     "desc": "",
+     "url": ""
+    },
+    {
      "s": 1797123600000,
      "e": 1797138000000,
      "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
@@ -2274,6 +2337,15 @@
      "desc": "Free. Every Saturday.",
      "url": "",
      "src": "Weekly regular"
+    },
+    {
+     "s": 1797897600000,
+     "e": 1797904800000,
+     "t": "Busy",
+     "loc": "",
+     "allDay": false,
+     "desc": "",
+     "url": ""
     },
     {
      "s": 1797901200000,

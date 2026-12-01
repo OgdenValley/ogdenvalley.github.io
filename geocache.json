@@ -1167,5 +1167,17 @@
   "county": "Weber"
  },
  "Washington Blvd., 22nd St. to 27th St., Ogden": null,
- "Austad Auditorium, Weber State University, 3750 Harrison Blvd, Ogden, UT 84408": null
+ "Austad Auditorium, Weber State University, 3750 Harrison Blvd, Ogden, UT 84408": null,
+ "Eden, UT": {
+  "lat": 41.30447,
+  "lng": -111.8263,
+  "county": "Weber"
+ },
+ "American Legion Post 129 Ogden Valley, Huntsville, UT": null,
+ "Eden Park Community Center (Bowery), 2100 N 5600 E, Eden, UT 84310": null,
+ "5471 E 2300 N, Eden, UT 84310": {
+  "lat": 41.3005,
+  "lng": -111.81619,
+  "county": "Weber"
+ }
 }
