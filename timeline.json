@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:40:19.084Z",
+ "updated": "2026-12-01T12:50:19.911Z",
  "items": [
   {
    "t": 1796097022954,
@@ -69,48 +69,6 @@
    "src": "UDOT",
    "text": "SR-158 to Powder Mountain: slushy · none (snow)",
    "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796043019310,
-   "src": "UDOT",
-   "text": "SR-39 Ogden to Jct. SR-167 Trappers Loop: wet · none (rain)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796043019310,
-   "src": "UDOT",
-   "text": "SR-158 to Powder Mountain: snow covered · none (snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796043019310,
-   "src": "UDOT",
-   "text": "SR-226 to Snowbasin: wet · none (snow)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796043019310,
-   "src": "UDOT",
-   "text": "I-84 SR-167 at Mountain Green to Morgan: wet · none (rain)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796043019310,
-   "src": "UDOT",
-   "text": "I-84 Uintah Jct to Jct SR-167 at Mountain Green: wet · none (rain)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796043019310,
-   "src": "UDOT",
-   "text": "I-84 I-15 Jct at Riverdale to SR-89: wet · none (rain)",
-   "kind": "road",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
