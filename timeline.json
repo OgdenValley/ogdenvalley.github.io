@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T07:10:21.175Z",
+ "updated": "2026-12-01T10:45:19.304Z",
  "items": [
   {
    "t": 1796097022954,
@@ -131,13 +131,6 @@
    "t": 1796035821189,
    "src": "UDOT road sensor",
    "text": "SR-39 @ MP 14 Pineview Dam: pavement 32°F, wet. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796035220281,
-   "src": "UDOT road sensor",
-   "text": "SR-158 @ MP 11.5 Powder Mountain: pavement 31°F, damp. Watch for ice.",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
