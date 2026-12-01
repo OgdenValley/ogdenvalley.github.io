@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T20:17:16.421Z",
+ "updated": "2026-12-01T21:17:16.232Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -121,19 +121,19 @@
     {
      "s": 1796950800000,
      "e": 1796958000000,
-     "t": "Huntsville Planning Commission: Powder Beach rezone public hearing",
-     "loc": "Huntsville Town Hall, 7474 E 200 S, Huntsville, UT 84317",
+     "t": "Wolf Creek Water & Sewer Improvement District: board meeting and public hearing",
+     "loc": "Eden Park Community Center (Bowery), 2100 N 5600 E, Eden, UT 84310",
      "allDay": false,
-     "desc": "Public hearing on rezoning the Powder Beach parcels from Residential to Recreation. The Planning Commission recommends; the Town Council votes later. Zoom link at huntsvilleutah.gov when available. Source: Huntsville Town.",
+     "desc": "Board meeting and public hearing. Agenda not posted yet (last December's hearing covered the next year's budget and annual report). In person or by Zoom - call the district office for the link. Source: Wolf Creek Water & Sewer Improvement District Facebook event; utah.gov/pmn.",
      "url": ""
     },
     {
      "s": 1796950800000,
      "e": 1796958000000,
-     "t": "Wolf Creek Water & Sewer Improvement District: board meeting and public hearing",
-     "loc": "Eden Park Community Center (Bowery), 2100 N 5600 E, Eden, UT 84310",
+     "t": "Huntsville Planning Commission: Powder Beach rezone public hearing",
+     "loc": "Huntsville Town Hall, 7474 E 200 S, Huntsville, UT 84317",
      "allDay": false,
-     "desc": "Board meeting and public hearing. Agenda not posted yet (last December's hearing covered the next year's budget and annual report). In person or by Zoom - call the district office for the link. Source: Wolf Creek Water & Sewer Improvement District Facebook event; utah.gov/pmn.",
+     "desc": "Public hearing on rezoning the Powder Beach parcels from Residential to Recreation. The Planning Commission recommends; the Town Council votes later. Zoom link at huntsvilleutah.gov when available. Source: Huntsville Town.",
      "url": ""
     },
     {
@@ -1616,7 +1616,7 @@
      "t": "Caleb Chapman's Cool Yule",
      "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
      "allDay": false,
-     "desc": "Ft. The Crescent Super Band - “Special Guests To Be Announced”\n\nA holiday concert featuring jazz and big band holiday stylings of the wildly popular Crescent Super Band, and other killer bands from Caleb Chapman’s Soundhouse. Twenty-five teenagers from Utah can make a lot of noise – especially when they happen to be members of the Crescent Super Band. Under the direction of Grammy-nominated founder Caleb Chapman, the band has stunned audiences worldwide, from New York to the Netherlands. With a youthful energy and nearly unbelievable performance level, the band has frequently been hailed as th",
+     "desc": "Feat. The Crescent Super Band w/ Special Guest: David Osmond and a tribute to Jaynie Nye.\n\nA holiday concert featuring jazz and big band holiday stylings of the wildly popular Crescent Super Band, and other killer bands from Caleb Chapman’s Soundhouse. Twenty-five teenagers from Utah can make a lot of noise – especially when they happen to be members of the Crescent Super Band. Under the direction of Grammy-nominated founder Caleb Chapman, the band has stunned audiences worldwide, from New York to the Netherlands. With a youthful energy and nearly unbelievable performance level, the band has f",
      "url": "https://ogdenpet.com/event/caleb-chapmans-cool-yule-2026/peerys-egyptian-theater/",
      "src": "Ogden Area Events (Visit Ogden)"
     },
@@ -3018,6 +3018,16 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1801342800000,
+     "e": 1801350000000,
+     "t": "Craft n Cry",
+     "loc": "Kaffe Mercantile, 1221 26th St., Ogden",
+     "allDay": false,
+     "desc": "Bring a craft project and chat with other creatives. Free, every Saturday.",
+     "url": "",
+     "src": "Weekly regular"
+    },
+    {
      "s": 1806712200000,
      "e": 1806719400000,
      "t": "Music @ the Collective with Alli Brown",
@@ -3608,7 +3618,7 @@
     "t": "Caleb Chapman's Cool Yule",
     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
     "allDay": false,
-    "desc": "Ft. The Crescent Super Band - “Special Guests To Be Announced”\n\nA holiday concert featuring jazz and big band holiday stylings of the wildly popular Crescent Super Band, and other killer bands from Caleb Chapman’s Soundhouse. Twenty-five teenagers from Utah can make a lot of noise – especially when they happen to be members of the Crescent Super Band. Under the direction of Grammy-nominated founder Caleb Chapman, the band has stunned audiences worldwide, from New York to the Netherlands. With a youthful energy and nearly unbelievable performance level, the band has frequently been hailed as th",
+    "desc": "Feat. The Crescent Super Band w/ Special Guest: David Osmond and a tribute to Jaynie Nye.\n\nA holiday concert featuring jazz and big band holiday stylings of the wildly popular Crescent Super Band, and other killer bands from Caleb Chapman’s Soundhouse. Twenty-five teenagers from Utah can make a lot of noise – especially when they happen to be members of the Crescent Super Band. Under the direction of Grammy-nominated founder Caleb Chapman, the band has stunned audiences worldwide, from New York to the Netherlands. With a youthful energy and nearly unbelievable performance level, the band has f",
     "url": "https://ogdenpet.com/event/caleb-chapmans-cool-yule-2026/peerys-egyptian-theater/",
     "src": "Ogden Area Events (Visit Ogden)"
    },
