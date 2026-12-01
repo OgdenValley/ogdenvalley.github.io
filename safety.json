@@ -1,8 +1,17 @@
 {
- "updated": "2026-12-01T09:45:15.807Z",
+ "updated": "2026-12-01T16:45:19.837Z",
  "weather": [],
  "fires": [],
- "city": [],
+ "city": [
+  {
+   "title": "Willow Creek Estates",
+   "link": "https://www.ogdencity.gov/AlertCenter.aspx?AID=2102",
+   "date": 1796143396000,
+   "text": "Emergency Water Shutdown",
+   "source": "Ogden City Alerts",
+   "sourceLink": "https://www.ogdencity.gov/AlertCenter.aspx"
+  }
+ ],
  "status": {
   "weather": "ok",
   "fires": "ok",
