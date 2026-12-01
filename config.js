@@ -139,9 +139,30 @@ window.OVE = {
       image: "ove-huntsville-christmas-parade-2026-flyer.jpg",
       line: "Tonight! A brand-new holiday tradition from the Huntsville Town Traditions Committee. The parade starts in front of the Valley House Inn at 6:30 PM. Forecast for 6–8 PM: 39–42°F with a 35–44% chance of rain (National Weather Service, Nov. 30). The ground is wet, so bring a camp chair, a rain jacket and warm layers. Source: Huntsville Town Traditions Committee.",
       link: "https://www.signupgenius.com/go/20F0C4DACA722A3FBCE9-67168627-huntsville", linkText: "Sign up to be in the parade",
-      from: "2026-11-09" }
+      from: "2026-11-09" },
+    { title: "Ogden Avalanche Backcountry Bash", date: "2026-12-03", time: "Doors 6 PM",
+      town: "Ogden (The Monarch, 455 25th St.)",
+      line: "Ogden Avalanche's yearly fundraiser, in the group's 10th year. The Bash pays for its free and low-cost avalanche education around the Ogden mountains, like Know Before You Go classes and trailhead beacon checkers. Source: Ogden Avalanche; Utah Avalanche Center.",
+      link: "https://ogdenavalanche.org/", linkText: "Tickets and details",
+      from: "2026-12-01" }
   ],
   eventFeaturePrice: "$25",
+
+  /* --- Valley news (newsletter) -------------------------------------------
+     Short resident notices for the weekly newsletter. Each: title, text, link, source,
+     from (first day shown) and until (last day shown). Drops off on its own after "until". */
+  valleyNews: [
+    { title: "Huntsville water shut-off Thursday, Dec. 3",
+      text: "Out-of-town water customers: water will be off for most of the day Thursday, starting about 9 a.m., while the line is moved to the new piping. Fill some jugs Wednesday night. The town says dates and times can change and it will post an update if they do.",
+      source: "Huntsville Town water system notice, Nov. 30, 2026", from: "2026-12-01", until: "2026-12-03" },
+    { title: "Last week for the food and toy drive",
+      text: "Huntsville's Community Food & Toy Drive runs through Friday, Dec. 5. Bring nonperishable food or brand-new, in-the-box toys to Huntsville Town Hall; if the office is closed, use the box outside the double doors on the east side. Toys go to the Christmas Box House; food goes to local food pantries and homeless shelters.",
+      source: "Huntsville Town, Nov. 30, 2026", from: "2026-12-01", until: "2026-12-05" },
+    { title: "Public hearing: Powder Beach rezone, Thursday, Dec. 10, 6 p.m.",
+      text: "The Huntsville Planning Commission will hold a public hearing on Ordinance 2026-12-10, which would rezone two parcels at 6510 E 100 S from R-1 (Residential) to RC (Recreation). Owner: Powder Beach LLC. The petition describes a \u201cmember-only private recreation facility.\u201d Huntsville Town Hall, with a Zoom link on the town's notice.",
+      link: "https://huntsvilleutah.gov/documents/270/Ordinance_2026.12.10.pdf", linkText: "Read the ordinance",
+      source: "Huntsville Town Notice of Public Hearing (Nov. 30, 2026); Ordinance 2026-12-10", from: "2026-12-01", until: "2026-12-10" }
+  ],
 
   /* --- Local causes (causes.html) ---------------------------------------
      featuredCause: the "id" of the cause shown big at the top. Change it any time (free or paid).
@@ -181,7 +202,13 @@ window.OVE = {
   sponsors: [
     { name: "Yes, I Can Fix That", tier: "Valley sponsor", logo: "yes-i-can-fix-that-logo.jpg",
       line: "Veteran-owned handyman serving all of Ogden Valley: drywall, doors, home maintenance and DIY classes.",
-      link: "https://icanfixthatut.com", listing: "services.html#yes-i-can-fix-that", story: "spotlight-yes-i-can-fix-that.html" }
+      link: "https://icanfixthatut.com", listing: "services.html#yes-i-can-fix-that", story: "spotlight-yes-i-can-fix-that.html",
+      photos: [
+        { src: "yicft-class-1-practice-boards.jpg", alt: "Lisa smiling next to the Yes, I Can Fix That wiring practice boards" },
+        { src: "yicft-class-2-test-before-you-touch.jpg", alt: "Lisa holding the light fixture up to the ceiling box" },
+        { src: "yicft-class-3-mount-the-light.jpg", alt: "Lisa on a step stool finishing her new light fixture with a drill" } ],
+      photosLink: "https://icanfixthatut.com/learn.html",
+      photosText: "Learn to fix it yourself: Lisa's first in-home electrical lesson, from practice boards to her new light" }
   ],
 
   /* --- Visit counts (GoatCounter) ------------------------------------- */
@@ -506,6 +533,17 @@ window.OVE.monthly = [
     addWordSearches: [
       { title: "Thanksgiving in the Valley", level: "medium", words: ["TURKEY","PIE","PUMPKIN","HARVEST","THANKFUL","FAMILY","CORN","CRANBERRY","ACORN","LEAVES","FEAST","FROST"] }
     ]
+  },
+  { month: "2026-12", set: {
+      contest: {
+        month: "December 2026",
+        theme: "Winter in the Valley",
+        deadline: "December 28",
+        lastWinner: { name: "Danica Mickelson Zindel", title: "Wolf Creek", image: "photo-2026-11-danica-mickelson-zindel-wolf-creek.jpg", marked: "photo-2026-11-danica-mickelson-zindel-wolf-creek-winner.jpg", month: "November 2026" },
+        votePost: "",
+        entries: []
+      }
+    }
   }
 ];
 (function(C){

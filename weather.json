@@ -1,126 +1,136 @@
 {
- "note": "Valley weather briefings and updates shown on the Safety page. Newest first. Items older than 14 days stop showing on their own. type is weekly or update. An update with an \"ends\" time stops showing once that time passes.",
- "items": [
-  {
-   "type": "weekly",
-   "date": "2026-11-29T22:30:00-07:00",
-   "title": "Ogden Valley weather: week of Nov. 30",
-   "summary": "A wet start, a dry break midweek, then rain and snow chances again for the weekend in Eden, Liberty and Huntsville. Monday: snow possible early, a rain and snow mix midday, rain after 2 p.m. (40%), high near 45°, little or no snow sticking. Monday night: brief rain, then snow (80%), less than half an inch, low near 27°. Tuesday: snow early, then rain (80%), less than half an inch of snow, high near 45°; rain Tuesday night, 0.10 to 0.25 inch, low near 30°. Wednesday: small chance of rain before 11 a.m., then drying out, high near 47°, low near 24° that night, the coldest of the week. Thursday: high near 43°, low near 26°. Friday through Sunday: rain and snow chances, likely Saturday, highs 41° to 45°. Watch for icy spots Tuesday and Wednesday mornings. Forecast as of Nov. 29; forecasts change, and updates go up here when they do.",
-   "image": "ogden-valley-weather-forecast-week-of-nov-30-2026.png",
-   "alt": "Ben's Weather Desk, week of Nov. 30: Ben the moose at the news desk, with the forecast below: Monday 45, rain and snow mix 40%, low 27; Tuesday 45, mix 80%, low 30; Wednesday 47, rain 20%, low 24; Thursday 43 and dry, low 26; Friday 45, chance of a mix; Saturday 42, mix likely; Sunday 41, chance of a mix.",
-   "source": "National Weather Service Salt Lake City forecast for Huntsville, issued 11:31 a.m. MST Nov. 29, 2026"
-  },
-  {
-   "type": "update",
-   "date": "2026-11-27T11:40:00-07:00",
-   "ends": "2026-11-30T06:00:00-07:00",
-   "title": "Ben's Weather Update: the weekend changed",
-   "summary": "The weekend is wetter than Ben said on Sunday. Tonight, a chance of rain turning to a rain and snow mix after 5 a.m. (50%), low near 34°. Saturday, rain and snow early, then rain likely until about 11 a.m. (60%), then partly sunny, high near 44°. Saturday night drops to about 24°, so watch for icy spots. Sunday is the pick of the weekend: mostly sunny, high near 50°. Rain is likely Monday (70%), high 47°, and Tuesday, high 46°; Tuesday night may mix with snow. Little or no snow is expected to pile up in the Valley. Forecasts change; we'll update.",
-   "image": "ogden-valley-weather-update-weekend-nov-27-2026.png",
-   "alt": "Ben's Weather Update: Ben the moose at the news desk under an umbrella in a yellow raincoat, with the forecast below: tonight low 34 with a 50% rain and snow mix; Saturday 44, low 24, 60% mix; Sunday 50 and sunny; Monday 47, 70% rain; Tuesday 46, rain likely; Wednesday 44, chance of a mix.",
-   "source": "National Weather Service Salt Lake City forecast for 4 miles NW of Huntsville, issued 11:31 p.m. MST Nov. 26, 2026"
-  },
-  {
-   "type": "update",
-   "date": "2026-11-27T13:00:00-07:00",
-   "ends": "2026-12-05T06:00:00-07:00",
-   "title": "Snow report: Powder Mountain opens early, Friday, Dec. 4",
-   "summary": "Fresh snow moved Powder Mountain's opening day up a full week, from Dec. 11 to Friday, Dec. 4. The new DMI Lift adds more than 1,000 acres and 2,200 feet of vertical when conditions allow. A new Afternoon Ticket is $99; all-day tickets run $63 to $229 and are cheaper when you book early. Snowbasin is already open, and Nordic Valley plans to open Dec. 18. Check each resort's site before you go.",
-   "image": "ove-powder-mountain-opens-early-dec-4-2026.png",
-   "alt": "Powder Mountain opens early: Friday, Dec. 4, one week ahead of its Dec. 11 plan, with Ben the moose skiing. New DMI Lift adds 1,000-plus acres and 2,200 feet of vertical; Afternoon Ticket $99; all-day tickets $63 to $229. Snowbasin is already open; Nordic Valley plans to open Dec. 18.",
-   "source": "powdermountain.com, checked Nov. 27, 2026; Unofficial Networks, Nov. 26, 2026; Nordic Valley projected opening from OnTheSnow"
-  },
-  {
-   "type": "weekly",
-   "date": "2026-11-22T20:00:00-07:00",
-   "title": "Ogden Valley weather: week of Nov. 23",
-   "summary": "A mostly dry Thanksgiving week for Eden, Liberty and Huntsville. Monday, high near 40°, then the coldest night of the week, low near 13°. Tuesday, high 43°, low 18°. Wednesday, high 43°, low 20°. Thanksgiving Day is mostly sunny, high 43°; rain, then a rain and snow mix, is possible Thursday night (28%), low 24°, so plan ahead if you're driving home after dinner. Friday, a slight chance of rain and snow (24%), high 46°, low 25°. Saturday, a slight chance of rain (20%), high 49°. Forecast as of Nov. 22; forecasts change, and updates go up here when they do.",
-   "image": "ogden-valley-weather-forecast-week-of-nov-23-2026.png",
-   "alt": "Ben's Weather Desk, week of Nov. 23: Ben the moose at the news desk, with the forecast below: Monday 40 and dry, low 13; Tuesday 43 dry; Wednesday 43 dry; Thursday 43 with a 28% rain and snow mix at night; Friday 46 with a 24% mix; Saturday 49 with a 20% chance of rain.",
-   "source": "National Weather Service Salt Lake City forecast for Huntsville, issued 11:31 p.m. MST Nov. 21, 2026"
-  },
-  {
-   "type": "update",
-   "date": "2026-11-18T16:45:00-07:00",
-   "ends": "2026-11-21T05:00:00-07:00",
-   "title": "Weather alert: Winter Weather Advisory, 11 a.m. Thu., Nov. 19 to 5 a.m. Sat., Nov. 21",
-   "summary": "The National Weather Service has a new Winter Weather Advisory for the Wasatch Back from 11 a.m. Thursday to 5 a.m. Saturday. It calls for 2 to 7 inches of snow, with the higher totals in the higher terrain near Park City and the Ogden Valley. The Weather Service says the snow will affect the Thursday evening and Friday morning commutes. The Eden-area forecast has rain and snow Thursday (83% chance), high near 41°, then snow Thursday night and Friday (93 to 96% chance), with a low near 20° Friday night. Slow down in the canyon and on mountain roads. Forecasts change; we'll update.",
-   "source": "National Weather Service Salt Lake City: Winter Weather Advisory issued 3:49 p.m. MST Nov. 18, 2026; Eden-area and Huntsville forecasts updated 3:52 p.m. MST Nov. 18, 2026",
-   "image": "ogden-valley-winter-weather-advisory-snow-nov-19-2026.png",
-   "alt": "Weather alert from Ben's Weather Desk: Winter Weather Advisory 11 a.m. Thursday to 5 a.m. Saturday. Ben the moose shoveling snow. 2 to 7 inches for the Wasatch Back; in Huntsville 1 to 2 inches Thursday night, 2 to 4 Friday, 1 to 2 Friday night. Five-day forecast Thursday to Monday."
-  },
-  {
-   "type": "update",
-   "date": "2026-11-17T12:05:00-07:00",
-   "title": "Weather alert: Winter Weather Advisory until 11 a.m. Wed., Nov. 18",
-   "summary": "The National Weather Service has a Winter Weather Advisory for the Wasatch Back until 11 a.m. Wednesday, with 1 to 4 inches expected and the most in Park City and the Ogden Valley. In Huntsville, rain until about 2 p.m. turns to a rain and snow mix, then snow this evening: up to an inch today and 1 to 2 more tonight, low near 22°. Wednesday is mostly sunny, near 41°. A bigger storm follows: rain and snow Thursday, then snow Friday, 4 to 6 inches, and 3 to 5 more Friday night, with a low near 18°. Slow down in the canyon and on mountain roads, and bring pets in tonight. Forecasts change; we'll update.",
-   "image": "ogden-valley-winter-weather-advisory-snow-nov-17-2026.png",
-   "alt": "Weather alert from Ben's Weather Desk: Winter Weather Advisory until 11 a.m. Wednesday, Nov. 18. Ben the moose in earmuffs and a scarf holding a snow shovel. Rain now, snow by this evening; 1 to 4 inches for the Wasatch Back; bigger snow Friday, 4 to 6 inches, then 3 to 5 Friday night. Five-day forecast Wednesday to Sunday.",
-   "source": "National Weather Service Salt Lake City: Winter Weather Advisory issued 10:05 a.m. MST Nov. 17, 2026; Huntsville forecast issued 11:31 a.m. MST Nov. 17, 2026",
-   "ends": "2026-11-18T11:00:00-07:00"
-  },
-  {
-   "type": "weekly",
-   "date": "2026-11-15T21:00:00-07:00",
-   "title": "Ogden Valley weather: week of Nov. 16",
-   "summary": "A colder, snowier week for Eden, Liberty and Huntsville. Monday is dry, near 57°, low 31°. Tuesday brings a rain and snow mix (93% chance), high 49°, low 24°. Then snow chances: Wednesday 25%, high 43°, low 23°; Thursday 87%, high 42°, low 22°; Friday 66%, high 40°, low 19°. Forecast as of Nov. 14; forecasts change, and updates go up here when they do.",
-   "image": "ogden-valley-weather-snow-forecast-week-of-nov-16-2026.png",
-   "alt": "Ben's Weather Desk, week of Nov. 16: Ben the moose at the news desk, with the forecast below: Monday 57 and dry, Tuesday 49 with a 93% rain and snow mix, Wednesday 43 with 25% snow, Thursday 42 with 87% snow, Friday 40 with 66% snow.",
-   "source": "National Weather Service forecast for the Eden, Liberty and Huntsville area, as of Nov. 14, 2026"
-  },
-  {
-   "type": "weekly",
-   "date": "2026-11-08T22:20:00-07:00",
-   "title": "Ogden Valley weather: week of Nov. 9",
-   "summary": "A dry, mild week is forecast for Eden, Liberty and Huntsville. Highs of 59–63°, sunny to partly sunny all week. Lows of 33–36°, with Tuesday and Wednesday nights dropping to about 33°, near freezing. No rain or snow is forecast Monday through Saturday. Next weekend, a cooler, wetter turn is possible. On the colder nights, disconnect garden hoses and cover tender plants. It's a good week to finish fall yard work and get snow tires and winter gear ready.",
-   "image": "weather-2026-11-09-briefing.png",
-   "alt": "Ben's Weather Desk, week of Nov. 9: Ben the moose at the news desk, with the 7-day forecast below: dry Monday through Thursday, highs 58 to 63, lows 33 to 36, a small rain chance Friday and Saturday and 36% Sunday.",
-   "source": "National Weather Service forecast for the Eden, Liberty and Huntsville area, issued 11:31 a.m. MST Nov. 8, 2026"
-  },
-  {
-   "type": "weekly",
-   "date": "2026-11-06T13:15:00-07:00",
-   "title": "Ogden Valley weather: Nov. 6 to 11",
-   "summary": "A dry, sunny week: sunny to mostly sunny every day through Thursday, highs of 53–62°, no rain or snow in the forecast and calm wind. Frosty mornings with lows of 31–36°, coldest Friday night near 31°, so leave time to scrape the windshield. One lane of SR-39 in upper Ogden Canyon stays closed through April, with flaggers by day and a signal at night. Veterans Day, Wednesday, Nov. 11: sunny, high near 61°. A good week to finish yard cleanup, blow out sprinklers and put hoses away.",
-   "image": "weather-2026-11-06-briefing.png",
-   "alt": "Ogden Valley weather briefing for Nov. 6 to 11: a six-day forecast, all sunny and dry, plus boxes on a dry sunny week, frosty mornings, the Ogden Canyon lane closure, Veterans Day, and a good-week-to list.",
-   "source": "National Weather Service point forecast for the Eden, Liberty and Huntsville area, issued 11:31 a.m. Nov. 6, 2026; UDOT Traffic (SR-39)"
-  },
-  {
-   "type": "weekly",
-   "date": "2026-11-01T09:00:00-07:00",
-   "title": "Ogden Valley weather: Nov. 1 to 6",
-   "summary": "A soaking Sunday: rain turning to showers and thunderstorms (100%), with about three-quarters of an inch to an inch of rain possible and a high near 50°. A chance of light rain Monday through Wednesday (36–44%), then drier and sunnier by Thursday. Lows of 29–32° Monday through Friday nights, so cover tender plants and unhook hoses. Snow level near 6,600 feet, so the peaks may turn white while the Valley floor stays rain. Starting as early as Monday, Nov. 2, and through April, one lane of SR-39 in upper Ogden Canyon is closed, with alternating traffic around the clock. Air quality is Good.",
-   "image": "weather-2026-11-01-briefing.png",
-   "alt": "Ogden Valley weather briefing for Nov. 1 to 6: a six-day forecast with Sunday highlighted at 100 percent, plus boxes on a soaking Sunday, frosty nights, snow up high, the Ogden Canyon lane closure, and a get-ready list.",
-   "source": "National Weather Service point forecast for the Eden, Liberty and Huntsville area, issued 12:31 a.m. Nov. 1, 2026; UDOT Traffic (SR-39); Utah Division of Air Quality forecast, issued 7:32 p.m. Oct. 31"
-  },
-  {
-   "type": "weekly",
-   "date": "2026-10-29T08:30:00-06:00",
-   "title": "Ogden Valley weather: Oct. 29 to Nov. 4",
-   "summary": "Dry and mild today and early Friday, highs near 61°. Rain chances start Friday afternoon and evening (52%). Halloween looks wet: light rain Saturday turning to showers and thunderstorms by evening (99%), highs near 58°, so plan trick-or-treating with rain gear. Sunday, Nov. 1, brings showers and thunderstorms, then rain and snow likely Sunday night, with a chance of rain and snow Monday morning; lows near 29–31°. Snow level near 8,000 feet. Mostly sunny Tuesday and Wednesday, highs in the 50s. Air quality is Good. Clocks fall back one hour early Sunday, Nov. 1.",
-   "image": "weather-2026-10-29-briefing.png",
-   "alt": "Ogden Valley weather briefing for Oct. 29 to Nov. 4: a six-day forecast with Saturday and Sunday highlighted at 99 percent, plus boxes on a wet Halloween, rain and snow Sunday night, clocks falling back, and drying out, and a get-ready list.",
-   "source": "National Weather Service point forecast for the Eden, Liberty and Huntsville area, issued 12:31 a.m. Oct. 29, 2026; Utah Division of Air Quality forecast, issued 3:31 p.m. Oct. 28"
-  },
-  {
-   "type": "weekly",
-   "date": "2026-10-12T22:45:00-06:00",
-   "title": "Ogden Valley weather update: Oct. 13–18",
-   "summary": "Showers and thunderstorms tonight and Tuesday (94% chance Tuesday), with the snow level near 7,300 feet so the high peaks may turn white while the Valley floor stays rain. Lows of 29–32° every night through Friday, so cover tender plants and unhook hoses. Dry and sunny Thursday through Sunday, warming to the mid-60s. Air quality is Good.",
-   "image": "weather-2026-10-12-update.png",
-   "alt": "Ogden Valley weather update for Oct. 13 to 18: a six-day forecast with Tuesday wet at 94 percent, then sunny Thursday through Sunday, plus boxes on showers and thunder, frost nights, snow up high, a sunny weekend, and a get-ready checklist.",
-   "source": "National Weather Service point forecast for the Eden, Liberty and Huntsville area, issued 10:01 p.m. Oct. 12, 2026; Utah Division of Air Quality forecast, issued 6:27 p.m. Oct. 12"
-  },
-  {
-   "type": "weekly",
-   "date": "2026-10-08T22:30:00-06:00",
-   "title": "Ogden Valley storm briefing: Oct. 9–14",
-   "summary": "Leftovers of Tropical Storm Rachel. Wettest day Sunday, Oct. 11, with 1 to 3 inches of rain late Saturday to Monday morning, creeks running fast by Sunday evening, and snow levels dropping to 8,500–9,000 feet Monday to Wednesday.",
-   "image": "weather-2026-10-08-storm-briefing.png",
-   "alt": "Ogden Valley storm briefing for Oct. 9 to 14: a six-day forecast with Sunday the wettest day, plus boxes on heavy rain, creeks and roads, wind, snow up high, and a get-ready checklist.",
-   "source": "National Weather Service Salt Lake City forecast discussion, issued 2:55 p.m. Oct. 8, 2026; KSL and KUTV, Oct. 8"
-  }
- ]
+  "note": "Valley weather briefings and updates shown on the Safety page. Newest first. Items older than 14 days stop showing on their own. type is weekly or update. An update with an \"ends\" time stops showing once that time passes.",
+  "items": [
+    {
+      "type": "update",
+      "date": "2026-12-01T12:00:00-07:00",
+      "ends": "2026-12-07T06:00:00-07:00",
+      "title": "Ben's Weather Update: the weekend changed",
+      "summary": "Ben's Sunday forecast called for rain and snow chances late in the week; it's now more certain and arrives sooner. Wednesday: partly sunny, high near 50°, a slight chance of rain (20%), low near 28°. Thursday: partly sunny and dry by day, high near 47°, then rain moves in after 11 p.m. (90%). Friday: rain early, then rain and snow (90%), high near 45°, low near 27°. Saturday: snow (78%), less than an inch at a time, high near 39°, low near 21°. Sunday: partly sunny and cold, high near 39°, low near 16° Sunday night, the coldest of the week. Watch for icy spots Saturday night and Sunday morning. Forecasts change.",
+      "image": "ogden-valley-weather-update-weekend-dec-4-2026.png",
+      "alt": "Ben's Weather Update: Ben the moose catching snowflakes, with the forecast below: Wednesday 50, rain 20%, low 28; Thursday 47, rain late 90%, low 30; Friday 45, rain and mix 90%, low 27; Saturday 39, snow 78%, low 21; Sunday 39, dry, low 16.",
+      "source": "National Weather Service forecast for Huntsville, updated 11:31 a.m. MST Dec. 1, 2026"
+    },
+    {
+      "type": "weekly",
+      "date": "2026-11-29T22:30:00-07:00",
+      "title": "Ogden Valley weather: week of Nov. 30",
+      "summary": "A wet start, a dry break midweek, then rain and snow chances again for the weekend in Eden, Liberty and Huntsville. Monday: snow possible early, a rain and snow mix midday, rain after 2 p.m. (40%), high near 45°, little or no snow sticking. Monday night: brief rain, then snow (80%), less than half an inch, low near 27°. Tuesday: snow early, then rain (80%), less than half an inch of snow, high near 45°; rain Tuesday night, 0.10 to 0.25 inch, low near 30°. Wednesday: small chance of rain before 11 a.m., then drying out, high near 47°, low near 24° that night, the coldest of the week. Thursday: high near 43°, low near 26°. Friday through Sunday: rain and snow chances, likely Saturday, highs 41° to 45°. Watch for icy spots Tuesday and Wednesday mornings. Forecast as of Nov. 29; forecasts change, and updates go up here when they do.",
+      "image": "ogden-valley-weather-forecast-week-of-nov-30-2026.png",
+      "alt": "Ben's Weather Desk, week of Nov. 30: Ben the moose at the news desk, with the forecast below: Monday 45, rain and snow mix 40%, low 27; Tuesday 45, mix 80%, low 30; Wednesday 47, rain 20%, low 24; Thursday 43 and dry, low 26; Friday 45, chance of a mix; Saturday 42, mix likely; Sunday 41, chance of a mix.",
+      "source": "National Weather Service Salt Lake City forecast for Huntsville, issued 11:31 a.m. MST Nov. 29, 2026"
+    },
+    {
+      "type": "update",
+      "date": "2026-11-27T11:40:00-07:00",
+      "ends": "2026-11-30T06:00:00-07:00",
+      "title": "Ben's Weather Update: the weekend changed",
+      "summary": "The weekend is wetter than Ben said on Sunday. Tonight, a chance of rain turning to a rain and snow mix after 5 a.m. (50%), low near 34°. Saturday, rain and snow early, then rain likely until about 11 a.m. (60%), then partly sunny, high near 44°. Saturday night drops to about 24°, so watch for icy spots. Sunday is the pick of the weekend: mostly sunny, high near 50°. Rain is likely Monday (70%), high 47°, and Tuesday, high 46°; Tuesday night may mix with snow. Little or no snow is expected to pile up in the Valley. Forecasts change; we'll update.",
+      "image": "ogden-valley-weather-update-weekend-nov-27-2026.png",
+      "alt": "Ben's Weather Update: Ben the moose at the news desk under an umbrella in a yellow raincoat, with the forecast below: tonight low 34 with a 50% rain and snow mix; Saturday 44, low 24, 60% mix; Sunday 50 and sunny; Monday 47, 70% rain; Tuesday 46, rain likely; Wednesday 44, chance of a mix.",
+      "source": "National Weather Service Salt Lake City forecast for 4 miles NW of Huntsville, issued 11:31 p.m. MST Nov. 26, 2026"
+    },
+    {
+      "type": "update",
+      "date": "2026-11-27T13:00:00-07:00",
+      "ends": "2026-12-05T06:00:00-07:00",
+      "title": "Snow report: Powder Mountain opens early, Friday, Dec. 4",
+      "summary": "Fresh snow moved Powder Mountain's opening day up a full week, from Dec. 11 to Friday, Dec. 4. The new DMI Lift adds more than 1,000 acres and 2,200 feet of vertical when conditions allow. A new Afternoon Ticket is $99; all-day tickets run $63 to $229 and are cheaper when you book early. Snowbasin is already open, and Nordic Valley plans to open Dec. 18. Check each resort's site before you go.",
+      "image": "ove-powder-mountain-opens-early-dec-4-2026.png",
+      "alt": "Powder Mountain opens early: Friday, Dec. 4, one week ahead of its Dec. 11 plan, with Ben the moose skiing. New DMI Lift adds 1,000-plus acres and 2,200 feet of vertical; Afternoon Ticket $99; all-day tickets $63 to $229. Snowbasin is already open; Nordic Valley plans to open Dec. 18.",
+      "source": "powdermountain.com, checked Nov. 27, 2026; Unofficial Networks, Nov. 26, 2026; Nordic Valley projected opening from OnTheSnow"
+    },
+    {
+      "type": "weekly",
+      "date": "2026-11-22T20:00:00-07:00",
+      "title": "Ogden Valley weather: week of Nov. 23",
+      "summary": "A mostly dry Thanksgiving week for Eden, Liberty and Huntsville. Monday, high near 40°, then the coldest night of the week, low near 13°. Tuesday, high 43°, low 18°. Wednesday, high 43°, low 20°. Thanksgiving Day is mostly sunny, high 43°; rain, then a rain and snow mix, is possible Thursday night (28%), low 24°, so plan ahead if you're driving home after dinner. Friday, a slight chance of rain and snow (24%), high 46°, low 25°. Saturday, a slight chance of rain (20%), high 49°. Forecast as of Nov. 22; forecasts change, and updates go up here when they do.",
+      "image": "ogden-valley-weather-forecast-week-of-nov-23-2026.png",
+      "alt": "Ben's Weather Desk, week of Nov. 23: Ben the moose at the news desk, with the forecast below: Monday 40 and dry, low 13; Tuesday 43 dry; Wednesday 43 dry; Thursday 43 with a 28% rain and snow mix at night; Friday 46 with a 24% mix; Saturday 49 with a 20% chance of rain.",
+      "source": "National Weather Service Salt Lake City forecast for Huntsville, issued 11:31 p.m. MST Nov. 21, 2026"
+    },
+    {
+      "type": "update",
+      "date": "2026-11-18T16:45:00-07:00",
+      "ends": "2026-11-21T05:00:00-07:00",
+      "title": "Weather alert: Winter Weather Advisory, 11 a.m. Thu., Nov. 19 to 5 a.m. Sat., Nov. 21",
+      "summary": "The National Weather Service has a new Winter Weather Advisory for the Wasatch Back from 11 a.m. Thursday to 5 a.m. Saturday. It calls for 2 to 7 inches of snow, with the higher totals in the higher terrain near Park City and the Ogden Valley. The Weather Service says the snow will affect the Thursday evening and Friday morning commutes. The Eden-area forecast has rain and snow Thursday (83% chance), high near 41°, then snow Thursday night and Friday (93 to 96% chance), with a low near 20° Friday night. Slow down in the canyon and on mountain roads. Forecasts change; we'll update.",
+      "source": "National Weather Service Salt Lake City: Winter Weather Advisory issued 3:49 p.m. MST Nov. 18, 2026; Eden-area and Huntsville forecasts updated 3:52 p.m. MST Nov. 18, 2026",
+      "image": "ogden-valley-winter-weather-advisory-snow-nov-19-2026.png",
+      "alt": "Weather alert from Ben's Weather Desk: Winter Weather Advisory 11 a.m. Thursday to 5 a.m. Saturday. Ben the moose shoveling snow. 2 to 7 inches for the Wasatch Back; in Huntsville 1 to 2 inches Thursday night, 2 to 4 Friday, 1 to 2 Friday night. Five-day forecast Thursday to Monday."
+    },
+    {
+      "type": "update",
+      "date": "2026-11-17T12:05:00-07:00",
+      "title": "Weather alert: Winter Weather Advisory until 11 a.m. Wed., Nov. 18",
+      "summary": "The National Weather Service has a Winter Weather Advisory for the Wasatch Back until 11 a.m. Wednesday, with 1 to 4 inches expected and the most in Park City and the Ogden Valley. In Huntsville, rain until about 2 p.m. turns to a rain and snow mix, then snow this evening: up to an inch today and 1 to 2 more tonight, low near 22°. Wednesday is mostly sunny, near 41°. A bigger storm follows: rain and snow Thursday, then snow Friday, 4 to 6 inches, and 3 to 5 more Friday night, with a low near 18°. Slow down in the canyon and on mountain roads, and bring pets in tonight. Forecasts change; we'll update.",
+      "image": "ogden-valley-winter-weather-advisory-snow-nov-17-2026.png",
+      "alt": "Weather alert from Ben's Weather Desk: Winter Weather Advisory until 11 a.m. Wednesday, Nov. 18. Ben the moose in earmuffs and a scarf holding a snow shovel. Rain now, snow by this evening; 1 to 4 inches for the Wasatch Back; bigger snow Friday, 4 to 6 inches, then 3 to 5 Friday night. Five-day forecast Wednesday to Sunday.",
+      "source": "National Weather Service Salt Lake City: Winter Weather Advisory issued 10:05 a.m. MST Nov. 17, 2026; Huntsville forecast issued 11:31 a.m. MST Nov. 17, 2026",
+      "ends": "2026-11-18T11:00:00-07:00"
+    },
+    {
+      "type": "weekly",
+      "date": "2026-11-15T21:00:00-07:00",
+      "title": "Ogden Valley weather: week of Nov. 16",
+      "summary": "A colder, snowier week for Eden, Liberty and Huntsville. Monday is dry, near 57°, low 31°. Tuesday brings a rain and snow mix (93% chance), high 49°, low 24°. Then snow chances: Wednesday 25%, high 43°, low 23°; Thursday 87%, high 42°, low 22°; Friday 66%, high 40°, low 19°. Forecast as of Nov. 14; forecasts change, and updates go up here when they do.",
+      "image": "ogden-valley-weather-snow-forecast-week-of-nov-16-2026.png",
+      "alt": "Ben's Weather Desk, week of Nov. 16: Ben the moose at the news desk, with the forecast below: Monday 57 and dry, Tuesday 49 with a 93% rain and snow mix, Wednesday 43 with 25% snow, Thursday 42 with 87% snow, Friday 40 with 66% snow.",
+      "source": "National Weather Service forecast for the Eden, Liberty and Huntsville area, as of Nov. 14, 2026"
+    },
+    {
+      "type": "weekly",
+      "date": "2026-11-08T22:20:00-07:00",
+      "title": "Ogden Valley weather: week of Nov. 9",
+      "summary": "A dry, mild week is forecast for Eden, Liberty and Huntsville. Highs of 59–63°, sunny to partly sunny all week. Lows of 33–36°, with Tuesday and Wednesday nights dropping to about 33°, near freezing. No rain or snow is forecast Monday through Saturday. Next weekend, a cooler, wetter turn is possible. On the colder nights, disconnect garden hoses and cover tender plants. It's a good week to finish fall yard work and get snow tires and winter gear ready.",
+      "image": "weather-2026-11-09-briefing.png",
+      "alt": "Ben's Weather Desk, week of Nov. 9: Ben the moose at the news desk, with the 7-day forecast below: dry Monday through Thursday, highs 58 to 63, lows 33 to 36, a small rain chance Friday and Saturday and 36% Sunday.",
+      "source": "National Weather Service forecast for the Eden, Liberty and Huntsville area, issued 11:31 a.m. MST Nov. 8, 2026"
+    },
+    {
+      "type": "weekly",
+      "date": "2026-11-06T13:15:00-07:00",
+      "title": "Ogden Valley weather: Nov. 6 to 11",
+      "summary": "A dry, sunny week: sunny to mostly sunny every day through Thursday, highs of 53–62°, no rain or snow in the forecast and calm wind. Frosty mornings with lows of 31–36°, coldest Friday night near 31°, so leave time to scrape the windshield. One lane of SR-39 in upper Ogden Canyon stays closed through April, with flaggers by day and a signal at night. Veterans Day, Wednesday, Nov. 11: sunny, high near 61°. A good week to finish yard cleanup, blow out sprinklers and put hoses away.",
+      "image": "weather-2026-11-06-briefing.png",
+      "alt": "Ogden Valley weather briefing for Nov. 6 to 11: a six-day forecast, all sunny and dry, plus boxes on a dry sunny week, frosty mornings, the Ogden Canyon lane closure, Veterans Day, and a good-week-to list.",
+      "source": "National Weather Service point forecast for the Eden, Liberty and Huntsville area, issued 11:31 a.m. Nov. 6, 2026; UDOT Traffic (SR-39)"
+    },
+    {
+      "type": "weekly",
+      "date": "2026-11-01T09:00:00-07:00",
+      "title": "Ogden Valley weather: Nov. 1 to 6",
+      "summary": "A soaking Sunday: rain turning to showers and thunderstorms (100%), with about three-quarters of an inch to an inch of rain possible and a high near 50°. A chance of light rain Monday through Wednesday (36–44%), then drier and sunnier by Thursday. Lows of 29–32° Monday through Friday nights, so cover tender plants and unhook hoses. Snow level near 6,600 feet, so the peaks may turn white while the Valley floor stays rain. Starting as early as Monday, Nov. 2, and through April, one lane of SR-39 in upper Ogden Canyon is closed, with alternating traffic around the clock. Air quality is Good.",
+      "image": "weather-2026-11-01-briefing.png",
+      "alt": "Ogden Valley weather briefing for Nov. 1 to 6: a six-day forecast with Sunday highlighted at 100 percent, plus boxes on a soaking Sunday, frosty nights, snow up high, the Ogden Canyon lane closure, and a get-ready list.",
+      "source": "National Weather Service point forecast for the Eden, Liberty and Huntsville area, issued 12:31 a.m. Nov. 1, 2026; UDOT Traffic (SR-39); Utah Division of Air Quality forecast, issued 7:32 p.m. Oct. 31"
+    },
+    {
+      "type": "weekly",
+      "date": "2026-10-29T08:30:00-06:00",
+      "title": "Ogden Valley weather: Oct. 29 to Nov. 4",
+      "summary": "Dry and mild today and early Friday, highs near 61°. Rain chances start Friday afternoon and evening (52%). Halloween looks wet: light rain Saturday turning to showers and thunderstorms by evening (99%), highs near 58°, so plan trick-or-treating with rain gear. Sunday, Nov. 1, brings showers and thunderstorms, then rain and snow likely Sunday night, with a chance of rain and snow Monday morning; lows near 29–31°. Snow level near 8,000 feet. Mostly sunny Tuesday and Wednesday, highs in the 50s. Air quality is Good. Clocks fall back one hour early Sunday, Nov. 1.",
+      "image": "weather-2026-10-29-briefing.png",
+      "alt": "Ogden Valley weather briefing for Oct. 29 to Nov. 4: a six-day forecast with Saturday and Sunday highlighted at 99 percent, plus boxes on a wet Halloween, rain and snow Sunday night, clocks falling back, and drying out, and a get-ready list.",
+      "source": "National Weather Service point forecast for the Eden, Liberty and Huntsville area, issued 12:31 a.m. Oct. 29, 2026; Utah Division of Air Quality forecast, issued 3:31 p.m. Oct. 28"
+    },
+    {
+      "type": "weekly",
+      "date": "2026-10-12T22:45:00-06:00",
+      "title": "Ogden Valley weather update: Oct. 13–18",
+      "summary": "Showers and thunderstorms tonight and Tuesday (94% chance Tuesday), with the snow level near 7,300 feet so the high peaks may turn white while the Valley floor stays rain. Lows of 29–32° every night through Friday, so cover tender plants and unhook hoses. Dry and sunny Thursday through Sunday, warming to the mid-60s. Air quality is Good.",
+      "image": "weather-2026-10-12-update.png",
+      "alt": "Ogden Valley weather update for Oct. 13 to 18: a six-day forecast with Tuesday wet at 94 percent, then sunny Thursday through Sunday, plus boxes on showers and thunder, frost nights, snow up high, a sunny weekend, and a get-ready checklist.",
+      "source": "National Weather Service point forecast for the Eden, Liberty and Huntsville area, issued 10:01 p.m. Oct. 12, 2026; Utah Division of Air Quality forecast, issued 6:27 p.m. Oct. 12"
+    },
+    {
+      "type": "weekly",
+      "date": "2026-10-08T22:30:00-06:00",
+      "title": "Ogden Valley storm briefing: Oct. 9–14",
+      "summary": "Leftovers of Tropical Storm Rachel. Wettest day Sunday, Oct. 11, with 1 to 3 inches of rain late Saturday to Monday morning, creeks running fast by Sunday evening, and snow levels dropping to 8,500–9,000 feet Monday to Wednesday.",
+      "image": "weather-2026-10-08-storm-briefing.png",
+      "alt": "Ogden Valley storm briefing for Oct. 9 to 14: a six-day forecast with Sunday the wettest day, plus boxes on heavy rain, creeks and roads, wind, snow up high, and a get-ready checklist.",
+      "source": "National Weather Service Salt Lake City forecast discussion, issued 2:55 p.m. Oct. 8, 2026; KSL and KUTV, Oct. 8"
+    }
+  ]
 }

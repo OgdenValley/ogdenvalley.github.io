@@ -921,6 +921,7 @@ window.OVE_SITE = {sentUs, rotateDaily, isNew, findLocal, findBox, getArea, setA
 
 /* Banner circle (navy pages): one pick per day, alternating Ben and Valley businesses that listed with photos */
 (function(){
+  const P = window.OVE_PLACES || {};
   const heroes = document.querySelectorAll(".hero:not(.photo) .container");
   if (!heroes.length) return;
   const m = new Date().getMonth() + 1;

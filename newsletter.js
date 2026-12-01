@@ -47,11 +47,13 @@
     var spot = (C.guessSpots || []).filter(function (s) { return s.start && s.start <= today; }).slice(-1)[0] || null;
     var win = C.contest && C.contest.lastWinner;
     var forms = C.forms || {};
-    return {start: today, end: end, made: new Date(now).toISOString(), featured: feat,
+    var news = (C.valleyNews || []).filter(function (n) { return n && n.title && (!n.from || n.from <= today) && (!n.until || n.until >= today); })
+      .map(function (n) { return {title: n.title, text: n.text || "", link: n.link || "", linkText: n.linkText || "", source: n.source || ""}; });
+    return {start: today, end: end, made: new Date(now).toISOString(), featured: feat, news: news,
       events: days.map(function (d) { return {day: d, items: byDay[d]}; }), weather: weather, roads: roads || [], fresh: fresh, jobs: jobs,
       spot: spot ? {image: spot.image || "", hint: spot.hint || ""} : null,
       winner: win && win.image ? {image: win.image, title: win.title || "", name: win.name || ""} : null,
-      sponsors: (C.sponsors || []).filter(function (s) { return s && s.name && (!s.until || s.until >= today); }).map(function (s) { return {name: s.name, link: s.link || "", line: s.line || ""}; }),
+      sponsors: (C.sponsors || []).filter(function (s) { return s && s.name && (!s.until || s.until >= today); }).map(function (s) { return {name: s.name, link: s.link || "", line: s.line || "", photos: (s.photos || []).filter(function (p) { return p && p.src; }), photosLink: s.photosLink || "", photosText: s.photosText || ""}; }),
       forms: {event: forms.event || "", photo: forms.photo || "", business: forms.business || "", jobs: forms.jobs || "", report: forms.report || ""}};
   }
 
@@ -83,6 +85,8 @@
     sec("Featured", d.featured.map(function (f) {
       return img(f.image, f.title) + "<h3>" + esc(f.title) + "</h3><p><b>" + esc(apDay(f.date)) + (f.time ? " · " + esc(f.time) : "") + "</b>" + (f.place ? " · " + esc(f.place) : "") + (f.town ? ", " + esc(f.town) : "") + "</p>" +
         (f.line ? "<p>" + esc(f.line) + "</p>" : "") + (f.link ? '<p><a href="' + esc(f.link) + '">' + esc(f.linkText || "Details") + "</a></p>" : ""); }).join(""));
+    sec("Valley news", (d.news || []).map(function (n) { return "<h3>" + esc(n.title) + "</h3>" + (n.text ? "<p>" + esc(n.text) + "</p>" : "") +
+      (n.link ? '<p><a href="' + esc(n.link) + '">' + esc(n.linkText || "Details") + "</a></p>" : "") + (n.source ? '<p style="font-size:14px;color:#4F6178">Source: ' + esc(n.source) + "</p>" : ""); }).join(""));
     var ev = d.events.map(function (g) { return "<h3>" + esc(apDay(g.day)) + "</h3><ul>" + g.items.map(function (e) {
       return "<li><b>" + esc(e.time) + "</b> · " + (e.url ? '<a href="' + esc(e.url) + '">' + esc(e.t) + "</a>" : esc(e.t)) + (e.loc ? " · " + esc(e.loc) : "") + "</li>"; }).join("") + "</ul>"; }).join("");
     sec("Events this week", (ev || "<p>No events on the calendar yet for this week.</p>") + '<p><a href="' + abs("events.html") + '">See every event and add the calendars to your phone</a></p>');
@@ -98,7 +102,9 @@
     sec("Help wanted in the Valley", d.jobs.length ? "<ul>" + d.jobs.map(function (j) { return "<li><b>" + esc(j.title) + "</b>" + (j.business ? " · " + esc(j.business) : "") + (j.town ? " · " + esc(j.town) : "") + (j.pay ? " · " + esc(j.pay) : "") + "</li>"; }).join("") + '</ul><p><a href="' + abs("jobs.html") + '">See the jobs and how to apply</a></p>' : "");
     if (d.spot) sec("Guess the Spot", img(d.spot.image, "Guess the Spot photo") + (d.spot.hint ? "<p>" + esc(d.spot.hint) + "</p>" : "") + '<p><a href="' + abs("guess-the-spot.html") + '">Make your guess</a></p>');
     if (d.winner) sec("Photo of the month", img(d.winner.image, d.winner.title || "Photo of the month") + "<p>" + esc(d.winner.title) + (d.winner.name ? " · Photo by " + esc(d.winner.name) : "") + "</p>");
-    sec(d.sponsors.length > 1 ? "Thanks to our sponsors" : "Thanks to our sponsor", d.sponsors.map(function (s) { return "<p>" + (s.link ? '<a href="' + esc(s.link) + '"><b>' + esc(s.name) + "</b></a>" : "<b>" + esc(s.name) + "</b>") + (s.line ? ": " + esc(s.line) : "") + "</p>"; }).join(""));
+    sec(d.sponsors.length > 1 ? "Thanks to our sponsors" : "Thanks to our sponsor", d.sponsors.map(function (s) { return "<p>" + (s.link ? '<a href="' + esc(s.link) + '"><b>' + esc(s.name) + "</b></a>" : "<b>" + esc(s.name) + "</b>") + (s.line ? ": " + esc(s.line) : "") + "</p>" +
+      ((s.photos || []).length ? "<p>" + s.photos.map(function (p) { return '<img src="' + esc(abs(p.src)) + '" alt="' + esc(p.alt || "") + '" width="190" style="width:190px;max-width:31%;height:auto;margin:0 4px 4px 0;border-radius:8px;vertical-align:top" loading="lazy">'; }).join("") + "</p>" : "") +
+      (s.photosLink ? '<p><a href="' + esc(s.photosLink) + '">' + esc(s.photosText || "See the class") + "</a></p>" : ""); }).join(""));
     var ask = [["event", "Post your event, free"], ["photo", "Enter the monthly photo contest"], ["business", "Get your Valley business listed, free"], ["jobs", "Post a Valley job, free"], ["report", "Send a weather photo or local report"]]
       .filter(function (x) { return d.forms[x[0]]; }).map(function (x) { return '<li><a href="' + esc(d.forms[x[0]]) + '">' + esc(x[1]) + "</a></li>"; }).join("");
     sec("Be part of it", ask ? "<ul>" + ask + "</ul>" : "");
