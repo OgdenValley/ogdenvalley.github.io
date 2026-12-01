@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T04:10:16.980Z",
+ "updated": "2026-12-01T07:10:21.175Z",
  "items": [
   {
    "t": 1796097022954,
@@ -138,13 +138,6 @@
    "t": 1796035220281,
    "src": "UDOT road sensor",
    "text": "SR-158 @ MP 11.5 Powder Mountain: pavement 31°F, damp. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796022618978,
-   "src": "UDOT road sensor",
-   "text": "I-84 @ Weber Canyon: pavement 32°F, damp. Watch for ice.",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
