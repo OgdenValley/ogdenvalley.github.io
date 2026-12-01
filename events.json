@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T01:17:13.544Z",
+ "updated": "2026-12-01T02:17:16.219Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -834,26 +834,6 @@
      "desc": "Free. Lighted cottages and displays around the Municipal Building, Nov. 28 through Jan. 1.",
      "url": "https://visitogden.com/events/signature/christmas-village",
      "src": "Visit Ogden Christmas Village page and Ogden City Christmas Village page, checked Nov. 27, 2026"
-    },
-    {
-     "s": 1795978800000,
-     "e": 1796004000000,
-     "t": "Grinchmas 2026 – 2nd Annual Holiday Market",
-     "loc": "Copper Nickel, 2450 Grant ave, Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Grinchmas 2026 – 2nd Annual Holiday Market\n\nGet ready for a little holiday cheer with a Grinchy twist!\n\nJoin Dirt Roads Couture for **Grinchmas 2026**, our 2nd Annual Holiday Market, at the beautiful Copper Nickel in downtown Ogden, just steps away from Ogden's Christmas Village!\n\nEnjoy an afternoon and evening of holiday shopping featuring local artisans, handmade gifts, unique boutiques, delicious treats, and one-of-a-kind treasures. It's the perfect opportunity to find something special while supporting Utah's small businesses.\n\n**The Grinch is coming!** Stop by between 4–6 PM for FREE phot",
-     "url": "https://www.facebook.com/share/1FywseEHMQ/",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1795993200000,
-     "e": 1796002200000,
-     "t": "Ogden Musical Theatre Presents: A Christmas Carol",
-     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Ebenezer Scrooge is a prosperous curmudgeon who believes that personal wealth is far more valuable than the happiness and comfort of others. With an infuriated \"Bah! Humbug!\" Scrooge summates his feelings of Christmas tidings and charitable giving, but he's forced to face his selfish ways when three ghosts on Christmas Eve lead him through his Past, Present and Future. Thanks to their guidance, Scrooge recognizes his faults and greets Christmas morning with a cheerful \"Happy Christmas\" before spending the day reconnecting and sharing love with those that mean the most to him.\n\nNo babes in arms",
-     "url": "https://ogdenpet.com/events/category/series/a-christmas-carol-2026-1/peerys-egyptian-theater/",
-     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1796086800000,
@@ -2946,6 +2926,16 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1801274400000,
+     "e": 1801281600000,
+     "t": "Friday Night Jazz",
+     "loc": "Two Bit Bistro, 2510 Washington Blvd., Ogden",
+     "allDay": false,
+     "desc": "Free show, all ages. Every Friday.",
+     "url": "",
+     "src": "Weekly regular"
+    },
+    {
      "s": 1806712200000,
      "e": 1806719400000,
      "t": "Music @ the Collective with Alli Brown",
@@ -3008,26 +2998,6 @@
     "allDay": true,
     "desc": "Ogden City’s Christmas Village illuminates downtown Ogden with its magnificent festive lights every year from the Saturday after Thanksgiving through January 1st.\n\nLights are turned on daily at 5 p.m. They are turned off at 10 p.m. Sunday through Thursday and at midnight on Friday and Saturday. Lights are on Christmas Eve, Christmas Day, and New Years.Enjoy the stage entertainment Monday- Saturday 6-8 pm\nSanta visits the Christmas Village Monday through Friday from 6pm to 9pm, and on Saturday from 5pm to 9pm. Starting November 28th through December 23rd.\n*Opening Day, Santa will be in his cast",
     "url": "https://www.ogdencity.com/452/Christmas-Village",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1795978800000,
-    "e": 1796004000000,
-    "t": "Grinchmas 2026 – 2nd Annual Holiday Market",
-    "loc": "Copper Nickel, 2450 Grant ave, Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Grinchmas 2026 – 2nd Annual Holiday Market\n\nGet ready for a little holiday cheer with a Grinchy twist!\n\nJoin Dirt Roads Couture for **Grinchmas 2026**, our 2nd Annual Holiday Market, at the beautiful Copper Nickel in downtown Ogden, just steps away from Ogden's Christmas Village!\n\nEnjoy an afternoon and evening of holiday shopping featuring local artisans, handmade gifts, unique boutiques, delicious treats, and one-of-a-kind treasures. It's the perfect opportunity to find something special while supporting Utah's small businesses.\n\n**The Grinch is coming!** Stop by between 4–6 PM for FREE phot",
-    "url": "https://www.facebook.com/share/1FywseEHMQ/",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1795993200000,
-    "e": 1796002200000,
-    "t": "Ogden Musical Theatre Presents: A Christmas Carol",
-    "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Ebenezer Scrooge is a prosperous curmudgeon who believes that personal wealth is far more valuable than the happiness and comfort of others. With an infuriated \"Bah! Humbug!\" Scrooge summates his feelings of Christmas tidings and charitable giving, but he's forced to face his selfish ways when three ghosts on Christmas Eve lead him through his Past, Present and Future. Thanks to their guidance, Scrooge recognizes his faults and greets Christmas morning with a cheerful \"Happy Christmas\" before spending the day reconnecting and sharing love with those that mean the most to him.\n\nNo babes in arms",
-    "url": "https://ogdenpet.com/events/category/series/a-christmas-carol-2026-1/peerys-egyptian-theater/",
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
