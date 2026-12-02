@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:25:19.439Z",
+ "updated": "2026-12-02T18:30:28.619Z",
  "place": "Eden, Liberty and Huntsville area",
  "days": [
   {
@@ -9,10 +9,10 @@
    "high": 50,
    "low": 32,
    "pop": 32,
-   "short": "Slight Chance Light Rain",
-   "both": "Slight Chance Light Rain / Chance Light Rain then Slight Chance Rain And Snow",
+   "short": "Partly Sunny then Slight Chance Light Rain",
+   "both": "Partly Sunny then Slight Chance Light Rain / Chance Light Rain then Slight Chance Rain And Snow",
    "snow": true,
-   "wind": "2 mph"
+   "wind": "1 mph"
   },
   {
    "date": "2026-12-03",
@@ -20,9 +20,9 @@
    "md": "Dec 3",
    "high": 46,
    "low": 32,
-   "pop": 84,
+   "pop": 89,
    "short": "Slight Chance Rain And Snow then Partly Sunny",
-   "both": "Slight Chance Rain And Snow then Partly Sunny / Light Rain",
+   "both": "Slight Chance Rain And Snow then Partly Sunny / Rain And Snow",
    "snow": true,
    "wind": "2 mph"
   },
@@ -30,21 +30,21 @@
    "date": "2026-12-04",
    "label": "Fri",
    "md": "Dec 4",
-   "high": 45,
-   "low": 27,
-   "pop": 95,
+   "high": 41,
+   "low": 26,
+   "pop": 89,
    "short": "Rain And Snow",
    "both": "Rain And Snow / Rain And Snow",
    "snow": true,
-   "wind": "0 to 3 mph"
+   "wind": "5 mph"
   },
   {
    "date": "2026-12-05",
    "label": "Sat",
    "md": "Dec 5",
-   "high": 37,
+   "high": 35,
    "low": 18,
-   "pop": 81,
+   "pop": 75,
    "short": "Light Snow",
    "both": "Light Snow / Chance Light Snow",
    "snow": true,
@@ -87,16 +87,16 @@
    "wind": "1 mph"
   }
  ],
- "today": "Today: A slight chance of rain. Partly sunny. High near 50, with temperatures falling to around 46 in the afternoon. South southwest wind around 2 mph. Chance of precipitation is 20%.",
+ "today": "Today: A slight chance of rain after 5pm. Partly sunny. High near 50, with temperatures falling to around 46 in the afternoon. West northwest wind around 1 mph. Chance of precipitation is 20%.",
  "valleySnowDays": [
   "Wed",
   "Thu",
   "Fri",
   "Sat"
  ],
- "snowLevelFt": 5200,
+ "snowLevelFt": 4100,
  "snowInches48": 0,
- "forecastIssued": "2026-12-02T08:41:36+00:00",
+ "forecastIssued": "2026-12-02T17:31:34+00:00",
  "link": "https://forecast.weather.gov/MapClick.php?lat=41.3013&lon=-111.8219",
  "source": "National Weather Service Salt Lake City",
  "status": {
