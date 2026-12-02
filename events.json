@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T03:17:17.278Z",
+ "updated": "2026-12-02T04:17:16.616Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -889,16 +889,6 @@
      "allDay": false,
      "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
      "url": "www.TheCarriageEstablishment.com",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796090400000,
-     "e": 1796097600000,
-     "t": "WSU Guitar Ensembles Concert",
-     "loc": "Val A. Browning Center | Room 136, 3848 Harrison Blvd, Ogden, UT 84403",
-     "allDay": false,
-     "desc": "Join our community guitar orchestra and ensembles for an evening of music featuring a vibrant selection of works performed on both nylon and steel-string guitars. From rich harmonies to energetic rhythms, this concert showcases the versatility and beauty of the guitar in a welcoming and engaging performance for all audiences.",
-     "url": "https://www.weber.edu/artscalendar",
      "src": "Ogden Area Events (Visit Ogden)"
     },
     {
@@ -3110,16 +3100,6 @@
     "allDay": false,
     "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
     "url": "www.TheCarriageEstablishment.com",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1796090400000,
-    "e": 1796097600000,
-    "t": "WSU Guitar Ensembles Concert",
-    "loc": "Val A. Browning Center | Room 136, 3848 Harrison Blvd, Ogden, UT 84403",
-    "allDay": false,
-    "desc": "Join our community guitar orchestra and ensembles for an evening of music featuring a vibrant selection of works performed on both nylon and steel-string guitars. From rich harmonies to energetic rhythms, this concert showcases the versatility and beauty of the guitar in a welcoming and engaging performance for all audiences.",
-    "url": "https://www.weber.edu/artscalendar",
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
