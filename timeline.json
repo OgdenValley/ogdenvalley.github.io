@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-02T19:50:23.528Z",
+ "updated": "2026-12-02T21:30:19.746Z",
  "items": [
+  {
+   "t": 1796247019745,
+   "src": "National Weather Service",
+   "text": "Winter Storm Watch until Sun 5:00 AM · Wasatch Mountains I-80 North; Wasatch Mountains South of I-80; Western Uinta Mountains; Wasatch Plateau/Book Cliffs; Cen",
+   "kind": "weather",
+   "link": "https://www.weather.gov/slc/"
+  },
+  {
+   "t": 1796247019745,
+   "src": "National Weather Service",
+   "text": "Winter Weather Advisory until Sun 5:00 AM · Wasatch Back; Bear Lake and Bear River Valley; Southwest Wyoming",
+   "kind": "weather",
+   "link": "https://www.weather.gov/slc/"
+  },
   {
    "t": 1796228249879,
    "src": "Utah Air Quality",
@@ -133,7 +147,10 @@
    "SR-39 @ MP 46 Monte Cristo": 0,
    "US-89 @ MP 406 Weber River": 0
   },
-  "nws": {},
+  "nws": {
+   "Winter Storm Watch|2026-12-03T23:00:00-07:00|2026-12-06T05:00:00-07:00": 1,
+   "Winter Weather Advisory|2026-12-04T05:00:00-07:00|2026-12-06T05:00:00-07:00": 1
+  },
   "air": "December 2, 2026 8:23 AM|Good/Unrestricted,Good/Unrestricted,Good/Unrestricted"
  }
 }
