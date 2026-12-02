@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:17:23.781Z",
+ "updated": "2026-12-02T22:17:14.528Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -890,16 +890,6 @@
      "desc": "Free. Lighted cottages and displays around the Municipal Building, Nov. 28 through Jan. 1.",
      "url": "https://visitogden.com/events/signature/christmas-village",
      "src": "Visit Ogden Christmas Village page and Ogden City Christmas Village page, checked Nov. 27, 2026"
-    },
-    {
-     "s": 1796157000000,
-     "e": 1796160600000,
-     "t": "Gentle Movements",
-     "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
-     "allDay": false,
-     "desc": "This vibrant low-impact class combines gentle yoga, strength and stretch, guided dance, and meditation. Presented as a combined approach, selected activities help the body with balance, dexterity, strength, and circulation.",
-     "url": "https://weberpl.events.mylibrary.digital/",
-     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1796164200000,
@@ -3080,16 +3070,6 @@
     "allDay": true,
     "desc": "Ogden City’s Christmas Village illuminates downtown Ogden with its magnificent festive lights every year from the Saturday after Thanksgiving through January 1st.\n\nLights are turned on daily at 5 p.m. They are turned off at 10 p.m. Sunday through Thursday and at midnight on Friday and Saturday. Lights are on Christmas Eve, Christmas Day, and New Years.Enjoy the stage entertainment Monday- Saturday 6-8 pm\nSanta visits the Christmas Village Monday through Friday from 6pm to 9pm, and on Saturday from 5pm to 9pm. Starting November 28th through December 23rd.\n*Opening Day, Santa will be in his cast",
     "url": "https://www.ogdencity.com/452/Christmas-Village",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1796157000000,
-    "e": 1796160600000,
-    "t": "Gentle Movements",
-    "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
-    "allDay": false,
-    "desc": "This vibrant low-impact class combines gentle yoga, strength and stretch, guided dance, and meditation. Presented as a combined approach, selected activities help the body with balance, dexterity, strength, and circulation.",
-    "url": "https://weberpl.events.mylibrary.digital/",
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
