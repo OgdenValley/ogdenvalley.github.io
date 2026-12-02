@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:17:28.542Z",
+ "updated": "2026-12-02T17:17:27.544Z",
  "note": "Numbers from each resort's own snow report. Check the resort before you go.",
  "resorts": [
   {
@@ -19,9 +19,8 @@
    "trailsTotal": 115,
    "resortUpdated": "Dec 02 5:37 AM MT",
    "open": true,
-   "checked": "2026-12-02T15:17:31.889Z",
-   "status": "couldn't update",
-   "error": "fetch failed"
+   "checked": "2026-12-02T17:17:27.767Z",
+   "status": "ok"
   },
   {
    "id": "powder",
@@ -64,7 +63,7 @@
    "base": 0,
    "season": 4.25,
    "open": false,
-   "checked": "2026-12-02T16:17:29.878Z",
+   "checked": "2026-12-02T17:17:28.864Z",
    "status": "ok"
   }
  ]
