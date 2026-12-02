@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:40:17.165Z",
+ "updated": "2026-12-02T17:45:22.019Z",
  "place": "Eden, Liberty and Huntsville area",
  "days": [
   {
@@ -20,9 +20,9 @@
    "md": "Dec 3",
    "high": 46,
    "low": 32,
-   "pop": 89,
+   "pop": 84,
    "short": "Slight Chance Rain And Snow then Partly Sunny",
-   "both": "Slight Chance Rain And Snow then Partly Sunny / Rain And Snow",
+   "both": "Slight Chance Rain And Snow then Partly Sunny / Light Rain",
    "snow": true,
    "wind": "2 mph"
   },
@@ -30,21 +30,21 @@
    "date": "2026-12-04",
    "label": "Fri",
    "md": "Dec 4",
-   "high": 41,
-   "low": 26,
-   "pop": 89,
+   "high": 45,
+   "low": 27,
+   "pop": 95,
    "short": "Rain And Snow",
    "both": "Rain And Snow / Rain And Snow",
    "snow": true,
-   "wind": "5 mph"
+   "wind": "0 to 3 mph"
   },
   {
    "date": "2026-12-05",
    "label": "Sat",
    "md": "Dec 5",
-   "high": 35,
+   "high": 37,
    "low": 18,
-   "pop": 75,
+   "pop": 81,
    "short": "Light Snow",
    "both": "Light Snow / Chance Light Snow",
    "snow": true,
@@ -94,9 +94,9 @@
   "Fri",
   "Sat"
  ],
- "snowLevelFt": 4100,
+ "snowLevelFt": 5200,
  "snowInches48": 0,
- "forecastIssued": "2026-12-02T17:31:34+00:00",
+ "forecastIssued": "2026-12-02T08:41:36+00:00",
  "link": "https://forecast.weather.gov/MapClick.php?lat=41.3013&lon=-111.8219",
  "source": "National Weather Service Salt Lake City",
  "status": {
