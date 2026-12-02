@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T04:17:16.616Z",
+ "updated": "2026-12-02T05:17:20.649Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -880,16 +880,6 @@
      "desc": "Free. Lighted cottages and displays around the Municipal Building, Nov. 28 through Jan. 1.",
      "url": "https://visitogden.com/events/signature/christmas-village",
      "src": "Visit Ogden Christmas Village page and Ogden City Christmas Village page, checked Nov. 27, 2026"
-    },
-    {
-     "s": 1796086800000,
-     "e": 1796101200000,
-     "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
-     "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
-     "url": "www.TheCarriageEstablishment.com",
-     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1796095800000,
@@ -3093,16 +3083,6 @@
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
-    "s": 1796086800000,
-    "e": 1796101200000,
-    "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
-    "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
-    "url": "www.TheCarriageEstablishment.com",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
     "s": 1796157000000,
     "e": 1796160600000,
     "t": "Gentle Movements",
@@ -4206,16 +4186,6 @@
    }
   ],
   "huntsville": [
-   {
-    "s": 1796175000000,
-    "e": 1796194800000,
-    "t": "First Annual Christmas Parade at Huntsville Town!",
-    "loc": "Huntsville Town, UT",
-    "allDay": false,
-    "desc": "",
-    "url": "https://huntsvilleutah.gov/upcoming-events",
-    "src": "Huntsville Town"
-   },
    {
     "s": 1809151200000,
     "e": 1809324000000,
