@@ -1,0 +1,1122 @@
+{
+ "_help": "Events Claude adds by hand (OVE Facebook Events tab, local event lists). Down-the-canyon events are included on purpose: the Valley has few bars, venues, classes or rinks, so Valley people go to Ogden for them. start/end are local times with offset (-06:00 until Nov 1, -07:00 after). into: ov or weber. Past events drop off on their own. Weekly regulars use \"weekly\": {\"days\": [\"MO\",\"WE\"], \"time\": \"20:30\", \"hours\": 3.5, \"from\": \"YYYY-MM-DD\", \"until\": \"YYYY-MM-DD\" (optional)} instead of start/end, and repeat on their own for the next 60 days.",
+ "events": [
+  {
+   "t": "Joe & Jacy Storey live",
+   "start": "2026-11-20T19:00:00-07:00",
+   "loc": "Utah American Legion Post 129 Ogden Valley, Huntsville, UT",
+   "into": "ov",
+   "url": "https://www.facebook.com/ogdenvalleyevents",
+   "desc": "Original music from the duo Joe & Jacy Storey. No cover charge. From their flyer, shared on the Ogden Valley Information and Events page."
+  },
+  {
+   "t": "Town Dance Party",
+   "start": "2026-10-24T19:00:00-06:00",
+   "loc": "7474 E 200 S, Huntsville, UT 84317",
+   "into": "ov",
+   "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
+   "desc": "Hosted on the Ogden Valley Information and Events Facebook page."
+  },
+  {
+   "t": "Monster Dash 5K: Spooky Steps To Healing Hearts",
+   "start": "2026-10-24T09:00:00-06:00",
+   "loc": "Weber High School, Pleasant View",
+   "into": "weber",
+   "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
+   "desc": "5K plus a 1-mile kids run. Runners and walkers of all ages, come in costume! Proceeds go to Make-A-Wish Utah."
+  },
+  {
+   "t": "The Potion Lab: A DIY Potion Bottle Workshop",
+   "start": "2026-10-22T17:00:00-06:00",
+   "loc": "The Local Artisan Collective, 2371 Kiesel Ave, Ogden, UT 84401",
+   "into": "weber",
+   "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
+   "desc": "Event by The Local Artisan Collective."
+  },
+  {
+   "t": "Roy Community Trick-or-Treat",
+   "start": "2026-10-28T17:00:00-06:00",
+   "loc": "4059 S 1900 W, Roy, UT 84067",
+   "into": "weber",
+   "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
+   "desc": "Event by Roy Community Farmers Market."
+  },
+  {
+   "t": "St Paul Lutheran Holiday Bazaar",
+   "start": "2026-11-07T10:00:00-07:00",
+   "loc": "3329 Harrison Blvd, Ogden, UT 84403",
+   "into": "weber",
+   "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
+   "desc": "2026 holiday bazaar at St Paul Lutheran."
+  },
+  {
+   "t": "Hairy Horse Show",
+   "start": "2026-11-21T09:00:00-07:00",
+   "loc": "Golden Spike Event Center, 1000 N 1200 W, Ogden, UT 84404",
+   "into": "weber",
+   "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
+   "desc": "Event by Golden Spike Event Center."
+  },
+  {
+   "t": "Vintage Halloween Rosette class",
+   "start": "2026-10-22T15:00:00-06:00",
+   "loc": "Ogden Creative Reuse, 2424 Wall Ave., Ogden",
+   "into": "weber",
+   "desc": "Art workshop, $12.",
+   "url": "",
+   "src": "Down the canyon"
+  },
+  {
+   "t": "Skate Night",
+   "start": "2026-10-22T17:00:00-06:00",
+   "loc": "Neptune Skating Center, 2770 Washington Blvd., Ogden",
+   "into": "weber",
+   "desc": "$5.",
+   "url": "",
+   "src": "Down the canyon",
+   "end": "2026-10-22T21:00:00-06:00"
+  },
+  {
+   "t": "Open Mic (21+)",
+   "start": "2026-10-22T17:00:00-06:00",
+   "loc": "Side Bar at Ogden's Own Distillery, 615 W. Stockman Way, Ogden",
+   "into": "weber",
+   "desc": "Free, 21+.",
+   "url": "",
+   "src": "Down the canyon",
+   "end": "2026-10-22T22:00:00-06:00"
+  },
+  {
+   "t": "Crafting with Cats",
+   "start": "2026-10-22T18:00:00-06:00",
+   "loc": "The House Cat Cafe, 341 27th Street, Ogden",
+   "into": "weber",
+   "desc": "After-hours crafts with cats, $10.",
+   "url": "",
+   "src": "Down the canyon",
+   "end": "2026-10-22T19:30:00-06:00"
+  },
+  {
+   "t": "Vinyl Night (21+)",
+   "start": "2026-10-22T18:00:00-06:00",
+   "loc": "The Thirsty Horse, 3611 S Washington Blvd., Ogden",
+   "into": "weber",
+   "desc": "Bring your own vinyl or pick one there. Free, 21+.",
+   "url": "",
+   "src": "Down the canyon"
+  },
+  {
+   "t": "Trivia (21+)",
+   "start": "2026-10-22T18:00:00-06:00",
+   "loc": "Angry Goat Pub & Kitchen, 2570 Washington Blvd., Ogden",
+   "into": "weber",
+   "desc": "Free, 21+.",
+   "url": "",
+   "src": "Down the canyon"
+  },
+  {
+   "t": "Line Dancing (21+)",
+   "start": "2026-10-22T19:00:00-06:00",
+   "loc": "The Outlaw, 1254 West 2100 South, Ogden",
+   "into": "weber",
+   "desc": "Free, 21+.",
+   "url": "",
+   "src": "Down the canyon",
+   "end": "2026-10-22T21:00:00-06:00"
+  },
+  {
+   "t": "Rift Promotions: emo metal concert",
+   "start": "2026-10-22T19:00:00-06:00",
+   "loc": "For The Love Studio, 3651 Wall Ave. (inside Newgate Mall), Ogden",
+   "into": "weber",
+   "desc": "All ages, $10 online/$12 door.",
+   "url": "",
+   "src": "Down the canyon",
+   "end": "2026-10-22T22:00:00-06:00"
+  },
+  {
+   "t": "Annual Creepy Doll Class",
+   "start": "2026-10-23T16:30:00-06:00",
+   "loc": "The Local Artisan Collective, 2371 Kiesel Ave., Ogden",
+   "into": "weber",
+   "desc": "4:30 and 6:30 p.m., $25. Friday through Sunday.",
+   "url": "",
+   "src": "Down the canyon"
+  },
+  {
+   "t": "Party Night",
+   "start": "2026-10-23T18:00:00-06:00",
+   "loc": "Neptune Skating Center, 2770 Washington Blvd., Ogden",
+   "into": "weber",
+   "desc": "$10.",
+   "url": "",
+   "src": "Down the canyon",
+   "end": "2026-10-24T00:00:00-06:00"
+  },
+  {
+   "t": "Charity Recital for Seager Clinic",
+   "start": "2026-10-23T18:30:00-06:00",
+   "loc": "Browning Center, Weber State University, Ogden",
+   "into": "weber",
+   "desc": "6th annual fundraiser for Seager Memorial Clinic's free health care, $50+.",
+   "url": "",
+   "src": "Down the canyon"
+  },
+  {
+   "t": "Tai Finlayson (21+)",
+   "start": "2026-10-23T19:00:00-06:00",
+   "loc": "Side Bar at Ogden's Own Distillery, 615 W. Stockman Way, Ogden",
+   "into": "weber",
+   "desc": "Live music, $5, doors at 6, 21+.",
+   "url": "",
+   "src": "Down the canyon",
+   "end": "2026-10-23T21:00:00-06:00"
+  },
+  {
+   "t": "Paddy Teglia (21+)",
+   "start": "2026-10-23T19:00:00-06:00",
+   "loc": "Angry Goat Pub & Kitchen, 2570 Washington Blvd., Ogden",
+   "into": "weber",
+   "desc": "Acoustic rock, free, 21+.",
+   "url": "",
+   "src": "Down the canyon",
+   "end": "2026-10-23T22:00:00-06:00"
+  },
+  {
+   "t": "Mark Dee",
+   "start": "2026-10-23T19:00:00-06:00",
+   "loc": "Warrens Craft Burger, 258 25th Street, Ogden",
+   "into": "weber",
+   "desc": "Acoustic blues and rock, free, all ages.",
+   "url": "",
+   "src": "Down the canyon",
+   "end": "2026-10-23T21:00:00-06:00"
+  },
+  {
+   "t": "\"Bright Star\"",
+   "start": "2026-10-23T19:30:00-06:00",
+   "loc": "Terrace Plaza Playhouse, Ogden",
+   "into": "weber",
+   "desc": "Musical, $25. Through Nov. 14.",
+   "url": "",
+   "src": "Down the canyon"
+  },
+  {
+   "t": "\"Little Shop of Horrors\" (adult)",
+   "start": "2026-10-23T19:30:00-06:00",
+   "loc": "Ziegfeld Theater, Ogden",
+   "into": "weber",
+   "desc": "Musical, rated R/adult, $26.95. Through Oct. 24.",
+   "url": "",
+   "src": "Down the canyon"
+  },
+  {
+   "t": "J Law & Warhorse (21+)",
+   "start": "2026-10-23T19:30:00-06:00",
+   "loc": "The Thirsty Horse, 3611 S Washington Blvd., Ogden",
+   "into": "weber",
+   "desc": "Classic rock, free, 21+.",
+   "url": "",
+   "src": "Down the canyon"
+  },
+  {
+   "t": "Local bands at Black Lung Society",
+   "start": "2026-10-23T19:30:00-06:00",
+   "loc": "Black Lung Society, 3701 Washington Blvd., Ogden",
+   "into": "weber",
+   "desc": "Just 4 The Record, The Acid Blues Band, Dirty Hands. Doors 7, $15 or $10 with a food pantry donation, all ages.",
+   "url": "",
+   "src": "Down the canyon",
+   "end": "2026-10-23T23:00:00-06:00"
+  },
+  {
+   "t": "Spencer King: comedy",
+   "start": "2026-10-23T19:30:00-06:00",
+   "loc": "Wiseguys Comedy Cafe, 269 Historic 25th Street, Ogden",
+   "into": "weber",
+   "desc": "$23.",
+   "url": "",
+   "src": "Down the canyon"
+  },
+  {
+   "t": "Local Bands Night (21+)",
+   "start": "2026-10-23T20:00:00-06:00",
+   "loc": "Talisman Brewing, 1258 Gibson Ave., Ogden",
+   "into": "weber",
+   "desc": "Antlerbath, Ophelia Found Floating, The Fever Drift. Free, 21+.",
+   "url": "",
+   "src": "Down the canyon"
+  },
+  {
+   "t": "Los Perdidos with Sangre Latina (21+)",
+   "start": "2026-10-23T21:00:00-06:00",
+   "loc": "Funk n Dive Bar, 2550 Washington Blvd., Ogden",
+   "into": "weber",
+   "desc": "Latin and pop, $10, 21+.",
+   "url": "",
+   "src": "Down the canyon"
+  },
+  {
+   "t": "The Grateful Dudes (21+)",
+   "start": "2026-10-23T21:00:00-06:00",
+   "loc": "The Outlaw, 1254 West 2100 South, Ogden",
+   "into": "weber",
+   "desc": "Country and rock, $5, 21+.",
+   "url": "",
+   "src": "Down the canyon"
+  },
+  {
+   "t": "Spoketacular Community Bike Ride",
+   "start": "2026-10-24T11:00:00-06:00",
+   "loc": "Ogden Dinosaur Park, 1544 Park Blvd., Ogden",
+   "into": "weber",
+   "desc": "Presented by GOAL Foundation, free.",
+   "url": "",
+   "src": "Down the canyon",
+   "end": "2026-10-24T13:00:00-06:00"
+  },
+  {
+   "t": "Sugar Skull Painting",
+   "start": "2026-10-24T14:00:00-06:00",
+   "loc": "Ogden Creative Reuse, 2424 Wall Ave., Ogden",
+   "into": "weber",
+   "desc": "Art workshop, $25.",
+   "url": "",
+   "src": "Down the canyon"
+  },
+  {
+   "t": "Live music at Two Bit Bistro",
+   "start": "2026-10-24T18:00:00-06:00",
+   "loc": "Two Bit Bistro, 2510 Washington Blvd., Ogden",
+   "into": "weber",
+   "desc": "Free show, all ages.",
+   "url": "",
+   "src": "Down the canyon"
+  },
+  {
+   "t": "Adam Johnston (21+)",
+   "start": "2026-10-24T19:00:00-06:00",
+   "loc": "Side Bar at Ogden's Own Distillery, 615 W. Stockman Way, Ogden",
+   "into": "weber",
+   "desc": "Live music, $5, 21+.",
+   "url": "",
+   "src": "Down the canyon",
+   "end": "2026-10-24T21:00:00-06:00"
+  },
+  {
+   "t": "Korene Greenwood (21+)",
+   "start": "2026-10-24T19:00:00-06:00",
+   "loc": "Angry Goat Pub & Kitchen, 2570 Washington Blvd., Ogden",
+   "into": "weber",
+   "desc": "Acoustic rock, free, 21+.",
+   "url": "",
+   "src": "Down the canyon",
+   "end": "2026-10-24T22:00:00-06:00"
+  },
+  {
+   "t": "The Suddz: hip hop",
+   "start": "2026-10-24T19:00:00-06:00",
+   "loc": "For The Love Studio, 3651 Wall Ave. (inside Newgate Mall), Ogden",
+   "into": "weber",
+   "desc": "All ages, $10 online/$12 door.",
+   "url": "",
+   "src": "Down the canyon",
+   "end": "2026-10-24T22:00:00-06:00"
+  },
+  {
+   "t": "\"Bright Star\"",
+   "start": "2026-10-24T19:30:00-06:00",
+   "loc": "Terrace Plaza Playhouse, Ogden",
+   "into": "weber",
+   "desc": "Musical, $25. Through Nov. 14.",
+   "url": "",
+   "src": "Down the canyon"
+  },
+  {
+   "t": "\"Little Shop of Horrors\" (adult, final night)",
+   "start": "2026-10-24T19:30:00-06:00",
+   "loc": "Ziegfeld Theater, Ogden",
+   "into": "weber",
+   "desc": "Musical, rated R/adult, $26.95.",
+   "url": "",
+   "src": "Down the canyon"
+  },
+  {
+   "t": "Spencer King: comedy",
+   "start": "2026-10-24T19:30:00-06:00",
+   "loc": "Wiseguys Comedy Cafe, 269 Historic 25th Street, Ogden",
+   "into": "weber",
+   "desc": "$23.",
+   "url": "",
+   "src": "Down the canyon"
+  },
+  {
+   "t": "Local bands at Black Lung Society",
+   "start": "2026-10-24T19:30:00-06:00",
+   "loc": "Black Lung Society, 3701 Washington Blvd., Ogden",
+   "into": "weber",
+   "desc": "Womn, Weedhemoth, Drying. Doors 7, $15 or $10 with a food pantry donation, all ages.",
+   "url": "",
+   "src": "Down the canyon",
+   "end": "2026-10-24T23:00:00-06:00"
+  },
+  {
+   "t": "Devotion Championship Wrestling (21+)",
+   "start": "2026-10-24T20:30:00-06:00",
+   "loc": "Kamikazes Ogden, 2404 Adams Ave., Ogden",
+   "into": "weber",
+   "desc": "Live pro wrestling, $10, 21+.",
+   "url": "",
+   "src": "Down the canyon"
+  },
+  {
+   "t": "80s Ladies' Night",
+   "start": "2026-10-24T21:00:00-06:00",
+   "loc": "Neptune Skating Center, 2770 Washington Blvd., Ogden",
+   "into": "weber",
+   "desc": "Free for ladies 16+.",
+   "url": "",
+   "src": "Down the canyon",
+   "end": "2026-10-25T00:00:00-06:00"
+  },
+  {
+   "t": "Atomic with Valence Project (21+)",
+   "start": "2026-10-24T21:00:00-06:00",
+   "loc": "Funk n Dive Bar, 2550 Washington Blvd., Ogden",
+   "into": "weber",
+   "desc": "Rock covers, $5, 21+.",
+   "url": "",
+   "src": "Down the canyon"
+  },
+  {
+   "t": "The Grateful Dudes (21+)",
+   "start": "2026-10-24T21:00:00-06:00",
+   "loc": "The Outlaw, 1254 West 2100 South, Ogden",
+   "into": "weber",
+   "desc": "Country and rock, $5, 21+.",
+   "url": "",
+   "src": "Down the canyon"
+  },
+  {
+   "t": "Paws & Pistons Car Show",
+   "start": "2026-10-25T09:00:00-06:00",
+   "loc": "George E. Whalen Park, Roy",
+   "into": "weber",
+   "desc": "Fundraiser for Utah Paws & Tails, $0-$10.",
+   "url": "",
+   "src": "Down the canyon",
+   "end": "2026-10-25T14:00:00-06:00"
+  },
+  {
+   "t": "Live Jazz: Jack Durbano Trio",
+   "start": "2026-10-25T12:00:00-06:00",
+   "loc": "Two Bit Bistro, 2510 Washington Blvd., Ogden",
+   "into": "weber",
+   "desc": "Live music and brunch, free show, all ages.",
+   "url": "",
+   "src": "Down the canyon",
+   "end": "2026-10-25T14:00:00-06:00"
+  },
+  {
+   "t": "Cereal Box Shrine class",
+   "start": "2026-10-25T15:30:00-06:00",
+   "loc": "Ogden Creative Reuse, 2424 Wall Ave., Ogden",
+   "into": "weber",
+   "desc": "Art workshop, $15.",
+   "url": "",
+   "src": "Down the canyon"
+  },
+  {
+   "t": "The Gathering",
+   "start": "2026-10-25T16:30:00-06:00",
+   "loc": "9356 E 200 S, Huntsville",
+   "into": "ov",
+   "desc": "Presented by Wild Shaped Bakery and Better Food Farms, $150.",
+   "url": "",
+   "src": "Down the canyon"
+  },
+  {
+   "t": "Adam Kozlewski",
+   "start": "2026-10-25T18:00:00-06:00",
+   "loc": "Slackwater Pizzeria, 209 24th St., Ogden",
+   "into": "weber",
+   "desc": "Acoustic rock, free.",
+   "url": "",
+   "src": "Down the canyon",
+   "end": "2026-10-25T20:00:00-06:00"
+  },
+  {
+   "t": "Halloween Fest at Black Lung Society",
+   "start": "2026-10-25T19:30:00-06:00",
+   "loc": "Black Lung Society, 3701 Washington Blvd., Ogden",
+   "into": "weber",
+   "desc": "Cool Hat, Still Awake, Erinne Jones, Melopanic. Doors 7, $15 or $10 with a food pantry donation, all ages.",
+   "url": "",
+   "src": "Down the canyon",
+   "end": "2026-10-25T23:00:00-06:00"
+  },
+  {
+   "t": "Bingo, steak dinner night (21+)",
+   "start": "2026-10-26T19:00:00-06:00",
+   "loc": "Harp and Hound, 2550 Washington Blvd., Ogden",
+   "into": "weber",
+   "desc": "21+.",
+   "url": "",
+   "src": "Down the canyon"
+  },
+  {
+   "t": "\"Bright Star\"",
+   "start": "2026-10-26T19:30:00-06:00",
+   "loc": "Terrace Plaza Playhouse, Ogden",
+   "into": "weber",
+   "desc": "Musical, $25. Through Nov. 14.",
+   "url": "",
+   "src": "Down the canyon"
+  },
+  {
+   "t": "A Court of Splintered Harmony masquerade",
+   "start": "2026-10-26T21:30:00-06:00",
+   "loc": "Black Lung Society, 3701 Washington Blvd., Ogden",
+   "into": "weber",
+   "desc": "Masquerade, DJ and dancing, best-dressed contest.",
+   "url": "",
+   "src": "Down the canyon",
+   "end": "2026-10-27T00:00:00-06:00"
+  },
+  {
+   "t": "Country Dancing",
+   "weekly": {
+    "days": [
+     "MO",
+     "WE",
+     "TH"
+    ],
+    "time": "20:30",
+    "hours": 3.5,
+    "from": "2026-10-22"
+   },
+   "loc": "Neptune Skating Center, 2770 Washington Blvd., Ogden",
+   "into": "weber",
+   "desc": "Swing and line dancing, lessons 8:30-9 p.m., $6, all ages. Every Monday, Wednesday and Thursday.",
+   "url": "",
+   "src": "Weekly regular"
+  },
+  {
+   "t": "Free live music & ice cream at Z's Sweets",
+   "weekly": {
+    "days": [
+     "TH",
+     "FR",
+     "SA"
+    ],
+    "time": "18:00",
+    "hours": 2,
+    "from": "2026-10-22"
+   },
+   "loc": "Z's Sweets, 3920 Washington Blvd., Ogden",
+   "into": "weber",
+   "desc": "Free shows, all ages. Every Thursday, Friday and Saturday.",
+   "url": "",
+   "src": "Weekly regular"
+  },
+  {
+   "t": "Steppin' The Ogden Way dance class",
+   "weekly": {
+    "days": [
+     "FR"
+    ],
+    "time": "17:30",
+    "hours": 1.5,
+    "from": "2026-10-22"
+   },
+   "loc": "Marshall White Center, 222 28th Street, Ogden",
+   "into": "weber",
+   "desc": "R&B, hip hop, Southern country and soul line dancing, $10 or free for members. Every Friday.",
+   "url": "",
+   "src": "Weekly regular"
+  },
+  {
+   "t": "Friday Night Jazz",
+   "weekly": {
+    "days": [
+     "FR"
+    ],
+    "time": "19:00",
+    "hours": 2,
+    "from": "2026-10-22"
+   },
+   "loc": "Two Bit Bistro, 2510 Washington Blvd., Ogden",
+   "into": "weber",
+   "desc": "Free show, all ages. Every Friday.",
+   "url": "",
+   "src": "Weekly regular"
+  },
+  {
+   "t": "Singles Mingle",
+   "weekly": {
+    "days": [
+     "SA"
+    ],
+    "time": "19:00",
+    "hours": 2,
+    "from": "2026-10-22"
+   },
+   "loc": "Grounds for Coffee, 111 25th Street, Ogden",
+   "into": "weber",
+   "desc": "Free. Every Saturday.",
+   "url": "",
+   "src": "Weekly regular"
+  },
+  {
+   "t": "Craft n Cry",
+   "weekly": {
+    "days": [
+     "SA"
+    ],
+    "time": "14:00",
+    "hours": 2,
+    "from": "2026-10-22"
+   },
+   "loc": "Kaffe Mercantile, 1221 26th St., Ogden",
+   "into": "weber",
+   "desc": "Bring a craft project and chat with other creatives. Free, every Saturday.",
+   "url": "",
+   "src": "Weekly regular"
+  },
+  {
+   "t": "Mystic Mondays: tarot readings",
+   "weekly": {
+    "days": [
+     "MO"
+    ],
+    "time": "18:00",
+    "hours": 2,
+    "from": "2026-10-22"
+   },
+   "loc": "Two Bit Bistro, 2510 Washington Blvd., Ogden",
+   "into": "weber",
+   "desc": "$5 readings. Every Monday.",
+   "url": "",
+   "src": "Weekly regular"
+  },
+  {
+   "t": "New World Distillery tasting tour",
+   "weekly": {
+    "days": [
+     "FR",
+     "SA",
+     "SU"
+    ],
+    "time": "13:00",
+    "hours": 2,
+    "from": "2026-10-22"
+   },
+   "loc": "New World Distillery, Eden",
+   "into": "ov",
+   "desc": "Tours at 1 and 3 p.m., $20. Every Friday, Saturday and Sunday.",
+   "url": "",
+   "src": "Weekly regular"
+  },
+  {
+   "t": "FREE drop-in pumpkin painting",
+   "start": "2026-10-30T15:00:00-06:00",
+   "end": "2026-10-30T17:00:00-06:00",
+   "loc": "Mountain Arts and Music Art Space, 2595 N. Hwy 162, Eden (Eats of Eden building, next to the post office)",
+   "into": "ov",
+   "url": "https://www.facebook.com/MountainArtsAndMusic/",
+   "desc": "Paint and decorate a pumpkin to celebrate the season. Free, drop in any time from 3 to 5 p.m.",
+   "src": "Mountain Arts and Music Facebook post, shared Oct. 28, 2026"
+  },
+  {
+   "t": "Huntsville Town Council meeting",
+   "start": "2026-11-05T18:00:00-07:00",
+   "end": "2026-11-05T20:00:00-07:00",
+   "loc": "Huntsville Town Hall, 7474 E. 200 S., Huntsville",
+   "into": "ov",
+   "url": "https://huntsvilleutah.gov/upcoming-events",
+   "desc": "Regularly scheduled Town Council meeting. All are welcome.",
+   "src": "huntsvilleutah.gov upcoming events, checked Oct. 29, 2026"
+  },
+  {
+   "t": "Huntsville Town Council meeting",
+   "start": "2026-11-19T18:00:00-07:00",
+   "end": "2026-11-19T20:00:00-07:00",
+   "loc": "Huntsville Town Hall, 7474 E. 200 S., Huntsville",
+   "into": "ov",
+   "url": "https://huntsvilleutah.gov/upcoming-events",
+   "desc": "Regularly scheduled Town Council meeting. All are welcome.",
+   "src": "huntsvilleutah.gov upcoming events, checked Oct. 29, 2026"
+  },
+  {
+   "t": "Trunk or Treat at Snowcrest Jr High",
+   "start": "2026-10-31T16:00:00-06:00",
+   "end": "2026-10-31T17:30:00-06:00",
+   "loc": "Snowcrest Junior High, Eden",
+   "into": "ov",
+   "url": "",
+   "desc": "Free community trunk-or-treat. Bring your littles, or bring your car and a trunk full of candy to take part. Trunk setup at 3:30 p.m., trunk-or-treating 4 to 5:30 p.m. Contact Jennifer Stickler for details: 801-430-0073.",
+   "src": "Event flyer, shared Oct. 29, 2026"
+  },
+  {
+   "t": "Open Music Jam",
+   "start": "2026-11-05T18:30:00-07:00",
+   "end": "2026-11-05T21:00:00-07:00",
+   "loc": "Mountain Arts and Music Art Space, 2595 N. Hwy 162, Eden (Eats of Eden building, next to the post office)",
+   "into": "ov",
+   "url": "https://www.mountainartsandmusic.org/",
+   "desc": "Musicians of all abilities welcome to play, share songs and learn new ones. 1st and 3rd Thursdays, 6:30 p.m. until whenever.",
+   "src": "mountainartsandmusic.org, checked Oct. 29, 2026"
+  },
+  {
+   "t": "Open Music Jam",
+   "start": "2026-11-19T18:30:00-07:00",
+   "end": "2026-11-19T21:00:00-07:00",
+   "loc": "Mountain Arts and Music Art Space, 2595 N. Hwy 162, Eden (Eats of Eden building, next to the post office)",
+   "into": "ov",
+   "url": "https://www.mountainartsandmusic.org/",
+   "desc": "Musicians of all abilities welcome to play, share songs and learn new ones. 1st and 3rd Thursdays, 6:30 p.m. until whenever.",
+   "src": "mountainartsandmusic.org, checked Oct. 29, 2026"
+  },
+  {
+   "t": "Open Art Studio",
+   "start": "2026-11-10T15:00:00-07:00",
+   "end": "2026-11-10T17:00:00-07:00",
+   "loc": "Mountain Arts and Music Art Space, 2595 N. Hwy 162, Eden (Eats of Eden building, next to the post office)",
+   "into": "ov",
+   "url": "https://www.mountainartsandmusic.org/",
+   "desc": "Artists of all abilities welcome to come do art. Bring your own work in progress and learn from the on-site instructor. Watercolor supplies provided. 2nd and 4th Tuesdays.",
+   "src": "mountainartsandmusic.org, checked Oct. 29, 2026"
+  },
+  {
+   "t": "Open Art Studio",
+   "start": "2026-11-24T15:00:00-07:00",
+   "end": "2026-11-24T17:00:00-07:00",
+   "loc": "Mountain Arts and Music Art Space, 2595 N. Hwy 162, Eden (Eats of Eden building, next to the post office)",
+   "into": "ov",
+   "url": "https://www.mountainartsandmusic.org/",
+   "desc": "Artists of all abilities welcome to come do art. Bring your own work in progress and learn from the on-site instructor. Watercolor supplies provided. 2nd and 4th Tuesdays.",
+   "src": "mountainartsandmusic.org, checked Oct. 29, 2026"
+  },
+  {
+   "t": "Can't Do Art? Think Again! (art basics for beginners)",
+   "start": "2026-11-07T14:00:00-07:00",
+   "end": "2026-11-07T16:00:00-07:00",
+   "loc": "Mountain Arts and Music Art Space, 2595 N. Hwy 162, Eden (Eats of Eden building, next to the post office)",
+   "into": "ov",
+   "url": "https://www.mountainartsandmusic.org/",
+   "desc": "Intro to art basics for absolute beginners, 1st Saturdays. From $25, sign up at mountainartsandmusic.org/workshops.",
+   "src": "mountainartsandmusic.org, checked Oct. 29, 2026"
+  },
+  {
+   "t": "OVWAG Planning & Volunteer Meeting",
+   "start": "2026-11-04T18:00:00-07:00",
+   "loc": "Ogden Valley Branch Library, 131 S 7400 E, Huntsville, UT 84317",
+   "into": "ov",
+   "url": "https://www.facebook.com/events/1850274899315074/",
+   "desc": "Planning and volunteer meeting.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "Fall Concert Series: Singer-Songwriters in the Round",
+   "start": "2026-11-07T19:00:00-07:00",
+   "loc": "Mountain Arts & Music Art Space, 2595 N Hwy 162, Eden, UT 84310",
+   "into": "ov",
+   "url": "https://mountainartsandmusic.org",
+   "desc": "First-Saturday fall concert. Check MAM for the start time.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "Fall Into Our Open House Event",
+   "start": "2026-11-07T12:00:00-07:00",
+   "loc": "Ogden Valley",
+   "into": "ov",
+   "url": "https://www.facebook.com/events/1005363139291245/",
+   "desc": "Open house in Ogden Valley.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "Huntsville Town Council meeting",
+   "start": "2026-12-03T18:00:00-07:00",
+   "loc": "Huntsville Town Hall, 7474 E 200 S, Huntsville, UT 84317",
+   "into": "ov",
+   "url": "https://huntsvilleutah.gov/upcoming-events",
+   "desc": "Public meeting.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "Fall Concert Series: Christian Scheller",
+   "start": "2026-12-05T19:00:00-07:00",
+   "loc": "Mountain Arts & Music Art Space, 2595 N Hwy 162, Eden, UT 84310",
+   "into": "ov",
+   "url": "https://mountainartsandmusic.org",
+   "desc": "First-Saturday fall concert. Check MAM for the start time.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "Four Corners of Intention: Junk Journaling Workshop (part 1 of 3)",
+   "start": "2026-11-05T18:00:00-07:00",
+   "loc": "The Local Artisan Collective, 2371 Kiesel Ave, Ogden, UT 84401",
+   "into": "weber",
+   "url": "https://www.facebook.com/events/1663529512179866/",
+   "desc": "Three-part junk journaling workshop.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "November Art Stroll at The Local Artisan Collective",
+   "start": "2026-11-06T18:00:00-07:00",
+   "loc": "2371 Kiesel Ave, Ogden, UT 84401",
+   "into": "weber",
+   "url": "https://www.facebook.com/events/1086560337603886/",
+   "desc": "First Friday art stroll stop.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "Drop-In Ring Bar: Design Your Own Sterling Silver or Spoon Ring",
+   "start": "2026-11-06T18:00:00-07:00",
+   "loc": "2371 Kiesel Ave, Ogden, UT 84401",
+   "into": "weber",
+   "url": "https://www.facebook.com/events/2182450739292366/",
+   "desc": "Drop-in ring making.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "First Friday: Watercolor Embroidery with Hey Be Fab (full)",
+   "start": "2026-11-06T18:00:00-07:00",
+   "loc": "455 25th Street, Ogden, UT 84401",
+   "into": "weber",
+   "url": "https://www.facebook.com/events/2281637989292190/",
+   "desc": "Class is full; waitlist on the event page.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "Crossroads Gun Show",
+   "start": "2026-11-07T09:00:00-07:00",
+   "loc": "Golden Spike Event Center, 1000 N 1200 W, Ogden, UT 84404",
+   "into": "weber",
+   "url": "https://www.facebook.com/events/27939215662444459/",
+   "desc": "Gun show.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "RMPRA Winter Series Rodeo",
+   "start": "2026-11-13T19:30:00-07:00",
+   "loc": "Golden Spike Event Center, 1000 N 1200 W, Ogden, UT 84404",
+   "into": "weber",
+   "url": "https://www.facebook.com/events/1835972044500793/",
+   "desc": "Winter series rodeo.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "December Art Stroll at The Local Artisan Collective",
+   "start": "2026-12-04T18:00:00-07:00",
+   "loc": "2371 Kiesel Ave, Ogden, UT 84401",
+   "into": "weber",
+   "url": "https://www.facebook.com/events/2635160083570102/",
+   "desc": "First Friday art stroll stop.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "Metaphysical Mini Market",
+   "start": "2026-12-05T10:00:00-07:00",
+   "loc": "1708 E 5550 S, Suites 17 & 18, South Ogden, UT 84403",
+   "into": "weber",
+   "url": "https://www.facebook.com/events/1580793577136768/",
+   "desc": "Dec 5-6. Check the event page for hours.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "Breakfast with Santa",
+   "start": "2026-12-13T10:00:00-07:00",
+   "loc": "1335 W 12th Street, Ogden, UT 84404",
+   "into": "weber",
+   "url": "https://www.facebook.com/events/1137700262050457/",
+   "desc": "Breakfast with Santa.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "Hands-On Advanced Sourdough Bread",
+   "start": "2027-01-09T14:00:00-07:00",
+   "loc": "3030 Grant Ave, Ogden, UT 84401",
+   "into": "weber",
+   "url": "https://www.facebook.com/events/2916708602042947/",
+   "desc": "Sourdough class.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "Girls Volleyball & NAL: Snowcrest vs Wahlquist (home)",
+   "start": "2026-11-05T15:00:00-07:00",
+   "end": "2026-11-05T17:00:00-07:00",
+   "loc": "Snowcrest Junior High, 2755 N Hwy 162, Eden, UT 84310",
+   "into": "ov",
+   "url": "https://www.wsd.net/o/sjh/events",
+   "desc": "Home games. Come cheer on the Snowcrest Bears.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "Girls Volleyball & NAL: Snowcrest vs Mountain View (home)",
+   "start": "2026-11-12T15:00:00-07:00",
+   "end": "2026-11-12T17:00:00-07:00",
+   "loc": "Snowcrest Junior High, 2755 N Hwy 162, Eden, UT 84310",
+   "into": "ov",
+   "url": "https://www.wsd.net/o/sjh/events",
+   "desc": "Home games. Come cheer on the Snowcrest Bears.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "Royal Petty: Tom Petty tribute w/ Pepper Rose does Sheryl Crow",
+   "start": "2026-11-06T19:00:00-07:00",
+   "loc": "Kamikazes Ogden, 2404 Adams Ave., Ogden",
+   "into": "weber",
+   "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
+   "desc": "Royal Bliss Tom Petty tribute experience.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "Music @ the Collective with David Phillips",
+   "start": "2026-11-06T18:30:00-07:00",
+   "loc": "The Local Artisan Collective, 2371 Kiesel Ave, Ogden, UT 84401",
+   "into": "weber",
+   "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
+   "desc": "Live music at the Collective.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "Memorial Cruise for Katie Sue",
+   "start": "2026-11-07T12:00:00-07:00",
+   "loc": "Harmons, Roy",
+   "into": "weber",
+   "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
+   "desc": "Memorial cruise.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "Envelope Junk Journal Class",
+   "start": "2026-11-07T15:00:00-07:00",
+   "loc": "Downtown Ogden",
+   "into": "weber",
+   "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
+   "desc": "Junk journal class. Check the event page for the exact address.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "Ecstatic Dance Community Potluck",
+   "start": "2026-11-07T18:00:00-07:00",
+   "loc": "Wild-Shaped Bakery, Ogden",
+   "into": "weber",
+   "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
+   "desc": "Community potluck.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "Singles Walk & Talk",
+   "start": "2026-11-08T08:00:00-07:00",
+   "loc": "Ogden",
+   "into": "weber",
+   "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
+   "desc": "Singles walk. Check the event page for the meeting spot.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "Veterans Day Hike: Coldwater Canyon",
+   "start": "2026-11-11T08:00:00-07:00",
+   "loc": "Coldwater Canyon trailhead, North Ogden",
+   "into": "weber",
+   "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
+   "desc": "Veterans Day group hike.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "Veterans Tribute Run",
+   "start": "2026-11-14T08:00:00-07:00",
+   "loc": "Ogden First United Methodist Church, Marriott-Slaterville",
+   "into": "weber",
+   "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
+   "desc": "Tribute run for veterans. Facebook lists it at 8 and 9 a.m.; check the event page.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "Lino Print Workshop",
+   "start": "2026-11-14T13:00:00-07:00",
+   "loc": "Ogden Creative Reuse, 2424 Wall Ave., Ogden",
+   "into": "weber",
+   "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
+   "desc": "Art workshop.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "Ogden Strides Club: Steps & Connections",
+   "start": "2026-11-14T15:00:00-07:00",
+   "loc": "Big Dee Sports Park, Ogden",
+   "into": "weber",
+   "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
+   "desc": "Walking club meetup.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "Harvest and Holly Bazaar",
+   "start": "2026-11-21T12:00:00-07:00",
+   "loc": "2913 S Grant Ave, Ogden, UT 84401",
+   "into": "weber",
+   "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
+   "desc": "Holiday bazaar.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "Ogden Ecstatic Dance",
+   "start": "2026-11-21T19:00:00-07:00",
+   "loc": "First Presbyterian Church of Ogden",
+   "into": "weber",
+   "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
+   "desc": "Ecstatic dance.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "OPR Santa Run & Cookie Exchange",
+   "start": "2026-11-28T16:00:00-07:00",
+   "loc": "The LAB, Ogden",
+   "into": "weber",
+   "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
+   "desc": "Santa run and cookie exchange.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "Krampus 801 @ Ogden Light Parade",
+   "start": "2026-11-28T17:00:00-07:00",
+   "loc": "Downtown Ogden",
+   "into": "weber",
+   "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
+   "desc": "Krampus group at the Holiday Electric Light Parade.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "Club Obscura",
+   "start": "2026-11-28T20:00:00-07:00",
+   "loc": "2404 Adams Ave., Ogden",
+   "into": "weber",
+   "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
+   "desc": "Night event at 2404 Adams Ave.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "Weber State University Jewelry Student Exhibition",
+   "start": "2026-12-02T18:00:00-07:00",
+   "loc": "The Local Artisan Collective, 2371 Kiesel Ave, Ogden, UT 84401",
+   "into": "weber",
+   "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
+   "desc": "Student jewelry show. Facebook lists more than one date.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "Dinos in the Snow (Week 1)",
+   "start": "2026-12-11T17:00:00-07:00",
+   "loc": "George S. Eccles Dinosaur Park, 1544 Park Blvd., Ogden",
+   "into": "weber",
+   "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
+   "desc": "Dec. 11-12. Check the event page for times.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "Dinos in the Snow (Week 2)",
+   "start": "2026-12-18T17:00:00-07:00",
+   "loc": "George S. Eccles Dinosaur Park, 1544 Park Blvd., Ogden",
+   "into": "weber",
+   "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
+   "desc": "Dec. 18-19. Check the event page for times.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "Cardboard Exchange MEGA Expo",
+   "start": "2027-01-09T10:00:00-07:00",
+   "loc": "Golden Spike Event Center, 1000 N 1200 W, Ogden, UT 84404",
+   "into": "weber",
+   "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
+   "desc": "Trading card expo, Jan. 9-10. Check the event page for hours.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "2027 Winter Market by Farmers Market Ogden",
+   "start": "2027-01-23T10:00:00-07:00",
+   "loc": "Ogden Union Station, 2501 Wall Ave., Ogden",
+   "into": "weber",
+   "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
+   "desc": "Winter farmers market; more dates to follow.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "Music @ the Collective with Alli Brown",
+   "start": "2027-04-02T18:30:00-06:00",
+   "loc": "The Local Artisan Collective, 2371 Kiesel Ave, Ogden, UT 84401",
+   "into": "weber",
+   "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
+   "desc": "Live music at the Collective.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "Ogden Cinco de Mayo Festival 2027",
+   "start": "2027-05-01T10:00:00-06:00",
+   "loc": "Ogden City Amphitheater, Ogden",
+   "into": "weber",
+   "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
+   "desc": "Cinco de Mayo festival.",
+   "src": "OVE events sweep, Nov. 4, 2026"
+  },
+  {
+   "t": "Ogden Holiday Electric Light Parade",
+   "start": "2026-11-28T17:30:00-07:00",
+   "end": "2026-11-28T18:30:00-07:00",
+   "loc": "Washington Blvd., 22nd St. to 27th St., Ogden",
+   "into": "weber",
+   "url": "https://visitogden.com/events/signature/christmas-village",
+   "desc": "Free. Lighted floats down Washington Blvd. from 22nd St. to 27th St. The Santa Run starts on Washington Blvd. at 4:30 p.m., before the parade. Dress warm and come early for a curb spot.",
+   "src": "Visit Ogden Christmas Village page and Ogden City Christmas Village page, checked Nov. 27, 2026"
+  },
+  {
+   "t": "Christmas Village lighting, opening ceremony and fireworks",
+   "start": "2026-11-28T18:30:00-07:00",
+   "end": "2026-11-28T19:30:00-07:00",
+   "loc": "Ogden Municipal Gardens, 2549 Washington Blvd., Ogden",
+   "into": "weber",
+   "url": "https://visitogden.com/events/signature/christmas-village",
+   "desc": "Free. Right after the parade: the village lights come on, with fireworks.",
+   "src": "Visit Ogden Christmas Village page and Ogden City Christmas Village page, checked Nov. 27, 2026"
+  },
+  {
+   "t": "Ogden's Christmas Village (open daily)",
+   "start": "2026-11-28T18:30:00-07:00",
+   "end": "2027-01-01T21:00:00-07:00",
+   "loc": "Ogden Municipal Gardens, 2549 Washington Blvd., Ogden",
+   "into": "weber",
+   "url": "https://visitogden.com/events/signature/christmas-village",
+   "desc": "Free. Lighted cottages and displays around the Municipal Building, Nov. 28 through Jan. 1.",
+   "src": "Visit Ogden Christmas Village page and Ogden City Christmas Village page, checked Nov. 27, 2026"
+  },
+  {
+   "t": "Powder Mountain opening day",
+   "start": "2026-12-04T09:00:00-07:00",
+   "end": "2026-12-04T16:00:00-07:00",
+   "loc": "Powder Mountain, Eden",
+   "into": "ov",
+   "url": "https://www.powdermountain.com/",
+   "desc": "Opening a week early, Dec. 4 instead of Dec. 11. Check powdermountain.com for lifts, hours and tickets before you go.",
+   "src": "powdermountain.com, checked Nov. 27, 2026"
+  },
+  {
+   "t": "Rocky Mountain Gun Show",
+   "start": "2026-12-05T09:00:00-07:00",
+   "end": "2026-12-05T17:00:00-07:00",
+   "loc": "Golden Spike Event Center, 1000 N 1200 W, Ogden, UT 84404",
+   "into": "weber",
+   "url": "https://www.rockymountaingunshows.com",
+   "desc": "Gun, hunting and outdoor show. Details at rockymountaingunshows.com. From the Weber County Golden Spike Event Center calendar."
+  },
+  {
+   "t": "Rocky Mountain Gun Show",
+   "start": "2026-12-06T09:00:00-07:00",
+   "end": "2026-12-06T16:00:00-07:00",
+   "loc": "Golden Spike Event Center, 1000 N 1200 W, Ogden, UT 84404",
+   "into": "weber",
+   "url": "https://www.rockymountaingunshows.com",
+   "desc": "Gun, hunting and outdoor show. Details at rockymountaingunshows.com. From the Weber County Golden Spike Event Center calendar."
+  }
+ ]
+}
