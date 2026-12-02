@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-02T14:17:24.617Z",
+ "updated": "2026-12-02T15:17:25.056Z",
  "meetings": [
-  {
-   "body": "Weber County Commission",
-   "title": "Public Notice of Vacancy on the Weber Area Dispatch 911 & Emergency Services District",
-   "start": 1796137200000,
-   "link": "https://www.utah.gov/pmn/sitemap/notice/1126993.html",
-   "source": "Utah Public Notice Website"
-  },
   {
    "body": "Ogden Valley City Council",
    "title": "NOTICE OF OGDEN VALLEY COUNCIL MEETING - December 1, 2026, 6pm",
@@ -93,7 +86,7 @@
   "Ogden Valley Planning Commission": "ok",
   "Huntsville Town Council": "ok",
   "Weber County Commission": "ok",
-  "Huntsville Town website": "failed",
+  "Huntsville Town website": "ok",
   "snow": "ok",
   "pineview": "failed"
  }
