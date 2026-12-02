@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:35:17.629Z",
+ "updated": "2026-12-02T03:15:19.642Z",
  "items": [
   {
    "t": 1796167050636,
@@ -76,13 +76,6 @@
    "src": "UDOT",
    "text": "I-84 I-15 Jct at Riverdale to SR-89: Dry · none (Fair)",
    "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796094625256,
-   "src": "UDOT road sensor",
-   "text": "SR-158 @ MP 11.5 Powder Mountain: pavement 32°F, damp. Watch for ice.",
-   "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
