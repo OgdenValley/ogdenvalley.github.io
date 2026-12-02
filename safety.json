@@ -1,8 +1,17 @@
 {
- "updated": "2026-12-02T08:05:16.751Z",
+ "updated": "2026-12-02T16:17:18.692Z",
  "weather": [],
  "fires": [],
- "city": [],
+ "city": [
+  {
+   "title": "12th St. from Wall Ave. to Childs Ave. North Side only",
+   "link": "https://www.ogdencity.gov/AlertCenter.aspx?AID=2103",
+   "date": 1796228228000,
+   "text": "Scheduled Water Outage",
+   "source": "Ogden City Alerts",
+   "sourceLink": "https://www.ogdencity.gov/AlertCenter.aspx"
+  }
+ ],
  "status": {
   "weather": "ok",
   "fires": "ok",
