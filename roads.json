@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T23:35:19.452Z",
+ "updated": "2026-12-03T23:40:15.964Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1796340816000,
+   "updated": 1796341116000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796340816000,
+   "updated": 1796341116000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796340816000,
+   "updated": 1796341116000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -156,15 +156,7 @@
    "updated": 1796308736000
   }
  ],
- "alerts": [
-  {
-   "id": "2767",
-   "text": "Cleared; Disabled Vehicle, WB I-84 at MP 80 (Weber County) is blocking one right lane. Expect residual delays in the area.",
-   "important": true,
-   "starts": 1796331000000,
-   "ends": 1796417340000
-  }
- ],
+ "alerts": [],
  "plows": [],
  "stations": [
   {
