@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-03T17:17:28.941Z",
+ "updated": "2026-12-03T20:55:22.465Z",
  "items": [
+  {
+   "t": 1796331322464,
+   "src": "UDOT alert",
+   "text": "Disabled Vehicle: WB I-84 at MP 80 (Weber County) is blocking one right lane. Expect delays and use an alternate route.",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1796318248940,
    "src": "Utah Air Quality",
@@ -85,7 +92,9 @@
    "39113": "I 84|Construction resumes Spring 2027: Eastbound traffic will use the new bridge, with two lanes open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
    "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge"
   },
-  "al": {},
+  "al": {
+   "2767": 1
+  },
   "cond": {
    "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln#327": "Dry · none",
    "SR-39 Ogden to Jct. SR-167 Trappers Loop#333": "Dry · none",
