@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-03T16:05:20.852Z",
+ "updated": "2026-12-03T16:17:40.707Z",
  "items": [
+  {
+   "t": 1796314660706,
+   "src": "Utah Air Quality",
+   "text": "Weber County forecast: Thursday good · Friday good · Saturday good",
+   "kind": "air",
+   "link": "https://air.utah.gov/forecast.php?id=hv"
+  },
   {
    "t": 1796313920852,
    "src": "UDOT",
@@ -63,13 +70,6 @@
    "text": "Winter Weather Advisory until Sun 5:00 AM · Wasatch Back; Bear Lake and Bear River Valley; Southwest Wyoming",
    "kind": "weather",
    "link": "https://www.weather.gov/slc/"
-  },
-  {
-   "t": 1796228249879,
-   "src": "Utah Air Quality",
-   "text": "Weber County forecast: Wednesday good · Thursday good · Friday good",
-   "kind": "air",
-   "link": "https://air.utah.gov/forecast.php?id=hv"
   }
  ],
  "seen": {
@@ -109,6 +109,6 @@
    "Winter Storm Watch|2026-12-03T23:00:00-07:00|2026-12-06T05:00:00-07:00": 1,
    "Winter Weather Advisory|2026-12-04T05:00:00-07:00|2026-12-06T05:00:00-07:00": 1
   },
-  "air": "December 2, 2026 3:34 PM|Good/Unrestricted,Good/Unrestricted,Good/Unrestricted"
+  "air": "December 3, 2026 8:29 AM|Good/Unrestricted,Good/Unrestricted,Good/Unrestricted"
  }
 }
