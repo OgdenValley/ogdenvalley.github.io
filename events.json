@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T01:17:16.773Z",
+ "updated": "2026-12-03T02:17:20.907Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -38,9 +38,9 @@
      "t": "Powder Mountain opening day",
      "loc": "Powder Mountain, Eden",
      "allDay": false,
-     "desc": "Opening a week early, Dec. 4 instead of Dec. 11. Check powdermountain.com for lifts, hours and tickets before you go.",
+     "desc": "Opening day for season passholders Dec. 4, 9 AM to 4 PM; the public opens Sat., Dec. 5. Timberline and Hidden Lake Express, limited terrain. Check powdermountain.com before you go.",
      "url": "https://www.powdermountain.com/",
-     "src": "powdermountain.com, checked Nov. 27, 2026"
+     "src": "powdermountain.com/events/opening-day, checked Dec. 2, 2026"
     },
     {
      "s": 1796414400000,
@@ -91,13 +91,13 @@
     },
     {
      "s": 1796522400000,
-     "e": 1796529600000,
+     "e": 1796531400000,
      "t": "Fall Concert Series: Christian Scheller",
-     "loc": "Mountain Arts & Music Art Space, 2595 N Hwy 162, Eden, UT 84310",
+     "loc": "Wolf Creek Event Center (Mountain View Room), 3718 N Wolf Creek Dr, Eden, UT",
      "allDay": false,
-     "desc": "First-Saturday fall concert. Check MAM for the start time.",
-     "url": "https://mountainartsandmusic.org",
-     "src": "OVE events sweep, Nov. 4, 2026"
+     "desc": "Huntsville-raised musician Christian Scheller in concert, 7 to 9:30 PM. $20 general admission, tickets through Mountain Arts & Music.",
+     "url": "https://www.mountainartsandmusic.org/event-details/christian-scheller-in-concert-2026-dec-5",
+     "src": "mountainartsandmusic.org event page, checked Dec. 2, 2026"
     },
     {
      "s": 1796587200000,
@@ -1716,9 +1716,9 @@
      "t": "Dinos in the Snow (Week 1)",
      "loc": "George S. Eccles Dinosaur Park, 1544 Park Blvd., Ogden",
      "allDay": false,
-     "desc": "Dec. 11-12. Check the event page for times.",
-     "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
-     "src": "OVE events sweep, Nov. 4, 2026"
+     "desc": "Dec. 11 and 12: holiday lights, photos with the Grinch, crafts, storytelling and treats. Tickets at dinosaurpark.org.",
+     "url": "https://dinosaurpark.org/dinos-in-the-snow/",
+     "src": "dinosaurpark.org, checked Dec. 2, 2026"
     },
     {
      "s": 1797035400000,
@@ -2175,9 +2175,9 @@
      "t": "Dinos in the Snow (Week 2)",
      "loc": "George S. Eccles Dinosaur Park, 1544 Park Blvd., Ogden",
      "allDay": false,
-     "desc": "Dec. 18-19. Check the event page for times.",
-     "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
-     "src": "OVE events sweep, Nov. 4, 2026"
+     "desc": "Dec. 18 and 19: holiday lights, photos with the Grinch, crafts, storytelling and treats. Tickets at dinosaurpark.org.",
+     "url": "https://dinosaurpark.org/dinos-in-the-snow/",
+     "src": "dinosaurpark.org, checked Dec. 2, 2026"
     },
     {
      "s": 1797640200000,
