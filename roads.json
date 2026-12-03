@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-03T08:45:18.793Z",
+ "updated": "2026-12-03T08:50:18.584Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
-  "event": "ok",
+  "event": "failed",
   "roadconditions": "ok",
   "alerts": "ok",
-  "servicevehicles": "ok",
+  "servicevehicles": "failed",
   "weatherstations": "ok",
   "mountainpasses": "ok"
  },
@@ -140,20 +140,20 @@
    "updated": 1796257700000
   },
   {
-   "id": "426",
-   "road": "I-84 I-15 Jct at Riverdale to SR-89",
-   "cond": "Dry",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1796257700000
-  },
-  {
    "id": "334",
    "road": "SR-158 to Powder Mountain",
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
    "updated": 1796257701000
+  },
+  {
+   "id": "426",
+   "road": "I-84 I-15 Jct at Riverdale to SR-89",
+   "cond": "Dry",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1796257700000
   }
  ],
  "alerts": [],
@@ -327,7 +327,7 @@
    "elev": 6600,
    "surface": 36,
    "status": "Dry",
-   "air": 36,
+   "air": 35,
    "closures": [],
    "seasonal": ""
   },
@@ -337,7 +337,7 @@
    "elev": 6050,
    "surface": 36,
    "status": "Dry",
-   "air": 36,
+   "air": 35,
    "closures": [],
    "seasonal": ""
   }
