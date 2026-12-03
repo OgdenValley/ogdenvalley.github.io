@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:35:20.130Z",
+ "updated": "2026-12-03T07:40:20.472Z",
  "items": [
   {
    "t": 1796283320129,
@@ -76,27 +76,6 @@
    "src": "UDOT road sensor",
    "text": "SR-158 @ MP 11.5 Powder Mountain: pavement 32°F, damp. Watch for ice.",
    "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796196922439,
-   "src": "UDOT",
-   "text": "SR-226 to Snowbasin: wet · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796196922439,
-   "src": "UDOT",
-   "text": "I-84 SR-167 at Mountain Green to Morgan: Dry · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796196922439,
-   "src": "UDOT",
-   "text": "I-84 I-15 Jct at Riverdale to SR-89: Dry · none (Fair)",
-   "kind": "road",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
