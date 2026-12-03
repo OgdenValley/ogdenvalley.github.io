@@ -1,6 +1,590 @@
 {
- "updated": "2026-11-26T15:15:02.154Z",
+ "updated": "2026-12-03T13:18:04.672Z",
  "issues": [
+  {
+   "start": "2026-12-03",
+   "end": "2026-12-10",
+   "made": "2026-12-03T13:18:04.647Z",
+   "featured": [
+    {
+     "title": "Ogden Avalanche Backcountry Bash",
+     "date": "2026-12-03",
+     "time": "Doors 6 PM",
+     "place": "",
+     "town": "Ogden (The Monarch, 455 25th St.)",
+     "image": "",
+     "line": "Ogden Avalanche's yearly fundraiser, in the group's 10th year. The Bash pays for its free and low-cost avalanche education around the Ogden mountains, like Know Before You Go classes and trailhead beacon checkers. Source: Ogden Avalanche; Utah Avalanche Center.",
+     "link": "https://ogdenavalanche.org/",
+     "linkText": "Tickets and details"
+    }
+   ],
+   "news": [
+    {
+     "title": "Huntsville water shut-off Thursday, Dec. 3",
+     "text": "Out-of-town water customers: water will be off for most of the day Thursday, starting about 9 a.m., while the line is moved to the new piping. Fill some jugs Wednesday night. The town says dates and times can change and it will post an update if they do.",
+     "link": "",
+     "linkText": "",
+     "source": "Huntsville Town water system notice, Nov. 30, 2026"
+    },
+    {
+     "title": "Last week for the food and toy drive",
+     "text": "Huntsville's Community Food & Toy Drive runs through Friday, Dec. 5. Bring nonperishable food or brand-new, in-the-box toys to Huntsville Town Hall; if the office is closed, use the box outside the double doors on the east side. Toys go to the Christmas Box House; food goes to local food pantries and homeless shelters.",
+     "link": "",
+     "linkText": "",
+     "source": "Huntsville Town, Nov. 30, 2026"
+    },
+    {
+     "title": "Public hearing: Powder Beach rezone, Thursday, Dec. 10, 6 p.m.",
+     "text": "The Huntsville Planning Commission will hold a public hearing on Ordinance 2026-12-10, which would rezone two parcels at 6510 E 100 S from R-1 (Residential) to RC (Recreation). Owner: Powder Beach LLC. The petition describes a “member-only private recreation facility.” Huntsville Town Hall, with a Zoom link on the town's notice.",
+     "link": "https://huntsvilleutah.gov/documents/270/Ordinance_2026.12.10.pdf",
+     "linkText": "Read the ordinance",
+     "source": "Huntsville Town Notice of Public Hearing (Nov. 30, 2026); Ordinance 2026-12-10"
+    }
+   ],
+   "events": [
+    {
+     "day": "2026-12-03",
+     "items": [
+      {
+       "time": "All day",
+       "t": "La Vrille: public art by elparo",
+       "url": "https://www.weber.edu/shawgallery/upcoming.html",
+       "loc": "Dumke Arts Plaza"
+      },
+      {
+       "time": "All day",
+       "t": "Hilton Garden Inn Community Food Drive",
+       "url": "https://www.hilton.com/en/hotels/ogdwbgi-hilton-garden-inn-ogden-ut/",
+       "loc": "Hilton Garden Inn"
+      },
+      {
+       "time": "All day",
+       "t": "Words/Inspired by Books - Community Art Show",
+       "url": "https://www.ogdencity.gov/2581/Community-Art-Show",
+       "loc": "Ogden Union Station"
+      },
+      {
+       "time": "All day",
+       "t": "Christmas Village",
+       "url": "https://www.ogdencity.com/452/Christmas-Village",
+       "loc": "Municipal Gardens"
+      },
+      {
+       "time": "6:30 p.m.",
+       "t": "Ogden's Christmas Village (open daily)",
+       "url": "https://visitogden.com/events/signature/christmas-village",
+       "loc": "Ogden Municipal Gardens"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Huntsville Town Council meeting",
+       "url": "https://huntsvilleutah.gov/upcoming-events",
+       "loc": "Huntsville Town Hall"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+       "url": "www.TheCarriageEstablishment.com",
+       "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Julie Moffitt Ballet School's The Nutcracker Ballet",
+       "url": "https://ogdenpet.com/events/category/series/jmbs-nutcracker-2026-1/peerys-egyptian-theater/",
+       "loc": "Peery's Egyptian Theater"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Free live music & ice cream at Z's Sweets",
+       "url": "",
+       "loc": "Z's Sweets"
+      },
+      {
+       "time": "7 p.m.",
+       "t": "Speech Showcase",
+       "url": "",
+       "loc": "Elizabeth Hall | Room 229"
+      },
+      {
+       "time": "7:30 p.m.",
+       "t": "Songs of the Season",
+       "url": "https://www.weber.edu/music/symphonic-band.html",
+       "loc": "Val A. Browning Center | Austad Auditorium"
+      },
+      {
+       "time": "7:30 p.m.",
+       "t": "Symphonic Band - Austad",
+       "url": "",
+       "loc": ""
+      }
+     ]
+    },
+    {
+     "day": "2026-12-04",
+     "items": [
+      {
+       "time": "All day",
+       "t": "BFA Thesis Exhibition",
+       "url": "https://www.weber.edu/shawgallery/upcoming.html",
+       "loc": "Kimball Arts Building | Shaw Gallery"
+      },
+      {
+       "time": "9 a.m.",
+       "t": "Powder Mountain opening day",
+       "url": "https://www.powdermountain.com/",
+       "loc": "Powder Mountain"
+      },
+      {
+       "time": "12 p.m.",
+       "t": "Holiday Art Market",
+       "url": "",
+       "loc": "Studio 2580"
+      },
+      {
+       "time": "1 p.m.",
+       "t": "New World Distillery tasting tour",
+       "url": "",
+       "loc": "New World Distillery"
+      },
+      {
+       "time": "5:30 p.m.",
+       "t": "Historic 25th Street Walking Tour",
+       "url": "https://www.visitogden.com/things-to-do/guided-tours/guided-tour/",
+       "loc": "Ogden Union Station"
+      },
+      {
+       "time": "5:30 p.m.",
+       "t": "Steppin' The Ogden Way dance class",
+       "url": "",
+       "loc": "Marshall White Center"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Marshall Lee Live",
+       "url": "",
+       "loc": "American Legion Post 129 Ogden Valley"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Artist Factory: Holiday Origami with Rebecca Pletsch",
+       "url": "https://ogdencontemporaryarts-bloom.kindful.com/e/holiday-origami-with-rebecca-pletsch-1",
+       "loc": "Studio 32 in the Monarch"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Copper Ornament Class",
+       "url": "https://localartisancollective.com/events/copperornaments/",
+       "loc": "The Local Artisan Collective"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Ugly Sweater Ornament Class",
+       "url": "https://localartisancollective.com/events/artstrolluglysweaterornament/",
+       "loc": "The Local Artisan Collective"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+       "url": "www.TheCarriageEstablishment.com",
+       "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Julie Moffitt Ballet School's The Nutcracker Ballet",
+       "url": "https://ogdenpet.com/events/category/series/jmbs-nutcracker-2026-1/peerys-egyptian-theater/",
+       "loc": "Peery's Egyptian Theater"
+      }
+     ]
+    },
+    {
+     "day": "2026-12-05",
+     "items": [
+      {
+       "time": "8 a.m.",
+       "t": "Piano Prep Recital - 136",
+       "url": "",
+       "loc": ""
+      },
+      {
+       "time": "9 a.m.",
+       "t": "Rocky Mountain Gun Show",
+       "url": "https://www.rockymountaingunshows.com/",
+       "loc": "Golden Spike Event Center"
+      },
+      {
+       "time": "10 a.m.",
+       "t": "Faux Stained Glass Ornaments",
+       "url": "https://fareharbor.com/embeds/book/ogdennaturecenter/items/768706/availability/-57218824/book/?full-items=yes&flow=1351112",
+       "loc": "966 W 12th St"
+      },
+      {
+       "time": "10 a.m.",
+       "t": "Metaphysical Mini Market",
+       "url": "https://www.facebook.com/events/1580793577136768/",
+       "loc": "1708 E 5550 S"
+      },
+      {
+       "time": "11 a.m.",
+       "t": "Winter Market & Photos with Santa (Mountain Luxury)",
+       "url": "",
+       "loc": "ML Lodge"
+      },
+      {
+       "time": "12 p.m.",
+       "t": "Holiday Art Market",
+       "url": "",
+       "loc": "Studio 2580"
+      },
+      {
+       "time": "12 p.m.",
+       "t": "Julie Moffitt Ballet School's The Nutcracker Ballet",
+       "url": "https://ogdenpet.com/events/category/series/jmbs-nutcracker-2026-1/peerys-egyptian-theater/",
+       "loc": "Peery's Egyptian Theater"
+      },
+      {
+       "time": "1 p.m.",
+       "t": "New World Distillery tasting tour",
+       "url": "",
+       "loc": "New World Distillery"
+      },
+      {
+       "time": "2 p.m.",
+       "t": "Cinema Saturday Feature Films",
+       "url": "",
+       "loc": "Ogden Valley Library @ 131 S 7400 E"
+      },
+      {
+       "time": "2 p.m.",
+       "t": "Craft n Cry",
+       "url": "",
+       "loc": "Kaffe Mercantile"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+       "url": "www.TheCarriageEstablishment.com",
+       "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Free live music & ice cream at Z's Sweets",
+       "url": "",
+       "loc": "Z's Sweets"
+      }
+     ]
+    },
+    {
+     "day": "2026-12-06",
+     "items": [
+      {
+       "time": "9 a.m.",
+       "t": "Crystal Festival – A Rocks, Minerals, Gems & Crystal Show",
+       "url": "https://www.facebook.com/events/1412208817207318/?",
+       "loc": "The Monarch"
+      },
+      {
+       "time": "9 a.m.",
+       "t": "Rocky Mountain Gun Show",
+       "url": "https://www.rockymountaingunshows.com/",
+       "loc": "Golden Spike Event Center"
+      },
+      {
+       "time": "1 p.m.",
+       "t": "New World Distillery tasting tour",
+       "url": "",
+       "loc": "New World Distillery"
+      },
+      {
+       "time": "5:30 p.m.",
+       "t": "Tidings of Joy: 41st Annual Holiday Choir Concert",
+       "url": "https://www.weber.edu/music/concert-choir.html",
+       "loc": "TBD"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+       "url": "www.TheCarriageEstablishment.com",
+       "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue"
+      },
+      {
+       "time": "7:30 p.m.",
+       "t": "Deck the Hall! Wasatch Master Chorale Christmas Concert",
+       "url": "https://www.facebook.com/share/1WcXyeGzsy/",
+       "loc": "The Ogden Tabernacle"
+      }
+     ]
+    },
+    {
+     "day": "2026-12-07",
+     "items": [
+      {
+       "time": "9:30 a.m.",
+       "t": "Silversmithing – Jewelry Making Class",
+       "url": "https://localartisancollective.com/events/decmondayclasses/",
+       "loc": "The Local Artisan Collective"
+      },
+      {
+       "time": "12 p.m.",
+       "t": "Parent Cafe",
+       "url": "https://www.eventbrite.com/cc/parent-cafes-special-events-4839868?utm-campaign=social&utm-content=creatorshare&utm-medium=discovery&utm-term=odclsxcollection&utm-source=cp&aff=escb",
+       "loc": "Family Support Center of Ogden 3340 Harrison Blvd Ogden"
+      },
+      {
+       "time": "5 p.m.",
+       "t": "Inspire Dance Studio Winter Recital",
+       "url": "https://ogdenpet.com/events/category/series/inspire-dance-studio-winter-recital-26/peerys-egyptian-theater/",
+       "loc": "Peery's Egyptian Theater"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+       "url": "www.TheCarriageEstablishment.com",
+       "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Studio 1 - Austad",
+       "url": "",
+       "loc": ""
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Mystic Mondays: tarot readings",
+       "url": "",
+       "loc": "Two Bit Bistro"
+      },
+      {
+       "time": "7:30 p.m.",
+       "t": "A Christmas Story: The Musical",
+       "url": "https://www.zigarts.com/shows/christmas-story",
+       "loc": "The Ziegfeld Theater"
+      },
+      {
+       "time": "8:30 p.m.",
+       "t": "Country Dancing",
+       "url": "",
+       "loc": "Neptune Skating Center"
+      }
+     ]
+    },
+    {
+     "day": "2026-12-08",
+     "items": [
+      {
+       "time": "9 a.m.",
+       "t": "Browning Gun Club Meeting",
+       "url": "",
+       "loc": "Union Station - Wattis Dumke Room"
+      },
+      {
+       "time": "1:30 p.m.",
+       "t": "Gentle Movements",
+       "url": "https://weberpl.events.mylibrary.digital/",
+       "loc": "Main Library"
+      },
+      {
+       "time": "3:30 p.m.",
+       "t": "Ogden City Council Work Session",
+       "url": "",
+       "loc": "Ogden City Municipal Building"
+      },
+      {
+       "time": "5:30 p.m.",
+       "t": "Free Community Craft night",
+       "url": "",
+       "loc": "The Local Artisan Collective"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Ogden City Council Meeting",
+       "url": "",
+       "loc": "Ogden City Municipal Building"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+       "url": "www.TheCarriageEstablishment.com",
+       "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue"
+      },
+      {
+       "time": "7 p.m.",
+       "t": "Caleb Chapman's Cool Yule",
+       "url": "https://ogdenpet.com/event/caleb-chapmans-cool-yule-2026/peerys-egyptian-theater/",
+       "loc": "Peery's Egyptian Theater"
+      },
+      {
+       "time": "7:30 p.m.",
+       "t": "Christmas with BYU Vocal Point & Noteworthy",
+       "url": "https://www.onstageogden.org/show-item/byu-vocal-point-noteworthy-christmas/",
+       "loc": "Browning Center at Weber State"
+      }
+     ]
+    },
+    {
+     "day": "2026-12-09",
+     "items": [
+      {
+       "time": "5 p.m.",
+       "t": "Energy Dance - Austad",
+       "url": "",
+       "loc": ""
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Wednesday Night Hikers",
+       "url": "https://www.meetup.com/webercountyoutdoors/",
+       "loc": "Varies"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+       "url": "www.TheCarriageEstablishment.com",
+       "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue"
+      },
+      {
+       "time": "6:30 p.m.",
+       "t": "Yoga",
+       "url": "https://weberpl.events.mylibrary.digital/",
+       "loc": "Main Library"
+      },
+      {
+       "time": "8:30 p.m.",
+       "t": "Country Dancing",
+       "url": "",
+       "loc": "Neptune Skating Center"
+      }
+     ]
+    },
+    {
+     "day": "2026-12-10",
+     "items": [
+      {
+       "time": "6 p.m.",
+       "t": "Huntsville Planning Commission: Powder Beach rezone public hearing",
+       "url": "",
+       "loc": "Huntsville Town Hall"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Wolf Creek Water & Sewer Improvement District: board meeting and public hearing",
+       "url": "",
+       "loc": "Eden Park Community Center (Bowery)"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+       "url": "www.TheCarriageEstablishment.com",
+       "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Free live music & ice cream at Z's Sweets",
+       "url": "",
+       "loc": "Z's Sweets"
+      },
+      {
+       "time": "8:30 p.m.",
+       "t": "Country Dancing",
+       "url": "",
+       "loc": "Neptune Skating Center"
+      }
+     ]
+    }
+   ],
+   "weather": [
+    {
+     "type": "update",
+     "date": "2026-12-01T12:00:00-07:00",
+     "title": "Ben's Weather Update: the weekend changed",
+     "summary": "Ben's Sunday forecast called for rain and snow chances late in the week; it's now more certain and arrives sooner. Wednesday: partly sunny, high near 50°, a slight chance of rain (20%), low near 28°. Thursday: partly sunny and dry by day, high near 47°, then rain moves in after 11 p.m. (90%). Friday: rain early, then rain and snow (90%), high near 45°, low near 27°. Saturday: snow (78%), less than an inch at a time, high near 39°, low near 21°. Sunday: partly sunny and cold, high near 39°, low near 16° Sunday night, the coldest of the week. Watch for icy spots Saturday night and Sunday morning. Forecasts change.",
+     "image": "ogden-valley-weather-update-weekend-dec-4-2026.png",
+     "alt": "Ben's Weather Update: Ben the moose catching snowflakes, with the forecast below: Wednesday 50, rain 20%, low 28; Thursday 47, rain late 90%, low 30; Friday 45, rain and mix 90%, low 27; Saturday 39, snow 78%, low 21; Sunday 39, dry, low 16.",
+     "source": "National Weather Service forecast for Huntsville, updated 11:31 a.m. MST Dec. 1, 2026"
+    },
+    {
+     "type": "weekly",
+     "date": "2026-11-29T22:30:00-07:00",
+     "title": "Ogden Valley weather: week of Nov. 30",
+     "summary": "A wet start, a dry break midweek, then rain and snow chances again for the weekend in Eden, Liberty and Huntsville. Monday: snow possible early, a rain and snow mix midday, rain after 2 p.m. (40%), high near 45°, little or no snow sticking. Monday night: brief rain, then snow (80%), less than half an inch, low near 27°. Tuesday: snow early, then rain (80%), less than half an inch of snow, high near 45°; rain Tuesday night, 0.10 to 0.25 inch, low near 30°. Wednesday: small chance of rain before 11 a.m., then drying out, high near 47°, low near 24° that night, the coldest of the week. Thursday: high near 43°, low near 26°. Friday through Sunday: rain and snow chances, likely Saturday, highs 41° to 45°. Watch for icy spots Tuesday and Wednesday mornings. Forecast as of Nov. 29; forecasts change, and updates go up here when they do.",
+     "image": "ogden-valley-weather-forecast-week-of-nov-30-2026.png",
+     "alt": "Ben's Weather Desk, week of Nov. 30: Ben the moose at the news desk, with the forecast below: Monday 45, rain and snow mix 40%, low 27; Tuesday 45, mix 80%, low 30; Wednesday 47, rain 20%, low 24; Thursday 43 and dry, low 26; Friday 45, chance of a mix; Saturday 42, mix likely; Sunday 41, chance of a mix.",
+     "source": "National Weather Service Salt Lake City forecast for Huntsville, issued 11:31 a.m. MST Nov. 29, 2026"
+    },
+    {
+     "type": "update",
+     "date": "2026-11-27T13:00:00-07:00",
+     "title": "Snow report: Powder Mountain opens early, Friday, Dec. 4",
+     "summary": "Fresh snow moved Powder Mountain's opening day up a full week, from Dec. 11 to Friday, Dec. 4. The new DMI Lift adds more than 1,000 acres and 2,200 feet of vertical when conditions allow. A new Afternoon Ticket is $99; all-day tickets run $63 to $229 and are cheaper when you book early. Snowbasin is already open, and Nordic Valley plans to open Dec. 18. Check each resort's site before you go.",
+     "image": "ove-powder-mountain-opens-early-dec-4-2026.png",
+     "alt": "Powder Mountain opens early: Friday, Dec. 4, one week ahead of its Dec. 11 plan, with Ben the moose skiing. New DMI Lift adds 1,000-plus acres and 2,200 feet of vertical; Afternoon Ticket $99; all-day tickets $63 to $229. Snowbasin is already open; Nordic Valley plans to open Dec. 18.",
+     "source": "powdermountain.com, checked Nov. 27, 2026; Unofficial Networks, Nov. 26, 2026; Nordic Valley projected opening from OnTheSnow"
+    },
+    {
+     "type": "update",
+     "date": "2026-11-27T11:40:00-07:00",
+     "title": "Ben's Weather Update: the weekend changed",
+     "summary": "The weekend is wetter than Ben said on Sunday. Tonight, a chance of rain turning to a rain and snow mix after 5 a.m. (50%), low near 34°. Saturday, rain and snow early, then rain likely until about 11 a.m. (60%), then partly sunny, high near 44°. Saturday night drops to about 24°, so watch for icy spots. Sunday is the pick of the weekend: mostly sunny, high near 50°. Rain is likely Monday (70%), high 47°, and Tuesday, high 46°; Tuesday night may mix with snow. Little or no snow is expected to pile up in the Valley. Forecasts change; we'll update.",
+     "image": "ogden-valley-weather-update-weekend-nov-27-2026.png",
+     "alt": "Ben's Weather Update: Ben the moose at the news desk under an umbrella in a yellow raincoat, with the forecast below: tonight low 34 with a 50% rain and snow mix; Saturday 44, low 24, 60% mix; Sunday 50 and sunny; Monday 47, 70% rain; Tuesday 46, rain likely; Wednesday 44, chance of a mix.",
+     "source": "National Weather Service Salt Lake City forecast for 4 miles NW of Huntsville, issued 11:31 p.m. MST Nov. 26, 2026"
+    }
+   ],
+   "roads": [
+    {
+     "title": "Monte Cristo (SR-39) closed for winter",
+     "text": "Closed starting Friday, Nov. 27, at 11 a.m., until at least spring.",
+     "image": "roadwork-2026-11-27-monte-cristo-closed.png",
+     "alt": "Monte Cristo Highway SR-39 closed for winter from milepost 37 near Ant Flat Road to milepost 56 near Woodruff, starting Friday, Nov. 27, 2026 at 11 a.m., until spring"
+    },
+    {
+     "title": "Ogden Canyon lane closure (SR-39)",
+     "text": "In place now: one lane closed through April 2027. The closure started Monday, Nov. 2, from The Oaks to the Ogden Canyon Water Treatment Plant. Dates can still change, so check udottraffic.utah.gov before you drive.",
+     "image": "roadwork-2026-11-02-ogden-canyon-pipeline.png",
+     "alt": "Ogden Canyon lane closure: one lane of SR-39 closed for about a quarter mile between The Oaks Restaurant and the Ogden Canyon Water Treatment Plant, alternating traffic 24/7, 5 to 10 minute delays, as early as Nov. 2, 2026 through April 2027"
+    }
+   ],
+   "fresh": [],
+   "jobs": [],
+   "spot": {
+    "image": "spot-2026-12-02.jpg",
+    "hint": "Every color of the rainbow, lined up and waiting for someone to light them. Where in the Valley are we?"
+   },
+   "winner": {
+    "image": "photo-2026-11-danica-mickelson-zindel-wolf-creek.jpg",
+    "title": "Wolf Creek",
+    "name": "Danica Mickelson Zindel"
+   },
+   "sponsors": [
+    {
+     "name": "Yes, I Can Fix That",
+     "link": "https://icanfixthatut.com",
+     "line": "Veteran-owned handyman serving all of Ogden Valley: drywall, doors, home maintenance and DIY classes.",
+     "photos": [
+      {
+       "src": "yicft-class-1-practice-boards.jpg",
+       "alt": "Lisa smiling next to the Yes, I Can Fix That wiring practice boards"
+      },
+      {
+       "src": "yicft-class-2-test-before-you-touch.jpg",
+       "alt": "Lisa holding the light fixture up to the ceiling box"
+      },
+      {
+       "src": "yicft-class-3-mount-the-light.jpg",
+       "alt": "Lisa on a step stool finishing her new light fixture with a drill"
+      }
+     ],
+     "photosLink": "https://icanfixthatut.com/learn.html",
+     "photosText": "Learn to fix it yourself: Lisa's first in-home electrical lesson, from practice boards to her new light"
+    }
+   ],
+   "forms": {
+    "event": "https://docs.google.com/forms/d/e/1FAIpQLSdq-tr_1dUMWJvoD06p9oZAXQWuK5-SnkucboHFwVEFmeZSZg/viewform",
+    "photo": "https://docs.google.com/forms/d/e/1FAIpQLSe9nppeo6jqEILr9SLywvxZ3jgXA-7V0RiaQ3DSvzk0VCst8A/viewform",
+    "business": "https://docs.google.com/forms/d/e/1FAIpQLSc-jh9kRzlErQ1jv698LT4prqLnCWFkdoJy6Bj5KcUeCZCL7A/viewform",
+    "jobs": "https://docs.google.com/forms/d/e/1FAIpQLScOzyUB6XfbZWbwNCMR1FIAjCyWWt-aQFQSGKN2pR5YJvtwkw/viewform",
+    "report": "https://docs.google.com/forms/d/e/1FAIpQLSeeDFHHAo4biQ0t4BzoG0TmCzcFgXUc5iBN33pOrKYpmK1Eng/viewform"
+   }
+  },
   {
    "start": "2026-11-26",
    "end": "2026-12-03",
