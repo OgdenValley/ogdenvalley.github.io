@@ -1,18 +1,9 @@
 {
- "updated": "2026-12-03T02:17:20.907Z",
+ "updated": "2026-12-03T03:17:15.243Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
    "events": [
-    {
-     "s": 1796175000000,
-     "e": 1796178600000,
-     "t": "Huntsville's First Annual Christmas Parade",
-     "loc": "Huntsville, UT 84317",
-     "allDay": false,
-     "desc": "A brand-new holiday tradition from the Huntsville Town Traditions Committee. Businesses, families, church groups and organizations are invited to decorate a float or dress up a vehicle. Or come watch along the route.\n\nSign up to be in the parade: https://www.signupgenius.com/go/20F0C4DACA722A3FBCE9-67168627-huntsville\n\nSource: Huntsville Town, Nov. 3, 2026: https://huntsvilleutah.gov/news-detail?item_id=36518",
-     "url": "https://www.signupgenius.com/go/20F0C4DACA722A3FBCE9-67168627-huntsville"
-    },
     {
      "s": 1796259600000,
      "e": 1796268600000,
