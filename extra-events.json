@@ -746,11 +746,12 @@
   {
    "t": "Fall Concert Series: Christian Scheller",
    "start": "2026-12-05T19:00:00-07:00",
-   "loc": "Mountain Arts & Music Art Space, 2595 N Hwy 162, Eden, UT 84310",
+   "loc": "Wolf Creek Event Center (Mountain View Room), 3718 N Wolf Creek Dr, Eden, UT",
    "into": "ov",
-   "url": "https://mountainartsandmusic.org",
-   "desc": "First-Saturday fall concert. Check MAM for the start time.",
-   "src": "OVE events sweep, Nov. 4, 2026"
+   "url": "https://www.mountainartsandmusic.org/event-details/christian-scheller-in-concert-2026-dec-5",
+   "desc": "Huntsville-raised musician Christian Scheller in concert, 7 to 9:30 PM. $20 general admission, tickets through Mountain Arts & Music.",
+   "src": "mountainartsandmusic.org event page, checked Dec. 2, 2026",
+   "end": "2026-12-05T21:30:00-07:00"
   },
   {
    "t": "Four Corners of Intention: Junk Journaling Workshop (part 1 of 3)",
@@ -1011,18 +1012,18 @@
    "start": "2026-12-11T17:00:00-07:00",
    "loc": "George S. Eccles Dinosaur Park, 1544 Park Blvd., Ogden",
    "into": "weber",
-   "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
-   "desc": "Dec. 11-12. Check the event page for times.",
-   "src": "OVE events sweep, Nov. 4, 2026"
+   "url": "https://dinosaurpark.org/dinos-in-the-snow/",
+   "desc": "Dec. 11 and 12: holiday lights, photos with the Grinch, crafts, storytelling and treats. Tickets at dinosaurpark.org.",
+   "src": "dinosaurpark.org, checked Dec. 2, 2026"
   },
   {
    "t": "Dinos in the Snow (Week 2)",
    "start": "2026-12-18T17:00:00-07:00",
    "loc": "George S. Eccles Dinosaur Park, 1544 Park Blvd., Ogden",
    "into": "weber",
-   "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
-   "desc": "Dec. 18-19. Check the event page for times.",
-   "src": "OVE events sweep, Nov. 4, 2026"
+   "url": "https://dinosaurpark.org/dinos-in-the-snow/",
+   "desc": "Dec. 18 and 19: holiday lights, photos with the Grinch, crafts, storytelling and treats. Tickets at dinosaurpark.org.",
+   "src": "dinosaurpark.org, checked Dec. 2, 2026"
   },
   {
    "t": "Cardboard Exchange MEGA Expo",
@@ -1097,8 +1098,26 @@
    "loc": "Powder Mountain, Eden",
    "into": "ov",
    "url": "https://www.powdermountain.com/",
-   "desc": "Opening a week early, Dec. 4 instead of Dec. 11. Check powdermountain.com for lifts, hours and tickets before you go.",
-   "src": "powdermountain.com, checked Nov. 27, 2026"
+   "desc": "Opening day for season passholders Dec. 4, 9 AM to 4 PM; the public opens Sat., Dec. 5. Timberline and Hidden Lake Express, limited terrain. Check powdermountain.com before you go.",
+   "src": "powdermountain.com/events/opening-day, checked Dec. 2, 2026"
+  },
+  {
+   "t": "Rocky Mountain Gun Show",
+   "start": "2026-12-05T09:00:00-07:00",
+   "end": "2026-12-05T17:00:00-07:00",
+   "loc": "Golden Spike Event Center, 1000 N 1200 W, Ogden, UT 84404",
+   "into": "weber",
+   "url": "https://www.rockymountaingunshows.com",
+   "desc": "Gun, hunting and outdoor show. Details at rockymountaingunshows.com. From the Weber County Golden Spike Event Center calendar."
+  },
+  {
+   "t": "Rocky Mountain Gun Show",
+   "start": "2026-12-06T09:00:00-07:00",
+   "end": "2026-12-06T16:00:00-07:00",
+   "loc": "Golden Spike Event Center, 1000 N 1200 W, Ogden, UT 84404",
+   "into": "weber",
+   "url": "https://www.rockymountaingunshows.com",
+   "desc": "Gun, hunting and outdoor show. Details at rockymountaingunshows.com. From the Weber County Golden Spike Event Center calendar."
   }
  ]
 }
