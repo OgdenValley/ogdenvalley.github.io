@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T04:17:17.311Z",
+ "updated": "2026-12-03T05:17:15.968Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -112,19 +112,19 @@
     {
      "s": 1796950800000,
      "e": 1796958000000,
-     "t": "Huntsville Planning Commission: Powder Beach rezone public hearing",
-     "loc": "Huntsville Town Hall, 7474 E 200 S, Huntsville, UT 84317",
+     "t": "Wolf Creek Water & Sewer Improvement District: board meeting and public hearing",
+     "loc": "Eden Park Community Center (Bowery), 2100 N 5600 E, Eden, UT 84310",
      "allDay": false,
-     "desc": "Public hearing on rezoning the Powder Beach parcels from Residential to Recreation. The Planning Commission recommends; the Town Council votes later. Zoom link at huntsvilleutah.gov when available. Source: Huntsville Town.",
+     "desc": "Board meeting and public hearing. Agenda not posted yet (last December's hearing covered the next year's budget and annual report). In person or by Zoom - call the district office for the link. Source: Wolf Creek Water & Sewer Improvement District Facebook event; utah.gov/pmn.",
      "url": ""
     },
     {
      "s": 1796950800000,
      "e": 1796958000000,
-     "t": "Wolf Creek Water & Sewer Improvement District: board meeting and public hearing",
-     "loc": "Eden Park Community Center (Bowery), 2100 N 5600 E, Eden, UT 84310",
+     "t": "Huntsville Planning Commission: Powder Beach rezone public hearing",
+     "loc": "Huntsville Town Hall, 7474 E 200 S, Huntsville, UT 84317",
      "allDay": false,
-     "desc": "Board meeting and public hearing. Agenda not posted yet (last December's hearing covered the next year's budget and annual report). In person or by Zoom - call the district office for the link. Source: Wolf Creek Water & Sewer Improvement District Facebook event; utah.gov/pmn.",
+     "desc": "Public hearing on rezoning the Powder Beach parcels from Residential to Recreation. The Planning Commission recommends; the Town Council votes later. Zoom link at huntsvilleutah.gov when available. Source: Huntsville Town.",
      "url": ""
     },
     {
@@ -881,26 +881,6 @@
      "desc": "Free. Lighted cottages and displays around the Municipal Building, Nov. 28 through Jan. 1.",
      "url": "https://visitogden.com/events/signature/christmas-village",
      "src": "Visit Ogden Christmas Village page and Ogden City Christmas Village page, checked Nov. 27, 2026"
-    },
-    {
-     "s": 1796173200000,
-     "e": 1796187600000,
-     "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
-     "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
-     "url": "www.TheCarriageEstablishment.com",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796178600000,
-     "e": 1796185800000,
-     "t": "Carol of Drums Festival",
-     "loc": "Val A. Browning Center | Allred Theatre, 3848 Harrison Blvd, Ogden, UT 84403",
-     "allDay": false,
-     "desc": "The Weber State University Percussion Ensemble welcomes you to our Annual Carol of Drums Festival. The WSU Percussion Ensemble will showcase original works and arrangements by students and faculty and invites you to come and celebrate the holidays with us.\n\nOur concert will feature performances by the WSU Percussion Orchestra; WSU Percussion Chamber Ensembles; WSU Marimba Ensemble; the WSU Steel Pan Ensemble, Pantastica; WSU Drumline; and special guests from the Ogden Community.",
-     "url": "https://www.weber.edu/music/percussion-ensemble.html",
-     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1796256000000,
@@ -3031,26 +3011,6 @@
     "allDay": true,
     "desc": "Ogden City’s Christmas Village illuminates downtown Ogden with its magnificent festive lights every year from the Saturday after Thanksgiving through January 1st.\n\nLights are turned on daily at 5 p.m. They are turned off at 10 p.m. Sunday through Thursday and at midnight on Friday and Saturday. Lights are on Christmas Eve, Christmas Day, and New Years.Enjoy the stage entertainment Monday- Saturday 6-8 pm\nSanta visits the Christmas Village Monday through Friday from 6pm to 9pm, and on Saturday from 5pm to 9pm. Starting November 28th through December 23rd.\n*Opening Day, Santa will be in his cast",
     "url": "https://www.ogdencity.com/452/Christmas-Village",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1796173200000,
-    "e": 1796187600000,
-    "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
-    "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
-    "url": "www.TheCarriageEstablishment.com",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1796178600000,
-    "e": 1796185800000,
-    "t": "Carol of Drums Festival",
-    "loc": "Val A. Browning Center | Allred Theatre, 3848 Harrison Blvd, Ogden, UT 84403",
-    "allDay": false,
-    "desc": "The Weber State University Percussion Ensemble welcomes you to our Annual Carol of Drums Festival. The WSU Percussion Ensemble will showcase original works and arrangements by students and faculty and invites you to come and celebrate the holidays with us.\n\nOur concert will feature performances by the WSU Percussion Orchestra; WSU Percussion Chamber Ensembles; WSU Marimba Ensemble; the WSU Steel Pan Ensemble, Pantastica; WSU Drumline; and special guests from the Ogden Community.",
-    "url": "https://www.weber.edu/music/percussion-ensemble.html",
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
