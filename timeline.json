@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:00:35.351Z",
+ "updated": "2026-12-03T21:30:22.538Z",
  "items": [
   {
    "t": 1796331635350,
@@ -77,20 +77,6 @@
    "text": "Weber County forecast: Wednesday good · Thursday good · Friday good",
    "kind": "air",
    "link": "https://air.utah.gov/forecast.php?id=hv"
-  },
-  {
-   "t": 1796247019745,
-   "src": "National Weather Service",
-   "text": "Winter Storm Watch until Sun 5:00 AM · Wasatch Mountains I-80 North; Wasatch Mountains South of I-80; Western Uinta Mountains; Wasatch Plateau/Book Cliffs; Cen",
-   "kind": "weather",
-   "link": "https://www.weather.gov/slc/"
-  },
-  {
-   "t": 1796247019745,
-   "src": "National Weather Service",
-   "text": "Winter Weather Advisory until Sun 5:00 AM · Wasatch Back; Bear Lake and Bear River Valley; Southwest Wyoming",
-   "kind": "weather",
-   "link": "https://www.weather.gov/slc/"
   }
  ],
  "seen": {

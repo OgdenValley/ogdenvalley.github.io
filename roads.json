@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:25:16.828Z",
+ "updated": "2026-12-03T21:30:18.848Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1796333077000,
+   "updated": 1796333376000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796333077000,
+   "updated": 1796333376000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796333077000,
+   "updated": 1796333376000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -159,7 +159,7 @@
  "alerts": [
   {
    "id": "2767",
-   "text": "Disabled Vehicle: WB I-84 at MP 80 (Weber County) is blocking one right lane. Expect delays and use an alternate route.",
+   "text": "Cleared; Disabled Vehicle, WB I-84 at MP 80 (Weber County) is blocking one right lane. Expect residual delays in the area.",
    "important": true,
    "starts": 1796331000000,
    "ends": 1796417340000
@@ -283,9 +283,9 @@
    "name": "I-84 Rattlesnake Pass",
    "road": "I-84 Idaho Stateline to Blue Creek Summit",
    "elev": 5315,
-   "surface": 45,
-   "status": "Dry",
-   "air": 43,
+   "surface": 44,
+   "status": "Damp",
+   "air": 42,
    "closures": [],
    "seasonal": ""
   },
@@ -324,7 +324,7 @@
    "road": "SR-158 to Powder Mountain",
    "elev": 8252,
    "surface": 36,
-   "status": "",
+   "status": "Damp",
    "air": 32,
    "closures": [],
    "seasonal": ""
