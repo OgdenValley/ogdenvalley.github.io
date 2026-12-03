@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T01:15:16.264Z",
+ "updated": "2026-12-03T01:17:20.811Z",
  "place": "Eden, Liberty and Huntsville area",
  "days": [
   {
@@ -99,6 +99,6 @@
  "source": "National Weather Service Salt Lake City",
  "status": {
   "forecast": "ok",
-  "grid": "failed"
+  "grid": "ok"
  }
 }
