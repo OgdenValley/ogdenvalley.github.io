@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:55:22.616Z",
+ "updated": "2026-12-03T23:00:33.083Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1796338416000,
+   "updated": 1796338716000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796338416000,
+   "updated": 1796338716000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796338416000,
+   "updated": 1796338716000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -295,7 +295,7 @@
    "elev": 5295,
    "surface": 46,
    "status": "Dry",
-   "air": 42,
+   "air": 43,
    "closures": [],
    "seasonal": ""
   },
@@ -324,7 +324,7 @@
    "road": "SR-158 to Powder Mountain",
    "elev": 8252,
    "surface": 35,
-   "status": "Dry",
+   "status": "Damp",
    "air": 32,
    "closures": [],
    "seasonal": ""
