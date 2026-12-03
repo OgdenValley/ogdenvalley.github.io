@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T09:55:20.496Z",
+ "updated": "2026-12-03T14:30:21.360Z",
  "items": [
   {
    "t": 1796288724575,
@@ -76,13 +76,6 @@
    "src": "UDOT",
    "text": "SR-226 to Snowbasin: Dry · none (Fair)",
    "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796221522774,
-   "src": "UDOT road sensor",
-   "text": "SR-158 @ MP 11.5 Powder Mountain: pavement 32°F, damp. Watch for ice.",
-   "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
