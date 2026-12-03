@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-03T01:45:20.508Z",
+ "updated": "2026-12-03T06:00:21.090Z",
  "weather": [
   {
    "event": "Winter Storm Watch",
    "severity": "Severe",
-   "headline": "Winter Storm Watch issued December 2 at 2:26PM MST until December 6 at 5:00AM MST by NWS Salt Lake City UT",
+   "headline": "Winter Storm Watch issued December 2 at 10:59PM MST until December 6 at 5:00AM MST by NWS Salt Lake City UT",
    "area": "Wasatch Mountains I-80 North; Wasatch Mountains South of I-80; Western Uinta Mountains; Wasatch Plateau/Book Cliffs; Central Mountains; Southern Mountains",
    "starts": "2026-12-03T23:00:00-07:00",
    "ends": "2026-12-06T05:00:00-07:00",
@@ -16,7 +16,7 @@
   {
    "event": "Winter Weather Advisory",
    "severity": "Moderate",
-   "headline": "Winter Weather Advisory issued December 2 at 2:26PM MST until December 6 at 5:00AM MST by NWS Salt Lake City UT",
+   "headline": "Winter Weather Advisory issued December 2 at 10:59PM MST until December 6 at 5:00AM MST by NWS Salt Lake City UT",
    "area": "Wasatch Back; Bear Lake and Bear River Valley; Southwest Wyoming",
    "starts": "2026-12-04T05:00:00-07:00",
    "ends": "2026-12-06T05:00:00-07:00",
