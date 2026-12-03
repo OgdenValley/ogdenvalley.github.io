@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-03T09:00:25.138Z",
+ "updated": "2026-12-03T09:05:24.576Z",
  "items": [
+  {
+   "t": 1796288724575,
+   "src": "UDOT road sensor",
+   "text": "SR-158 @ MP 11.5 Powder Mountain: pavement 31°F, damp. Watch for ice.",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1796283320129,
    "src": "UDOT",
@@ -96,8 +103,8 @@
    "SR-167 Trappers Loop I-84 to Huntsville#335": "Dry · none",
    "I-84 Uintah Jct to Jct SR-167 at Mountain Green#338": "Dry · none",
    "I-84 SR-167 at Mountain Green to Morgan#337": "Dry · none",
-   "I-84 I-15 Jct at Riverdale to SR-89#426": "Dry · none",
-   "SR-158 to Powder Mountain#334": "Dry · none"
+   "SR-158 to Powder Mountain#334": "Dry · none",
+   "I-84 I-15 Jct at Riverdale to SR-89#426": "Dry · none"
   },
   "pass": {},
   "ice": {
@@ -105,7 +112,7 @@
    "I-84 @ MP 97 Peterson": 0,
    "I-84 @ Weber Canyon": 0,
    "North Ogden Divide": 0,
-   "SR-158 @ MP 11.5 Powder Mountain": 0,
+   "SR-158 @ MP 11.5 Powder Mountain": 1,
    "SR-167 @ Trappers Loop": 0,
    "SR-39 @ MP 14 Pineview Dam": 0,
    "SR-39 @ MP 17.5 Huntsville": 0,
