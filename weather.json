@@ -3,8 +3,18 @@
   "items": [
     {
       "type": "update",
+      "date": "2026-12-04T16:55:00-07:00",
+      "ends": "2026-12-06T05:00:00-07:00",
+      "title": "Weather alert: Winter Weather Advisory until 5 a.m. Sun., Dec. 6",
+      "summary": "More snow than Ben's Tuesday update said. The National Weather Service put the Wasatch Back under a Winter Weather Advisory until 5 a.m. Sunday, with 1 to 5 more inches of snow and slick roads for the Friday evening commute. Huntsville forecast: rain and snow tonight (80%), 1 to 3 inches, low near 25°. Snow likely Saturday (70%), 2 to 4 inches, high near 35°. A chance of snow early Saturday night, then clearing, low near 18°. Sunday through Tuesday: mostly sunny and cold, highs 33° to 37°, lows near 12°, so expect icy spots. Slow down in the canyon and give plows room. Forecasts change; we'll update.",
+      "image": "ogden-valley-winter-weather-advisory-snow-dec-4-2026.png",
+      "alt": "Weather alert from Ben's Weather Desk: Winter Weather Advisory now until 5 a.m. Sunday. Ben the moose catching snowflakes. More snow than Ben said: 1 to 5 more inches for the Wasatch Back; in Huntsville 1 to 3 inches tonight and 2 to 4 inches Saturday. Five-day forecast: Friday 47/25 rain and snow, Saturday 35/18 snow, Sunday 37/12, Monday 35/12, Tuesday 33/12, mostly sunny.",
+      "source": "National Weather Service Salt Lake City: Winter Weather Advisory issued 1:37 p.m. MST Dec. 4, 2026; Huntsville forecast updated 1:41 p.m. MST Dec. 4, 2026"
+    },
+    {
+      "type": "update",
       "date": "2026-12-01T12:00:00-07:00",
-      "ends": "2026-12-07T06:00:00-07:00",
+      "ends": "2026-12-04T17:00:00-07:00",
       "title": "Ben's Weather Update: the weekend changed",
       "summary": "Ben's Sunday forecast called for rain and snow chances late in the week; it's now more certain and arrives sooner. Wednesday: partly sunny, high near 50°, a slight chance of rain (20%), low near 28°. Thursday: partly sunny and dry by day, high near 47°, then rain moves in after 11 p.m. (90%). Friday: rain early, then rain and snow (90%), high near 45°, low near 27°. Saturday: snow (78%), less than an inch at a time, high near 39°, low near 21°. Sunday: partly sunny and cold, high near 39°, low near 16° Sunday night, the coldest of the week. Watch for icy spots Saturday night and Sunday morning. Forecasts change.",
       "image": "ogden-valley-weather-update-weekend-dec-4-2026.png",

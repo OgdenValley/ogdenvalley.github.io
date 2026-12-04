@@ -231,10 +231,9 @@ window.OVE_PLACES = {
      "town": "Eden",
      "type": "Golf course bistro",
      "blurb": "Breakfast and lunch spot at the Wolf Creek Resort golf course; listings note it is typically closed in winter.",
-     "phone": "801-781-4150",
      "link": "https://linksbistro.com",
-     "address": "3873 N Wolf Creek Dr, Eden, UT 84310",
-     "checked": "2026-10-07"
+     "address": "3718 N Wolf Creek Dr, Eden, UT 84310",
+     "checked": "2026-12-04"
    },
    {
      "name": "Lucky Slice (Powder Mountain)",
@@ -525,9 +524,9 @@ window.OVE_PLACES = {
      "type": "Chinese",
      "blurb": "Chinese restaurant with online ordering; closed Tuesdays.",
      "address": "2068 Harrison Blvd, Ogden, UT 84401",
-     "checked": "2026-10-22",
-     "factsChecked": "2026-10-22",
-     "phone": "801-621-0787",
+     "checked": "2026-12-04",
+     "factsChecked": "2026-12-04",
+     "phone": "801-621-1966",
      "link": "https://order.jadebowlut.com/"
    },
    {
@@ -891,8 +890,8 @@ window.OVE_PLACES = {
      ],
      "type": "Mariscos (Mexican seafood)",
      "blurb": "Mexican-style seafood (mariscos) and micheladas.",
-     "address": "333 2nd St #4, Ogden, UT 84404",
-     "checked": "2026-10-22",
+     "address": "333 2nd St #7, Ogden, UT 84404",
+     "checked": "2026-12-04",
      "factsChecked": "2026-10-22",
      "phone": "801-791-0162",
      "link": "https://michispalabanda.com/"
@@ -1563,8 +1562,8 @@ window.OVE_PLACES = {
      "blurb": "Rents boats, watercraft, UTVs, paddle craft and snowmobiles, with guided tours; headquartered at Wolf Creek with a Pineview marina location.",
      "phone": "(801) 745-3038",
      "link": "https://clubrecutah.com",
-     "address": "6560 1st St",
-     "checked": "2026-10-07"
+     "address": "3718 N Wolf Creek Dr #1, Eden, UT 84310",
+     "checked": "2026-12-04"
    },
    {
      "name": "Detours",
@@ -1621,7 +1620,8 @@ window.OVE_PLACES = {
      "town": "Eden",
      "type": "Real estate",
      "phone": "(801) 745-8400",
-     "checked": "2026-10-07"
+     "address": "3632 N Wolf Creek Dr, Eden, UT 84310",
+     "checked": "2026-12-04"
    },
    {
      "name": "New World Distillery",
@@ -1670,7 +1670,8 @@ window.OVE_PLACES = {
      "type": "Shipping, mailing & copies",
      "blurb": "Ship packages with FedEx or UPS, mail, and make copies in the Valley.",
      "phone": "(385) 453-6100",
-     "checked": "2026-10-07"
+     "address": "5460 E 2200 N Ste 101, Eden, UT 84310",
+     "checked": "2026-12-04"
    },
    {
      "name": "Powder Mountain",
@@ -1686,9 +1687,10 @@ window.OVE_PLACES = {
      "name": "Simply Eden",
      "town": "Eden",
      "type": "Bath & body boutique",
-     "blurb": "Boutique specializing in goat-milk soaps and bath and body products.",
+     "blurb": "Boutique specializing in goat-milk soaps and bath and body products. Now online orders and remote events only.",
      "phone": "(801) 745-5033",
-     "checked": "2026-10-07"
+     "address": "2612 N Hwy 162 Cabin 4, Eden, UT 84310",
+     "checked": "2026-12-04"
    },
    {
      "name": "Snowbasin Resort",
@@ -1705,17 +1707,18 @@ window.OVE_PLACES = {
      "town": "Huntsville area",
      "type": "Hardware store",
      "blurb": "Hardware store, part of a regional family-owned chain, on Highway 39 in Huntsville.",
-     "phone": "801-745-2443",
+     "phone": "801-745-4200",
      "link": "https://southforkhw.com",
      "address": "540 S Hwy 39, Huntsville, UT 84317",
-     "checked": "2026-10-07"
+     "checked": "2026-12-04"
    },
    {
      "name": "Sunnyfield Meats",
      "town": "Eden",
      "type": "Butcher shop",
      "phone": "(801) 654-9450",
-     "checked": "2026-10-07"
+     "address": "2103 N 5500 E, Eden, UT 84310",
+     "checked": "2026-12-04"
    },
    {
      "name": "Valley Wine & Spirits",
@@ -1726,7 +1729,8 @@ window.OVE_PLACES = {
      "photos": [
        "valley-wine-spirits-eden-cabins.jpg"
      ],
-     "checked": "2026-10-19"
+     "address": "2612 N Hwy 162 Unit 3, Eden, UT 84310",
+     "checked": "2026-12-04"
    },
    {
      "name": "Valley Market",
@@ -2998,8 +3002,9 @@ window.OVE_PLACES = {
        "ups",
        "mail"
      ],
-     "address": "185 W 12th St, Ogden, UT 84404",
-     "checked": "2026-10-22",
+     "address": "185 W 12th St Ste D, Ogden, UT 84404",
+     "phone": "801-629-0121",
+     "checked": "2026-12-04",
      "added": "2026-10-22"
    },
    {
@@ -3184,9 +3189,9 @@ window.OVE_PLACES = {
        "fuel",
        "convenience store"
      ],
-     "phone": "801-829-5810",
-     "address": "560 S 7800 E, Huntsville, UT 84317",
-     "checked": "2026-10-22",
+     "phone": "801-745-4100",
+     "address": "550 S 7800 E, Huntsville, UT 84317",
+     "checked": "2026-12-04",
      "added": "2026-10-22"
    },
    {
@@ -3283,7 +3288,8 @@ window.OVE_PLACES = {
    "badges": ["Woman owned"],
    "phone": "801-807-9365",
    "link": "https://www.saltybearcryo.com",
-   "checked": "2026-10-11"
+   "address": "950 S 8220 E, Huntsville, UT 84317",
+   "checked": "2026-12-04"
   },
   {
    "name": "Altitude Fitness and Health",
@@ -3312,8 +3318,9 @@ window.OVE_PLACES = {
    "town": "Eden",
    "type": "Fitness",
    "blurb": "Fitness business listed in Eden.",
-   "address": "4780 E 2600 N, Eden, UT 84310",
-   "checked": "2026-10-07"
+   "address": "4786 2600 N, Eden, UT 84310",
+   "phone": "801-745-7074",
+   "checked": "2026-12-04"
   },
   {
    "name": "Valley Hair Co",
@@ -3382,8 +3389,9 @@ window.OVE_PLACES = {
    "blurb": "Massage and bodywork on the lower level of the Wolf Creek Clubhouse, booked online through Vagaro.",
    "phone": "(801) 624-9990",
    "link": "https://wolfcreekresort.com/portfolio/yoga-massage-bodywork-lunar-energy/",
-   "address": "3718 N Wolf Creek Dr (lower level, Wolf Creek Clubhouse), Eden, UT 84310",
-   "added": "2026-10-16"
+   "address": "3873 N Wolf Creek Dr, Eden, UT 84310",
+   "added": "2026-10-16",
+     "checked": "2026-12-04"
   },
   {
    "name": "Mountain Performance Massage",
@@ -3403,7 +3411,9 @@ window.OVE_PLACES = {
    "blurb": "Theresa Ellis, LMT, offers massage, CranioSacral therapy, energy work and biofeedback scans. Book online.",
    "phone": "(801) 282-5277",
    "link": "https://www.thehealingtreeservices.com/",
-   "added": "2026-10-16"
+   "added": "2026-10-16",
+     "address": "3230 River Dr, Eden, UT 84310",
+     "checked": "2026-12-04"
   }
  ],
  "farm": [
@@ -3415,7 +3425,8 @@ window.OVE_PLACES = {
    "blurb": "Pasture-raised chicken, turkey, duck, eggs and pork, plus grass-fed and grass-finished beef and lamb.",
    "phone": "(801) 391-2221",
    "link": "https://www.argyleacres.farm",
-   "checked": "2026-10-07"
+   "address": "3207 E 3350 N, Liberty, UT 84310",
+   "checked": "2026-12-04"
   },
   {
    "name": "McFarland Family Farms - White Barn Farm",
@@ -3463,10 +3474,11 @@ window.OVE_PLACES = {
    "type": "Beef ranch / Honey",
    "blurb": "Grass-fed beef and honey from its own hives, sold now and then through its online farm store; farm tours by appointment.",
    "note": "Beef and honey aren't always for sale. Check their online store or Instagram.",
-   "phone": "(801) 603-9955",
+   "phone": "801-633-7254",
    "link": "https://www.dancingmoosefarmut.com/",
    "address": "13485 E Highway 39, Huntsville, UT 84317",
-   "added": "2026-10-16"
+   "added": "2026-10-16",
+     "checked": "2026-12-04"
   },
   {
    "name": "Wheelwright's Honey",
@@ -3618,9 +3630,9 @@ window.OVE_PLACES = {
      "kind": "Lodge & inn",
      "type": "Inn",
      "blurb": "Lodging near Nordic Valley.",
-     "phone": "850-866-8418",
+     "phone": "850-866-6418",
      "address": "2548 Nordic Valley Dr, Eden, UT 84310",
-     "checked": "2026-10-07"
+     "checked": "2026-12-04"
    },
    {
      "name": "Jackson Fork Inn",
@@ -3628,7 +3640,9 @@ window.OVE_PLACES = {
      "kind": "Lodge & inn",
      "type": "Inn",
      "blurb": "Inn on Highway 39 in Huntsville.",
-     "checked": "2026-10-07"
+     "address": "7345 E 900 S, Huntsville, UT 84317",
+     "phone": "801-745-0051",
+     "checked": "2026-12-04"
    },
    {
      "name": "Wolf Creek Resort",
@@ -3647,8 +3661,9 @@ window.OVE_PLACES = {
      "kind": "Resort stay",
      "type": "Timeshare & resort lodging",
      "blurb": "Timeshare/resort lodging at Wolf Creek.",
-     "address": "3718 N Wolf Creek Dr, Eden, UT 84310",
-     "checked": "2026-10-07"
+     "address": "3618 N Wolf Creek Dr, Eden, UT 84310",
+     "phone": "855-421-4786",
+     "checked": "2026-12-04"
    }
  ],
  "worship": [
@@ -3837,7 +3852,8 @@ window.OVE_PLACES = {
      ],
      "blurb": "A liberal religious congregation meeting in the First Presbyterian building.",
      "region": "weber",
-     "checked": "2026-10-22"
+     "phone": "801-394-3338",
+     "checked": "2026-12-04"
    },
    {
      "name": "Canyon Road Church",
@@ -3851,7 +3867,8 @@ window.OVE_PLACES = {
      ],
      "blurb": "A Christian church near the mouth of Ogden Canyon with English and Spanish services.",
      "region": "weber",
-     "checked": "2026-10-22"
+     "phone": "801-621-2185",
+     "checked": "2026-12-04"
    },
    {
      "name": "Berean Baptist Church",
@@ -3917,14 +3934,14 @@ window.OVE_PLACES = {
      "town": "Ogden",
      "faith": "Seventh-day Adventist",
      "address": "2185 Taylor Ave, Ogden, UT 84401",
-     "phone": "385-288-1916",
+     "phone": "801-393-6991",
      "link": "https://ogdenut.adventistchurch.org/",
      "times": [
        "Saturday (Sabbath) services; see “Plan your visit” on their site"
      ],
      "blurb": "An Adventist congregation in central Ogden.",
      "region": "weber",
-     "checked": "2026-10-22"
+     "checked": "2026-12-04"
    },
    {
      "name": "Congregation Brith Sholem",
@@ -3992,11 +4009,11 @@ window.OVE_PLACES = {
  ],
  "businesses": [
   {
-   "name": "Powder pups",
+   "name": "Powder Pups",
    "type": "Shop or service",
    "town": "Eden",
    "blurb": "Award Winning Dog Grooming. All breeds welcome.",
-   "address": "5460 E 2200 N Eden UT 84310",
+   "address": "5460 E 2200 N, Eden, UT 84310",
    "phone": "385-481-5933",
    "link": "https://Powderpups.com",
    "hours": "9am-5pm Monday-Friday",
@@ -4012,15 +4029,16 @@ window.OVE_PLACES = {
     "https://drive.google.com/thumbnail?id=1y2vs3zZb47ScKR8Rju44kk6ceNznH_yE&sz=w1000"
    ],
    "added": "2026-10-27",
-   "fromForm": true
+   "fromForm": true,
+     "checked": "2026-12-04"
   },
   {
-   "name": "Wild poppy floral co",
+   "name": "Wild Poppy Floral Co",
    "type": "Local business",
    "town": "Eden",
    "blurb": "Local florist specializing in weddings, special events, everyday flowers and custom designs.",
-   "address": "5460 e 2200 n Eden Utah 84310",
-   "phone": "8014363794",
+   "address": "5460 E 2200 N, Eden, UT 84310",
+   "phone": "801-436-3794",
    "hours": "Monday-Friday 11-5",
    "note": "Known for: Local delivery, weddings, special events, everyday flowers.",
    "badges": [
@@ -4032,7 +4050,8 @@ window.OVE_PLACES = {
     "https://drive.google.com/thumbnail?id=1CB7GnFaLwmv0n-YjNjes1AlLDVdoq9fl&sz=w1000"
    ],
    "added": "2026-10-24",
-   "fromForm": true
+   "fromForm": true,
+     "checked": "2026-12-04"
   }
  ],
  "stay": [
@@ -4041,7 +4060,7 @@ window.OVE_PLACES = {
    "type": "Lodging",
    "town": "Huntsville Town",
    "blurb": "Beautiful historic bed and breakfast in the heart of Huntsville town serving up amazing breakfasts by Chef John and offering private events",
-   "address": "7318 E 200 S. Huntsville",
+   "address": "7318 E 200 S, Huntsville, UT 84317",
    "phone": "801-745-8259",
    "link": "https://www.thevalleyhouseinn.com",
    "hours": "Open year round",
@@ -4059,7 +4078,8 @@ window.OVE_PLACES = {
    ],
    "kind": "Lodge & inn",
    "added": "2026-11-01",
-   "fromForm": true
+   "fromForm": true,
+     "checked": "2026-12-04"
   }
  ]
 });
