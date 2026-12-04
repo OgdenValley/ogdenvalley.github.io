@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:40:24.096Z",
+ "updated": "2026-12-04T21:00:39.941Z",
  "items": [
   {
    "t": 1796416824096,
@@ -152,20 +152,6 @@
    "t": 1796334625641,
    "src": "UDOT",
    "text": "SR-158 to Powder Mountain: Dry · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796331635350,
-   "src": "National Weather Service",
-   "text": "Winter Weather Advisory until Sun 5:00 AM · Wasatch Mountains I-80 North; Wasatch Mountains South of I-80; Western Uinta Mountains; Wasatch Plateau/Book Cliffs; Cen",
-   "kind": "weather",
-   "link": "https://www.weather.gov/slc/"
-  },
-  {
-   "t": 1796331322464,
-   "src": "UDOT alert",
-   "text": "Disabled Vehicle: WB I-84 at MP 80 (Weber County) is blocking one right lane. Expect delays and use an alternate route.",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
   }
