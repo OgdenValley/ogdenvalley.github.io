@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:25:15.706Z",
+ "updated": "2026-12-04T21:30:22.775Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1796419416000,
+   "updated": 1796419716000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796419416000,
+   "updated": 1796419716000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796419416000,
+   "updated": 1796419716000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -159,10 +159,10 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "227",
-   "lat": 41.210951,
-   "lng": -111.811424,
-   "updated": 1796419161000
+   "bearing": "306",
+   "lat": 41.212047,
+   "lng": -111.850608,
+   "updated": 1796419461000
   }
  ],
  "stations": [
@@ -292,9 +292,9 @@
    "name": "I-84 Whites Valley",
    "road": "I-84 Blue Creek Summit to Tremonton",
    "elev": 5295,
-   "surface": 41,
+   "surface": 42,
    "status": "Damp",
-   "air": 40,
+   "air": 41,
    "closures": [],
    "seasonal": ""
   },
@@ -322,8 +322,8 @@
    "name": "SR-158 Powder Mountain",
    "road": "SR-158 to Powder Mountain",
    "elev": 8252,
-   "surface": 27,
-   "status": "Wet",
+   "surface": null,
+   "status": "",
    "air": 30,
    "closures": [],
    "seasonal": ""
@@ -333,7 +333,7 @@
    "road": "SR-226 to Snowbasin",
    "elev": 6600,
    "surface": 31,
-   "status": "Slush",
+   "status": "Wet",
    "air": 32,
    "closures": [],
    "seasonal": ""
@@ -343,7 +343,7 @@
    "road": "SR-167 Trappers Loop I-84 to Huntsville",
    "elev": 6050,
    "surface": 31,
-   "status": "Slush",
+   "status": "Wet",
    "air": 32,
    "closures": [],
    "seasonal": ""
