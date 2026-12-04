@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:55:19.759Z",
+ "updated": "2026-12-04T07:30:18.818Z",
  "items": [
   {
    "t": 1796360119759,
@@ -97,13 +97,6 @@
    "src": "UDOT",
    "text": "I-84 Uintah Jct to Jct SR-167 at Mountain Green: Dry · none (Fair)",
    "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796282721297,
-   "src": "UDOT road sensor",
-   "text": "SR-158 @ MP 11.5 Powder Mountain: pavement 32°F, damp. Watch for ice.",
-   "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
