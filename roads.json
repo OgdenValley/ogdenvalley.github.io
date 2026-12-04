@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:25:20.227Z",
+ "updated": "2026-12-04T00:30:28.510Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -12,6 +12,24 @@
  },
  "events": [
   {
+   "id": "39738",
+   "type": "accidentsAndIncidents",
+   "sub": "traffic incident",
+   "road": "US 89",
+   "dir": "Unknown",
+   "desc": "Crash, NB Highway 89 MP 405.3. No Lanes Blocked.",
+   "loc": "",
+   "county": "Davis",
+   "full": false,
+   "severity": "Minor",
+   "reported": 1796344027000,
+   "updated": 1796344028000,
+   "ends": null,
+   "lat": 41.122428894043,
+   "lng": -111.908157348633,
+   "detour": ""
+  },
+  {
    "id": "39014",
    "type": "roadwork",
    "sub": "traffic construction",
@@ -23,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1796343816000,
+   "updated": 1796344116000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796343816000,
+   "updated": 1796344116000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +77,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796343816000,
+   "updated": 1796344116000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -297,7 +315,7 @@
    "elev": 9000,
    "surface": null,
    "status": "",
-   "air": 29,
+   "air": 28,
    "closures": [],
    "seasonal": ""
   },
