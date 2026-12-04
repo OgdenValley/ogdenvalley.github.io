@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:35:23.744Z",
+ "updated": "2026-12-04T09:10:22.915Z",
  "items": [
   {
    "t": 1796360119759,
@@ -83,13 +83,6 @@
    "src": "UDOT",
    "text": "SR-158 to Powder Mountain: wet · none (Fair)",
    "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796288724575,
-   "src": "UDOT road sensor",
-   "text": "SR-158 @ MP 11.5 Powder Mountain: pavement 31°F, damp. Watch for ice.",
-   "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
