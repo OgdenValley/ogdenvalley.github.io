@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:50:21.663Z",
+ "updated": "2026-12-04T21:55:21.924Z",
  "items": [
   {
    "t": 1796418321320,
@@ -154,13 +154,6 @@
    "text": "Weber County forecast: Thursday good · Friday good · Saturday good",
    "kind": "air",
    "link": "https://air.utah.gov/forecast.php?id=hv"
-  },
-  {
-   "t": 1796334625641,
-   "src": "UDOT",
-   "text": "SR-158 to Powder Mountain: Dry · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
