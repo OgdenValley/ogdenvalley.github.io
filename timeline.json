@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-04T19:00:39.641Z",
+ "updated": "2026-12-04T19:50:28.759Z",
  "items": [
+  {
+   "t": 1796413828758,
+   "src": "UDOT",
+   "text": "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate: wet · none (mixed rain and snow)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1796413828758,
+   "src": "UDOT",
+   "text": "SR-226 to Snowbasin: wet · none (mixed rain and snow)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1796409924444,
    "src": "UDOT road sensor",
@@ -151,15 +165,15 @@
   "al": {},
   "cond": {
    "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln#327": "wet · none",
-   "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate#331": "patchy snow · none",
-   "SR-158 to Powder Mountain#334": "patchy snow · none",
-   "SR-167 Trappers Loop I-84 to Huntsville#335": "wet · none",
-   "SR-226 to Snowbasin#336": "slushy · none",
-   "I-84 Uintah Jct to Jct SR-167 at Mountain Green#338": "wet · none",
    "US-89 From Lagoon to Jct. SR-193#330": "wet · none",
+   "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate#331": "wet · none",
    "US-89 From Jct. SR-193 to I-84#332": "wet · none",
    "SR-39 Ogden to Jct. SR-167 Trappers Loop#333": "wet · none",
+   "SR-158 to Powder Mountain#334": "patchy snow · none",
+   "SR-167 Trappers Loop I-84 to Huntsville#335": "wet · none",
+   "SR-226 to Snowbasin#336": "wet · none",
    "I-84 SR-167 at Mountain Green to Morgan#337": "wet · none",
+   "I-84 Uintah Jct to Jct SR-167 at Mountain Green#338": "wet · none",
    "I-84 I-15 Jct at Riverdale to SR-89#426": "wet · none"
   },
   "pass": {},
