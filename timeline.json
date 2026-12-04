@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:35:20.698Z",
+ "updated": "2026-12-04T16:00:34.037Z",
  "items": [
   {
    "t": 1796397449634,
@@ -146,13 +146,6 @@
    "src": "UDOT",
    "text": "Cleared: US 89. Crash, NB US-89 at MP 406 ( I-84 Interchange, South Weber. Shoulder Blocked, Right Shoulder Blocked.",
    "kind": "clear",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796313324927,
-   "src": "UDOT",
-   "text": "Crash or incident: US 89. Crash, NB US-89 at MP 406 ( I-84 Interchange, South Weber. Shoulder Blocked, Right Shoulder Blocked.",
-   "kind": "crash",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
