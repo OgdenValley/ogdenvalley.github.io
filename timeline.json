@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:25:21.912Z",
+ "updated": "2026-12-04T17:17:29.369Z",
  "items": [
   {
    "t": 1796401052502,
@@ -133,13 +133,6 @@
    "text": "Disabled Vehicle: WB I-84 at MP 80 (Weber County) is blocking one right lane. Expect delays and use an alternate route.",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796318248940,
-   "src": "Utah Air Quality",
-   "text": "Weber County forecast: Thursday good · Friday good · Saturday good",
-   "kind": "air",
-   "link": "https://air.utah.gov/forecast.php?id=hv"
   }
  ],
  "seen": {
