@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:17:29.634Z",
+ "updated": "2026-12-04T15:20:33.104Z",
  "items": [
   {
    "t": 1796397449634,
@@ -153,13 +153,6 @@
    "src": "UDOT",
    "text": "Crash or incident: US 89. Crash, NB US-89 at MP 406 ( I-84 Interchange, South Weber. Shoulder Blocked, Right Shoulder Blocked.",
    "kind": "crash",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796311050069,
-   "src": "UDOT",
-   "text": "SR-158 to Powder Mountain: wet · none (Fair)",
-   "kind": "road",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
