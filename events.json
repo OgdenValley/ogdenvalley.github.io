@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T02:17:16.765Z",
+ "updated": "2026-12-04T03:17:13.204Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -901,36 +901,6 @@
      "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
      "url": "www.TheCarriageEstablishment.com",
      "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796259600000,
-     "e": 1796266800000,
-     "t": "Weber State University Jewelry Student Exhibition",
-     "loc": "The Local Artisan Collective, 2371 Kiesel Ave, Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Student jewelry show. Facebook lists more than one date.",
-     "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
-     "src": "OVE events sweep, Nov. 4, 2026"
-    },
-    {
-     "s": 1796261400000,
-     "e": 1796265000000,
-     "t": "Yoga",
-     "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Our certified instructor will provide an invigorating workout and help improve mental wellness. This low-impact activity promotes relaxation and helps reduce stress. Don’t forget your yoga mat!",
-     "url": "https://weberpl.events.mylibrary.digital/",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796263200000,
-     "e": 1796267700000,
-     "t": "String Project Recital - Allred",
-     "loc": "",
-     "allDay": false,
-     "desc": "",
-     "url": "",
-     "src": "Treehouse Children's Museum"
     },
     {
      "s": 1796268600000,
@@ -3044,16 +3014,6 @@
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
-    "s": 1796261400000,
-    "e": 1796265000000,
-    "t": "Yoga",
-    "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Our certified instructor will provide an invigorating workout and help improve mental wellness. This low-impact activity promotes relaxation and helps reduce stress. Don’t forget your yoga mat!",
-    "url": "https://weberpl.events.mylibrary.digital/",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
     "s": 1796346000000,
     "e": 1796360400000,
     "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
@@ -3885,16 +3845,6 @@
    }
   ],
   "treehouse": [
-   {
-    "s": 1796263200000,
-    "e": 1796267700000,
-    "t": "String Project Recital - Allred",
-    "loc": "",
-    "allDay": false,
-    "desc": "",
-    "url": "",
-    "src": "Treehouse Children's Museum"
-   },
    {
     "s": 1796351400000,
     "e": 1796358600000,
