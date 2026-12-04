@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:17:32.155Z",
+ "updated": "2026-12-04T16:17:32.501Z",
  "needed": true,
  "since": "2026-11-10T23:20:28.151Z",
  "reasons": [
@@ -16,7 +16,7 @@
   {
    "kind": "wet",
    "key": "wet:2026-12-04",
-   "text": "Two wet days in a row: Friday 100% and Saturday 86%."
+   "text": "Two wet days in a row: Friday 86% and Saturday 86%."
   }
  ],
  "forecastIssued": "2026-12-04T06:31:27+00:00",
