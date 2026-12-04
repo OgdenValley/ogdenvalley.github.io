@@ -1,18 +1,9 @@
 {
- "updated": "2026-12-04T03:17:13.204Z",
+ "updated": "2026-12-04T04:17:16.899Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
    "events": [
-    {
-     "s": 1796259600000,
-     "e": 1796268600000,
-     "t": "Wednesday Night Hikers",
-     "loc": "Varies",
-     "allDay": false,
-     "desc": "Weekly hiking events that vary slightly with the seasons. Please check https://www.meetup.com/webercountyoutdoors/ for details",
-     "url": "https://www.meetup.com/webercountyoutdoors/"
-    },
     {
      "s": 1796346000000,
      "e": 1796353200000,
@@ -881,16 +872,6 @@
      "desc": "Free. Lighted cottages and displays around the Municipal Building, Nov. 28 through Jan. 1.",
      "url": "https://visitogden.com/events/signature/christmas-village",
      "src": "Visit Ogden Christmas Village page and Ogden City Christmas Village page, checked Nov. 27, 2026"
-    },
-    {
-     "s": 1796256000000,
-     "e": 1796270400000,
-     "t": "Ogden City Planning Commission Meeting",
-     "loc": "2549 Washington Blvd., Council Chambers, 3rd floor, Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Ogden City Planning Commission",
-     "url": "http://www.ogdencity.com/index.php?module=ibcms&fxn=plan.main",
-     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1796259600000,
@@ -2929,6 +2910,16 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1801539000000,
+     "e": 1801551600000,
+     "t": "Country Dancing",
+     "loc": "Neptune Skating Center, 2770 Washington Blvd., Ogden",
+     "allDay": false,
+     "desc": "Swing and line dancing, lessons 8:30-9 p.m., $6, all ages. Every Monday, Wednesday and Thursday.",
+     "url": "",
+     "src": "Weekly regular"
+    },
+    {
      "s": 1806712200000,
      "e": 1806719400000,
      "t": "Music @ the Collective with Alli Brown",
@@ -2991,16 +2982,6 @@
     "allDay": true,
     "desc": "Ogden City’s Christmas Village illuminates downtown Ogden with its magnificent festive lights every year from the Saturday after Thanksgiving through January 1st.\n\nLights are turned on daily at 5 p.m. They are turned off at 10 p.m. Sunday through Thursday and at midnight on Friday and Saturday. Lights are on Christmas Eve, Christmas Day, and New Years.Enjoy the stage entertainment Monday- Saturday 6-8 pm\nSanta visits the Christmas Village Monday through Friday from 6pm to 9pm, and on Saturday from 5pm to 9pm. Starting November 28th through December 23rd.\n*Opening Day, Santa will be in his cast",
     "url": "https://www.ogdencity.com/452/Christmas-Village",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1796256000000,
-    "e": 1796270400000,
-    "t": "Ogden City Planning Commission Meeting",
-    "loc": "2549 Washington Blvd., Council Chambers, 3rd floor, Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Ogden City Planning Commission",
-    "url": "http://www.ogdencity.com/index.php?module=ibcms&fxn=plan.main",
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
