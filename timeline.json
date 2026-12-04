@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:17:28.828Z",
+ "updated": "2026-12-04T23:20:20.561Z",
  "items": [
   {
    "t": 1796426248827,
@@ -154,13 +154,6 @@
    "text": "Crash or incident: US 89. Crash, NB Highway 89 MP 405.3. No Lanes Blocked.",
    "kind": "crash",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796339852236,
-   "src": "Utah Air Quality",
-   "text": "Weber County forecast: Thursday good · Friday good · Saturday good",
-   "kind": "air",
-   "link": "https://air.utah.gov/forecast.php?id=hv"
   }
  ],
  "seen": {
