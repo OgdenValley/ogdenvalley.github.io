@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:55:21.095Z",
+ "updated": "2026-12-04T19:00:37.746Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1796410416000,
+   "updated": 1796410716000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796410416000,
+   "updated": 1796410716000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796410416000,
+   "updated": 1796410716000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -76,33 +76,9 @@
    "updated": 1796383230000
   },
   {
-   "id": "330",
-   "road": "US-89 From Lagoon to Jct. SR-193",
-   "cond": "wet",
-   "weather": "rain",
-   "restriction": "none",
-   "updated": 1796383230000
-  },
-  {
    "id": "331",
    "road": "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate",
    "cond": "patchy snow",
-   "weather": "snow",
-   "restriction": "none",
-   "updated": 1796383230000
-  },
-  {
-   "id": "332",
-   "road": "US-89 From Jct. SR-193 to I-84",
-   "cond": "wet",
-   "weather": "rain",
-   "restriction": "none",
-   "updated": 1796383230000
-  },
-  {
-   "id": "333",
-   "road": "SR-39 Ogden to Jct. SR-167 Trappers Loop",
-   "cond": "wet",
    "weather": "snow",
    "restriction": "none",
    "updated": 1796383230000
@@ -132,16 +108,40 @@
    "updated": 1796383230000
   },
   {
-   "id": "337",
-   "road": "I-84 SR-167 at Mountain Green to Morgan",
+   "id": "338",
+   "road": "I-84 Uintah Jct to Jct SR-167 at Mountain Green",
    "cond": "wet",
    "weather": "rain",
    "restriction": "none",
    "updated": 1796383230000
   },
   {
-   "id": "338",
-   "road": "I-84 Uintah Jct to Jct SR-167 at Mountain Green",
+   "id": "330",
+   "road": "US-89 From Lagoon to Jct. SR-193",
+   "cond": "wet",
+   "weather": "rain",
+   "restriction": "none",
+   "updated": 1796383230000
+  },
+  {
+   "id": "332",
+   "road": "US-89 From Jct. SR-193 to I-84",
+   "cond": "wet",
+   "weather": "rain",
+   "restriction": "none",
+   "updated": 1796383230000
+  },
+  {
+   "id": "333",
+   "road": "SR-39 Ogden to Jct. SR-167 Trappers Loop",
+   "cond": "wet",
+   "weather": "snow",
+   "restriction": "none",
+   "updated": 1796383230000
+  },
+  {
+   "id": "337",
+   "road": "I-84 SR-167 at Mountain Green to Morgan",
    "cond": "wet",
    "weather": "rain",
    "restriction": "none",
