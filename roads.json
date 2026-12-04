@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:45:16.852Z",
+ "updated": "2026-12-04T22:50:16.715Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1796424216000,
+   "updated": 1796424516000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796424216000,
+   "updated": 1796424516000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796424216000,
+   "updated": 1796424516000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -67,14 +67,6 @@
   }
  ],
  "conditions": [
-  {
-   "id": "426",
-   "road": "I-84 I-15 Jct at Riverdale to SR-89",
-   "cond": "wet",
-   "weather": "rain",
-   "restriction": "none",
-   "updated": 1796396853000
-  },
   {
    "id": "327",
    "road": "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln",
@@ -154,15 +146,35 @@
    "weather": "rain",
    "restriction": "none",
    "updated": 1796398117000
+  },
+  {
+   "id": "426",
+   "road": "I-84 I-15 Jct at Riverdale to SR-89",
+   "cond": "wet",
+   "weather": "rain",
+   "restriction": "none",
+   "updated": 1796398117000
   }
  ],
  "alerts": [],
  "plows": [
   {
-   "bearing": "178",
-   "lat": 41.138479,
-   "lng": -111.828746,
-   "updated": 1796423963000
+   "bearing": "347",
+   "lat": 41.195707,
+   "lng": -111.819291,
+   "updated": 1796424566000
+  },
+  {
+   "bearing": "227",
+   "lat": 41.408628,
+   "lng": -111.586549,
+   "updated": 1796422862000
+  },
+  {
+   "bearing": "309",
+   "lat": 41.262433,
+   "lng": -111.761272,
+   "updated": 1796424563000
   }
  ],
  "stations": [
