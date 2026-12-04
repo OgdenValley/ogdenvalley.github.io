@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:17:17.270Z",
+ "updated": "2026-12-04T19:17:20.625Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -103,19 +103,19 @@
     {
      "s": 1796950800000,
      "e": 1796958000000,
-     "t": "Huntsville Planning Commission: Powder Beach rezone public hearing",
-     "loc": "Huntsville Town Hall, 7474 E 200 S, Huntsville, UT 84317",
+     "t": "Wolf Creek Water & Sewer Improvement District: board meeting and public hearing",
+     "loc": "Eden Park Community Center (Bowery), 2100 N 5600 E, Eden, UT 84310",
      "allDay": false,
-     "desc": "Public hearing on rezoning the Powder Beach parcels from Residential to Recreation. The Planning Commission recommends; the Town Council votes later. Zoom link at huntsvilleutah.gov when available. Source: Huntsville Town.",
+     "desc": "Board meeting and public hearing. Agenda not posted yet (last December's hearing covered the next year's budget and annual report). In person or by Zoom - call the district office for the link. Source: Wolf Creek Water & Sewer Improvement District Facebook event; utah.gov/pmn.",
      "url": ""
     },
     {
      "s": 1796950800000,
      "e": 1796958000000,
-     "t": "Wolf Creek Water & Sewer Improvement District: board meeting and public hearing",
-     "loc": "Eden Park Community Center (Bowery), 2100 N 5600 E, Eden, UT 84310",
+     "t": "Huntsville Planning Commission: Powder Beach rezone public hearing",
+     "loc": "Huntsville Town Hall, 7474 E 200 S, Huntsville, UT 84317",
      "allDay": false,
-     "desc": "Board meeting and public hearing. Agenda not posted yet (last December's hearing covered the next year's budget and annual report). In person or by Zoom - call the district office for the link. Source: Wolf Creek Water & Sewer Improvement District Facebook event; utah.gov/pmn.",
+     "desc": "Public hearing on rezoning the Powder Beach parcels from Residential to Recreation. The Planning Commission recommends; the Town Council votes later. Zoom link at huntsvilleutah.gov when available. Source: Huntsville Town.",
      "url": ""
     },
     {
@@ -1403,32 +1403,12 @@
      "src": "Ogden Area Events (Visit Ogden)"
     },
     {
-     "s": 1796769000000,
-     "e": 1796776200000,
-     "t": "Ogden City Council Work Session",
-     "loc": "Ogden City Municipal Building, 2549 Washington Blvd Ste 340, Ogden UT 84401",
-     "allDay": false,
-     "desc": "",
-     "url": "",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
      "s": 1796776200000,
      "e": 1796783400000,
      "t": "Free Community Craft night",
      "loc": "The Local Artisan Collective, 2371 Kiesel Ave, Ogden, UT 84401",
      "allDay": false,
      "desc": "Whether you paint, sew, draw, sculpt, write, knit, crochet, bead, or whatever your creative pursuit, bring your supplies and chat with new friends while we work on our latest projects. During the last 15–20 minutes of the event, everyone will be invited to share what they’ve been working on. If you’ve been struggling with a part of your project or would like to ask the group for feedback, this is the perfect time. This is an open forum for sharing ideas, offering support, and getting help from fellow makers.",
-     "url": "",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796778000000,
-     "e": 1796788800000,
-     "t": "Ogden City Council Meeting",
-     "loc": "Ogden City Municipal Building, Council Chambers, 3rd Floor, 2549 Washington Blvd, Ogden UT 84401",
-     "allDay": false,
-     "desc": "",
      "url": "",
      "src": "Ogden Area Events (Visit Ogden)"
     },
@@ -1872,26 +1852,6 @@
      "src": "Ogden Area Events (Visit Ogden)"
     },
     {
-     "s": 1797373800000,
-     "e": 1797381000000,
-     "t": "Ogden City Council Work Session",
-     "loc": "Ogden City Municipal Building, 2549 Washington Blvd Ste 340, Ogden UT 84401",
-     "allDay": false,
-     "desc": "",
-     "url": "",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1797382800000,
-     "e": 1797393600000,
-     "t": "Ogden City Council Meeting",
-     "loc": "Ogden City Municipal Building, Council Chambers, 3rd Floor, 2549 Washington Blvd, Ogden UT 84401",
-     "allDay": false,
-     "desc": "",
-     "url": "",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
      "s": 1797382800000,
      "e": 1797397200000,
      "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
@@ -2103,6 +2063,16 @@
     },
     {
      "s": 1797645600000,
+     "e": 1797653700000,
+     "t": "Imagine Ballet Theatre Presents: The Nutcracker",
+     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Join us for the holiday tradition of Clara dancing through her meeting of the Rat King, the Snow Queen, and finally into land of the Sugarplum Fairy. Raymond Van Mason choreographed Imagine Ballet Theatre's Production of The Nutcracker in 2007, which has been in Ogden for 19 years now. The show features local community dancers, guest artists spanning the Wasatch Front, and live music from the New American Philharmonic Orchestra.\n\nAct quick, this is the last year to see the current version of the set before the new design arrives for next year's 20th anniversary!\n\nAges 3+ are welcome.",
+     "url": "https://ogdenpet.com/events/category/series/imagine-ballet-theatres-the-nutcracker-2026/peerys-egyptian-theater/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1797645600000,
      "e": 1797652800000,
      "t": "Brendan Child Concert - Austad",
      "loc": "",
@@ -2120,6 +2090,56 @@
      "desc": "Free show, all ages. Every Friday.",
      "url": "",
      "src": "Weekly regular"
+    },
+    {
+     "s": 1797647400000,
+     "e": 1797656400000,
+     "t": "A Christmas Story: The Musical",
+     "loc": "The Ziegfeld Theater, 3934 Washington Blvd., Ogden, UT 84403",
+     "allDay": false,
+     "desc": "Ralphie Parker wants just one thing for Christmas: an Official Red Ryder Carbine-Action 200-Shot Range Model Air Rifle. Based on the beloved holiday film, A Christmas Story: The Musical brings the leg lamp, the pink bunny suit, the triple-dog-dare and Ralphie's larger-than-life daydreams to the stage at The Ziegfeld Theater in a big, bright and hilarious holiday celebration. Music and lyrics by Benj Pasek and Justin Paul (Dear Evan Hansen, La La Land), book by Joseph Robinette, directed by Morgan Parry. Rated G and perfect for the whole family.\n\nPerformances: Dec. 4, 5, 7, 11, 12, 14, 17, 18, ",
+     "url": "https://www.zigarts.com/shows/christmas-story",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1797681600000,
+     "e": 1797692400000,
+     "t": "Dinos in the Snow",
+     "loc": "Ogden Dinosaur Park, 1544 Park Blvd., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Join us for our annual Christmas event at the Ogden Dinosaur Park! Settle in with some hot cocoa, explore our arts and crafts, enjoy twinkling lights, and get your holiday photos.",
+     "url": "https://dinosaurpark.org/dinos-in-the-snow/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1797696000000,
+     "e": 1797728400000,
+     "t": "Radiate Vendor Markets - Christmas Market",
+     "loc": "Golden Spike Event Center, 1000 N 1200 W, Ogden, UT 84404",
+     "allDay": false,
+     "desc": "Get into the holiday spirit at the Radiate Vendor Markets Christmas Market! Shop from 70+ amazing small businesses offering handmade goods, unique gifts, holiday treats, home décor, boutique items, and so much more—all in one place!\n\n✨ FREE ENTRY for the whole family!\nBring your friends, kids, and even grandparents for a fun weekend of Christmas shopping and supporting local businesses.\n\n🎁 The first 15 guests each day will receive a FREE swag bag filled with goodies from our amazing vendors! (While supplies last.)\n\n🛍️ Come get some Christmas shopping done, discover one-of-a-kind gifts, and e",
+     "url": "",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1797703200000,
+     "e": 1797721200000,
+     "t": "Winterfest",
+     "loc": "Ogden Union Station, 2501 Wall Ave, Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Join us for some FREE family fun!\n\nWinterFest is here! Come celebrate Ogden's holiday season with games, activities, and crafts. Rumor has it, Santa's coming to town.\n\nHanukkah\nWinter Solstice\nLas Posadas\nKwanzaa\nLunar New Year\nChristmas",
+     "url": "https://www.facebook.com/events/2205779760317384",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1797710400000,
+     "e": 1797718500000,
+     "t": "Imagine Ballet Theatre Presents: The Nutcracker",
+     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Join us for the holiday tradition of Clara dancing through her meeting of the Rat King, the Snow Queen, and finally into land of the Sugarplum Fairy. Raymond Van Mason choreographed Imagine Ballet Theatre's Production of The Nutcracker in 2007, which has been in Ogden for 19 years now. The show features local community dancers, guest artists spanning the Wasatch Front, and live music from the New American Philharmonic Orchestra.\n\nAct quick, this is the last year to see the current version of the set before the new design arrives for next year's 20th anniversary!\n\nAges 3+ are welcome.",
+     "url": "https://ogdenpet.com/events/category/series/imagine-ballet-theatres-the-nutcracker-2026/peerys-egyptian-theater/",
+     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1797714000000,
@@ -3345,32 +3365,12 @@
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
-    "s": 1796769000000,
-    "e": 1796776200000,
-    "t": "Ogden City Council Work Session",
-    "loc": "Ogden City Municipal Building, 2549 Washington Blvd Ste 340, Ogden UT 84401",
-    "allDay": false,
-    "desc": "",
-    "url": "",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
     "s": 1796776200000,
     "e": 1796783400000,
     "t": "Free Community Craft night",
     "loc": "The Local Artisan Collective, 2371 Kiesel Ave, Ogden, UT 84401",
     "allDay": false,
     "desc": "Whether you paint, sew, draw, sculpt, write, knit, crochet, bead, or whatever your creative pursuit, bring your supplies and chat with new friends while we work on our latest projects. During the last 15–20 minutes of the event, everyone will be invited to share what they’ve been working on. If you’ve been struggling with a part of your project or would like to ask the group for feedback, this is the perfect time. This is an open forum for sharing ideas, offering support, and getting help from fellow makers.",
-    "url": "",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1796778000000,
-    "e": 1796788800000,
-    "t": "Ogden City Council Meeting",
-    "loc": "Ogden City Municipal Building, Council Chambers, 3rd Floor, 2549 Washington Blvd, Ogden UT 84401",
-    "allDay": false,
-    "desc": "",
     "url": "",
     "src": "Ogden Area Events (Visit Ogden)"
    },
@@ -3635,26 +3635,6 @@
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
-    "s": 1797373800000,
-    "e": 1797381000000,
-    "t": "Ogden City Council Work Session",
-    "loc": "Ogden City Municipal Building, 2549 Washington Blvd Ste 340, Ogden UT 84401",
-    "allDay": false,
-    "desc": "",
-    "url": "",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1797382800000,
-    "e": 1797393600000,
-    "t": "Ogden City Council Meeting",
-    "loc": "Ogden City Municipal Building, Council Chambers, 3rd Floor, 2549 Washington Blvd, Ogden UT 84401",
-    "allDay": false,
-    "desc": "",
-    "url": "",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
     "s": 1797382800000,
     "e": 1797397200000,
     "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
@@ -3792,6 +3772,66 @@
     "allDay": false,
     "desc": "\"He is Born\" is a family-focused, Christ-centered concert experience that tells the nativity story with epic, cinematic music. Soloists play the different roles of the nativity, including: Mary, Joseph, Gabriel, Simeon, Shepherds, King Herod, and more. \"He is Born\" brings the community together to tell the nativity story in a brand new way for our kids to experience.",
     "url": "https://www.brendanchildmusic.com/he-is-born",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1797645600000,
+    "e": 1797653700000,
+    "t": "Imagine Ballet Theatre Presents: The Nutcracker",
+    "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Join us for the holiday tradition of Clara dancing through her meeting of the Rat King, the Snow Queen, and finally into land of the Sugarplum Fairy. Raymond Van Mason choreographed Imagine Ballet Theatre's Production of The Nutcracker in 2007, which has been in Ogden for 19 years now. The show features local community dancers, guest artists spanning the Wasatch Front, and live music from the New American Philharmonic Orchestra.\n\nAct quick, this is the last year to see the current version of the set before the new design arrives for next year's 20th anniversary!\n\nAges 3+ are welcome.",
+    "url": "https://ogdenpet.com/events/category/series/imagine-ballet-theatres-the-nutcracker-2026/peerys-egyptian-theater/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1797647400000,
+    "e": 1797656400000,
+    "t": "A Christmas Story: The Musical",
+    "loc": "The Ziegfeld Theater, 3934 Washington Blvd., Ogden, UT 84403",
+    "allDay": false,
+    "desc": "Ralphie Parker wants just one thing for Christmas: an Official Red Ryder Carbine-Action 200-Shot Range Model Air Rifle. Based on the beloved holiday film, A Christmas Story: The Musical brings the leg lamp, the pink bunny suit, the triple-dog-dare and Ralphie's larger-than-life daydreams to the stage at The Ziegfeld Theater in a big, bright and hilarious holiday celebration. Music and lyrics by Benj Pasek and Justin Paul (Dear Evan Hansen, La La Land), book by Joseph Robinette, directed by Morgan Parry. Rated G and perfect for the whole family.\n\nPerformances: Dec. 4, 5, 7, 11, 12, 14, 17, 18, ",
+    "url": "https://www.zigarts.com/shows/christmas-story",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1797681600000,
+    "e": 1797692400000,
+    "t": "Dinos in the Snow",
+    "loc": "Ogden Dinosaur Park, 1544 Park Blvd., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Join us for our annual Christmas event at the Ogden Dinosaur Park! Settle in with some hot cocoa, explore our arts and crafts, enjoy twinkling lights, and get your holiday photos.",
+    "url": "https://dinosaurpark.org/dinos-in-the-snow/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1797696000000,
+    "e": 1797728400000,
+    "t": "Radiate Vendor Markets - Christmas Market",
+    "loc": "Golden Spike Event Center, 1000 N 1200 W, Ogden, UT 84404",
+    "allDay": false,
+    "desc": "Get into the holiday spirit at the Radiate Vendor Markets Christmas Market! Shop from 70+ amazing small businesses offering handmade goods, unique gifts, holiday treats, home décor, boutique items, and so much more—all in one place!\n\n✨ FREE ENTRY for the whole family!\nBring your friends, kids, and even grandparents for a fun weekend of Christmas shopping and supporting local businesses.\n\n🎁 The first 15 guests each day will receive a FREE swag bag filled with goodies from our amazing vendors! (While supplies last.)\n\n🛍️ Come get some Christmas shopping done, discover one-of-a-kind gifts, and e",
+    "url": "",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1797703200000,
+    "e": 1797721200000,
+    "t": "Winterfest",
+    "loc": "Ogden Union Station, 2501 Wall Ave, Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Join us for some FREE family fun!\n\nWinterFest is here! Come celebrate Ogden's holiday season with games, activities, and crafts. Rumor has it, Santa's coming to town.\n\nHanukkah\nWinter Solstice\nLas Posadas\nKwanzaa\nLunar New Year\nChristmas",
+    "url": "https://www.facebook.com/events/2205779760317384",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1797710400000,
+    "e": 1797718500000,
+    "t": "Imagine Ballet Theatre Presents: The Nutcracker",
+    "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Join us for the holiday tradition of Clara dancing through her meeting of the Rat King, the Snow Queen, and finally into land of the Sugarplum Fairy. Raymond Van Mason choreographed Imagine Ballet Theatre's Production of The Nutcracker in 2007, which has been in Ogden for 19 years now. The show features local community dancers, guest artists spanning the Wasatch Front, and live music from the New American Philharmonic Orchestra.\n\nAct quick, this is the last year to see the current version of the set before the new design arrives for next year's 20th anniversary!\n\nAges 3+ are welcome.",
+    "url": "https://ogdenpet.com/events/category/series/imagine-ballet-theatres-the-nutcracker-2026/peerys-egyptian-theater/",
     "src": "Ogden Area Events (Visit Ogden)"
    }
   ],
