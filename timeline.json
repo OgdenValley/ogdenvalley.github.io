@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-04T23:20:20.561Z",
+ "updated": "2026-12-04T23:35:17.947Z",
  "items": [
+  {
+   "t": 1796427317946,
+   "src": "UDOT",
+   "text": "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate: slushy · none (snow)",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1796427317946,
+   "src": "UDOT",
+   "text": "SR-39 Ogden to Jct. SR-167 Trappers Loop: slushy · none (mixed rain and snow)",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1796427317946,
+   "src": "UDOT",
+   "text": "SR-158 to Powder Mountain: snow covered · none (snow)",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1796427317946,
+   "src": "UDOT",
+   "text": "SR-167 Trappers Loop I-84 to Huntsville: slushy · none (snow)",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1796427317946,
+   "src": "UDOT",
+   "text": "SR-226 to Snowbasin: patchy snow · none (snow)",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1796426248827,
    "src": "Utah Air Quality",
@@ -166,12 +201,12 @@
   "cond": {
    "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln#327": "wet · none",
    "US-89 From Lagoon to Jct. SR-193#330": "wet · none",
-   "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate#331": "wet · none",
+   "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate#331": "slushy · none",
    "US-89 From Jct. SR-193 to I-84#332": "wet · none",
-   "SR-39 Ogden to Jct. SR-167 Trappers Loop#333": "wet · none",
-   "SR-158 to Powder Mountain#334": "patchy snow · none",
-   "SR-167 Trappers Loop I-84 to Huntsville#335": "wet · none",
-   "SR-226 to Snowbasin#336": "wet · none",
+   "SR-39 Ogden to Jct. SR-167 Trappers Loop#333": "slushy · none",
+   "SR-158 to Powder Mountain#334": "snow covered · none",
+   "SR-167 Trappers Loop I-84 to Huntsville#335": "slushy · none",
+   "SR-226 to Snowbasin#336": "patchy snow · none",
    "I-84 SR-167 at Mountain Green to Morgan#337": "wet · none",
    "I-84 Uintah Jct to Jct SR-167 at Mountain Green#338": "wet · none",
    "I-84 I-15 Jct at Riverdale to SR-89#426": "wet · none"
