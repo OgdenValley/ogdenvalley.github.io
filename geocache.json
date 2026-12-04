@@ -1180,5 +1180,10 @@
   "lng": -111.81619,
   "county": "Weber"
  },
- "Wolf Creek Event Center (Mountain View Room), 3718 N Wolf Creek Dr, Eden, UT": null
+ "Wolf Creek Event Center (Mountain View Room), 3718 N Wolf Creek Dr, Eden, UT": null,
+ "952 Childs Avenue, Ogden, UT 84404": {
+  "lat": 41.24766,
+  "lng": -111.97378,
+  "county": "Weber"
+ }
 }

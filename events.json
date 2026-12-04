@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:17:17.558Z",
+ "updated": "2026-12-04T23:17:14.154Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -1403,6 +1403,16 @@
      "src": "Ogden Area Events (Visit Ogden)"
     },
     {
+     "s": 1796774400000,
+     "e": 1796781600000,
+     "t": "Conversations with the Council - Open House",
+     "loc": "952 Childs Avenue, Ogden, UT 84404",
+     "allDay": false,
+     "desc": "The Ogden City Council invites you to Conversations with the Council, an informal open house where you can sit down with your Council representatives and chat over hot chocolate or coffee and donuts. Bring the kids for some coloring while you speak with your elected officials about the topics that matter to you and check out the Recreation Division’s newest facility, an old church building, that will be repurposed for the benefit of Ogden residents.\n\nThe event is open to all Ogden residents and will take place at the Mound Fort Recreation Building located at 952 Childs Avenue from 5pm to 7pm.\n",
+     "url": "https://www.ogdencity.gov/calendar.aspx?EID=3059",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
      "s": 1796776200000,
      "e": 1796783400000,
      "t": "Free Community Craft night",
@@ -2129,16 +2139,6 @@
      "allDay": false,
      "desc": "Join us for some FREE family fun!\n\nWinterFest is here! Come celebrate Ogden's holiday season with games, activities, and crafts. Rumor has it, Santa's coming to town.\n\nHanukkah\nWinter Solstice\nLas Posadas\nKwanzaa\nLunar New Year\nChristmas",
      "url": "https://www.facebook.com/events/2205779760317384",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1797710400000,
-     "e": 1797718500000,
-     "t": "Imagine Ballet Theatre Presents: The Nutcracker",
-     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Join us for the holiday tradition of Clara dancing through her meeting of the Rat King, the Snow Queen, and finally into land of the Sugarplum Fairy. Raymond Van Mason choreographed Imagine Ballet Theatre's Production of The Nutcracker in 2007, which has been in Ogden for 19 years now. The show features local community dancers, guest artists spanning the Wasatch Front, and live music from the New American Philharmonic Orchestra.\n\nAct quick, this is the last year to see the current version of the set before the new design arrives for next year's 20th anniversary!\n\nAges 3+ are welcome.",
-     "url": "https://ogdenpet.com/events/category/series/imagine-ballet-theatres-the-nutcracker-2026/peerys-egyptian-theater/",
      "src": "Ogden Area Events (Visit Ogden)"
     },
     {
@@ -3365,6 +3365,16 @@
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
+    "s": 1796774400000,
+    "e": 1796781600000,
+    "t": "Conversations with the Council - Open House",
+    "loc": "952 Childs Avenue, Ogden, UT 84404",
+    "allDay": false,
+    "desc": "The Ogden City Council invites you to Conversations with the Council, an informal open house where you can sit down with your Council representatives and chat over hot chocolate or coffee and donuts. Bring the kids for some coloring while you speak with your elected officials about the topics that matter to you and check out the Recreation Division’s newest facility, an old church building, that will be repurposed for the benefit of Ogden residents.\n\nThe event is open to all Ogden residents and will take place at the Mound Fort Recreation Building located at 952 Childs Avenue from 5pm to 7pm.\n",
+    "url": "https://www.ogdencity.gov/calendar.aspx?EID=3059",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
     "s": 1796776200000,
     "e": 1796783400000,
     "t": "Free Community Craft night",
@@ -3822,16 +3832,6 @@
     "allDay": false,
     "desc": "Join us for some FREE family fun!\n\nWinterFest is here! Come celebrate Ogden's holiday season with games, activities, and crafts. Rumor has it, Santa's coming to town.\n\nHanukkah\nWinter Solstice\nLas Posadas\nKwanzaa\nLunar New Year\nChristmas",
     "url": "https://www.facebook.com/events/2205779760317384",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1797710400000,
-    "e": 1797718500000,
-    "t": "Imagine Ballet Theatre Presents: The Nutcracker",
-    "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Join us for the holiday tradition of Clara dancing through her meeting of the Rat King, the Snow Queen, and finally into land of the Sugarplum Fairy. Raymond Van Mason choreographed Imagine Ballet Theatre's Production of The Nutcracker in 2007, which has been in Ogden for 19 years now. The show features local community dancers, guest artists spanning the Wasatch Front, and live music from the New American Philharmonic Orchestra.\n\nAct quick, this is the last year to see the current version of the set before the new design arrives for next year's 20th anniversary!\n\nAges 3+ are welcome.",
-    "url": "https://ogdenpet.com/events/category/series/imagine-ballet-theatres-the-nutcracker-2026/peerys-egyptian-theater/",
     "src": "Ogden Area Events (Visit Ogden)"
    }
   ],
