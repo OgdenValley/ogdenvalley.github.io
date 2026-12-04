@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T06:17:25.328Z",
+ "updated": "2026-12-04T08:36:17.549Z",
  "meetings": [
   {
    "body": "Huntsville Town Council",
@@ -22,11 +22,11 @@
    "elev": 7690,
    "depth": {
     "value": 10,
-    "date": "2026-12-02"
+    "date": "2026-12-03"
    },
    "water": {
-    "value": 3.4,
-    "date": "2026-12-02"
+    "value": 3.6,
+    "date": "2026-12-03"
    },
    "link": "https://wcc.sc.egov.usda.gov/nwcc/site?sitenum=332",
    "source": "USDA NRCS SNOTEL"
@@ -36,11 +36,11 @@
    "elev": 5970,
    "depth": {
     "value": 7,
-    "date": "2026-12-02"
+    "date": "2026-12-03"
    },
    "water": {
     "value": 2.2,
-    "date": "2026-12-02"
+    "date": "2026-12-03"
    },
    "link": "https://wcc.sc.egov.usda.gov/nwcc/site?sitenum=333",
    "source": "USDA NRCS SNOTEL"
@@ -50,11 +50,11 @@
    "elev": 8930,
    "depth": {
     "value": 16,
-    "date": "2026-12-02"
+    "date": "2026-12-03"
    },
    "water": {
-    "value": 3.9,
-    "date": "2026-12-02"
+    "value": 4,
+    "date": "2026-12-03"
    },
    "link": "https://wcc.sc.egov.usda.gov/nwcc/site?sitenum=634",
    "source": "USDA NRCS SNOTEL"
