@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T08:30:19.486Z",
+ "updated": "2026-12-05T08:35:16.444Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1796459316000,
+   "updated": 1796459616000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796459316000,
+   "updated": 1796459616000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796459316000,
+   "updated": 1796459616000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -159,61 +159,55 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "88",
-   "lat": 41.260922,
-   "lng": -111.713794,
-   "updated": 1796459373000
-  },
-  {
-   "bearing": "329",
-   "lat": 41.192014,
-   "lng": -111.812875,
-   "updated": 1796459375000
+   "bearing": "2",
+   "lat": 41.219849,
+   "lng": -111.79134,
+   "updated": 1796459675000
   }
  ],
  "stations": [
   {
    "name": "I-84 @ MP 91 Devils Gate",
    "air": null,
-   "surface": 36.1,
+   "surface": 35.8,
    "status": "Damp",
    "gust": null,
    "lat": 41.1397,
    "lng": -111.8539,
-   "updated": 1796458200000,
+   "updated": 1796458800000,
    "ice": false
   },
   {
    "name": "I-84 @ MP 97 Peterson",
-   "air": 34.71,
+   "air": 34.6,
    "surface": 35.6,
    "status": "Damp",
-   "gust": 4.6,
+   "gust": 4.16,
    "lat": 41.114,
    "lng": -111.7631,
-   "updated": 1796457600000,
+   "updated": 1796458200000,
    "ice": false
   },
   {
    "name": "I-84 @ Weber Canyon",
-   "air": 31.67,
-   "surface": 35.1,
+   "air": 31.13,
+   "surface": 34.5,
    "status": "Wet",
-   "gust": 18.41,
+   "gust": 20.82,
    "lat": 41.1379,
    "lng": -111.8868,
-   "updated": 1796458200000,
+   "updated": 1796458800000,
    "ice": false
   },
   {
    "name": "North Ogden Divide",
    "air": 29.72,
-   "surface": 29.5,
+   "surface": 29.1,
    "status": "",
    "gust": 0,
    "lat": 41.3205,
    "lng": -111.8993,
-   "updated": 1796458200000,
+   "updated": 1796458800000,
    "ice": false
   },
   {
@@ -221,21 +215,21 @@
    "air": 23.96,
    "surface": 22.6,
    "status": "Snow",
-   "gust": 13.79,
+   "gust": 15.65,
    "lat": 41.37884,
    "lng": -111.7841,
-   "updated": 1796458200000,
+   "updated": 1796458800000,
    "ice": true
   },
   {
    "name": "SR-167 @ Trappers Loop",
-   "air": 29.72,
-   "surface": 30.4,
+   "air": 29.49,
+   "surface": 30,
    "status": "Wet",
    "gust": 0,
    "lat": 41.2058,
    "lng": -111.8166,
-   "updated": 1796458200000,
+   "updated": 1796458800000,
    "ice": true
   },
   {
@@ -251,35 +245,35 @@
   },
   {
    "name": "SR-39 @ MP 17.5 Huntsville",
-   "air": 33.83,
-   "surface": 35.1,
+   "air": 33.97,
+   "surface": 34.7,
    "status": "Wet",
-   "gust": 1.75,
+   "gust": 2.19,
    "lat": 41.24793,
    "lng": -111.77576,
-   "updated": 1796458200000,
+   "updated": 1796458800000,
    "ice": false
   },
   {
    "name": "SR-39 @ MP 46 Monte Cristo",
-   "air": 20.9,
+   "air": 20.79,
    "surface": null,
    "status": "",
    "gust": 19.75,
    "lat": 41.4446,
    "lng": -111.5056,
-   "updated": 1796458200000,
+   "updated": 1796458800000,
    "ice": false
   },
   {
    "name": "US-89 @ MP 406 Weber River",
-   "air": 35.33,
-   "surface": 36.5,
+   "air": 35,
+   "surface": 36,
    "status": "Wet",
-   "gust": 11.4,
+   "gust": 13.37,
    "lat": 41.1351,
    "lng": -111.91205,
-   "updated": 1796458200000,
+   "updated": 1796458800000,
    "ice": false
   }
  ],
@@ -310,7 +304,7 @@
    "elev": 9000,
    "surface": null,
    "status": "",
-   "air": 21,
+   "air": null,
    "closures": [],
    "seasonal": ""
   },
@@ -330,7 +324,7 @@
    "elev": 8252,
    "surface": 23,
    "status": "Snow",
-   "air": 24,
+   "air": null,
    "closures": [],
    "seasonal": ""
   },
@@ -340,7 +334,7 @@
    "elev": 6600,
    "surface": 30,
    "status": "Wet",
-   "air": 30,
+   "air": 29,
    "closures": [],
    "seasonal": ""
   },
@@ -350,7 +344,7 @@
    "elev": 6050,
    "surface": 30,
    "status": "Wet",
-   "air": 30,
+   "air": 29,
    "closures": [],
    "seasonal": ""
   }
