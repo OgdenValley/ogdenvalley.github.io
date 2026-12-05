@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-05T08:20:24.214Z",
+ "updated": "2026-12-05T08:22:44.211Z",
  "items": [
   {
-   "t": 1796458824213,
+   "t": 1796458964211,
    "src": "UDOT",
    "text": "US-89 From Lagoon to Jct. SR-193: wet · none (mixed rain and snow)",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
   },
   {
-   "t": 1796458824213,
+   "t": 1796458964211,
    "src": "UDOT",
    "text": "SR-158 to Powder Mountain: snow covered · none (snow)",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   },
   {
-   "t": 1796458824213,
+   "t": 1796458964211,
    "src": "UDOT",
    "text": "SR-226 to Snowbasin: slushy · none (snow)",
    "kind": "winter",
