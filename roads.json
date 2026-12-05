@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:00:27.568Z",
+ "updated": "2026-12-05T23:05:15.011Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1796511575000,
+   "updated": 1796511816000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796511575000,
+   "updated": 1796511816000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796511575000,
+   "updated": 1796511816000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -159,16 +159,22 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "270",
-   "lat": 41.293256,
-   "lng": -111.811587,
-   "updated": 1796511573000
+   "bearing": "317",
+   "lat": 41.318997,
+   "lng": -111.827836,
+   "updated": 1796511870000
   },
   {
-   "bearing": "274",
-   "lat": 41.377198,
-   "lng": -111.786055,
-   "updated": 1796511541000
+   "bearing": "271",
+   "lat": 41.261917,
+   "lng": -111.730495,
+   "updated": 1796511879000
+  },
+  {
+   "bearing": "279",
+   "lat": 41.261167,
+   "lng": -111.722065,
+   "updated": 1796511815000
   }
  ],
  "stations": [
@@ -180,106 +186,106 @@
    "gust": null,
    "lat": 41.1397,
    "lng": -111.8539,
-   "updated": 1796509800000,
+   "updated": 1796510400000,
    "ice": false
   },
   {
    "name": "I-84 @ MP 97 Peterson",
-   "air": 33.37,
-   "surface": 36,
+   "air": 33.48,
+   "surface": 36.1,
    "status": "Damp",
-   "gust": 11.62,
+   "gust": 13.59,
    "lat": 41.114,
    "lng": -111.7631,
-   "updated": 1796510400000,
+   "updated": 1796511000000,
    "ice": false
   },
   {
    "name": "I-84 @ Weber Canyon",
-   "air": 28.63,
-   "surface": 32,
-   "status": "Slushy",
-   "gust": 11.84,
+   "air": 28.76,
+   "surface": 32.5,
+   "status": "Wet",
+   "gust": 12.71,
    "lat": 41.1379,
    "lng": -111.8868,
-   "updated": 1796510400000,
-   "ice": true
+   "updated": 1796511000000,
+   "ice": false
   },
   {
    "name": "North Ogden Divide",
-   "air": 28.73,
-   "surface": 28,
+   "air": 28.6,
+   "surface": 28.4,
    "status": "",
    "gust": 0,
    "lat": 41.3205,
    "lng": -111.8993,
-   "updated": 1796510400000,
+   "updated": 1796511000000,
    "ice": false
   },
   {
    "name": "SR-158 @ MP 11.5 Powder Mountain",
-   "air": 22.14,
+   "air": 22.19,
    "surface": 23,
    "status": "Slushy",
-   "gust": 25.34,
+   "gust": 24.96,
    "lat": 41.37884,
    "lng": -111.7841,
-   "updated": 1796510400000,
+   "updated": 1796511000000,
    "ice": true
   },
   {
    "name": "SR-167 @ Trappers Loop",
-   "air": 29.26,
-   "surface": 32.4,
+   "air": 29.23,
+   "surface": 32,
    "status": "Wet",
    "gust": 0,
    "lat": 41.2058,
    "lng": -111.8166,
-   "updated": 1796510400000,
-   "ice": false
+   "updated": 1796511000000,
+   "ice": true
   },
   {
    "name": "SR-39 @ MP 14 Pineview Dam",
-   "air": 33.17,
-   "surface": 34.7,
+   "air": 33.06,
+   "surface": 34.3,
    "status": "Wet",
    "gust": 0,
    "lat": 41.2537,
    "lng": -111.8413,
-   "updated": 1796510400000,
+   "updated": 1796511000000,
    "ice": false
   },
   {
    "name": "SR-39 @ MP 17.5 Huntsville",
-   "air": 33.72,
-   "surface": 36.3,
+   "air": 33.57,
+   "surface": 35.8,
    "status": "Wet",
-   "gust": 13.37,
+   "gust": 16.22,
    "lat": 41.24793,
    "lng": -111.77576,
-   "updated": 1796510400000,
+   "updated": 1796511000000,
    "ice": false
   },
   {
    "name": "SR-39 @ MP 46 Monte Cristo",
-   "air": 19.92,
+   "air": 20,
    "surface": null,
    "status": "",
-   "gust": 10.43,
+   "gust": 9.31,
    "lat": 41.4446,
    "lng": -111.5056,
-   "updated": 1796510400000,
+   "updated": 1796511000000,
    "ice": false
   },
   {
    "name": "US-89 @ MP 406 Weber River",
-   "air": 32.6,
-   "surface": 33.3,
+   "air": 32.56,
+   "surface": 33.4,
    "status": "Wet",
-   "gust": 6.14,
+   "gust": 5.92,
    "lat": 41.1351,
    "lng": -111.91205,
-   "updated": 1796510400000,
+   "updated": 1796511000000,
    "ice": false
   }
  ],
