@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:50:17.108Z",
+ "updated": "2026-12-05T21:10:18.777Z",
  "items": [
   {
    "t": 1796503817107,
@@ -378,13 +378,6 @@
    "text": "Weber County forecast: Friday good · Saturday good · Sunday good",
    "kind": "air",
    "link": "https://air.utah.gov/forecast.php?id=hv"
-  },
-  {
-   "t": 1796418321320,
-   "src": "UDOT road sensor",
-   "text": "SR-167 @ Trappers Loop: pavement 32°F, wet. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
