@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-05T11:55:19.371Z",
+ "updated": "2026-12-05T12:05:18.090Z",
  "items": [
+  {
+   "t": 1796472318089,
+   "src": "UDOT road sensor",
+   "text": "I-84 @ MP 91 Devils Gate: pavement 32°F, ice. Watch for ice.",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1796471719369,
    "src": "UDOT road sensor",
@@ -374,7 +381,7 @@
   },
   "pass": {},
   "ice": {
-   "I-84 @ MP 91 Devils Gate": 0,
+   "I-84 @ MP 91 Devils Gate": 1,
    "I-84 @ MP 97 Peterson": 0,
    "I-84 @ Weber Canyon": 1,
    "North Ogden Divide": 0,
