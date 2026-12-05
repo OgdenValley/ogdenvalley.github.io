@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:17:40.333Z",
+ "updated": "2026-12-05T20:20:17.319Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1796501738000,
+   "updated": 1796501915000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796501738000,
+   "updated": 1796501915000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796501738000,
+   "updated": 1796501915000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -159,16 +159,22 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "100",
-   "lat": 41.137188,
-   "lng": -111.906966,
-   "updated": 1796501664000
+   "bearing": "103",
+   "lat": 41.140084,
+   "lng": -111.842148,
+   "updated": 1796501964000
   },
   {
-   "bearing": "99",
-   "lat": 41.137333,
-   "lng": -111.908441,
-   "updated": 1796501660000
+   "bearing": "85",
+   "lat": 41.140132,
+   "lng": -111.843503,
+   "updated": 1796501960000
+  },
+  {
+   "bearing": "41",
+   "lat": 41.354803,
+   "lng": -111.797648,
+   "updated": 1796501958000
   }
  ],
  "stations": [
@@ -300,7 +306,7 @@
    "elev": 5295,
    "surface": 37,
    "status": "Dry",
-   "air": 32,
+   "air": 31,
    "closures": [],
    "seasonal": ""
   },
@@ -338,9 +344,9 @@
    "name": "SR-226 Snowbasin",
    "road": "SR-226 to Snowbasin",
    "elev": 6600,
-   "surface": 33,
+   "surface": 34,
    "status": "Wet",
-   "air": 30,
+   "air": 31,
    "closures": [],
    "seasonal": ""
   },
@@ -348,9 +354,9 @@
    "name": "SR-167 Trappers Loop Summit",
    "road": "SR-167 Trappers Loop I-84 to Huntsville",
    "elev": 6050,
-   "surface": 33,
+   "surface": 34,
    "status": "Wet",
-   "air": 30,
+   "air": 31,
    "closures": [],
    "seasonal": ""
   }
