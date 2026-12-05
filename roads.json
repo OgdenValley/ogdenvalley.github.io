@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:45:15.410Z",
+ "updated": "2026-12-05T16:50:20.780Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1796489016000,
+   "updated": 1796489375000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796489016000,
+   "updated": 1796489375000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796489016000,
+   "updated": 1796489375000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -159,40 +159,28 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "209",
-   "lat": 41.327231,
-   "lng": -111.825227,
-   "updated": 1796489046000
-  },
-  {
-   "bearing": "62",
-   "lat": 41.248271,
-   "lng": -111.888287,
-   "updated": 1796489070000
-  },
-  {
-   "bearing": "3",
-   "lat": 41.277224,
-   "lng": -111.658356,
-   "updated": 1796487771000
-  },
-  {
-   "bearing": "64",
-   "lat": 41.138464,
-   "lng": -111.856082,
-   "updated": 1796489081000
+   "bearing": "0",
+   "lat": 41.310947,
+   "lng": -111.825271,
+   "updated": 1796489366000
   },
   {
    "bearing": "74",
-   "lat": 41.137979,
-   "lng": -111.858794,
-   "updated": 1796489064000
+   "lat": 41.255111,
+   "lng": -111.864809,
+   "updated": 1796489366000
   },
   {
-   "bearing": "245",
-   "lat": 41.351697,
-   "lng": -111.805627,
-   "updated": 1796489035000
+   "bearing": "269",
+   "lat": 41.349089,
+   "lng": -111.814266,
+   "updated": 1796489326000
+  },
+  {
+   "bearing": "268",
+   "lat": 41.108126,
+   "lng": -111.914147,
+   "updated": 1796489333000
   }
  ],
  "stations": [
@@ -352,7 +340,7 @@
    "name": "SR-158 Powder Mountain",
    "road": "SR-158 to Powder Mountain",
    "elev": 8252,
-   "surface": 25,
+   "surface": 24,
    "status": "Wet",
    "air": 23,
    "closures": [],
@@ -362,7 +350,7 @@
    "name": "SR-226 Snowbasin",
    "road": "SR-226 to Snowbasin",
    "elev": 6600,
-   "surface": 29,
+   "surface": 30,
    "status": "Wet",
    "air": 30,
    "closures": [],
@@ -372,7 +360,7 @@
    "name": "SR-167 Trappers Loop Summit",
    "road": "SR-167 Trappers Loop I-84 to Huntsville",
    "elev": 6050,
-   "surface": 29,
+   "surface": 30,
    "status": "Wet",
    "air": 30,
    "closures": [],
