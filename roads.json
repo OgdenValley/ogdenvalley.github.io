@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:15:16.288Z",
+ "updated": "2026-12-05T13:17:21.610Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1796476476000,
+   "updated": 1796476595000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796476476000,
+   "updated": 1796476595000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796476476000,
+   "updated": 1796476595000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -73,7 +73,7 @@
    "cond": "wet",
    "weather": "snow",
    "restriction": "none",
-   "updated": 1796446742000
+   "updated": 1796450437000
   },
   {
    "id": "330",
@@ -81,15 +81,15 @@
    "cond": "slushy",
    "weather": "snow",
    "restriction": "none",
-   "updated": 1796446742000
+   "updated": 1796450437000
   },
   {
    "id": "331",
    "road": "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate",
-   "cond": "wet",
-   "weather": "Fair",
+   "cond": "patchy snow",
+   "weather": "snow",
    "restriction": "none",
-   "updated": 1796446741000
+   "updated": 1796450437000
   },
   {
    "id": "332",
@@ -97,7 +97,15 @@
    "cond": "slushy",
    "weather": "snow",
    "restriction": "none",
-   "updated": 1796446742000
+   "updated": 1796450437000
+  },
+  {
+   "id": "333",
+   "road": "SR-39 Ogden to Jct. SR-167 Trappers Loop",
+   "cond": "slushy",
+   "weather": "snow",
+   "restriction": "none",
+   "updated": 1796450437000
   },
   {
    "id": "334",
@@ -105,39 +113,7 @@
    "cond": "snow covered",
    "weather": "snow",
    "restriction": "none",
-   "updated": 1796446741000
-  },
-  {
-   "id": "336",
-   "road": "SR-226 to Snowbasin",
-   "cond": "snow covered",
-   "weather": "snow",
-   "restriction": "none",
-   "updated": 1796446741000
-  },
-  {
-   "id": "337",
-   "road": "I-84 SR-167 at Mountain Green to Morgan",
-   "cond": "wet",
-   "weather": "snow",
-   "restriction": "none",
-   "updated": 1796446741000
-  },
-  {
-   "id": "426",
-   "road": "I-84 I-15 Jct at Riverdale to SR-89",
-   "cond": "slushy",
-   "weather": "snow",
-   "restriction": "none",
-   "updated": 1796446741000
-  },
-  {
-   "id": "333",
-   "road": "SR-39 Ogden to Jct. SR-167 Trappers Loop",
-   "cond": "wet",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1796446741000
+   "updated": 1796450437000
   },
   {
    "id": "335",
@@ -145,7 +121,23 @@
    "cond": "snow covered",
    "weather": "snow",
    "restriction": "none",
-   "updated": 1796446741000
+   "updated": 1796450437000
+  },
+  {
+   "id": "336",
+   "road": "SR-226 to Snowbasin",
+   "cond": "snow covered",
+   "weather": "snow",
+   "restriction": "none",
+   "updated": 1796450437000
+  },
+  {
+   "id": "337",
+   "road": "I-84 SR-167 at Mountain Green to Morgan",
+   "cond": "wet",
+   "weather": "snow",
+   "restriction": "none",
+   "updated": 1796450437000
   },
   {
    "id": "338",
@@ -153,64 +145,66 @@
    "cond": "slushy",
    "weather": "snow",
    "restriction": "none",
-   "updated": 1796446741000
+   "updated": 1796450437000
+  },
+  {
+   "id": "426",
+   "road": "I-84 I-15 Jct at Riverdale to SR-89",
+   "cond": "slushy",
+   "weather": "snow",
+   "restriction": "none",
+   "updated": 1796450437000
   }
  ],
  "alerts": [],
  "plows": [
   {
-   "bearing": "30",
-   "lat": 41.269225,
-   "lng": -111.822218,
-   "updated": 1796476181000
+   "bearing": "337",
+   "lat": 41.300633,
+   "lng": -111.8261,
+   "updated": 1796476451000
   },
   {
-   "bearing": "63",
-   "lat": 41.356069,
-   "lng": -111.790564,
-   "updated": 1796476076000
+   "bearing": "343",
+   "lat": 41.374867,
+   "lng": -111.783056,
+   "updated": 1796476406000
   },
   {
-   "bearing": "264",
-   "lat": 41.138241,
-   "lng": -111.858231,
-   "updated": 1796476155000
+   "bearing": "275",
+   "lat": 41.137809,
+   "lng": -111.911789,
+   "updated": 1796476455000
   },
   {
-   "bearing": "265",
-   "lat": 41.138883,
-   "lng": -111.826438,
-   "updated": 1796476126000
+   "bearing": "87",
+   "lat": 41.142547,
+   "lng": -111.805552,
+   "updated": 1796476455000
   },
   {
-   "bearing": "184",
-   "lat": 41.118809,
-   "lng": -111.908688,
-   "updated": 1796476161000
+   "bearing": "87",
+   "lat": 41.142605,
+   "lng": -111.804298,
+   "updated": 1796476469000
   },
   {
-   "bearing": "260",
-   "lat": 41.138958,
-   "lng": -111.825711,
-   "updated": 1796476128000
+   "bearing": "243",
+   "lat": 41.104841,
+   "lng": -111.924453,
+   "updated": 1796476450000
   },
   {
-   "bearing": "164",
-   "lat": 41.126913,
-   "lng": -111.908771,
-   "updated": 1796476120000
+   "bearing": "275",
+   "lat": 41.137902,
+   "lng": -111.912111,
+   "updated": 1796476462000
   },
   {
-   "bearing": "184",
-   "lat": 41.11917,
-   "lng": -111.9086,
-   "updated": 1796476156000
-  },
-  {
-   "bearing": "258",
-   "lat": 41.139639,
-   "lng": -111.853882,
-   "updated": 1796476132000
+   "bearing": "89",
+   "lat": 41.253846,
+   "lng": -111.852009,
+   "updated": 1796476432000
   }
  ],
  "stations": [
