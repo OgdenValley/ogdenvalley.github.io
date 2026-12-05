@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-05T17:17:30.202Z",
+ "updated": "2026-12-05T17:25:19.126Z",
  "items": [
+  {
+   "t": 1796491519126,
+   "src": "National Weather Service",
+   "text": "Winter Weather Advisory until Sat 11:00 PM · Wasatch Back; Bear Lake and Bear River Valley; Southwest Wyoming",
+   "kind": "weather",
+   "link": "https://www.weather.gov/slc/"
+  },
+  {
+   "t": 1796491519126,
+   "src": "National Weather Service",
+   "text": "Winter Weather Advisory until Sat 11:00 PM · Wasatch Mountains I-80 North; Wasatch Mountains South of I-80; Central Mountains",
+   "kind": "weather",
+   "link": "https://www.weather.gov/slc/"
+  },
   {
    "t": 1796490923588,
    "src": "UDOT road sensor",
@@ -393,7 +407,7 @@
    "US-89 @ MP 406 Weber River": 0
   },
   "nws": {
-   "Winter Weather Advisory|2026-12-05T04:52:00-07:00|2026-12-06T05:00:00-07:00": 1
+   "Winter Weather Advisory|2026-12-05T10:21:00-07:00|2026-12-05T23:00:00-07:00": 1
   },
   "air": "December 5, 2026 8:53 AM|Good/Unrestricted,Good/Unrestricted,Good/Voluntary"
  }
