@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T00:35:23.213Z",
+ "updated": "2026-12-05T00:50:19.609Z",
  "items": [
   {
    "t": 1796427317946,
@@ -174,13 +174,6 @@
    "src": "UDOT road sensor",
    "text": "SR-158 @ MP 11.5 Powder Mountain: pavement 32°F, wet. Watch for ice.",
    "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796345163573,
-   "src": "UDOT",
-   "text": "Cleared: US 89. Crash, NB US-89 at MP 405 (8300 S, South Weber). No Lanes Blocked.",
-   "kind": "clear",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
