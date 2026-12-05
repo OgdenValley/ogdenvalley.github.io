@@ -1185,5 +1185,33 @@
   "lat": 41.24766,
   "lng": -111.97378,
   "county": "Weber"
+ },
+ "333 2nd St #7, Ogden, UT 84404": null,
+ "3718 N Wolf Creek Dr #1, Eden, UT 84310": null,
+ "5460 E 2200 N Ste 101, Eden, UT 84310": null,
+ "2612 N Hwy 162 Cabin 4, Eden, UT 84310": null,
+ "2612 N Hwy 162 Unit 3, Eden, UT 84310": null,
+ "185 W 12th St Ste D, Ogden, UT 84404": null,
+ "550 S 7800 E, Huntsville, UT 84317": {
+  "lat": 41.26305,
+  "lng": -111.76164,
+  "county": "Weber"
+ },
+ "950 S 8220 E, Huntsville, UT 84317": null,
+ "4786 2600 N, Eden, UT 84310": {
+  "lat": 41.30534,
+  "lng": -111.83341,
+  "county": "Weber"
+ },
+ "3230 River Dr, Eden, UT 84310": {
+  "lat": 41.31722,
+  "lng": -111.84192,
+  "county": "Weber"
+ },
+ "3207 E 3350 N, Liberty, UT 84310": null,
+ "3618 N Wolf Creek Dr, Eden, UT 84310": {
+  "lat": 41.31997,
+  "lng": -111.82896,
+  "county": "Weber"
  }
 }

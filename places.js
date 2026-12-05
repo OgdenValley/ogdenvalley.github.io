@@ -4009,11 +4009,11 @@ window.OVE_PLACES = {
  ],
  "businesses": [
   {
-   "name": "Powder Pups",
+   "name": "Powder pups",
    "type": "Shop or service",
    "town": "Eden",
    "blurb": "Award Winning Dog Grooming. All breeds welcome.",
-   "address": "5460 E 2200 N, Eden, UT 84310",
+   "address": "5460 E 2200 N Eden UT 84310",
    "phone": "385-481-5933",
    "link": "https://Powderpups.com",
    "hours": "9am-5pm Monday-Friday",
@@ -4029,16 +4029,15 @@ window.OVE_PLACES = {
     "https://drive.google.com/thumbnail?id=1y2vs3zZb47ScKR8Rju44kk6ceNznH_yE&sz=w1000"
    ],
    "added": "2026-10-27",
-   "fromForm": true,
-     "checked": "2026-12-04"
+   "fromForm": true
   },
   {
-   "name": "Wild Poppy Floral Co",
+   "name": "Wild poppy floral co",
    "type": "Local business",
    "town": "Eden",
    "blurb": "Local florist specializing in weddings, special events, everyday flowers and custom designs.",
-   "address": "5460 E 2200 N, Eden, UT 84310",
-   "phone": "801-436-3794",
+   "address": "5460 e 2200 n Eden Utah 84310",
+   "phone": "8014363794",
    "hours": "Monday-Friday 11-5",
    "note": "Known for: Local delivery, weddings, special events, everyday flowers.",
    "badges": [
@@ -4050,8 +4049,7 @@ window.OVE_PLACES = {
     "https://drive.google.com/thumbnail?id=1CB7GnFaLwmv0n-YjNjes1AlLDVdoq9fl&sz=w1000"
    ],
    "added": "2026-10-24",
-   "fromForm": true,
-     "checked": "2026-12-04"
+   "fromForm": true
   }
  ],
  "stay": [
@@ -4060,7 +4058,7 @@ window.OVE_PLACES = {
    "type": "Lodging",
    "town": "Huntsville Town",
    "blurb": "Beautiful historic bed and breakfast in the heart of Huntsville town serving up amazing breakfasts by Chef John and offering private events",
-   "address": "7318 E 200 S, Huntsville, UT 84317",
+   "address": "7318 E 200 S. Huntsville",
    "phone": "801-745-8259",
    "link": "https://www.thevalleyhouseinn.com",
    "hours": "Open year round",
@@ -4078,8 +4076,7 @@ window.OVE_PLACES = {
    ],
    "kind": "Lodge & inn",
    "added": "2026-11-01",
-   "fromForm": true,
-     "checked": "2026-12-04"
+   "fromForm": true
   }
  ]
 });
