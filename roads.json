@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:35:16.026Z",
+ "updated": "2026-12-05T14:40:16.201Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1796481216000,
+   "updated": 1796481516000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796481216000,
+   "updated": 1796481516000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796481216000,
+   "updated": 1796481516000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -159,40 +159,34 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "177",
-   "lat": 41.213124,
-   "lng": -111.852222,
-   "updated": 1796480962000
+   "bearing": "78",
+   "lat": 41.20565,
+   "lng": -111.825019,
+   "updated": 1796481219000
   },
   {
-   "bearing": "83",
-   "lat": 41.210485,
-   "lng": -111.847056,
-   "updated": 1796480934000
+   "bearing": "210",
+   "lat": 41.359933,
+   "lng": -111.787184,
+   "updated": 1796481229000
   },
   {
-   "bearing": "164",
-   "lat": 41.374728,
-   "lng": -111.783008,
-   "updated": 1796480959000
-  },
-  {
-   "bearing": "154",
-   "lat": 41.138433,
-   "lng": -111.914745,
-   "updated": 1796480934000
-  },
-  {
-   "bearing": "137",
-   "lat": 41.318757,
-   "lng": -111.827609,
-   "updated": 1796480969000
+   "bearing": "183",
+   "lat": 41.105111,
+   "lng": -111.910157,
+   "updated": 1796481264000
   },
   {
    "bearing": "15",
    "lat": 41.279225,
    "lng": -111.658475,
    "updated": 1796480557000
+  },
+  {
+   "bearing": "187",
+   "lat": 41.11121,
+   "lng": -111.909385,
+   "updated": 1796481205000
   }
  ],
  "stations": [
