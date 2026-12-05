@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:00:22.957Z",
+ "updated": "2026-12-05T15:05:15.717Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1796482715000,
+   "updated": 1796483016000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796482715000,
+   "updated": 1796483016000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796482715000,
+   "updated": 1796483016000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -159,40 +159,28 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "273",
-   "lat": 41.137816,
-   "lng": -111.884907,
-   "updated": 1796482464000
+   "bearing": "84",
+   "lat": 41.13815,
+   "lng": -111.857428,
+   "updated": 1796483066000
   },
   {
-   "bearing": "274",
-   "lat": 41.137753,
-   "lng": -111.882775,
-   "updated": 1796482453000
-  },
-  {
-   "bearing": "332",
-   "lat": 41.135307,
-   "lng": -111.912574,
-   "updated": 1796482466000
+   "bearing": "56",
+   "lat": 41.138765,
+   "lng": -111.855463,
+   "updated": 1796483083000
   },
   {
    "bearing": "91",
-   "lat": 41.262206,
-   "lng": -111.749523,
-   "updated": 1796482483000
+   "lat": 41.377153,
+   "lng": -111.785602,
+   "updated": 1796483063000
   },
   {
-   "bearing": "42",
-   "lat": 41.361213,
-   "lng": -111.785129,
-   "updated": 1796482471000
-  },
-  {
-   "bearing": "85",
-   "lat": 41.142531,
-   "lng": -111.805642,
-   "updated": 1796482418000
+   "bearing": "350",
+   "lat": 41.190829,
+   "lng": -111.812327,
+   "updated": 1796483018000
   },
   {
    "bearing": "240",
@@ -201,105 +189,105 @@
    "updated": 1796482336000
   },
   {
-   "bearing": "244",
-   "lat": 41.254104,
-   "lng": -111.875777,
-   "updated": 1796482469000
+   "bearing": "1",
+   "lat": 41.197682,
+   "lng": -111.819703,
+   "updated": 1796483062000
   },
   {
-   "bearing": "84",
-   "lat": 41.14285,
-   "lng": -111.796329,
-   "updated": 1796482462000
+   "bearing": "269",
+   "lat": 41.260951,
+   "lng": -111.712959,
+   "updated": 1796483083000
   }
  ],
  "stations": [
   {
    "name": "I-84 @ MP 91 Devils Gate",
    "air": null,
-   "surface": 31.6,
+   "surface": 31.8,
    "status": "Ice",
    "gust": null,
    "lat": 41.1397,
    "lng": -111.8539,
-   "updated": 1796481000000,
+   "updated": 1796481600000,
    "ice": true
   },
   {
    "name": "I-84 @ MP 97 Peterson",
-   "air": 32.34,
-   "surface": 31.3,
+   "air": 32.33,
+   "surface": 31.8,
    "status": "Wet",
-   "gust": 3.73,
+   "gust": 1.32,
    "lat": 41.114,
    "lng": -111.7631,
-   "updated": 1796481600000,
+   "updated": 1796482200000,
    "ice": true
   },
   {
    "name": "I-84 @ Weber Canyon",
-   "air": 28.87,
-   "surface": 31.5,
+   "air": 28.98,
+   "surface": 31.6,
    "status": "Slushy",
-   "gust": 18.63,
+   "gust": 18.41,
    "lat": 41.1379,
    "lng": -111.8868,
-   "updated": 1796481600000,
+   "updated": 1796482200000,
    "ice": true
   },
   {
    "name": "North Ogden Divide",
-   "air": 27.56,
-   "surface": 27,
+   "air": 27.61,
+   "surface": 27.1,
    "status": "",
    "gust": 0,
    "lat": 41.3205,
    "lng": -111.8993,
-   "updated": 1796481600000,
+   "updated": 1796482200000,
    "ice": false
   },
   {
    "name": "SR-158 @ MP 11.5 Powder Mountain",
-   "air": 22.35,
-   "surface": 23.2,
-   "status": "Ice",
-   "gust": 13.04,
+   "air": 22.33,
+   "surface": 23.4,
+   "status": "Snow",
+   "gust": 11.18,
    "lat": 41.37884,
    "lng": -111.7841,
-   "updated": 1796481600000,
+   "updated": 1796482200000,
    "ice": true
   },
   {
    "name": "SR-167 @ Trappers Loop",
-   "air": 28.31,
-   "surface": 28.8,
+   "air": 28.52,
+   "surface": 28.4,
    "status": "Slushy",
    "gust": 0,
    "lat": 41.2058,
    "lng": -111.8166,
-   "updated": 1796481600000,
+   "updated": 1796482200000,
    "ice": true
   },
   {
    "name": "SR-39 @ MP 14 Pineview Dam",
-   "air": 32.69,
-   "surface": 30.9,
-   "status": "Snow",
+   "air": 32.73,
+   "surface": 30,
+   "status": "Wet",
    "gust": 0,
    "lat": 41.2537,
    "lng": -111.8413,
-   "updated": 1796481600000,
+   "updated": 1796482200000,
    "ice": true
   },
   {
    "name": "SR-39 @ MP 17.5 Huntsville",
-   "air": 32.34,
-   "surface": 30.7,
+   "air": 32.45,
+   "surface": 31.1,
    "status": "Wet",
-   "gust": 4.38,
+   "gust": 5.92,
    "lat": 41.24793,
    "lng": -111.77576,
-   "updated": 1796481600000,
+   "updated": 1796482200000,
    "ice": true
   },
   {
@@ -307,21 +295,21 @@
    "air": 19.63,
    "surface": null,
    "status": "",
-   "gust": 21.24,
+   "gust": 21.61,
    "lat": 41.4446,
    "lng": -111.5056,
-   "updated": 1796481600000,
+   "updated": 1796482200000,
    "ice": false
   },
   {
    "name": "US-89 @ MP 406 Weber River",
-   "air": 32.46,
-   "surface": 30.9,
+   "air": 32.56,
+   "surface": 31.3,
    "status": "Slushy",
-   "gust": 4.16,
+   "gust": 4.38,
    "lat": 41.1351,
    "lng": -111.91205,
-   "updated": 1796481600000,
+   "updated": 1796482200000,
    "ice": true
   }
  ],
@@ -342,7 +330,7 @@
    "elev": 5295,
    "surface": 31,
    "status": "Wet",
-   "air": 31,
+   "air": 30,
    "closures": [],
    "seasonal": ""
   },
@@ -371,7 +359,7 @@
    "road": "SR-158 to Powder Mountain",
    "elev": 8252,
    "surface": 23,
-   "status": "Ice",
+   "status": "Snow",
    "air": 22,
    "closures": [],
    "seasonal": ""
@@ -380,9 +368,9 @@
    "name": "SR-226 Snowbasin",
    "road": "SR-226 to Snowbasin",
    "elev": 6600,
-   "surface": 29,
+   "surface": 28,
    "status": "Slush",
-   "air": 28,
+   "air": 29,
    "closures": [],
    "seasonal": ""
   },
@@ -390,9 +378,9 @@
    "name": "SR-167 Trappers Loop Summit",
    "road": "SR-167 Trappers Loop I-84 to Huntsville",
    "elev": 6050,
-   "surface": 29,
+   "surface": 28,
    "status": "Slush",
-   "air": 28,
+   "air": 29,
    "closures": [],
    "seasonal": ""
   }
