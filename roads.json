@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:45:16.253Z",
+ "updated": "2026-12-05T14:50:18.403Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1796481816000,
+   "updated": 1796482116000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796481816000,
+   "updated": 1796482116000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796481816000,
+   "updated": 1796482116000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -159,16 +159,16 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "196",
-   "lat": 41.175565,
-   "lng": -111.810688,
-   "updated": 1796481561000
+   "bearing": "224",
+   "lat": 41.147338,
+   "lng": -111.796144,
+   "updated": 1796481831000
   },
   {
-   "bearing": "250",
-   "lat": 41.351489,
-   "lng": -111.806387,
-   "updated": 1796481529000
+   "bearing": "150",
+   "lat": 41.144554,
+   "lng": -111.91885,
+   "updated": 1796481872000
   },
   {
    "bearing": "15",
@@ -177,22 +177,22 @@
    "updated": 1796480557000
   },
   {
-   "bearing": "72",
-   "lat": 41.253679,
-   "lng": -111.841951,
-   "updated": 1796481590000
+   "bearing": "315",
+   "lat": 41.125994,
+   "lng": -111.767721,
+   "updated": 1796481864000
   },
   {
-   "bearing": "181",
-   "lat": 41.276963,
-   "lng": -111.820543,
-   "updated": 1796481590000
+   "bearing": "103",
+   "lat": 41.14717,
+   "lng": -111.924274,
+   "updated": 1796481841000
   },
   {
-   "bearing": "194",
-   "lat": 41.172749,
-   "lng": -111.811717,
-   "updated": 1796481576000
+   "bearing": "329",
+   "lat": 41.124499,
+   "lng": -111.766071,
+   "updated": 1796481853000
   }
  ],
  "stations": [
