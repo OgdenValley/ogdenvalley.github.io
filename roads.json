@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:05:17.991Z",
+ "updated": "2026-12-05T17:10:19.628Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1796490216000,
+   "updated": 1796490516000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796490216000,
+   "updated": 1796490516000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796490216000,
+   "updated": 1796490516000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -159,10 +159,10 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "154",
-   "lat": 41.135629,
-   "lng": -111.912949,
-   "updated": 1796490264000
+   "bearing": "184",
+   "lat": 41.115521,
+   "lng": -111.909039,
+   "updated": 1796490504000
   },
   {
    "bearing": "281",
@@ -171,16 +171,22 @@
    "updated": 1796489607000
   },
   {
-   "bearing": "92",
-   "lat": 41.262041,
-   "lng": -111.740766,
-   "updated": 1796490270000
+   "bearing": "186",
+   "lat": 41.10896,
+   "lng": -111.909825,
+   "updated": 1796490588000
   },
   {
-   "bearing": "153",
-   "lat": 41.139303,
-   "lng": -111.915426,
-   "updated": 1796490228000
+   "bearing": "253",
+   "lat": 41.258723,
+   "lng": -111.835848,
+   "updated": 1796490559000
+  },
+  {
+   "bearing": "97",
+   "lat": 41.140071,
+   "lng": -111.84259,
+   "updated": 1796490551000
   }
  ],
  "stations": [
@@ -311,7 +317,7 @@
    "road": "I-84 Blue Creek Summit to Tremonton",
    "elev": 5295,
    "surface": 34,
-   "status": "Damp",
+   "status": "Wet",
    "air": 31,
    "closures": [],
    "seasonal": ""
@@ -351,7 +357,7 @@
    "road": "SR-226 to Snowbasin",
    "elev": 6600,
    "surface": 31,
-   "status": "Dry",
+   "status": "Damp",
    "air": 30,
    "closures": [],
    "seasonal": ""
@@ -361,7 +367,7 @@
    "road": "SR-167 Trappers Loop I-84 to Huntsville",
    "elev": 6050,
    "surface": 31,
-   "status": "Dry",
+   "status": "Damp",
    "air": 30,
    "closures": [],
    "seasonal": ""
