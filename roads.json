@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:15:17.151Z",
+ "updated": "2026-12-05T23:17:33.507Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1796512416000,
+   "updated": 1796512538000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796512416000,
+   "updated": 1796512538000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796512416000,
+   "updated": 1796512538000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -159,28 +159,28 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "21",
-   "lat": 41.341918,
-   "lng": -111.824979,
-   "updated": 1796512163000
+   "bearing": "68",
+   "lat": 41.35303,
+   "lng": -111.800537,
+   "updated": 1796512463000
   },
   {
-   "bearing": "294",
-   "lat": 41.247495,
-   "lng": -111.774977,
-   "updated": 1796512168000
+   "bearing": "229",
+   "lat": 41.217818,
+   "lng": -111.792184,
+   "updated": 1796512438000
   },
   {
-   "bearing": "224",
-   "lat": 41.247129,
-   "lng": -111.763171,
-   "updated": 1796512151000
+   "bearing": "252",
+   "lat": 41.256251,
+   "lng": -111.831188,
+   "updated": 1796512451000
   },
   {
-   "bearing": "141",
-   "lat": 41.37388,
-   "lng": -111.782511,
-   "updated": 1796512177000
+   "bearing": "252",
+   "lat": 41.355743,
+   "lng": -111.791726,
+   "updated": 1796512417000
   }
  ],
  "stations": [
