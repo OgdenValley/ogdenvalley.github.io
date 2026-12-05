@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T22:05:16.170Z",
+ "updated": "2026-12-05T22:10:14.555Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1796508276000,
+   "updated": 1796508515000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796508276000,
+   "updated": 1796508515000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796508276000,
+   "updated": 1796508515000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -159,16 +159,16 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "30",
-   "lat": 41.327215,
-   "lng": -111.825171,
-   "updated": 1796507920000
+   "bearing": "74",
+   "lat": 41.361023,
+   "lng": -111.785546,
+   "updated": 1796508520000
   },
   {
-   "bearing": "210",
-   "lat": 41.359789,
-   "lng": -111.787277,
-   "updated": 1796507919000
+   "bearing": "140",
+   "lat": 41.317771,
+   "lng": -111.826399,
+   "updated": 1796508576000
   }
  ],
  "stations": [
@@ -329,7 +329,7 @@
    "road": "SR-158 to Powder Mountain",
    "elev": 8252,
    "surface": 24,
-   "status": "Wet",
+   "status": "Slush",
    "air": 22,
    "closures": [],
    "seasonal": ""
