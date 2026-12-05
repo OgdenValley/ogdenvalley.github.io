@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-05T09:45:18.575Z",
+ "updated": "2026-12-05T09:55:17.690Z",
  "items": [
+  {
+   "t": 1796464517689,
+   "src": "UDOT road sensor",
+   "text": "US-89 @ MP 406 Weber River: pavement 32°F, wet. Watch for ice.",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1796463918575,
    "src": "UDOT road sensor",
@@ -348,7 +355,7 @@
    "SR-39 @ MP 14 Pineview Dam": 1,
    "SR-39 @ MP 17.5 Huntsville": 1,
    "SR-39 @ MP 46 Monte Cristo": 0,
-   "US-89 @ MP 406 Weber River": 0
+   "US-89 @ MP 406 Weber River": 1
   },
   "nws": {
    "Winter Weather Advisory|2026-12-04T22:57:00-07:00|2026-12-06T05:00:00-07:00": 1
