@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:17:36.981Z",
+ "updated": "2026-12-05T23:35:18.723Z",
  "items": [
   {
    "t": 1796511917921,
@@ -362,41 +362,6 @@
    "t": 1796433318886,
    "src": "UDOT road sensor",
    "text": "SR-167 @ Trappers Loop: pavement 31°F, wet. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796427317946,
-   "src": "UDOT",
-   "text": "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate: slushy · none (snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796427317946,
-   "src": "UDOT",
-   "text": "SR-39 Ogden to Jct. SR-167 Trappers Loop: slushy · none (mixed rain and snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796427317946,
-   "src": "UDOT",
-   "text": "SR-158 to Powder Mountain: snow covered · none (snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796427317946,
-   "src": "UDOT",
-   "text": "SR-167 Trappers Loop I-84 to Huntsville: slushy · none (snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796427317946,
-   "src": "UDOT",
-   "text": "SR-226 to Snowbasin: patchy snow · none (snow)",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
