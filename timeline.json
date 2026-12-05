@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:45:16.414Z",
+ "updated": "2026-12-05T21:55:18.462Z",
  "items": [
   {
    "t": 1796507116413,
@@ -418,14 +418,14 @@
   "ice": {
    "I-84 @ MP 91 Devils Gate": 0,
    "I-84 @ MP 97 Peterson": 0,
-   "I-84 @ Weber Canyon": 1,
+   "I-84 @ Weber Canyon": 0,
    "North Ogden Divide": 0,
    "SR-158 @ MP 11.5 Powder Mountain": 1,
    "SR-167 @ Trappers Loop": 0,
    "SR-39 @ MP 14 Pineview Dam": 0,
    "SR-39 @ MP 17.5 Huntsville": 0,
    "SR-39 @ MP 46 Monte Cristo": 0,
-   "US-89 @ MP 406 Weber River": 1
+   "US-89 @ MP 406 Weber River": 0
   },
   "nws": {
    "Winter Weather Advisory|2026-12-05T10:21:00-07:00|2026-12-05T23:00:00-07:00": 1
