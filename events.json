@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T00:17:13.626Z",
+ "updated": "2026-12-05T00:57:14.452Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -82,6 +82,15 @@
      "src": "mountainartsandmusic.org event page, checked Dec. 2, 2026"
     },
     {
+     "s": 1796580000000,
+     "e": 1796587200000,
+     "t": "Side X Side: Free Sunday Brunch Concert",
+     "loc": "Mountain Luxury Grand Hall / Peddlers, 3632 N Wolf Creek Dr, Eden, UT 84310",
+     "allDay": false,
+     "desc": "Free concert in Eden! Side X Side plays a free Sunday brunch concert at the Mountain Luxury Grand Hall. Grab a snack from Peddlers, enjoy the views of the Ogden Valley, and hear a wide range of music, including some new songs.\n\nCost: Free\nMore info: https://www.facebook.com/share/18rPaaRh6T/",
+     "url": "https://www.facebook.com/share/18rPaaRh6T/"
+    },
+    {
      "s": 1796587200000,
      "e": 1796594400000,
      "t": "New World Distillery tasting tour",
@@ -103,19 +112,19 @@
     {
      "s": 1796950800000,
      "e": 1796958000000,
-     "t": "Wolf Creek Water & Sewer Improvement District: board meeting and public hearing",
-     "loc": "Eden Park Community Center (Bowery), 2100 N 5600 E, Eden, UT 84310",
+     "t": "Huntsville Planning Commission: Powder Beach rezone public hearing",
+     "loc": "Huntsville Town Hall, 7474 E 200 S, Huntsville, UT 84317",
      "allDay": false,
-     "desc": "Board meeting and public hearing. Agenda not posted yet (last December's hearing covered the next year's budget and annual report). In person or by Zoom - call the district office for the link. Source: Wolf Creek Water & Sewer Improvement District Facebook event; utah.gov/pmn.",
+     "desc": "Public hearing on rezoning the Powder Beach parcels from Residential to Recreation. The Planning Commission recommends; the Town Council votes later. Zoom link at huntsvilleutah.gov when available. Source: Huntsville Town.",
      "url": ""
     },
     {
      "s": 1796950800000,
      "e": 1796958000000,
-     "t": "Huntsville Planning Commission: Powder Beach rezone public hearing",
-     "loc": "Huntsville Town Hall, 7474 E 200 S, Huntsville, UT 84317",
+     "t": "Wolf Creek Water & Sewer Improvement District: board meeting and public hearing",
+     "loc": "Eden Park Community Center (Bowery), 2100 N 5600 E, Eden, UT 84310",
      "allDay": false,
-     "desc": "Public hearing on rezoning the Powder Beach parcels from Residential to Recreation. The Planning Commission recommends; the Town Council votes later. Zoom link at huntsvilleutah.gov when available. Source: Huntsville Town.",
+     "desc": "Board meeting and public hearing. Agenda not posted yet (last December's hearing covered the next year's budget and annual report). In person or by Zoom - call the district office for the link. Source: Wolf Creek Water & Sewer Improvement District Facebook event; utah.gov/pmn.",
      "url": ""
     },
     {
@@ -165,6 +174,33 @@
      "desc": "Tours at 1 and 3 p.m., $20. Every Friday, Saturday and Sunday.",
      "url": "",
      "src": "Weekly regular"
+    },
+    {
+     "s": 1797206400000,
+     "e": 1797211800000,
+     "t": "Chordettes Christmas Concert at Hearthside",
+     "loc": "Hearthside Event Center, 5612 E 2200 N, Eden, UT 84310",
+     "allDay": false,
+     "desc": "The Chordettes' annual Christmas concert at the historic Hearthside in Eden. All are invited!\n\nConcert times: Sun. Dec. 13 at 5 p.m., Sun. Dec. 13 at 7 p.m., Mon. Dec. 14 at 7 p.m.\nCost: Free\nFacebook event: https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
+     "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events"
+    },
+    {
+     "s": 1797213600000,
+     "e": 1797219000000,
+     "t": "Chordettes Christmas Concert at Hearthside",
+     "loc": "Hearthside Event Center, 5612 E 2200 N, Eden, UT 84310",
+     "allDay": false,
+     "desc": "The Chordettes' annual Christmas concert at the historic Hearthside in Eden. All are invited!\n\nConcert times: Sun. Dec. 13 at 5 p.m., Sun. Dec. 13 at 7 p.m., Mon. Dec. 14 at 7 p.m.\nCost: Free\nFacebook event: https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
+     "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events"
+    },
+    {
+     "s": 1797300000000,
+     "e": 1797305400000,
+     "t": "Chordettes Christmas Concert at Hearthside",
+     "loc": "Hearthside Event Center, 5612 E 2200 N, Eden, UT 84310",
+     "allDay": false,
+     "desc": "The Chordettes' annual Christmas concert at the historic Hearthside in Eden. All are invited!\n\nConcert times: Sun. Dec. 13 at 5 p.m., Sun. Dec. 13 at 7 p.m., Mon. Dec. 14 at 7 p.m.\nCost: Free\nFacebook event: https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
+     "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events"
     },
     {
      "s": 1797469200000,
