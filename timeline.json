@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:05:21.945Z",
+ "updated": "2026-12-06T12:17:38.916Z",
  "items": [
   {
    "t": 1796545047282,
@@ -362,48 +362,6 @@
    "t": 1796474719824,
    "src": "UDOT road sensor",
    "text": "I-84 @ MP 97 Peterson: pavement 32°F, wet. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796473050213,
-   "src": "UDOT",
-   "text": "US-89 From Lagoon to Jct. SR-193: slushy · none (snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796473050213,
-   "src": "UDOT",
-   "text": "US-89 From Jct. SR-193 to I-84: slushy · none (snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796473050213,
-   "src": "UDOT",
-   "text": "SR-167 Trappers Loop I-84 to Huntsville: snow covered · none (snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796473050213,
-   "src": "UDOT",
-   "text": "SR-226 to Snowbasin: snow covered · none (snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796473050213,
-   "src": "UDOT",
-   "text": "I-84 Uintah Jct to Jct SR-167 at Mountain Green: slushy · none (snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796473050213,
-   "src": "UDOT",
-   "text": "I-84 I-15 Jct at Riverdale to SR-89: slushy · none (snow)",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
