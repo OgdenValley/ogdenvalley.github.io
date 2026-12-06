@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T09:55:19.960Z",
+ "updated": "2026-12-06T10:30:18.482Z",
  "items": [
   {
    "t": 1796545047282,
@@ -434,13 +434,6 @@
    "text": "Winter Weather Advisory until Sun 5:00 AM · Wasatch Back; Bear Lake and Bear River Valley; Southwest Wyoming",
    "kind": "weather",
    "link": "https://www.weather.gov/slc/"
-  },
-  {
-   "t": 1796466320090,
-   "src": "UDOT road sensor",
-   "text": "SR-39 @ MP 14 Pineview Dam: pavement 32°F, slushy. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
