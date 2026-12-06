@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T09:00:25.737Z",
+ "updated": "2026-12-06T09:15:19.993Z",
  "items": [
   {
    "t": 1796545047282,
@@ -474,13 +474,6 @@
    "t": 1796462719981,
    "src": "UDOT road sensor",
    "text": "SR-39 @ MP 14 Pineview Dam: pavement 32°F, wet. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796462061892,
-   "src": "UDOT road sensor",
-   "text": "I-84 @ MP 91 Devils Gate: pavement 32°F, wet. Watch for ice.",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
