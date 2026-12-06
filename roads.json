@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T18:55:17.933Z",
+ "updated": "2026-12-06T19:00:22.277Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1796583216000,
+   "updated": 1796583517000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796583216000,
+   "updated": 1796583517000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796583216000,
+   "updated": 1796583517000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -68,20 +68,28 @@
  ],
  "conditions": [
   {
-   "id": "327",
-   "road": "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln",
-   "cond": "icy spots",
+   "id": "426",
+   "road": "I-84 I-15 Jct at Riverdale to SR-89",
+   "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
    "updated": 1796557374000
   },
   {
-   "id": "330",
-   "road": "US-89 From Lagoon to Jct. SR-193",
-   "cond": "icy spots",
+   "id": "327",
+   "road": "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln",
+   "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1796557374000
+   "updated": 1796557637000
+  },
+  {
+   "id": "330",
+   "road": "US-89 From Lagoon to Jct. SR-193",
+   "cond": "Dry",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1796557637000
   },
   {
    "id": "331",
@@ -89,15 +97,15 @@
    "cond": "wet",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1796557374000
+   "updated": 1796557637000
   },
   {
    "id": "332",
    "road": "US-89 From Jct. SR-193 to I-84",
-   "cond": "icy spots",
+   "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1796557374000
+   "updated": 1796557637000
   },
   {
    "id": "333",
@@ -105,7 +113,7 @@
    "cond": "wet",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1796557374000
+   "updated": 1796557637000
   },
   {
    "id": "334",
@@ -113,7 +121,7 @@
    "cond": "icy spots",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1796557374000
+   "updated": 1796557637000
   },
   {
    "id": "335",
@@ -121,7 +129,7 @@
    "cond": "wet",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1796557374000
+   "updated": 1796557637000
   },
   {
    "id": "336",
@@ -129,7 +137,7 @@
    "cond": "wet",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1796557374000
+   "updated": 1796557637000
   },
   {
    "id": "337",
@@ -137,7 +145,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1796557374000
+   "updated": 1796557637000
   },
   {
    "id": "338",
@@ -145,15 +153,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1796557374000
-  },
-  {
-   "id": "426",
-   "road": "I-84 I-15 Jct at Riverdale to SR-89",
-   "cond": "Dry",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1796557374000
+   "updated": 1796557637000
   }
  ],
  "alerts": [],
