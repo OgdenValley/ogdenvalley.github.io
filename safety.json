@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:17:15.590Z",
+ "updated": "2026-12-06T05:20:19.904Z",
  "weather": [
   {
    "event": "Winter Weather Advisory",
@@ -40,6 +40,6 @@
  "status": {
   "weather": "ok",
   "fires": "ok",
-  "Ogden City Alerts": "ok"
+  "Ogden City Alerts": "failed"
  }
 }
