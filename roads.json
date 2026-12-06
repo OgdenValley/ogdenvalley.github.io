@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T08:15:22.524Z",
+ "updated": "2026-12-06T08:17:24.645Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1796544816000,
+   "updated": 1796544938000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796544816000,
+   "updated": 1796544938000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796544816000,
+   "updated": 1796544938000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -70,10 +70,18 @@
   {
    "id": "327",
    "road": "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln",
-   "cond": "wet",
+   "cond": "icy spots",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1796499864000
+   "updated": 1796519383000
+  },
+  {
+   "id": "330",
+   "road": "US-89 From Lagoon to Jct. SR-193",
+   "cond": "icy spots",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1796519383000
   },
   {
    "id": "331",
@@ -81,7 +89,31 @@
    "cond": "icy spots",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1796499864000
+   "updated": 1796519383000
+  },
+  {
+   "id": "332",
+   "road": "US-89 From Jct. SR-193 to I-84",
+   "cond": "icy spots",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1796519383000
+  },
+  {
+   "id": "333",
+   "road": "SR-39 Ogden to Jct. SR-167 Trappers Loop",
+   "cond": "icy spots",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1796519383000
+  },
+  {
+   "id": "334",
+   "road": "SR-158 to Powder Mountain",
+   "cond": "icy spots",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1796519383000
   },
   {
    "id": "335",
@@ -89,47 +121,7 @@
    "cond": "icy spots",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1796499864000
-  },
-  {
-   "id": "338",
-   "road": "I-84 Uintah Jct to Jct SR-167 at Mountain Green",
-   "cond": "wet",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1796499864000
-  },
-  {
-   "id": "330",
-   "road": "US-89 From Lagoon to Jct. SR-193",
-   "cond": "wet",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1796499864000
-  },
-  {
-   "id": "332",
-   "road": "US-89 From Jct. SR-193 to I-84",
-   "cond": "wet",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1796499864000
-  },
-  {
-   "id": "333",
-   "road": "SR-39 Ogden to Jct. SR-167 Trappers Loop",
-   "cond": "wet",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1796499864000
-  },
-  {
-   "id": "334",
-   "road": "SR-158 to Powder Mountain",
-   "cond": "icy spots",
-   "weather": "fog",
-   "restriction": "none",
-   "updated": 1796499864000
+   "updated": 1796519383000
   },
   {
    "id": "336",
@@ -137,23 +129,31 @@
    "cond": "icy spots",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1796499864000
+   "updated": 1796519383000
   },
   {
    "id": "337",
    "road": "I-84 SR-167 at Mountain Green to Morgan",
-   "cond": "wet",
+   "cond": "icy spots",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1796499864000
+   "updated": 1796519383000
+  },
+  {
+   "id": "338",
+   "road": "I-84 Uintah Jct to Jct SR-167 at Mountain Green",
+   "cond": "icy spots",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1796519383000
   },
   {
    "id": "426",
    "road": "I-84 I-15 Jct at Riverdale to SR-89",
-   "cond": "wet",
+   "cond": "icy spots",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1796499864000
+   "updated": 1796519383000
   }
  ],
  "alerts": [],
