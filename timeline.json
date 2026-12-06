@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:05:21.294Z",
+ "updated": "2026-12-06T23:05:21.153Z",
  "items": [
   {
    "t": 1796583624628,
@@ -307,13 +307,6 @@
    "src": "UDOT",
    "text": "I-84 I-15 Jct at Riverdale to SR-89: wet · none (snow)",
    "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796511917921,
-   "src": "UDOT road sensor",
-   "text": "SR-167 @ Trappers Loop: pavement 32°F, wet. Watch for ice.",
-   "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
