@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:20:15.652Z",
+ "updated": "2026-12-06T02:25:15.828Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1796523516000,
+   "updated": 1796523816000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796523516000,
+   "updated": 1796523816000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796523516000,
+   "updated": 1796523816000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -159,16 +159,34 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "76",
-   "lat": 41.25512,
-   "lng": -111.864781,
-   "updated": 1796523273000
+   "bearing": "59",
+   "lat": 41.254914,
+   "lng": -111.837276,
+   "updated": 1796523559000
   },
   {
-   "bearing": "86",
-   "lat": 41.254588,
-   "lng": -111.866442,
-   "updated": 1796523256000
+   "bearing": "305",
+   "lat": 41.129,
+   "lng": -111.773052,
+   "updated": 1796523582000
+  },
+  {
+   "bearing": "305",
+   "lat": 41.129515,
+   "lng": -111.773958,
+   "updated": 1796523590000
+  },
+  {
+   "bearing": "81",
+   "lat": 41.256037,
+   "lng": -111.832584,
+   "updated": 1796523576000
+  },
+  {
+   "bearing": "278",
+   "lat": 41.261297,
+   "lng": -111.723394,
+   "updated": 1796523589000
   }
  ],
  "stations": [
@@ -185,35 +203,35 @@
   },
   {
    "name": "I-84 @ MP 97 Peterson",
-   "air": 32.83,
+   "air": 32.94,
    "surface": 34.2,
    "status": "Damp",
-   "gust": 10.52,
+   "gust": 9.64,
    "lat": 41.114,
    "lng": -111.7631,
-   "updated": 1796522400000,
+   "updated": 1796523000000,
    "ice": false
   },
   {
    "name": "I-84 @ Weber Canyon",
-   "air": 29.4,
+   "air": 28.99,
    "surface": 32.4,
    "status": "Slushy",
-   "gust": 5.7,
+   "gust": 7.45,
    "lat": 41.1379,
    "lng": -111.8868,
-   "updated": 1796522400000,
+   "updated": 1796523000000,
    "ice": false
   },
   {
    "name": "North Ogden Divide",
-   "air": 27.73,
-   "surface": 26.7,
+   "air": 27.94,
+   "surface": 27.4,
    "status": "",
    "gust": 0,
    "lat": 41.3205,
    "lng": -111.8993,
-   "updated": 1796522400000,
+   "updated": 1796523000000,
    "ice": false
   },
   {
@@ -221,65 +239,65 @@
    "air": 22.14,
    "surface": 22.1,
    "status": "",
-   "gust": 10.06,
+   "gust": 9.69,
    "lat": 41.37884,
    "lng": -111.7841,
-   "updated": 1796522400000,
+   "updated": 1796523000000,
    "ice": false
   },
   {
    "name": "SR-167 @ Trappers Loop",
-   "air": 28.07,
-   "surface": 30,
+   "air": 28.08,
+   "surface": 29.8,
    "status": "Damp",
    "gust": 0,
    "lat": 41.2058,
    "lng": -111.8166,
-   "updated": 1796522400000,
+   "updated": 1796523000000,
    "ice": true
   },
   {
    "name": "SR-39 @ MP 14 Pineview Dam",
-   "air": 32.48,
-   "surface": 33.3,
+   "air": 32.95,
+   "surface": 34.3,
    "status": "Wet",
    "gust": 0,
    "lat": 41.2537,
    "lng": -111.8413,
-   "updated": 1796522400000,
+   "updated": 1796523000000,
    "ice": false
   },
   {
    "name": "SR-39 @ MP 17.5 Huntsville",
-   "air": 33.37,
+   "air": 33.22,
    "surface": 33.6,
    "status": "Wet",
-   "gust": 14.69,
+   "gust": 13.81,
    "lat": 41.24793,
    "lng": -111.77576,
-   "updated": 1796522400000,
+   "updated": 1796523000000,
    "ice": false
   },
   {
    "name": "SR-39 @ MP 46 Monte Cristo",
-   "air": 19.13,
+   "air": 19.2,
    "surface": null,
    "status": "",
-   "gust": 8.57,
+   "gust": 6.71,
    "lat": 41.4446,
    "lng": -111.5056,
-   "updated": 1796522400000,
+   "updated": 1796523000000,
    "ice": false
   },
   {
    "name": "US-89 @ MP 406 Weber River",
-   "air": 32.97,
-   "surface": 34,
+   "air": 32.9,
+   "surface": 34.2,
    "status": "Wet",
-   "gust": 7.67,
+   "gust": 4.38,
    "lat": 41.1351,
    "lng": -111.91205,
-   "updated": 1796522400000,
+   "updated": 1796523000000,
    "ice": false
   }
  ],
