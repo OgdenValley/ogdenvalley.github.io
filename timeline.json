@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-05T23:50:22.727Z",
+ "updated": "2026-12-06T00:03:55.031Z",
  "items": [
+  {
+   "t": 1796515435030,
+   "src": "UDOT",
+   "text": "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate: icy spots · none (snow)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1796515435030,
+   "src": "UDOT road sensor",
+   "text": "I-84 @ Weber Canyon: pavement 32°F, slushy. Watch for ice.",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1796514622726,
    "src": "UDOT",
@@ -390,7 +404,7 @@
   "cond": {
    "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln#327": "wet · none",
    "US-89 From Lagoon to Jct. SR-193#330": "wet · none",
-   "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate#331": "patchy snow · none",
+   "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate#331": "icy spots · none",
    "US-89 From Jct. SR-193 to I-84#332": "wet · none",
    "SR-39 Ogden to Jct. SR-167 Trappers Loop#333": "wet · none",
    "SR-158 to Powder Mountain#334": "slushy · none",
@@ -404,7 +418,7 @@
   "ice": {
    "I-84 @ MP 91 Devils Gate": 0,
    "I-84 @ MP 97 Peterson": 0,
-   "I-84 @ Weber Canyon": 0,
+   "I-84 @ Weber Canyon": 1,
    "North Ogden Divide": 0,
    "SR-158 @ MP 11.5 Powder Mountain": 1,
    "SR-167 @ Trappers Loop": 1,
