@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:17:31.304Z",
+ "updated": "2026-12-06T19:45:20.854Z",
  "items": [
   {
    "t": 1796583624628,
@@ -355,13 +355,6 @@
    "t": 1796500519446,
    "src": "UDOT road sensor",
    "text": "I-84 @ Weber Canyon: pavement 32°F, wet. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796499920357,
-   "src": "UDOT road sensor",
-   "text": "SR-167 @ Trappers Loop: pavement 32°F, wet. Watch for ice.",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
