@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T09:35:15.552Z",
+ "updated": "2026-12-06T09:40:19.809Z",
  "items": [
   {
    "t": 1796545047282,
@@ -453,20 +453,6 @@
    "t": 1796463918575,
    "src": "UDOT road sensor",
    "text": "SR-39 @ MP 17.5 Huntsville: pavement 32°F, wet. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796463318688,
-   "src": "UDOT road sensor",
-   "text": "I-84 @ Weber Canyon: pavement 32°F, wet. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796463318688,
-   "src": "UDOT road sensor",
-   "text": "US-89 @ MP 406 Weber River: pavement 32°F, slushy. Watch for ice.",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
