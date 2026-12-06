@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:00:24.629Z",
+ "updated": "2026-12-06T19:05:18.881Z",
  "items": [
   {
    "t": 1796583624628,
@@ -374,7 +374,6 @@
   },
   "al": {},
   "cond": {
-   "I-84 I-15 Jct at Riverdale to SR-89#426": "Dry · none",
    "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln#327": "Dry · none",
    "US-89 From Lagoon to Jct. SR-193#330": "Dry · none",
    "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate#331": "wet · none",
@@ -384,7 +383,8 @@
    "SR-167 Trappers Loop I-84 to Huntsville#335": "wet · none",
    "SR-226 to Snowbasin#336": "wet · none",
    "I-84 SR-167 at Mountain Green to Morgan#337": "Dry · none",
-   "I-84 Uintah Jct to Jct SR-167 at Mountain Green#338": "Dry · none"
+   "I-84 Uintah Jct to Jct SR-167 at Mountain Green#338": "Dry · none",
+   "I-84 I-15 Jct at Riverdale to SR-89#426": "Dry · none"
   },
   "pass": {},
   "ice": {
