@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:25:16.565Z",
+ "updated": "2026-12-06T17:30:37.468Z",
  "items": [
   {
    "t": 1796570251923,
@@ -315,20 +315,6 @@
    "text": "SR-167 Trappers Loop I-84 to Huntsville: wet · none (snow)",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796491519126,
-   "src": "National Weather Service",
-   "text": "Winter Weather Advisory until Sat 11:00 PM · Wasatch Back; Bear Lake and Bear River Valley; Southwest Wyoming",
-   "kind": "weather",
-   "link": "https://www.weather.gov/slc/"
-  },
-  {
-   "t": 1796491519126,
-   "src": "National Weather Service",
-   "text": "Winter Weather Advisory until Sat 11:00 PM · Wasatch Mountains I-80 North; Wasatch Mountains South of I-80; Central Mountains",
-   "kind": "weather",
-   "link": "https://www.weather.gov/slc/"
   }
  ],
  "seen": {
