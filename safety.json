@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-06T05:50:15.303Z",
- "weather": [
-  {
-   "event": "Winter Weather Advisory",
-   "severity": "Moderate",
-   "headline": "Winter Weather Advisory issued December 5 at 10:34PM MST until December 5 at 11:00PM MST by NWS Salt Lake City UT",
-   "area": "Wasatch Back; Bear Lake and Bear River Valley; Wasatch Mountains I-80 North; Wasatch Mountains South of I-80; Central Mountains; Southwest Wyoming",
-   "starts": "2026-12-05T22:34:00-07:00",
-   "ends": "2026-12-05T23:00:00-07:00",
-   "text": "Precipitation will continue to taper off tonight across the Wasatch\nMountains, central Utah mountains, Wasatch Back, Bear River Valley,\nand southwest Wyoming. Very little or no additional accumulation is\nexpected.",
-   "instruction": "",
-   "link": "https://forecast.weather.gov/MapClick.php?lat=41.3013&lon=-111.8219",
-   "source": "National Weather Service"
-  }
- ],
+ "updated": "2026-12-06T06:00:19.616Z",
+ "weather": [],
  "fires": [],
  "city": [],
  "status": {
