@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:07:30.336Z",
+ "updated": "2026-12-06T19:17:14.326Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -908,16 +908,6 @@
      "desc": "Gun, hunting and outdoor show. Details at rockymountaingunshows.com. From the Weber County Golden Spike Event Center calendar.",
      "url": "https://www.rockymountaingunshows.com",
      "src": "Ogden Valley Information and Events"
-    },
-    {
-     "s": 1796490000000,
-     "e": 1796497200000,
-     "t": "Metaphysical Mini Market",
-     "loc": "1708 E 5550 S, Suites 17 & 18, South Ogden, UT 84403",
-     "allDay": false,
-     "desc": "Dec 5-6. Check the event page for hours.",
-     "url": "https://www.facebook.com/events/1580793577136768/",
-     "src": "OVE events sweep, Nov. 4, 2026"
     },
     {
      "s": 1796504400000,
