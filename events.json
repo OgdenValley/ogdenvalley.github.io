@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T06:17:12.495Z",
+ "updated": "2026-12-06T07:17:14.369Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -890,15 +890,6 @@
      "src": "Ogden Area Events (Visit Ogden)"
     },
     {
-     "s": 1796439600000,
-     "e": 1796453940000,
-     "t": "Busy",
-     "loc": "",
-     "allDay": false,
-     "desc": "",
-     "url": ""
-    },
-    {
      "s": 1796482800000,
      "e": 1796511600000,
      "t": "Piano Prep Recital - 136",
@@ -912,21 +903,11 @@
      "s": 1796486400000,
      "e": 1796515200000,
      "t": "Rocky Mountain Gun Show",
-     "loc": "Golden Spike Event Center",
+     "loc": "Golden Spike Event Center, 1000 N 1200 W, Ogden, UT 84404",
      "allDay": false,
-     "desc": "Rocky Mountain Gun Shows offers something for every outdoor adventurer, gun enthusiast, and hunter. Experience one of the largest gun shows in the beehive state. Thousands of fellow gun enthusiasts join to share our passion for gun rights and unique displayed products.",
-     "url": "https://www.rockymountaingunshows.com/",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796490000000,
-     "e": 1796493600000,
-     "t": "Faux Stained Glass Ornaments",
-     "loc": "966 W 12th St, Ogden, UT, 84404",
-     "allDay": false,
-     "desc": "Join us at the Ogden Nature Center to create a faux stained-glass masterpiece! Local artist Olivia Roundy will walk you through how to make a beautiful translucent ornament in this hour-long workshop.\nDon't know what faux stained-glass is? Just take a peek at the Visitor Center and Education Building windows at the nature center! Not only are these artworks adorable (many made by 3rd graders from Greenwood Charter) but they help wildlife! Having something in the window reduces bird strikes by limiting the reflections that confuse birds. It's truly the intersection of art, nature, and science!\n",
-     "url": "https://fareharbor.com/embeds/book/ogdennaturecenter/items/768706/availability/-57218824/book/?full-items=yes&flow=1351112",
-     "src": "Ogden Area Events (Visit Ogden)"
+     "desc": "Gun, hunting and outdoor show. Details at rockymountaingunshows.com. From the Weber County Golden Spike Event Center calendar.",
+     "url": "https://www.rockymountaingunshows.com",
+     "src": "Ogden Valley Information and Events"
     },
     {
      "s": 1796490000000,
@@ -937,36 +918,6 @@
      "desc": "Dec 5-6. Check the event page for hours.",
      "url": "https://www.facebook.com/events/1580793577136768/",
      "src": "OVE events sweep, Nov. 4, 2026"
-    },
-    {
-     "s": 1796497200000,
-     "e": 1796500800000,
-     "t": "Faux Stained Glass Ornaments",
-     "loc": "966 W 12th St, Ogden, UT, 84404",
-     "allDay": false,
-     "desc": "Join us at the Ogden Nature Center to create a faux stained-glass masterpiece! Local artist Olivia Roundy will walk you through how to make a beautiful translucent ornament in this hour-long workshop.\nDon't know what faux stained-glass is? Just take a peek at the Visitor Center and Education Building windows at the nature center! Not only are these artworks adorable (many made by 3rd graders from Greenwood Charter) but they help wildlife! Having something in the window reduces bird strikes by limiting the reflections that confuse birds. It's truly the intersection of art, nature, and science!\n",
-     "url": "https://fareharbor.com/embeds/book/ogdennaturecenter/items/768706/availability/-57218824/book/?full-items=yes&flow=1351112",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796497200000,
-     "e": 1796526000000,
-     "t": "Holiday Art Market",
-     "loc": "Studio 2580, Eccles Art Center, 2580 Jefferson Ave, Ogden UT 84401",
-     "allDay": false,
-     "desc": "Kick off your holiday shopping with eight area artists on December 4th (12-8 pm) and 5th (12-6:30 pm) at Studio 2580 behind the Eccles Art Center. You'll find handcrafted jewelry, pottery, paintings, metal art, and other unique items for that special person or yourself. The Holiday Art Market will also feature a Japanese model train display that you won't want to miss.",
-     "url": "",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796497200000,
-     "e": 1796503500000,
-     "t": "Julie Moffitt Ballet School's The Nutcracker Ballet",
-     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
-     "allDay": false,
-     "desc": "It's the one event, the one time a year ... It's the Nutcracker! Be part of America's favorite holiday celebration and tradition...and journey with Clara as she travels to the Sugar Plum Fairy's Castle to the Land of the Sweets dancing to the beautiful and captivating music of Tchaikovsky. \"The Nutcracker Ballet\" is the height of the holiday tradition where families and friends of all ages will be delighted with Julie Moffitt Ballet School's performance where it is always new and always magical. Join us in the JMBS Nutcracker Ballet and step into the holiday tradition generations have loved. I",
-     "url": "https://ogdenpet.com/events/category/series/jmbs-nutcracker-2026-1/peerys-egyptian-theater/",
-     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1796504400000,
@@ -980,26 +931,6 @@
     },
     {
      "s": 1796518800000,
-     "e": 1796533200000,
-     "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
-     "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
-     "url": "www.TheCarriageEstablishment.com",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796518800000,
-     "e": 1796525100000,
-     "t": "Julie Moffitt Ballet School's The Nutcracker Ballet",
-     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
-     "allDay": false,
-     "desc": "It's the one event, the one time a year ... It's the Nutcracker! Be part of America's favorite holiday celebration and tradition...and journey with Clara as she travels to the Sugar Plum Fairy's Castle to the Land of the Sweets dancing to the beautiful and captivating music of Tchaikovsky. \"The Nutcracker Ballet\" is the height of the holiday tradition where families and friends of all ages will be delighted with Julie Moffitt Ballet School's performance where it is always new and always magical. Join us in the JMBS Nutcracker Ballet and step into the holiday tradition generations have loved. I",
-     "url": "https://ogdenpet.com/events/category/series/jmbs-nutcracker-2026-1/peerys-egyptian-theater/",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796518800000,
      "e": 1796526000000,
      "t": "Free live music & ice cream at Z's Sweets",
      "loc": "Z's Sweets, 3920 Washington Blvd., Ogden",
@@ -1010,13 +941,13 @@
     },
     {
      "s": 1796522400000,
-     "e": 1796527800000,
-     "t": "Joy to the World! A Sacred Celebration",
-     "loc": "Browning Center at Weber State, 3848 Harrison Blvd, Ogden, UT 84403",
+     "e": 1796529600000,
+     "t": "Joy to the World - Austad",
+     "loc": "",
      "allDay": false,
-     "desc": "Experience the magic of Christmas with Grammy-nominated violinist Jenny Oaks Baker and her accomplished children, musical ensemble Family Four, in a heartwarming, Christ-centered holiday show featuring Tony Award-Winning Soprano Lisa Hopkins Seegmiller. Enjoy captivating and cherished Christmas carols arranged by Emmy Award-winning composer Kurt Bestor, inspiring script by New York Times best-selling author Jason F. Wright, and moving narration and powerful vocals by baritone Preston Yates. Returning by popular demand are vibrant performances by local ballet companies and Scariff Locklier Leon",
-     "url": "https://www.facebook.com/events/27833916432910040/",
-     "src": "Ogden Area Events (Visit Ogden)"
+     "desc": "",
+     "url": "",
+     "src": "Treehouse Children's Museum"
     },
     {
      "s": 1796522400000,
@@ -1027,16 +958,6 @@
      "desc": "Free. Every Saturday.",
      "url": "",
      "src": "Weekly regular"
-    },
-    {
-     "s": 1796524200000,
-     "e": 1796533200000,
-     "t": "A Christmas Story: The Musical",
-     "loc": "The Ziegfeld Theater, 3934 Washington Blvd., Ogden, UT 84403",
-     "allDay": false,
-     "desc": "Ralphie Parker wants just one thing for Christmas: an Official Red Ryder Carbine-Action 200-Shot Range Model Air Rifle. Based on the beloved holiday film, A Christmas Story: The Musical brings the leg lamp, the pink bunny suit, the triple-dog-dare and Ralphie's larger-than-life daydreams to the stage at The Ziegfeld Theater in a big, bright and hilarious holiday celebration. Music and lyrics by Benj Pasek and Justin Paul (Dear Evan Hansen, La La Land), book by Joseph Robinette, directed by Morgan Parry. Rated G and perfect for the whole family.\n\nPerformances: Dec. 4, 5, 7, 11, 12, 14, 17, 18, ",
-     "url": "https://www.zigarts.com/shows/christmas-story",
-     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1796572800000,
@@ -1938,6 +1859,16 @@
      "src": "Ogden Area Events (Visit Ogden)"
     },
     {
+     "s": 1797710400000,
+     "e": 1797718500000,
+     "t": "Imagine Ballet Theatre Presents: The Nutcracker",
+     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Join us for the holiday tradition of Clara dancing through her meeting of the Rat King, the Snow Queen, and finally into land of the Sugarplum Fairy. Raymond Van Mason choreographed Imagine Ballet Theatre's Production of The Nutcracker in 2007, which has been in Ogden for 19 years now. The show features local community dancers, guest artists spanning the Wasatch Front, and live music from the New American Philharmonic Orchestra.\n\nAct quick, this is the last year to see the current version of the set before the new design arrives for next year's 20th anniversary!\n\nAges 3+ are welcome.",
+     "url": "https://ogdenpet.com/events/category/series/imagine-ballet-theatres-the-nutcracker-2026/peerys-egyptian-theater/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
      "s": 1797714000000,
      "e": 1797721200000,
      "t": "Craft n Cry",
@@ -1959,6 +1890,26 @@
     },
     {
      "s": 1797728400000,
+     "e": 1797742800000,
+     "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+     "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
+     "url": "www.TheCarriageEstablishment.com",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1797728400000,
+     "e": 1797736500000,
+     "t": "Imagine Ballet Theatre Presents: The Nutcracker",
+     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Join us for the holiday tradition of Clara dancing through her meeting of the Rat King, the Snow Queen, and finally into land of the Sugarplum Fairy. Raymond Van Mason choreographed Imagine Ballet Theatre's Production of The Nutcracker in 2007, which has been in Ogden for 19 years now. The show features local community dancers, guest artists spanning the Wasatch Front, and live music from the New American Philharmonic Orchestra.\n\nAct quick, this is the last year to see the current version of the set before the new design arrives for next year's 20th anniversary!\n\nAges 3+ are welcome.",
+     "url": "https://ogdenpet.com/events/category/series/imagine-ballet-theatres-the-nutcracker-2026/peerys-egyptian-theater/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1797728400000,
      "e": 1797735600000,
      "t": "Free live music & ice cream at Z's Sweets",
      "loc": "Z's Sweets, 3920 Washington Blvd., Ogden",
@@ -1966,6 +1917,16 @@
      "desc": "Free shows, all ages. Every Thursday, Friday and Saturday.",
      "url": "",
      "src": "Weekly regular"
+    },
+    {
+     "s": 1797732000000,
+     "e": 1797735600000,
+     "t": "He is Born | Family Nativity Concert",
+     "loc": "Austad Auditorium, Weber State University, 3750 Harrison Blvd, Ogden, UT 84408",
+     "allDay": false,
+     "desc": "\"He is Born\" is a family-focused, Christ-centered concert experience that tells the nativity story with epic, cinematic music. Soloists play the different roles of the nativity, including: Mary, Joseph, Gabriel, Simeon, Shepherds, King Herod, and more. \"He is Born\" brings the community together to tell the nativity story in a brand new way for our kids to experience.",
+     "url": "https://www.brendanchildmusic.com/he-is-born",
+     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1797732000000,
@@ -1988,6 +1949,46 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1797733800000,
+     "e": 1797742800000,
+     "t": "A Christmas Story: The Musical",
+     "loc": "The Ziegfeld Theater, 3934 Washington Blvd., Ogden, UT 84403",
+     "allDay": false,
+     "desc": "Ralphie Parker wants just one thing for Christmas: an Official Red Ryder Carbine-Action 200-Shot Range Model Air Rifle. Based on the beloved holiday film, A Christmas Story: The Musical brings the leg lamp, the pink bunny suit, the triple-dog-dare and Ralphie's larger-than-life daydreams to the stage at The Ziegfeld Theater in a big, bright and hilarious holiday celebration. Music and lyrics by Benj Pasek and Justin Paul (Dear Evan Hansen, La La Land), book by Joseph Robinette, directed by Morgan Parry. Rated G and perfect for the whole family.\n\nPerformances: Dec. 4, 5, 7, 11, 12, 14, 17, 18, ",
+     "url": "https://www.zigarts.com/shows/christmas-story",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1797786000000,
+     "e": 1797793200000,
+     "t": "Yule Tea Social",
+     "loc": "Wild Shape Bakery, 2856 Washington Blvd, Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Step into a little Winter Wonderland with us! Our next tea social will be a celebration of coziness, creativity, and community on the longest night of the year… a beautiful moment of pausing, reflecting, and looking toward the return of the light. ✨\n\nMenu:\n-Pine Needle Tea\n-Mint Hot Chocolate\n-Swiss Roll Cake\n——Chocolate and citrus\n\nWe will have tarot readings and everyone will make a small Yule log to take home.\n\nEveryone is invited to dress up in your favorite winter-fantasy or whimsical seasonal outfit. Think sparkles, cloaks, snow-queen dresses, cozy forest-witch vibes, or anything that ma",
+     "url": "https://cello-guitar-zjnc.squarespace.com/config/pages/67ff04fec2e2ec04205e4f97",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1797814800000,
+     "e": 1797829200000,
+     "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+     "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
+     "url": "www.TheCarriageEstablishment.com",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1797823800000,
+     "e": 1797828300000,
+     "t": "Candlelight: Christmas Carols on Strings",
+     "loc": "The Monarch, 455 25th Street, Ogden, Utah 84401",
+     "allDay": false,
+     "desc": "Experience Christmas Carols on Strings's most iconic music in a new light at The Monarch. Surrounded by the warm glow of thousands of candles, a string quartet brings unforgettable music from 12 Days of Christmas, Angels from the Realms of Glory, Angels We Have Heard On High to life in a 60-minute concert.\nThis concert experience is a tribute. It is not linked, endorsed or sponsored by the artist, his heirs or his official representatives.",
+     "url": "https://feverup.com/m/402749",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
      "s": 1797897600000,
      "e": 1797904800000,
      "t": "Busy",
@@ -1995,6 +1996,16 @@
      "allDay": false,
      "desc": "",
      "url": ""
+    },
+    {
+     "s": 1797901200000,
+     "e": 1797915600000,
+     "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+     "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
+     "url": "www.TheCarriageEstablishment.com",
+     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1797901200000,
@@ -2007,6 +2018,16 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1797906600000,
+     "e": 1797915600000,
+     "t": "A Christmas Story: The Musical",
+     "loc": "The Ziegfeld Theater, 3934 Washington Blvd., Ogden, UT 84403",
+     "allDay": false,
+     "desc": "Ralphie Parker wants just one thing for Christmas: an Official Red Ryder Carbine-Action 200-Shot Range Model Air Rifle. Based on the beloved holiday film, A Christmas Story: The Musical brings the leg lamp, the pink bunny suit, the triple-dog-dare and Ralphie's larger-than-life daydreams to the stage at The Ziegfeld Theater in a big, bright and hilarious holiday celebration. Music and lyrics by Benj Pasek and Justin Paul (Dear Evan Hansen, La La Land), book by Joseph Robinette, directed by Morgan Parry. Rated G and perfect for the whole family.\n\nPerformances: Dec. 4, 5, 7, 11, 12, 14, 17, 18, ",
+     "url": "https://www.zigarts.com/shows/christmas-story",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
      "s": 1797910200000,
      "e": 1797922800000,
      "t": "Country Dancing",
@@ -2017,6 +2038,76 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1797971400000,
+     "e": 1797975000000,
+     "t": "Gentle Movements",
+     "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "This vibrant low-impact class combines gentle yoga, strength and stretch, guided dance, and meditation. Presented as a combined approach, selected activities help the body with balance, dexterity, strength, and circulation.",
+     "url": "https://weberpl.events.mylibrary.digital/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1797987600000,
+     "e": 1798002000000,
+     "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+     "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
+     "url": "www.TheCarriageEstablishment.com",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1797991200000,
+     "e": 1797998400000,
+     "t": "The Johnson Files: An Improvised Christmas",
+     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Get in the Christmas spirit with a night of completely improvised comedy, built entirely from audience suggestions. Shaun Johnson, creator of The Johnson Files, and his hilarious friends create a brand-new show every time, bringing quick wit, big laughs, and plenty of festive surprises. It’s a family-friendly evening of spontaneous holiday fun you’ll never see the same way twice.\n\nAges 5+ are welcome.",
+     "url": "https://ogdenpet.com/event/the-johnson-files-an-improvised-christmas-2026/peerys-egyptian-theater/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1798045200000,
+     "e": 1798052400000,
+     "t": "Muppet Christmas Carol Sing-Along",
+     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Join us on December 23, 2026 for a ‘sing-along pajama party’ viewing of ‘The Muppet Christmas Carol’ on the big screen at the beautiful, historic Peery's Egyptian Theater in Ogden. We’ll have lyric sheets to help you sing along!\n\nWeber State Alumni, Weber Human Services – AmeriCorps Seniors, and Ogden City is sponsoring this event. The cost is only $10 a person (including all taxes & fees). All proceeds will go back to Christmas Village to help us add more exciting displays.",
+     "url": "https://ogdenpet.com/events/category/series/muppet-christmas-carol-sing-along-2026-1/peerys-egyptian-theater/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1798072200000,
+     "e": 1798079400000,
+     "t": "Muppet Christmas Carol Sing-Along",
+     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Join us on December 23, 2026 for a ‘sing-along pajama party’ viewing of ‘The Muppet Christmas Carol’ on the big screen at the beautiful, historic Peery's Egyptian Theater in Ogden. We’ll have lyric sheets to help you sing along!\n\nWeber State Alumni, Weber Human Services – AmeriCorps Seniors, and Ogden City is sponsoring this event. The cost is only $10 a person (including all taxes & fees). All proceeds will go back to Christmas Village to help us add more exciting displays.",
+     "url": "https://ogdenpet.com/events/category/series/muppet-christmas-carol-sing-along-2026-1/peerys-egyptian-theater/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1798074000000,
+     "e": 1798088400000,
+     "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+     "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
+     "url": "www.TheCarriageEstablishment.com",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1798075800000,
+     "e": 1798079400000,
+     "t": "Yoga",
+     "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Our certified instructor will provide an invigorating workout and help improve mental wellness. This low-impact activity promotes relaxation and helps reduce stress. Don’t forget your yoga mat!",
+     "url": "https://weberpl.events.mylibrary.digital/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
      "s": 1798083000000,
      "e": 1798095600000,
      "t": "Country Dancing",
@@ -2025,6 +2116,26 @@
      "desc": "Swing and line dancing, lessons 8:30-9 p.m., $6, all ages. Every Monday, Wednesday and Thursday.",
      "url": "",
      "src": "Weekly regular"
+    },
+    {
+     "s": 1798155000000,
+     "e": 1798158600000,
+     "t": "Ogden City Landmarks Commission",
+     "loc": "2549 Washington Blvd., City Council Chambers, Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Ogden City Landmarks Commission",
+     "url": "http://www.ogdencity.com/index.php?module=ibcms&fxn=plan.main",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1798160400000,
+     "e": 1798174800000,
+     "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+     "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
+     "url": "www.TheCarriageEstablishment.com",
+     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1798160400000,
@@ -2058,6 +2169,16 @@
     },
     {
      "s": 1798246800000,
+     "e": 1798261200000,
+     "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+     "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
+     "url": "www.TheCarriageEstablishment.com",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1798246800000,
      "e": 1798254000000,
      "t": "Free live music & ice cream at Z's Sweets",
      "loc": "Z's Sweets, 3920 Washington Blvd., Ogden",
@@ -2077,6 +2198,16 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1798252200000,
+     "e": 1798259400000,
+     "t": "BYU Ballroom Dance Co",
+     "loc": "Browning Center at Weber State, 3848 Harrison Blvd, Ogden, UT 84403",
+     "allDay": false,
+     "desc": "BYU brings its ballroom dance program to Ogden for a Monday night of spectacle, color, and motion that shines all the way to the back row. Thirty-two dancers move as one across the stage, and the whole show runs at the pace and scale of an international tour.",
+     "url": "https://www.onstageogden.org/show-item/byu-ballroom-dance-2027/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
      "s": 1798318800000,
      "e": 1798326000000,
      "t": "Craft n Cry",
@@ -2085,6 +2216,16 @@
      "desc": "Bring a craft project and chat with other creatives. Free, every Saturday.",
      "url": "",
      "src": "Weekly regular"
+    },
+    {
+     "s": 1798333200000,
+     "e": 1798347600000,
+     "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+     "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
+     "url": "www.TheCarriageEstablishment.com",
+     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1798333200000,
@@ -2116,6 +2257,26 @@
      "url": ""
     },
     {
+     "s": 1798419600000,
+     "e": 1798434000000,
+     "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+     "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
+     "url": "www.TheCarriageEstablishment.com",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1798506000000,
+     "e": 1798520400000,
+     "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+     "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
+     "url": "www.TheCarriageEstablishment.com",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
      "s": 1798506000000,
      "e": 1798513200000,
      "t": "Mystic Mondays: tarot readings",
@@ -2136,6 +2297,46 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1798576200000,
+     "e": 1798579800000,
+     "t": "Gentle Movements",
+     "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "This vibrant low-impact class combines gentle yoga, strength and stretch, guided dance, and meditation. Presented as a combined approach, selected activities help the body with balance, dexterity, strength, and circulation.",
+     "url": "https://weberpl.events.mylibrary.digital/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1798592400000,
+     "e": 1798606800000,
+     "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+     "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
+     "url": "www.TheCarriageEstablishment.com",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1798678800000,
+     "e": 1798693200000,
+     "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+     "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
+     "url": "www.TheCarriageEstablishment.com",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1798680600000,
+     "e": 1798684200000,
+     "t": "Yoga",
+     "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Our certified instructor will provide an invigorating workout and help improve mental wellness. This low-impact activity promotes relaxation and helps reduce stress. Don’t forget your yoga mat!",
+     "url": "https://weberpl.events.mylibrary.digital/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
      "s": 1798687800000,
      "e": 1798700400000,
      "t": "Country Dancing",
@@ -2144,6 +2345,16 @@
      "desc": "Swing and line dancing, lessons 8:30-9 p.m., $6, all ages. Every Monday, Wednesday and Thursday.",
      "url": "",
      "src": "Weekly regular"
+    },
+    {
+     "s": 1798765200000,
+     "e": 1798779600000,
+     "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+     "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
+     "url": "www.TheCarriageEstablishment.com",
+     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1798765200000,
@@ -2174,6 +2385,16 @@
      "desc": "R&B, hip hop, Southern country and soul line dancing, $10 or free for members. Every Friday.",
      "url": "",
      "src": "Weekly regular"
+    },
+    {
+     "s": 1798851600000,
+     "e": 1798862400000,
+     "t": "Ogden's First Friday Art Stroll",
+     "loc": "Downtown Ogden",
+     "allDay": false,
+     "desc": "Ogden's First Friday Art Stroll is held the first Friday of the month from 6-9 PM, Ogden’s First Friday Art Stroll is abuzz year ‘round with exciting exhibit openings, artist receptions and live music of all genres in venues and in the streets. As the art stroll becomes the virtual front porch of Ogden, those that venture here are treated to great art, an atmosphere of camaraderie and inclusion and amazing night life; small town feel, big city offerings.\n\nEnjoy your journey. We hope you are inspired, delighted and challenged along the way.",
+     "url": "http://www.ogdencityarts.org",
+     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1798851600000,
@@ -2246,6 +2467,36 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1799181000000,
+     "e": 1799184600000,
+     "t": "Gentle Movements",
+     "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "This vibrant low-impact class combines gentle yoga, strength and stretch, guided dance, and meditation. Presented as a combined approach, selected activities help the body with balance, dexterity, strength, and circulation.",
+     "url": "https://weberpl.events.mylibrary.digital/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1799280000000,
+     "e": 1799294400000,
+     "t": "Ogden City Planning Commission Meeting",
+     "loc": "2549 Washington Blvd., Council Chambers, 3rd floor, Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Ogden City Planning Commission",
+     "url": "http://www.ogdencity.com/index.php?module=ibcms&fxn=plan.main",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1799285400000,
+     "e": 1799289000000,
+     "t": "Yoga",
+     "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Our certified instructor will provide an invigorating workout and help improve mental wellness. This low-impact activity promotes relaxation and helps reduce stress. Don’t forget your yoga mat!",
+     "url": "https://weberpl.events.mylibrary.digital/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
      "s": 1799292600000,
      "e": 1799305200000,
      "t": "Country Dancing",
@@ -2264,6 +2515,16 @@
      "desc": "Free shows, all ages. Every Thursday, Friday and Saturday.",
      "url": "",
      "src": "Weekly regular"
+    },
+    {
+     "s": 1799375400000,
+     "e": 1799382600000,
+     "t": "Rachmaninoff's Symphony No 3",
+     "loc": "Browning Center at Weber State, 3848 Harrison Blvd, Ogden, UT 84403",
+     "allDay": false,
+     "desc": "The Utah Symphony performs Rachmaninoff’s sweeping Third Symphony alongside Bernstein and Bolcom in a program built to move you, whether you know the music or not. From the first blazing notes of the Candide Overture to the lush final pages of the Rachmaninoff, this is an evening that takes you from pure joy to deep emotional sweep with a discovery in between.",
+     "url": "https://www.onstageogden.org/show-item/rachmaninoff-symphony-no-3/",
+     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1799379000000,
@@ -2798,96 +3059,6 @@
     "allDay": true,
     "desc": "Join us in celebrating the creativity, talent, and hard work of our graduating art and design students at this capstone showcase. Featuring a diverse range of projects and artistic perspectives, the exhibition highlights the innovative work students have developed throughout their academic journey and offers a glimpse into the next generation of artists and designers.",
     "url": "https://www.weber.edu/shawgallery/upcoming.html",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1796486400000,
-    "e": 1796515200000,
-    "t": "Rocky Mountain Gun Show",
-    "loc": "Golden Spike Event Center",
-    "allDay": false,
-    "desc": "Rocky Mountain Gun Shows offers something for every outdoor adventurer, gun enthusiast, and hunter. Experience one of the largest gun shows in the beehive state. Thousands of fellow gun enthusiasts join to share our passion for gun rights and unique displayed products.",
-    "url": "https://www.rockymountaingunshows.com/",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1796490000000,
-    "e": 1796493600000,
-    "t": "Faux Stained Glass Ornaments",
-    "loc": "966 W 12th St, Ogden, UT, 84404",
-    "allDay": false,
-    "desc": "Join us at the Ogden Nature Center to create a faux stained-glass masterpiece! Local artist Olivia Roundy will walk you through how to make a beautiful translucent ornament in this hour-long workshop.\nDon't know what faux stained-glass is? Just take a peek at the Visitor Center and Education Building windows at the nature center! Not only are these artworks adorable (many made by 3rd graders from Greenwood Charter) but they help wildlife! Having something in the window reduces bird strikes by limiting the reflections that confuse birds. It's truly the intersection of art, nature, and science!\n",
-    "url": "https://fareharbor.com/embeds/book/ogdennaturecenter/items/768706/availability/-57218824/book/?full-items=yes&flow=1351112",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1796497200000,
-    "e": 1796500800000,
-    "t": "Faux Stained Glass Ornaments",
-    "loc": "966 W 12th St, Ogden, UT, 84404",
-    "allDay": false,
-    "desc": "Join us at the Ogden Nature Center to create a faux stained-glass masterpiece! Local artist Olivia Roundy will walk you through how to make a beautiful translucent ornament in this hour-long workshop.\nDon't know what faux stained-glass is? Just take a peek at the Visitor Center and Education Building windows at the nature center! Not only are these artworks adorable (many made by 3rd graders from Greenwood Charter) but they help wildlife! Having something in the window reduces bird strikes by limiting the reflections that confuse birds. It's truly the intersection of art, nature, and science!\n",
-    "url": "https://fareharbor.com/embeds/book/ogdennaturecenter/items/768706/availability/-57218824/book/?full-items=yes&flow=1351112",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1796497200000,
-    "e": 1796526000000,
-    "t": "Holiday Art Market",
-    "loc": "Studio 2580, Eccles Art Center, 2580 Jefferson Ave, Ogden UT 84401",
-    "allDay": false,
-    "desc": "Kick off your holiday shopping with eight area artists on December 4th (12-8 pm) and 5th (12-6:30 pm) at Studio 2580 behind the Eccles Art Center. You'll find handcrafted jewelry, pottery, paintings, metal art, and other unique items for that special person or yourself. The Holiday Art Market will also feature a Japanese model train display that you won't want to miss.",
-    "url": "",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1796497200000,
-    "e": 1796503500000,
-    "t": "Julie Moffitt Ballet School's The Nutcracker Ballet",
-    "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
-    "allDay": false,
-    "desc": "It's the one event, the one time a year ... It's the Nutcracker! Be part of America's favorite holiday celebration and tradition...and journey with Clara as she travels to the Sugar Plum Fairy's Castle to the Land of the Sweets dancing to the beautiful and captivating music of Tchaikovsky. \"The Nutcracker Ballet\" is the height of the holiday tradition where families and friends of all ages will be delighted with Julie Moffitt Ballet School's performance where it is always new and always magical. Join us in the JMBS Nutcracker Ballet and step into the holiday tradition generations have loved. I",
-    "url": "https://ogdenpet.com/events/category/series/jmbs-nutcracker-2026-1/peerys-egyptian-theater/",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1796518800000,
-    "e": 1796533200000,
-    "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
-    "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
-    "url": "www.TheCarriageEstablishment.com",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1796518800000,
-    "e": 1796525100000,
-    "t": "Julie Moffitt Ballet School's The Nutcracker Ballet",
-    "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
-    "allDay": false,
-    "desc": "It's the one event, the one time a year ... It's the Nutcracker! Be part of America's favorite holiday celebration and tradition...and journey with Clara as she travels to the Sugar Plum Fairy's Castle to the Land of the Sweets dancing to the beautiful and captivating music of Tchaikovsky. \"The Nutcracker Ballet\" is the height of the holiday tradition where families and friends of all ages will be delighted with Julie Moffitt Ballet School's performance where it is always new and always magical. Join us in the JMBS Nutcracker Ballet and step into the holiday tradition generations have loved. I",
-    "url": "https://ogdenpet.com/events/category/series/jmbs-nutcracker-2026-1/peerys-egyptian-theater/",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1796522400000,
-    "e": 1796527800000,
-    "t": "Joy to the World! A Sacred Celebration",
-    "loc": "Browning Center at Weber State, 3848 Harrison Blvd, Ogden, UT 84403",
-    "allDay": false,
-    "desc": "Experience the magic of Christmas with Grammy-nominated violinist Jenny Oaks Baker and her accomplished children, musical ensemble Family Four, in a heartwarming, Christ-centered holiday show featuring Tony Award-Winning Soprano Lisa Hopkins Seegmiller. Enjoy captivating and cherished Christmas carols arranged by Emmy Award-winning composer Kurt Bestor, inspiring script by New York Times best-selling author Jason F. Wright, and moving narration and powerful vocals by baritone Preston Yates. Returning by popular demand are vibrant performances by local ballet companies and Scariff Locklier Leon",
-    "url": "https://www.facebook.com/events/27833916432910040/",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1796524200000,
-    "e": 1796533200000,
-    "t": "A Christmas Story: The Musical",
-    "loc": "The Ziegfeld Theater, 3934 Washington Blvd., Ogden, UT 84403",
-    "allDay": false,
-    "desc": "Ralphie Parker wants just one thing for Christmas: an Official Red Ryder Carbine-Action 200-Shot Range Model Air Rifle. Based on the beloved holiday film, A Christmas Story: The Musical brings the leg lamp, the pink bunny suit, the triple-dog-dare and Ralphie's larger-than-life daydreams to the stage at The Ziegfeld Theater in a big, bright and hilarious holiday celebration. Music and lyrics by Benj Pasek and Justin Paul (Dear Evan Hansen, La La Land), book by Joseph Robinette, directed by Morgan Parry. Rated G and perfect for the whole family.\n\nPerformances: Dec. 4, 5, 7, 11, 12, 14, 17, 18, ",
-    "url": "https://www.zigarts.com/shows/christmas-story",
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
@@ -3498,6 +3669,346 @@
     "allDay": false,
     "desc": "Join us for some FREE family fun!\n\nWinterFest is here! Come celebrate Ogden's holiday season with games, activities, and crafts. Rumor has it, Santa's coming to town.\n\nHanukkah\nWinter Solstice\nLas Posadas\nKwanzaa\nLunar New Year\nChristmas",
     "url": "https://www.facebook.com/events/2205779760317384",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1797710400000,
+    "e": 1797718500000,
+    "t": "Imagine Ballet Theatre Presents: The Nutcracker",
+    "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Join us for the holiday tradition of Clara dancing through her meeting of the Rat King, the Snow Queen, and finally into land of the Sugarplum Fairy. Raymond Van Mason choreographed Imagine Ballet Theatre's Production of The Nutcracker in 2007, which has been in Ogden for 19 years now. The show features local community dancers, guest artists spanning the Wasatch Front, and live music from the New American Philharmonic Orchestra.\n\nAct quick, this is the last year to see the current version of the set before the new design arrives for next year's 20th anniversary!\n\nAges 3+ are welcome.",
+    "url": "https://ogdenpet.com/events/category/series/imagine-ballet-theatres-the-nutcracker-2026/peerys-egyptian-theater/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1797728400000,
+    "e": 1797742800000,
+    "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+    "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
+    "url": "www.TheCarriageEstablishment.com",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1797728400000,
+    "e": 1797736500000,
+    "t": "Imagine Ballet Theatre Presents: The Nutcracker",
+    "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Join us for the holiday tradition of Clara dancing through her meeting of the Rat King, the Snow Queen, and finally into land of the Sugarplum Fairy. Raymond Van Mason choreographed Imagine Ballet Theatre's Production of The Nutcracker in 2007, which has been in Ogden for 19 years now. The show features local community dancers, guest artists spanning the Wasatch Front, and live music from the New American Philharmonic Orchestra.\n\nAct quick, this is the last year to see the current version of the set before the new design arrives for next year's 20th anniversary!\n\nAges 3+ are welcome.",
+    "url": "https://ogdenpet.com/events/category/series/imagine-ballet-theatres-the-nutcracker-2026/peerys-egyptian-theater/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1797732000000,
+    "e": 1797735600000,
+    "t": "He is Born | Family Nativity Concert",
+    "loc": "Austad Auditorium, Weber State University, 3750 Harrison Blvd, Ogden, UT 84408",
+    "allDay": false,
+    "desc": "\"He is Born\" is a family-focused, Christ-centered concert experience that tells the nativity story with epic, cinematic music. Soloists play the different roles of the nativity, including: Mary, Joseph, Gabriel, Simeon, Shepherds, King Herod, and more. \"He is Born\" brings the community together to tell the nativity story in a brand new way for our kids to experience.",
+    "url": "https://www.brendanchildmusic.com/he-is-born",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1797733800000,
+    "e": 1797742800000,
+    "t": "A Christmas Story: The Musical",
+    "loc": "The Ziegfeld Theater, 3934 Washington Blvd., Ogden, UT 84403",
+    "allDay": false,
+    "desc": "Ralphie Parker wants just one thing for Christmas: an Official Red Ryder Carbine-Action 200-Shot Range Model Air Rifle. Based on the beloved holiday film, A Christmas Story: The Musical brings the leg lamp, the pink bunny suit, the triple-dog-dare and Ralphie's larger-than-life daydreams to the stage at The Ziegfeld Theater in a big, bright and hilarious holiday celebration. Music and lyrics by Benj Pasek and Justin Paul (Dear Evan Hansen, La La Land), book by Joseph Robinette, directed by Morgan Parry. Rated G and perfect for the whole family.\n\nPerformances: Dec. 4, 5, 7, 11, 12, 14, 17, 18, ",
+    "url": "https://www.zigarts.com/shows/christmas-story",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1797786000000,
+    "e": 1797793200000,
+    "t": "Yule Tea Social",
+    "loc": "Wild Shape Bakery, 2856 Washington Blvd, Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Step into a little Winter Wonderland with us! Our next tea social will be a celebration of coziness, creativity, and community on the longest night of the year… a beautiful moment of pausing, reflecting, and looking toward the return of the light. ✨\n\nMenu:\n-Pine Needle Tea\n-Mint Hot Chocolate\n-Swiss Roll Cake\n——Chocolate and citrus\n\nWe will have tarot readings and everyone will make a small Yule log to take home.\n\nEveryone is invited to dress up in your favorite winter-fantasy or whimsical seasonal outfit. Think sparkles, cloaks, snow-queen dresses, cozy forest-witch vibes, or anything that ma",
+    "url": "https://cello-guitar-zjnc.squarespace.com/config/pages/67ff04fec2e2ec04205e4f97",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1797814800000,
+    "e": 1797829200000,
+    "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+    "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
+    "url": "www.TheCarriageEstablishment.com",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1797823800000,
+    "e": 1797828300000,
+    "t": "Candlelight: Christmas Carols on Strings",
+    "loc": "The Monarch, 455 25th Street, Ogden, Utah 84401",
+    "allDay": false,
+    "desc": "Experience Christmas Carols on Strings's most iconic music in a new light at The Monarch. Surrounded by the warm glow of thousands of candles, a string quartet brings unforgettable music from 12 Days of Christmas, Angels from the Realms of Glory, Angels We Have Heard On High to life in a 60-minute concert.\nThis concert experience is a tribute. It is not linked, endorsed or sponsored by the artist, his heirs or his official representatives.",
+    "url": "https://feverup.com/m/402749",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1797901200000,
+    "e": 1797915600000,
+    "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+    "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
+    "url": "www.TheCarriageEstablishment.com",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1797906600000,
+    "e": 1797915600000,
+    "t": "A Christmas Story: The Musical",
+    "loc": "The Ziegfeld Theater, 3934 Washington Blvd., Ogden, UT 84403",
+    "allDay": false,
+    "desc": "Ralphie Parker wants just one thing for Christmas: an Official Red Ryder Carbine-Action 200-Shot Range Model Air Rifle. Based on the beloved holiday film, A Christmas Story: The Musical brings the leg lamp, the pink bunny suit, the triple-dog-dare and Ralphie's larger-than-life daydreams to the stage at The Ziegfeld Theater in a big, bright and hilarious holiday celebration. Music and lyrics by Benj Pasek and Justin Paul (Dear Evan Hansen, La La Land), book by Joseph Robinette, directed by Morgan Parry. Rated G and perfect for the whole family.\n\nPerformances: Dec. 4, 5, 7, 11, 12, 14, 17, 18, ",
+    "url": "https://www.zigarts.com/shows/christmas-story",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1797971400000,
+    "e": 1797975000000,
+    "t": "Gentle Movements",
+    "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "This vibrant low-impact class combines gentle yoga, strength and stretch, guided dance, and meditation. Presented as a combined approach, selected activities help the body with balance, dexterity, strength, and circulation.",
+    "url": "https://weberpl.events.mylibrary.digital/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1797987600000,
+    "e": 1798002000000,
+    "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+    "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
+    "url": "www.TheCarriageEstablishment.com",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1797991200000,
+    "e": 1797998400000,
+    "t": "The Johnson Files: An Improvised Christmas",
+    "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Get in the Christmas spirit with a night of completely improvised comedy, built entirely from audience suggestions. Shaun Johnson, creator of The Johnson Files, and his hilarious friends create a brand-new show every time, bringing quick wit, big laughs, and plenty of festive surprises. It’s a family-friendly evening of spontaneous holiday fun you’ll never see the same way twice.\n\nAges 5+ are welcome.",
+    "url": "https://ogdenpet.com/event/the-johnson-files-an-improvised-christmas-2026/peerys-egyptian-theater/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1798045200000,
+    "e": 1798052400000,
+    "t": "Muppet Christmas Carol Sing-Along",
+    "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Join us on December 23, 2026 for a ‘sing-along pajama party’ viewing of ‘The Muppet Christmas Carol’ on the big screen at the beautiful, historic Peery's Egyptian Theater in Ogden. We’ll have lyric sheets to help you sing along!\n\nWeber State Alumni, Weber Human Services – AmeriCorps Seniors, and Ogden City is sponsoring this event. The cost is only $10 a person (including all taxes & fees). All proceeds will go back to Christmas Village to help us add more exciting displays.",
+    "url": "https://ogdenpet.com/events/category/series/muppet-christmas-carol-sing-along-2026-1/peerys-egyptian-theater/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1798072200000,
+    "e": 1798079400000,
+    "t": "Muppet Christmas Carol Sing-Along",
+    "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Join us on December 23, 2026 for a ‘sing-along pajama party’ viewing of ‘The Muppet Christmas Carol’ on the big screen at the beautiful, historic Peery's Egyptian Theater in Ogden. We’ll have lyric sheets to help you sing along!\n\nWeber State Alumni, Weber Human Services – AmeriCorps Seniors, and Ogden City is sponsoring this event. The cost is only $10 a person (including all taxes & fees). All proceeds will go back to Christmas Village to help us add more exciting displays.",
+    "url": "https://ogdenpet.com/events/category/series/muppet-christmas-carol-sing-along-2026-1/peerys-egyptian-theater/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1798074000000,
+    "e": 1798088400000,
+    "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+    "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
+    "url": "www.TheCarriageEstablishment.com",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1798075800000,
+    "e": 1798079400000,
+    "t": "Yoga",
+    "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Our certified instructor will provide an invigorating workout and help improve mental wellness. This low-impact activity promotes relaxation and helps reduce stress. Don’t forget your yoga mat!",
+    "url": "https://weberpl.events.mylibrary.digital/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1798155000000,
+    "e": 1798158600000,
+    "t": "Ogden City Landmarks Commission",
+    "loc": "2549 Washington Blvd., City Council Chambers, Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Ogden City Landmarks Commission",
+    "url": "http://www.ogdencity.com/index.php?module=ibcms&fxn=plan.main",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1798160400000,
+    "e": 1798174800000,
+    "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+    "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
+    "url": "www.TheCarriageEstablishment.com",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1798246800000,
+    "e": 1798261200000,
+    "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+    "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
+    "url": "www.TheCarriageEstablishment.com",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1798252200000,
+    "e": 1798259400000,
+    "t": "BYU Ballroom Dance Co",
+    "loc": "Browning Center at Weber State, 3848 Harrison Blvd, Ogden, UT 84403",
+    "allDay": false,
+    "desc": "BYU brings its ballroom dance program to Ogden for a Monday night of spectacle, color, and motion that shines all the way to the back row. Thirty-two dancers move as one across the stage, and the whole show runs at the pace and scale of an international tour.",
+    "url": "https://www.onstageogden.org/show-item/byu-ballroom-dance-2027/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1798333200000,
+    "e": 1798347600000,
+    "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+    "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
+    "url": "www.TheCarriageEstablishment.com",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1798419600000,
+    "e": 1798434000000,
+    "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+    "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
+    "url": "www.TheCarriageEstablishment.com",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1798506000000,
+    "e": 1798520400000,
+    "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+    "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
+    "url": "www.TheCarriageEstablishment.com",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1798576200000,
+    "e": 1798579800000,
+    "t": "Gentle Movements",
+    "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "This vibrant low-impact class combines gentle yoga, strength and stretch, guided dance, and meditation. Presented as a combined approach, selected activities help the body with balance, dexterity, strength, and circulation.",
+    "url": "https://weberpl.events.mylibrary.digital/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1798592400000,
+    "e": 1798606800000,
+    "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+    "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
+    "url": "www.TheCarriageEstablishment.com",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1798678800000,
+    "e": 1798693200000,
+    "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+    "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
+    "url": "www.TheCarriageEstablishment.com",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1798680600000,
+    "e": 1798684200000,
+    "t": "Yoga",
+    "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Our certified instructor will provide an invigorating workout and help improve mental wellness. This low-impact activity promotes relaxation and helps reduce stress. Don’t forget your yoga mat!",
+    "url": "https://weberpl.events.mylibrary.digital/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1798765200000,
+    "e": 1798779600000,
+    "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+    "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
+    "url": "www.TheCarriageEstablishment.com",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1798851600000,
+    "e": 1798862400000,
+    "t": "Ogden's First Friday Art Stroll",
+    "loc": "Downtown Ogden",
+    "allDay": false,
+    "desc": "Ogden's First Friday Art Stroll is held the first Friday of the month from 6-9 PM, Ogden’s First Friday Art Stroll is abuzz year ‘round with exciting exhibit openings, artist receptions and live music of all genres in venues and in the streets. As the art stroll becomes the virtual front porch of Ogden, those that venture here are treated to great art, an atmosphere of camaraderie and inclusion and amazing night life; small town feel, big city offerings.\n\nEnjoy your journey. We hope you are inspired, delighted and challenged along the way.",
+    "url": "http://www.ogdencityarts.org",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1799181000000,
+    "e": 1799184600000,
+    "t": "Gentle Movements",
+    "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "This vibrant low-impact class combines gentle yoga, strength and stretch, guided dance, and meditation. Presented as a combined approach, selected activities help the body with balance, dexterity, strength, and circulation.",
+    "url": "https://weberpl.events.mylibrary.digital/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1799280000000,
+    "e": 1799294400000,
+    "t": "Ogden City Planning Commission Meeting",
+    "loc": "2549 Washington Blvd., Council Chambers, 3rd floor, Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Ogden City Planning Commission",
+    "url": "http://www.ogdencity.com/index.php?module=ibcms&fxn=plan.main",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1799285400000,
+    "e": 1799289000000,
+    "t": "Yoga",
+    "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Our certified instructor will provide an invigorating workout and help improve mental wellness. This low-impact activity promotes relaxation and helps reduce stress. Don’t forget your yoga mat!",
+    "url": "https://weberpl.events.mylibrary.digital/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1799375400000,
+    "e": 1799382600000,
+    "t": "Rachmaninoff's Symphony No 3",
+    "loc": "Browning Center at Weber State, 3848 Harrison Blvd, Ogden, UT 84403",
+    "allDay": false,
+    "desc": "The Utah Symphony performs Rachmaninoff’s sweeping Third Symphony alongside Bernstein and Bolcom in a program built to move you, whether you know the music or not. From the first blazing notes of the Candide Overture to the lush final pages of the Rachmaninoff, this is an evening that takes you from pure joy to deep emotional sweep with a discovery in between.",
+    "url": "https://www.onstageogden.org/show-item/rachmaninoff-symphony-no-3/",
     "src": "Ogden Area Events (Visit Ogden)"
    }
   ],

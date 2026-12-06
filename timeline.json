@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:15:16.651Z",
+ "updated": "2026-12-06T07:17:30.871Z",
  "items": [
   {
    "t": 1796539517346,
@@ -496,13 +496,6 @@
    "src": "UDOT",
    "text": "SR-226 to Snowbasin: icy spots · none (snow)",
    "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796454918568,
-   "src": "UDOT road sensor",
-   "text": "SR-167 @ Trappers Loop: pavement 32°F, wet. Watch for ice.",
-   "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
