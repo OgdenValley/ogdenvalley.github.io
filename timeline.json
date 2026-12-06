@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T11:05:17.461Z",
+ "updated": "2026-12-06T11:55:20.483Z",
  "items": [
   {
    "t": 1796545047282,
@@ -413,27 +413,6 @@
    "text": "I-84 @ MP 91 Devils Gate: pavement 32°F, ice. Watch for ice.",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796471719369,
-   "src": "UDOT road sensor",
-   "text": "SR-39 @ MP 17.5 Huntsville: pavement 31°F, wet. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796471719369,
-   "src": "National Weather Service",
-   "text": "Winter Weather Advisory until Sun 5:00 AM · Wasatch Mountains I-80 North; Wasatch Mountains South of I-80; Western Uinta Mountains; Wasatch Plateau/Book Cliffs; Cen",
-   "kind": "weather",
-   "link": "https://www.weather.gov/slc/"
-  },
-  {
-   "t": 1796471719369,
-   "src": "National Weather Service",
-   "text": "Winter Weather Advisory until Sun 5:00 AM · Wasatch Back; Bear Lake and Bear River Valley; Southwest Wyoming",
-   "kind": "weather",
-   "link": "https://www.weather.gov/slc/"
   }
  ],
  "seen": {
@@ -465,7 +444,7 @@
    "SR-158 @ MP 11.5 Powder Mountain": 1,
    "SR-167 @ Trappers Loop": 0,
    "SR-39 @ MP 14 Pineview Dam": 1,
-   "SR-39 @ MP 17.5 Huntsville": 1,
+   "SR-39 @ MP 17.5 Huntsville": 0,
    "SR-39 @ MP 46 Monte Cristo": 0,
    "US-89 @ MP 406 Weber River": 1
   },
