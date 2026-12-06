@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:50:15.281Z",
+ "updated": "2026-12-06T13:20:16.087Z",
  "items": [
   {
    "t": 1796545047282,
@@ -336,20 +336,6 @@
    "text": "Weber County forecast: Saturday good · Sunday good · Monday good, voluntary action",
    "kind": "air",
    "link": "https://air.utah.gov/forecast.php?id=hv"
-  },
-  {
-   "t": 1796476689280,
-   "src": "UDOT",
-   "text": "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate: patchy snow · none (snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796476689280,
-   "src": "UDOT",
-   "text": "SR-39 Ogden to Jct. SR-167 Trappers Loop: slushy · none (snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
