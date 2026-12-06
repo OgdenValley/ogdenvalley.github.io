@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:05:21.153Z",
+ "updated": "2026-12-06T23:55:15.116Z",
  "items": [
   {
    "t": 1796583624628,
@@ -293,20 +293,6 @@
    "src": "UDOT road sensor",
    "text": "I-84 @ Weber Canyon: pavement 32°F, slushy. Watch for ice.",
    "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796514622726,
-   "src": "UDOT",
-   "text": "I-84 Uintah Jct to Jct SR-167 at Mountain Green: wet · none (snow)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796514622726,
-   "src": "UDOT",
-   "text": "I-84 I-15 Jct at Riverdale to SR-89: wet · none (snow)",
-   "kind": "road",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
