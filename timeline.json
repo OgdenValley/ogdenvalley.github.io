@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T16:17:29.146Z",
+ "updated": "2026-12-06T17:17:26.557Z",
  "items": [
   {
    "t": 1796570251923,
@@ -329,13 +329,6 @@
    "text": "Winter Weather Advisory until Sat 11:00 PM · Wasatch Mountains I-80 North; Wasatch Mountains South of I-80; Central Mountains",
    "kind": "weather",
    "link": "https://www.weather.gov/slc/"
-  },
-  {
-   "t": 1796490923588,
-   "src": "UDOT road sensor",
-   "text": "SR-167 @ Trappers Loop: pavement 31°F, damp. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
