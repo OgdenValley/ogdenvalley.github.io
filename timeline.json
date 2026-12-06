@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:45:20.854Z",
+ "updated": "2026-12-06T20:00:23.033Z",
  "items": [
   {
    "t": 1796583624628,
@@ -349,13 +349,6 @@
    "src": "UDOT",
    "text": "US-89 From Jct. SR-193 to I-84: wet · none (snow)",
    "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796500519446,
-   "src": "UDOT road sensor",
-   "text": "I-84 @ Weber Canyon: pavement 32°F, wet. Watch for ice.",
-   "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
