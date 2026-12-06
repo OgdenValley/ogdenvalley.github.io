@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T00:01:56.060Z",
+ "updated": "2026-12-06T02:17:18.498Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -907,26 +907,6 @@
      "desc": "Kick off your holiday shopping with eight area artists on December 4th (12-8 pm) and 5th (12-6:30 pm) at Studio 2580 behind the Eccles Art Center. You'll find handcrafted jewelry, pottery, paintings, metal art, and other unique items for that special person or yourself. The Holiday Art Market will also feature a Japanese model train display that you won't want to miss.",
      "url": "",
      "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796430600000,
-     "e": 1796436000000,
-     "t": "Historic 25th Street Walking Tour",
-     "loc": "Ogden Union Station, 2501 Wall Ave, Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Join local expert, Rich Koski, as he takes you on a guided walk from Union Station to the Monarch Building in the Nine Rails Creative District.\n\nEarly Weber County and Ogden history including the role of the fur traders and mountain men establishing the first European-American settlement in Utah.\n\nAmong the historical facts and anecdotes provided by your guide you’ll learn about:\n\nArrival of the Mormon Pioneers and establishment of Ogden as an agricultural community.\nOgden’s emergence as the Crossroads of the West following the completion of the Transcontinental Railroad and an overview of the",
-     "url": "https://www.visitogden.com/things-to-do/guided-tours/guided-tour/",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796430600000,
-     "e": 1796436000000,
-     "t": "Steppin' The Ogden Way dance class",
-     "loc": "Marshall White Center, 222 28th Street, Ogden",
-     "allDay": false,
-     "desc": "R&B, hip hop, Southern country and soul line dancing, $10 or free for members. Every Friday.",
-     "url": "",
-     "src": "Weekly regular"
     },
     {
      "s": 1796432400000,
@@ -2947,16 +2927,6 @@
     "allDay": false,
     "desc": "Kick off your holiday shopping with eight area artists on December 4th (12-8 pm) and 5th (12-6:30 pm) at Studio 2580 behind the Eccles Art Center. You'll find handcrafted jewelry, pottery, paintings, metal art, and other unique items for that special person or yourself. The Holiday Art Market will also feature a Japanese model train display that you won't want to miss.",
     "url": "",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1796430600000,
-    "e": 1796436000000,
-    "t": "Historic 25th Street Walking Tour",
-    "loc": "Ogden Union Station, 2501 Wall Ave, Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Join local expert, Rich Koski, as he takes you on a guided walk from Union Station to the Monarch Building in the Nine Rails Creative District.\n\nEarly Weber County and Ogden history including the role of the fur traders and mountain men establishing the first European-American settlement in Utah.\n\nAmong the historical facts and anecdotes provided by your guide you’ll learn about:\n\nArrival of the Mormon Pioneers and establishment of Ogden as an agricultural community.\nOgden’s emergence as the Crossroads of the West following the completion of the Transcontinental Railroad and an overview of the",
-    "url": "https://www.visitogden.com/things-to-do/guided-tours/guided-tour/",
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
