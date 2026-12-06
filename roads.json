@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:05:20.980Z",
+ "updated": "2026-12-06T12:10:16.504Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1796558616000,
+   "updated": 1796558915000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796558616000,
+   "updated": 1796558915000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796558616000,
+   "updated": 1796558915000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -157,20 +157,7 @@
   }
  ],
  "alerts": [],
- "plows": [
-  {
-   "bearing": "178",
-   "lat": 41.260442,
-   "lng": -111.71127,
-   "updated": 1796558687000
-  },
-  {
-   "bearing": "16",
-   "lat": 41.367139,
-   "lng": -111.782626,
-   "updated": 1796558667000
-  }
- ],
+ "plows": [],
  "stations": [
   {
    "name": "I-84 @ MP 91 Devils Gate",
@@ -298,9 +285,9 @@
    "name": "I-84 Whites Valley",
    "road": "I-84 Blue Creek Summit to Tremonton",
    "elev": 5295,
-   "surface": 23,
+   "surface": 25,
    "status": "Dry",
-   "air": 18,
+   "air": 21,
    "closures": [],
    "seasonal": ""
   },
@@ -338,7 +325,7 @@
    "name": "SR-226 Snowbasin",
    "road": "SR-226 to Snowbasin",
    "elev": 6600,
-   "surface": 25,
+   "surface": 26,
    "status": "Dry",
    "air": 22,
    "closures": [],
@@ -348,7 +335,7 @@
    "name": "SR-167 Trappers Loop Summit",
    "road": "SR-167 Trappers Loop I-84 to Huntsville",
    "elev": 6050,
-   "surface": 25,
+   "surface": 26,
    "status": "Dry",
    "air": 22,
    "closures": [],
