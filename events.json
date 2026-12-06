@@ -1,18 +1,9 @@
 {
- "updated": "2026-12-06T03:17:15.799Z",
+ "updated": "2026-12-06T04:17:15.943Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
    "events": [
-    {
-     "s": 1796432400000,
-     "e": 1796443200000,
-     "t": "Marshall Lee Live",
-     "loc": "American Legion Post 129 Ogden Valley, Huntsville, UT",
-     "allDay": false,
-     "desc": "Live music at American Legion Post 129 Ogden Valley. Source: Facebook event.",
-     "url": ""
-    },
     {
      "s": 1796493600000,
      "e": 1796504400000,
@@ -82,19 +73,19 @@
     {
      "s": 1796950800000,
      "e": 1796958000000,
-     "t": "Huntsville Planning Commission: Powder Beach rezone public hearing",
-     "loc": "Huntsville Town Hall, 7474 E 200 S, Huntsville, UT 84317",
+     "t": "Wolf Creek Water & Sewer Improvement District: board meeting and public hearing",
+     "loc": "Eden Park Community Center (Bowery), 2100 N 5600 E, Eden, UT 84310",
      "allDay": false,
-     "desc": "Public hearing on rezoning the Powder Beach parcels from Residential to Recreation. The Planning Commission recommends; the Town Council votes later. Zoom link at huntsvilleutah.gov when available. Source: Huntsville Town.",
+     "desc": "Board meeting and public hearing. Agenda not posted yet (last December's hearing covered the next year's budget and annual report). In person or by Zoom - call the district office for the link. Source: Wolf Creek Water & Sewer Improvement District Facebook event; utah.gov/pmn.",
      "url": ""
     },
     {
      "s": 1796950800000,
      "e": 1796958000000,
-     "t": "Wolf Creek Water & Sewer Improvement District: board meeting and public hearing",
-     "loc": "Eden Park Community Center (Bowery), 2100 N 5600 E, Eden, UT 84310",
+     "t": "Huntsville Planning Commission: Powder Beach rezone public hearing",
+     "loc": "Huntsville Town Hall, 7474 E 200 S, Huntsville, UT 84317",
      "allDay": false,
-     "desc": "Board meeting and public hearing. Agenda not posted yet (last December's hearing covered the next year's budget and annual report). In person or by Zoom - call the district office for the link. Source: Wolf Creek Water & Sewer Improvement District Facebook event; utah.gov/pmn.",
+     "desc": "Public hearing on rezoning the Powder Beach parcels from Residential to Recreation. The Planning Commission recommends; the Town Council votes later. Zoom link at huntsvilleutah.gov when available. Source: Huntsville Town.",
      "url": ""
     },
     {
@@ -900,62 +891,12 @@
     },
     {
      "s": 1796432400000,
-     "e": 1796443200000,
-     "t": "Artist Factory: Holiday Origami with Rebecca Pletsch",
-     "loc": "Studio 32 in the Monarch, 455 25th St, Ogden UT 84401",
-     "allDay": false,
-     "desc": "Deck the halls with handmade paper decorations! Join artist Rebecca Pletsch for a festive, family-friendly drop-in workshop where you’ll fold, cut, and create holiday decorations to take home.\n\nUsing colorful marbled papers, you’ll fold simple origami stars and ball ornaments that are fun for kids and adults alike. Then, turn ordinary white paper bags into giant snowflakes by gluing, cutting, and unfolding them to reveal large, delicate designs.\n\nInspired by origami, marbled paper traditions, and classic handmade ornaments, this workshop celebrates how simple materials can be transformed throu",
-     "url": "https://ogdencontemporaryarts-bloom.kindful.com/e/holiday-origami-with-rebecca-pletsch-1",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796432400000,
-     "e": 1796443200000,
-     "t": "Copper Ornament Class",
-     "loc": "The Local Artisan Collective, 2371 Kiesel Ave, Ogden, UT 84401",
-     "allDay": false,
-     "desc": "You’re invited to join with our annual tradition of making copper ornaments.\nWhat\nWe’ll be using simple tools and techniques to create beautiful and unique ornaments that you can cherish throughout your life. This class is family friendly for all ages.\nNo experience is necessary, and all materials will be provided. Just bring your imagination and your willingness to have some fun!\nHere are some ideas for the kinds of ornaments we’ll be making\nStars\nHearts\nAngels\nBells\nTrees\nAnd more!\nWhen\nFriday, December 4th from 6-9pm\nAges\nOpen to all family members. Children under 10 will need help from an ",
-     "url": "https://localartisancollective.com/events/copperornaments/",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796432400000,
-     "e": 1796443200000,
-     "t": "Ugly Sweater Ornament Class",
-     "loc": "The Local Artisan Collective, 2371 Kiesel Ave, Ogden, UT 84401",
-     "allDay": false,
-     "desc": "You’re invited to take a hand crocheted sweater ornament and add all the accessories to make it ugly or even uglier. This class will soon be a holiday favorite.\nWhat\nParticipants will be able to choose from sequences, pom-poms, tensile and so many other options to take a hand crafted crocheted sweater ornament and make it ugly. This class is family friendly for all ages.\nNo experience is necessary, and all materials will be provided. Just bring your imagination and your willingness to have some fun!\nWhen\nFriday, December 4th from 6pm–9pm. Drop in any time or sign up for a time slot below.\nAges",
-     "url": "https://localartisancollective.com/events/artstrolluglysweaterornament/",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796432400000,
      "e": 1796446800000,
      "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
      "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
      "allDay": false,
      "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
      "url": "www.TheCarriageEstablishment.com",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796432400000,
-     "e": 1796443200000,
-     "t": "Ogden's First Friday Art Stroll",
-     "loc": "Downtown Ogden",
-     "allDay": false,
-     "desc": "Ogden's First Friday Art Stroll is held the first Friday of the month from 6-9 PM, Ogden’s First Friday Art Stroll is abuzz year ‘round with exciting exhibit openings, artist receptions and live music of all genres in venues and in the streets. As the art stroll becomes the virtual front porch of Ogden, those that venture here are treated to great art, an atmosphere of camaraderie and inclusion and amazing night life; small town feel, big city offerings.\n\nEnjoy your journey. We hope you are inspired, delighted and challenged along the way.",
-     "url": "http://www.ogdencityarts.org",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796434200000,
-     "e": 1796441400000,
-     "t": "A Night of Music",
-     "loc": "Episcopal Church of the Good Shepherd, Iglesia Episcopal del Buen Pastor, 2374 Grant Avenue, Ogden, UT 84401",
-     "allDay": false,
-     "desc": "A Night of Music, Friday, December 4, 2026, at 6:30 pm, featuring the Tonioli Studio Children's Choir at the Episcopal Church of the Good Shepherd / Iglesia Episcopal del Buen Pastor, 2374 Grant Avenue, Ogden Utah. Voluntary donations support the Chapel Preservation Project and help unlock matching funds from the National Fund for Sacred Places.",
-     "url": "https://www.facebook.com/profile.php?id=100064520241402",
      "src": "Ogden Area Events (Visit Ogden)"
     },
     {
@@ -966,16 +907,6 @@
      "allDay": false,
      "desc": "",
      "url": ""
-    },
-    {
-     "s": 1796436000000,
-     "e": 1796443200000,
-     "t": "Friday Night Jazz",
-     "loc": "Two Bit Bistro, 2510 Washington Blvd., Ogden",
-     "allDay": false,
-     "desc": "Free show, all ages. Every Friday.",
-     "url": "",
-     "src": "Weekly regular"
     },
     {
      "s": 1796437800000,
@@ -2805,6 +2736,16 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1801711800000,
+     "e": 1801724400000,
+     "t": "Country Dancing",
+     "loc": "Neptune Skating Center, 2770 Washington Blvd., Ogden",
+     "allDay": false,
+     "desc": "Swing and line dancing, lessons 8:30-9 p.m., $6, all ages. Every Monday, Wednesday and Thursday.",
+     "url": "",
+     "src": "Weekly regular"
+    },
+    {
      "s": 1806712200000,
      "e": 1806719400000,
      "t": "Music @ the Collective with Alli Brown",
@@ -2881,62 +2822,12 @@
    },
    {
     "s": 1796432400000,
-    "e": 1796443200000,
-    "t": "Artist Factory: Holiday Origami with Rebecca Pletsch",
-    "loc": "Studio 32 in the Monarch, 455 25th St, Ogden UT 84401",
-    "allDay": false,
-    "desc": "Deck the halls with handmade paper decorations! Join artist Rebecca Pletsch for a festive, family-friendly drop-in workshop where you’ll fold, cut, and create holiday decorations to take home.\n\nUsing colorful marbled papers, you’ll fold simple origami stars and ball ornaments that are fun for kids and adults alike. Then, turn ordinary white paper bags into giant snowflakes by gluing, cutting, and unfolding them to reveal large, delicate designs.\n\nInspired by origami, marbled paper traditions, and classic handmade ornaments, this workshop celebrates how simple materials can be transformed throu",
-    "url": "https://ogdencontemporaryarts-bloom.kindful.com/e/holiday-origami-with-rebecca-pletsch-1",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1796432400000,
-    "e": 1796443200000,
-    "t": "Copper Ornament Class",
-    "loc": "The Local Artisan Collective, 2371 Kiesel Ave, Ogden, UT 84401",
-    "allDay": false,
-    "desc": "You’re invited to join with our annual tradition of making copper ornaments.\nWhat\nWe’ll be using simple tools and techniques to create beautiful and unique ornaments that you can cherish throughout your life. This class is family friendly for all ages.\nNo experience is necessary, and all materials will be provided. Just bring your imagination and your willingness to have some fun!\nHere are some ideas for the kinds of ornaments we’ll be making\nStars\nHearts\nAngels\nBells\nTrees\nAnd more!\nWhen\nFriday, December 4th from 6-9pm\nAges\nOpen to all family members. Children under 10 will need help from an ",
-    "url": "https://localartisancollective.com/events/copperornaments/",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1796432400000,
-    "e": 1796443200000,
-    "t": "Ugly Sweater Ornament Class",
-    "loc": "The Local Artisan Collective, 2371 Kiesel Ave, Ogden, UT 84401",
-    "allDay": false,
-    "desc": "You’re invited to take a hand crocheted sweater ornament and add all the accessories to make it ugly or even uglier. This class will soon be a holiday favorite.\nWhat\nParticipants will be able to choose from sequences, pom-poms, tensile and so many other options to take a hand crafted crocheted sweater ornament and make it ugly. This class is family friendly for all ages.\nNo experience is necessary, and all materials will be provided. Just bring your imagination and your willingness to have some fun!\nWhen\nFriday, December 4th from 6pm–9pm. Drop in any time or sign up for a time slot below.\nAges",
-    "url": "https://localartisancollective.com/events/artstrolluglysweaterornament/",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1796432400000,
     "e": 1796446800000,
     "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
     "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
     "allDay": false,
     "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
     "url": "www.TheCarriageEstablishment.com",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1796432400000,
-    "e": 1796443200000,
-    "t": "Ogden's First Friday Art Stroll",
-    "loc": "Downtown Ogden",
-    "allDay": false,
-    "desc": "Ogden's First Friday Art Stroll is held the first Friday of the month from 6-9 PM, Ogden’s First Friday Art Stroll is abuzz year ‘round with exciting exhibit openings, artist receptions and live music of all genres in venues and in the streets. As the art stroll becomes the virtual front porch of Ogden, those that venture here are treated to great art, an atmosphere of camaraderie and inclusion and amazing night life; small town feel, big city offerings.\n\nEnjoy your journey. We hope you are inspired, delighted and challenged along the way.",
-    "url": "http://www.ogdencityarts.org",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1796434200000,
-    "e": 1796441400000,
-    "t": "A Night of Music",
-    "loc": "Episcopal Church of the Good Shepherd, Iglesia Episcopal del Buen Pastor, 2374 Grant Avenue, Ogden, UT 84401",
-    "allDay": false,
-    "desc": "A Night of Music, Friday, December 4, 2026, at 6:30 pm, featuring the Tonioli Studio Children's Choir at the Episcopal Church of the Good Shepherd / Iglesia Episcopal del Buen Pastor, 2374 Grant Avenue, Ogden Utah. Voluntary donations support the Chapel Preservation Project and help unlock matching funds from the National Fund for Sacred Places.",
-    "url": "https://www.facebook.com/profile.php?id=100064520241402",
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
