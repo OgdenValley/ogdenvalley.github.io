@@ -1,27 +1,15 @@
 {
- "updated": "2026-12-06T05:20:19.904Z",
+ "updated": "2026-12-06T05:35:14.378Z",
  "weather": [
   {
    "event": "Winter Weather Advisory",
    "severity": "Moderate",
-   "headline": "Winter Weather Advisory issued December 5 at 10:21AM MST until December 5 at 11:00PM MST by NWS Salt Lake City UT",
-   "area": "Wasatch Back; Bear Lake and Bear River Valley; Southwest Wyoming",
-   "starts": "2026-12-05T10:21:00-07:00",
+   "headline": "Winter Weather Advisory issued December 5 at 10:34PM MST until December 5 at 11:00PM MST by NWS Salt Lake City UT",
+   "area": "Wasatch Back; Bear Lake and Bear River Valley; Wasatch Mountains I-80 North; Wasatch Mountains South of I-80; Central Mountains; Southwest Wyoming",
+   "starts": "2026-12-05T22:34:00-07:00",
    "ends": "2026-12-05T23:00:00-07:00",
-   "text": "* WHAT...Snow. Additional snow accumulations up to 3 inches.\n\n* WHERE...In Utah, Bear Lake and Bear River Valley and Wasatch Back.\nIn Wyoming, Southwest Wyoming.\n\n* WHEN...Until 11 PM MST this evening.\n\n* IMPACTS...Winter driving conditions are expected.",
-   "instruction": "Slow down and use caution while traveling. In Utah, for winter road\nconditions from the Utah Department of Transportation, visit\nhttp://www.udottraffic.utah.gov.\n\nIn Wyoming, for winter road conditions from the Wyoming Department of\nTransportation, visit http://www.wyoroad.info or dial 511.\n\nFor graphical depictions of the snowfall forecast, including Official\nNWS Forecast, High End Amount, and Low End Amount, visit\nweather.gov/slc/winter.",
-   "link": "https://forecast.weather.gov/MapClick.php?lat=41.3013&lon=-111.8219",
-   "source": "National Weather Service"
-  },
-  {
-   "event": "Winter Weather Advisory",
-   "severity": "Moderate",
-   "headline": "Winter Weather Advisory issued December 5 at 10:21AM MST until December 5 at 11:00PM MST by NWS Salt Lake City UT",
-   "area": "Wasatch Mountains I-80 North; Wasatch Mountains South of I-80; Central Mountains",
-   "starts": "2026-12-05T10:21:00-07:00",
-   "ends": "2026-12-05T23:00:00-07:00",
-   "text": "* WHAT...Snow. Additional snow accumulations of 2 to 6 inches.\n\n* WHERE...The Wasatch Mountains, and Central Mountains.\n\n* WHEN...Until 11 PM MST this evening.\n\n* IMPACTS...Winter driving conditions are expected.",
-   "instruction": "Slow down and use caution while traveling. For winter road conditions\nfrom the Utah Department of Transportation, visit\nhttp://www.udottraffic.utah.gov.\n\nFor graphical depictions of the snowfall forecast, including Official\nNWS Forecast, High End Amount, and Low End Amount, visit\nweather.gov/slc/winter.",
+   "text": "Precipitation will continue to taper off tonight across the Wasatch\nMountains, central Utah mountains, Wasatch Back, Bear River Valley,\nand southwest Wyoming. Very little or no additional accumulation is\nexpected.",
+   "instruction": "",
    "link": "https://forecast.weather.gov/MapClick.php?lat=41.3013&lon=-111.8219",
    "source": "National Weather Service"
   }
