@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:35:19.852Z",
+ "updated": "2026-12-06T17:55:18.431Z",
  "items": [
   {
    "t": 1796570251923,
@@ -293,27 +293,6 @@
    "src": "UDOT road sensor",
    "text": "SR-167 @ Trappers Loop: pavement 32°F, wet. Watch for ice.",
    "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796493021646,
-   "src": "UDOT",
-   "text": "SR-39 Ogden to Jct. SR-167 Trappers Loop: wet · none (snow)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796493021646,
-   "src": "UDOT",
-   "text": "SR-158 to Powder Mountain: slushy · none (snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796493021646,
-   "src": "UDOT",
-   "text": "SR-167 Trappers Loop I-84 to Huntsville: wet · none (snow)",
-   "kind": "road",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
