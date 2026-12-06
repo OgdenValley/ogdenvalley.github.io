@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:17:14.117Z",
+ "updated": "2026-12-06T23:17:12.882Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -871,16 +871,6 @@
      "src": "Ogden Area Events (Visit Ogden)"
     },
     {
-     "s": 1796482800000,
-     "e": 1796511600000,
-     "t": "Piano Prep Recital - 136",
-     "loc": "",
-     "allDay": false,
-     "desc": "",
-     "url": "",
-     "src": "Treehouse Children's Museum"
-    },
-    {
      "s": 1796486400000,
      "e": 1796515200000,
      "t": "Rocky Mountain Gun Show",
@@ -889,16 +879,6 @@
      "desc": "Gun, hunting and outdoor show. Details at rockymountaingunshows.com. From the Weber County Golden Spike Event Center calendar.",
      "url": "https://www.rockymountaingunshows.com",
      "src": "Ogden Valley Information and Events"
-    },
-    {
-     "s": 1796504400000,
-     "e": 1796511600000,
-     "t": "Craft n Cry",
-     "loc": "Kaffe Mercantile, 1221 26th St., Ogden",
-     "allDay": false,
-     "desc": "Bring a craft project and chat with other creatives. Free, every Saturday.",
-     "url": "",
-     "src": "Weekly regular"
     },
     {
      "s": 1796518800000,
@@ -3984,16 +3964,6 @@
    }
   ],
   "treehouse": [
-   {
-    "s": 1796482800000,
-    "e": 1796511600000,
-    "t": "Piano Prep Recital - 136",
-    "loc": "",
-    "allDay": false,
-    "desc": "",
-    "url": "",
-    "src": "Treehouse Children's Museum"
-   },
    {
     "s": 1796522400000,
     "e": 1796529600000,
