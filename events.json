@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:17:18.498Z",
+ "updated": "2026-12-06T03:17:15.799Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -899,16 +899,6 @@
      "src": "Ogden Area Events (Visit Ogden)"
     },
     {
-     "s": 1796410800000,
-     "e": 1796439600000,
-     "t": "Holiday Art Market",
-     "loc": "Studio 2580, Eccles Art Center, 2580 Jefferson Ave, Ogden UT 84401",
-     "allDay": false,
-     "desc": "Kick off your holiday shopping with eight area artists on December 4th (12-8 pm) and 5th (12-6:30 pm) at Studio 2580 behind the Eccles Art Center. You'll find handcrafted jewelry, pottery, paintings, metal art, and other unique items for that special person or yourself. The Holiday Art Market will also feature a Japanese model train display that you won't want to miss.",
-     "url": "",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
      "s": 1796432400000,
      "e": 1796443200000,
      "t": "Artist Factory: Holiday Origami with Rebecca Pletsch",
@@ -950,16 +940,6 @@
     },
     {
      "s": 1796432400000,
-     "e": 1796438700000,
-     "t": "Julie Moffitt Ballet School's The Nutcracker Ballet",
-     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
-     "allDay": false,
-     "desc": "It's the one event, the one time a year ... It's the Nutcracker! Be part of America's favorite holiday celebration and tradition...and journey with Clara as she travels to the Sugar Plum Fairy's Castle to the Land of the Sweets dancing to the beautiful and captivating music of Tchaikovsky. \"The Nutcracker Ballet\" is the height of the holiday tradition where families and friends of all ages will be delighted with Julie Moffitt Ballet School's performance where it is always new and always magical. Join us in the JMBS Nutcracker Ballet and step into the holiday tradition generations have loved. I",
-     "url": "https://ogdenpet.com/events/category/series/jmbs-nutcracker-2026-1/peerys-egyptian-theater/",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796432400000,
      "e": 1796443200000,
      "t": "Ogden's First Friday Art Stroll",
      "loc": "Downtown Ogden",
@@ -967,26 +947,6 @@
      "desc": "Ogden's First Friday Art Stroll is held the first Friday of the month from 6-9 PM, Ogden’s First Friday Art Stroll is abuzz year ‘round with exciting exhibit openings, artist receptions and live music of all genres in venues and in the streets. As the art stroll becomes the virtual front porch of Ogden, those that venture here are treated to great art, an atmosphere of camaraderie and inclusion and amazing night life; small town feel, big city offerings.\n\nEnjoy your journey. We hope you are inspired, delighted and challenged along the way.",
      "url": "http://www.ogdencityarts.org",
      "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796432400000,
-     "e": 1796439600000,
-     "t": "Free live music & ice cream at Z's Sweets",
-     "loc": "Z's Sweets, 3920 Washington Blvd., Ogden",
-     "allDay": false,
-     "desc": "Free shows, all ages. Every Thursday, Friday and Saturday.",
-     "url": "",
-     "src": "Weekly regular"
-    },
-    {
-     "s": 1796432400000,
-     "e": 1796439600000,
-     "t": "December Art Stroll at The Local Artisan Collective",
-     "loc": "2371 Kiesel Ave, Ogden, UT 84401",
-     "allDay": false,
-     "desc": "First Friday art stroll stop.",
-     "url": "https://www.facebook.com/events/2635160083570102/",
-     "src": "OVE events sweep, Nov. 4, 2026"
     },
     {
      "s": 1796434200000,
@@ -2920,16 +2880,6 @@
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
-    "s": 1796410800000,
-    "e": 1796439600000,
-    "t": "Holiday Art Market",
-    "loc": "Studio 2580, Eccles Art Center, 2580 Jefferson Ave, Ogden UT 84401",
-    "allDay": false,
-    "desc": "Kick off your holiday shopping with eight area artists on December 4th (12-8 pm) and 5th (12-6:30 pm) at Studio 2580 behind the Eccles Art Center. You'll find handcrafted jewelry, pottery, paintings, metal art, and other unique items for that special person or yourself. The Holiday Art Market will also feature a Japanese model train display that you won't want to miss.",
-    "url": "",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
     "s": 1796432400000,
     "e": 1796443200000,
     "t": "Artist Factory: Holiday Origami with Rebecca Pletsch",
@@ -2967,16 +2917,6 @@
     "allDay": false,
     "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
     "url": "www.TheCarriageEstablishment.com",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1796432400000,
-    "e": 1796438700000,
-    "t": "Julie Moffitt Ballet School's The Nutcracker Ballet",
-    "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
-    "allDay": false,
-    "desc": "It's the one event, the one time a year ... It's the Nutcracker! Be part of America's favorite holiday celebration and tradition...and journey with Clara as she travels to the Sugar Plum Fairy's Castle to the Land of the Sweets dancing to the beautiful and captivating music of Tchaikovsky. \"The Nutcracker Ballet\" is the height of the holiday tradition where families and friends of all ages will be delighted with Julie Moffitt Ballet School's performance where it is always new and always magical. Join us in the JMBS Nutcracker Ballet and step into the holiday tradition generations have loved. I",
-    "url": "https://ogdenpet.com/events/category/series/jmbs-nutcracker-2026-1/peerys-egyptian-theater/",
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
