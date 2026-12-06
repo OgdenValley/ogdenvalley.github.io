@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:05:17.804Z",
+ "updated": "2026-12-06T02:30:23.916Z",
  "items": [
   {
    "t": 1796522119012,
@@ -404,13 +404,6 @@
    "t": 1796443519408,
    "src": "UDOT road sensor",
    "text": "SR-167 @ Trappers Loop: pavement 31°F, damp. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796437519538,
-   "src": "UDOT road sensor",
-   "text": "SR-167 @ Trappers Loop: pavement 31°F, wet. Watch for ice.",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
