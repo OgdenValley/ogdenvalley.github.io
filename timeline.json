@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:00:23.033Z",
+ "updated": "2026-12-06T20:50:19.783Z",
  "items": [
   {
    "t": 1796583624628,
@@ -335,20 +335,6 @@
    "src": "UDOT road sensor",
    "text": "US-89 @ MP 406 Weber River: pavement 32°F, slushy. Watch for ice.",
    "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796503817107,
-   "src": "UDOT",
-   "text": "US-89 From Lagoon to Jct. SR-193: wet · none (snow)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796503817107,
-   "src": "UDOT",
-   "text": "US-89 From Jct. SR-193 to I-84: wet · none (snow)",
-   "kind": "road",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
