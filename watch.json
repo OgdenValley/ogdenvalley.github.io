@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05T19:17:31.519Z",
+ "updated": "2026-12-06T05:17:33.514Z",
  "needed": true,
  "since": "2026-11-10T23:20:28.151Z",
  "reasons": [
   {
    "kind": "snow",
-   "key": "snow:2026-12-05,2026-12-10,2026-12-11",
-   "text": "Snow is in the Valley forecast for Saturday, Thursday, Friday."
+   "key": "snow:2026-12-10,2026-12-11",
+   "text": "Snow is in the Valley forecast for Thursday, Friday."
   },
   {
    "kind": "freeze",
@@ -14,11 +14,11 @@
    "text": "Hard freeze: lows of 25° or colder on 7 nights, as cold as 10° Sunday night."
   }
  ],
- "forecastIssued": "2026-12-05T18:31:22+00:00",
+ "forecastIssued": "2026-12-06T04:31:27+00:00",
  "draft": {
-  "made": "2026-12-05T14:17:26.707Z",
-  "why": "New reason for a briefing: Hard freeze: lows of 25° or colder on 7 nights, as cold as 12° Sunday night.",
+  "made": "2026-12-06T05:17:33.514Z",
+  "why": "New reason for a briefing: Snow is in the Valley forecast for Thursday, Friday.",
   "image": "weather-draft.png",
-  "forecastIssued": "2026-12-05T11:56:25+00:00"
+  "forecastIssued": "2026-12-06T04:31:27+00:00"
  }
 }
