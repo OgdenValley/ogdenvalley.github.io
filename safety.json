@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:35:14.378Z",
+ "updated": "2026-12-06T05:50:15.303Z",
  "weather": [
   {
    "event": "Winter Weather Advisory",
@@ -15,19 +15,10 @@
   }
  ],
  "fires": [],
- "city": [
-  {
-   "title": "1350 N from Liberty Ave. to 1300 N",
-   "link": "https://www.ogdencity.gov/AlertCenter.aspx?AID=2104",
-   "date": 1796519845000,
-   "text": "Emergency Water Shutdown",
-   "source": "Ogden City Alerts",
-   "sourceLink": "https://www.ogdencity.gov/AlertCenter.aspx"
-  }
- ],
+ "city": [],
  "status": {
   "weather": "ok",
   "fires": "ok",
-  "Ogden City Alerts": "failed"
+  "Ogden City Alerts": "ok"
  }
 }
