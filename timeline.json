@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-07T15:35:20.116Z",
+ "updated": "2026-12-07T16:17:36.671Z",
  "items": [
+  {
+   "t": 1796660256671,
+   "src": "Utah Air Quality",
+   "text": "Weber County forecast: Monday good, voluntary action · Tuesday moderate, voluntary action · Wednesday moderate, voluntary action",
+   "kind": "air",
+   "link": "https://air.utah.gov/forecast.php?id=hv"
+  },
   {
    "t": 1796648717396,
    "src": "UDOT",
@@ -124,15 +131,15 @@
   "cond": {
    "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln#327": "Dry · none",
    "US-89 From Lagoon to Jct. SR-193#330": "Dry · none",
-   "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate#331": "Dry · none",
    "US-89 From Jct. SR-193 to I-84#332": "Dry · none",
    "SR-39 Ogden to Jct. SR-167 Trappers Loop#333": "Dry · none",
+   "SR-226 to Snowbasin#336": "wet · none",
+   "I-84 Uintah Jct to Jct SR-167 at Mountain Green#338": "Dry · none",
+   "I-84 I-15 Jct at Riverdale to SR-89#426": "Dry · none",
+   "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate#331": "Dry · none",
    "SR-158 to Powder Mountain#334": "Dry · none",
    "SR-167 Trappers Loop I-84 to Huntsville#335": "Dry · none",
-   "SR-226 to Snowbasin#336": "wet · none",
-   "I-84 SR-167 at Mountain Green to Morgan#337": "Dry · none",
-   "I-84 Uintah Jct to Jct SR-167 at Mountain Green#338": "Dry · none",
-   "I-84 I-15 Jct at Riverdale to SR-89#426": "Dry · none"
+   "I-84 SR-167 at Mountain Green to Morgan#337": "Dry · none"
   },
   "pass": {},
   "ice": {
@@ -148,6 +155,6 @@
    "US-89 @ MP 406 Weber River": 0
   },
   "nws": {},
-  "air": "December 6, 2026 5:05 PM|Good/Unrestricted,Good/Voluntary,Moderate/Voluntary"
+  "air": "December 7, 2026 8:27 AM|Good/Voluntary,Moderate/Voluntary,Moderate/Voluntary"
  }
 }
