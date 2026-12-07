@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:17:20.216Z",
+ "updated": "2026-12-07T17:17:24.215Z",
  "meetings": [
   {
    "body": "Ogden Valley City Council",
@@ -60,7 +60,7 @@
     "date": "2026-12-06"
    },
    "water": {
-    "value": 5.8,
+    "value": 5.9,
     "date": "2026-12-06"
    },
    "link": "https://wcc.sc.egov.usda.gov/nwcc/site?sitenum=634",
@@ -80,7 +80,7 @@
   "Huntsville Town Council": "ok",
   "Weber County Commission": "ok",
   "Huntsville Town website": "ok",
-  "snow": "failed",
+  "snow": "ok",
   "pineview": "ok"
  }
 }
