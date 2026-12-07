@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T06:45:17.878Z",
+ "updated": "2026-12-07T08:20:15.759Z",
  "items": [
   {
    "t": 1796608516739,
@@ -91,55 +91,6 @@
    "text": "Weber County forecast: Sunday good · Monday good, voluntary action · Tuesday moderate, voluntary action",
    "kind": "air",
    "link": "https://air.utah.gov/forecast.php?id=hv"
-  },
-  {
-   "t": 1796545047282,
-   "src": "UDOT",
-   "text": "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln: icy spots · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796545047282,
-   "src": "UDOT",
-   "text": "US-89 From Lagoon to Jct. SR-193: icy spots · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796545047282,
-   "src": "UDOT",
-   "text": "US-89 From Jct. SR-193 to I-84: icy spots · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796545047282,
-   "src": "UDOT",
-   "text": "SR-39 Ogden to Jct. SR-167 Trappers Loop: icy spots · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796545047282,
-   "src": "UDOT",
-   "text": "I-84 SR-167 at Mountain Green to Morgan: icy spots · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796545047282,
-   "src": "UDOT",
-   "text": "I-84 Uintah Jct to Jct SR-167 at Mountain Green: icy spots · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796545047282,
-   "src": "UDOT",
-   "text": "I-84 I-15 Jct at Riverdale to SR-89: icy spots · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
