@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T05:50:16.335Z",
+ "updated": "2026-12-07T06:25:19.425Z",
  "items": [
   {
    "t": 1796608516739,
@@ -152,13 +152,6 @@
    "t": 1796539517346,
    "src": "UDOT road sensor",
    "text": "SR-39 @ MP 17.5 Huntsville: pavement 31°F, wet. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796538318157,
-   "src": "UDOT road sensor",
-   "text": "SR-158 @ MP 11.5 Powder Mountain: pavement 24°F, wet. Watch for ice.",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
