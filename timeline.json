@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T05:15:18.599Z",
+ "updated": "2026-12-07T05:30:17.837Z",
  "items": [
   {
    "t": 1796608516739,
@@ -168,13 +168,6 @@
    "text": "Winter Weather Advisory until Sat 11:00 PM · Wasatch Back; Bear Lake and Bear River Valley; Wasatch Mountains I-80 North; Wasatch Mountains South of I-80; Central Mo",
    "kind": "weather",
    "link": "https://www.weather.gov/slc/"
-  },
-  {
-   "t": 1796534865073,
-   "src": "UDOT road sensor",
-   "text": "SR-39 @ MP 17.5 Huntsville: pavement 31°F, wet. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
