@@ -432,12 +432,14 @@
    "ago": "Valley History",
    "title": "How a sledding hill became Nordic Valley",
    "question": "Did you learn to ski at Nordic, or sled the old Silver Bell hill? Share your story, and an old photo if you have one.",
-   "source": "Ski Utah resort histories (2021, 2023); KSL; Nordic Valley's About page.",
+   "source": "Ski Utah resort histories (2021, 2023); KSL; Nordic Valley's About page; Ogden Standard-Examiner ad, Sept. 29, 1962; Box Elder Journal ad, May 19, 1966.",
    "photoOnly": true,
    "alt": "Ben La Moose in 1960s ski gear sledding on a toboggan in front of the red Silver Bell Ranch barn",
    "body": [
     "In 1960, Ogden developer Arthur Christiansen bought the 900-acre Silver Bell Ranch from Taylor Burton. Christiansen was president of the Utah Home Builders Association, and he planned the ranch as a summer retreat.",
     "Valley families already had their own idea for it. In winter, the ranch's foothills were the place to sled and toboggan. In 1968, with help from locals, Christiansen put a tow rope on the favorite sledding hill. A double chairlift came a few years later, and Nordic Valley was born.",
+    "By 1962, Silver Bell Corp. was already advertising lots under the name Nordic Valley.",
+    "A May 1966 newspaper ad already listed a rope tow for winter sports, with a chairlift still to come.",
     "The name is a nod to Christiansen's Norwegian roots, and some runs still carry Nordic names. The Old Barn, the lodge everyone knows, was once a working hay barn on the ranch. Today it's where you rent skis, buy tickets and warm up with comfort food. Shauna, who runs this page, managed the Old Barn for several seasons.",
     "Firsts and fun facts: Nordic Valley was one of the first resorts in Utah to offer night skiing. Tuesday \"Ladies Night\" let women ski free or half price. And before the 2002 Olympics, Austria's downhill skiers trained here."
    ],
@@ -445,6 +447,14 @@
    "image": "vtc-14-nordic-valley.jpg",
    "facebook": "",
    "links": [
+    {
+     "label": "Ogden Standard-Examiner, Sept. 29, 1962, page 11 (Nordic Valley ad)",
+     "url": "https://newspapers.lib.utah.edu/details?id=25760651"
+    },
+    {
+     "label": "Box Elder Journal, May 19, 1966, page 6 (Nordic Valley ad)",
+     "url": "https://newspapers.lib.utah.edu/details?id=25189523"
+    },
     {
      "label": "Ski Utah: The History of Nordic Valley",
      "url": "https://skiutah.com/blog/ski-utah-resort-histories-nordic",
