@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:17:12.882Z",
+ "updated": "2026-12-07T00:17:13.025Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -869,16 +869,6 @@
      "desc": "Join us in celebrating the creativity, talent, and hard work of our graduating art and design students at this capstone showcase. Featuring a diverse range of projects and artistic perspectives, the exhibition highlights the innovative work students have developed throughout their academic journey and offers a glimpse into the next generation of artists and designers.",
      "url": "https://www.weber.edu/shawgallery/upcoming.html",
      "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796486400000,
-     "e": 1796515200000,
-     "t": "Rocky Mountain Gun Show",
-     "loc": "Golden Spike Event Center, 1000 N 1200 W, Ogden, UT 84404",
-     "allDay": false,
-     "desc": "Gun, hunting and outdoor show. Details at rockymountaingunshows.com. From the Weber County Golden Spike Event Center calendar.",
-     "url": "https://www.rockymountaingunshows.com",
-     "src": "Ogden Valley Information and Events"
     },
     {
      "s": 1796518800000,
