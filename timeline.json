@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:45:24.053Z",
+ "updated": "2026-12-07T03:20:17.056Z",
  "items": [
   {
    "t": 1796608516739,
@@ -231,13 +231,6 @@
    "text": "I-84 @ Weber Canyon: pavement 32°F, wet. Watch for ice.",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796527059942,
-   "src": "Utah Air Quality",
-   "text": "Weber County forecast: Saturday good · Sunday good · Monday good, voluntary action",
-   "kind": "air",
-   "link": "https://air.utah.gov/forecast.php?id=hv"
   }
  ],
  "seen": {
