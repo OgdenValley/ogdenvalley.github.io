@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T05:45:16.996Z",
+ "updated": "2026-12-07T05:50:15.501Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1796622216000,
+   "updated": 1796622516000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796622216000,
+   "updated": 1796622516000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796622216000,
+   "updated": 1796622516000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -67,14 +67,6 @@
   }
  ],
  "conditions": [
-  {
-   "id": "327",
-   "road": "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln",
-   "cond": "Dry",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1796582837000
-  },
   {
    "id": "330",
    "road": "US-89 From Lagoon to Jct. SR-193",
@@ -95,14 +87,6 @@
    "id": "332",
    "road": "US-89 From Jct. SR-193 to I-84",
    "cond": "Dry",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1796582837000
-  },
-  {
-   "id": "333",
-   "road": "SR-39 Ogden to Jct. SR-167 Trappers Loop",
-   "cond": "wet",
    "weather": "Fair",
    "restriction": "none",
    "updated": 1796582837000
@@ -132,16 +116,32 @@
    "updated": 1796582837000
   },
   {
-   "id": "337",
-   "road": "I-84 SR-167 at Mountain Green to Morgan",
+   "id": "338",
+   "road": "I-84 Uintah Jct to Jct SR-167 at Mountain Green",
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
    "updated": 1796582837000
   },
   {
-   "id": "338",
-   "road": "I-84 Uintah Jct to Jct SR-167 at Mountain Green",
+   "id": "327",
+   "road": "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln",
+   "cond": "Dry",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1796582837000
+  },
+  {
+   "id": "333",
+   "road": "SR-39 Ogden to Jct. SR-167 Trappers Loop",
+   "cond": "wet",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1796582837000
+  },
+  {
+   "id": "337",
+   "road": "I-84 SR-167 at Mountain Green to Morgan",
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
