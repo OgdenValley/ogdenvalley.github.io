@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:50:17.672Z",
+ "updated": "2026-12-07T19:05:18.331Z",
  "items": [
   {
    "t": 1796660256671,
@@ -49,27 +49,6 @@
    "text": "Weber County forecast: Sunday good · Monday good, voluntary action · Tuesday moderate, voluntary action",
    "kind": "air",
    "link": "https://air.utah.gov/forecast.php?id=hv"
-  },
-  {
-   "t": 1796583624628,
-   "src": "UDOT",
-   "text": "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln: Dry · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796583624628,
-   "src": "UDOT",
-   "text": "US-89 From Lagoon to Jct. SR-193: Dry · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796583624628,
-   "src": "UDOT",
-   "text": "US-89 From Jct. SR-193 to I-84: Dry · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
