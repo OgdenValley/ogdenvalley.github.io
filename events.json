@@ -1,19 +1,9 @@
 {
- "updated": "2026-12-07T04:17:13.140Z",
+ "updated": "2026-12-07T05:17:13.623Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
    "events": [
-    {
-     "s": 1796522400000,
-     "e": 1796531400000,
-     "t": "Fall Concert Series: Christian Scheller",
-     "loc": "Wolf Creek Event Center (Mountain View Room), 3718 N Wolf Creek Dr, Eden, UT",
-     "allDay": false,
-     "desc": "Huntsville-raised musician Christian Scheller in concert, 7 to 9:30 PM. $20 general admission, tickets through Mountain Arts & Music.",
-     "url": "https://www.mountainartsandmusic.org/event-details/christian-scheller-in-concert-2026-dec-5",
-     "src": "mountainartsandmusic.org event page, checked Dec. 2, 2026"
-    },
     {
      "s": 1796580000000,
      "e": 1796587200000,
