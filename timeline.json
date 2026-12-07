@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T03:30:21.596Z",
+ "updated": "2026-12-07T04:10:16.059Z",
  "items": [
   {
    "t": 1796608516739,
@@ -206,20 +206,6 @@
   },
   {
    "t": 1796531125110,
-   "src": "UDOT road sensor",
-   "text": "SR-39 @ MP 17.5 Huntsville: pavement 32°F, wet. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796529930800,
-   "src": "UDOT road sensor",
-   "text": "I-84 @ MP 91 Devils Gate: pavement 32°F, damp. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796529930800,
    "src": "UDOT road sensor",
    "text": "SR-39 @ MP 17.5 Huntsville: pavement 32°F, wet. Watch for ice.",
    "kind": "winter",
