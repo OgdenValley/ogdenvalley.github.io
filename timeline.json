@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:17:36.671Z",
+ "updated": "2026-12-07T18:50:17.672Z",
  "items": [
   {
    "t": 1796660256671,
@@ -68,55 +68,6 @@
    "t": 1796583624628,
    "src": "UDOT",
    "text": "US-89 From Jct. SR-193 to I-84: Dry · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796583017636,
-   "src": "UDOT",
-   "text": "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate: wet · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796583017636,
-   "src": "UDOT",
-   "text": "SR-39 Ogden to Jct. SR-167 Trappers Loop: wet · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796583017636,
-   "src": "UDOT",
-   "text": "SR-167 Trappers Loop I-84 to Huntsville: wet · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796583017636,
-   "src": "UDOT",
-   "text": "SR-226 to Snowbasin: wet · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796583017636,
-   "src": "UDOT",
-   "text": "I-84 SR-167 at Mountain Green to Morgan: Dry · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796583017636,
-   "src": "UDOT",
-   "text": "I-84 Uintah Jct to Jct SR-167 at Mountain Green: Dry · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796583017636,
-   "src": "UDOT",
-   "text": "I-84 I-15 Jct at Riverdale to SR-89: Dry · none (Fair)",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
   }
