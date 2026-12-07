@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-07T01:17:37.669Z",
+ "updated": "2026-12-07T07:17:42.996Z",
  "needed": true,
  "since": "2026-11-10T23:20:28.151Z",
  "reasons": [
   {
    "kind": "snow",
-   "key": "snow:2026-12-10,2026-12-11,2026-12-12",
-   "text": "Snow is in the Valley forecast for Thursday, Friday, Saturday."
+   "key": "snow:2026-12-10,2026-12-11,2026-12-12,2026-12-13",
+   "text": "Snow is in the Valley forecast for Thursday, Friday, Saturday, Sunday."
   },
   {
    "kind": "freeze",
-   "key": "freeze:2026-12-06,2026-12-07,2026-12-08,2026-12-09,2026-12-10,2026-12-11,2026-12-12",
-   "text": "Hard freeze: lows of 25° or colder on 7 nights, as cold as 9° Saturday night."
+   "key": "freeze:2026-12-07,2026-12-08,2026-12-09,2026-12-10,2026-12-11,2026-12-12",
+   "text": "Hard freeze: lows of 25° or colder on 6 nights, as cold as 9° Saturday night."
   }
  ],
- "forecastIssued": "2026-12-07T00:46:22+00:00",
+ "forecastIssued": "2026-12-07T06:31:21+00:00",
  "draft": {
-  "made": "2026-12-06T14:18:25.069Z",
-  "why": "New reason for a briefing: Snow is in the Valley forecast for Thursday, Friday, Saturday. Hard freeze: lows of 25° or colder on 7 nights, as cold as 10° Sunday night.",
+  "made": "2026-12-07T07:17:42.996Z",
+  "why": "New reason for a briefing: Snow is in the Valley forecast for Thursday, Friday, Saturday, Sunday. Hard freeze: lows of 25° or colder on 6 nights, as cold as 9° Saturday night.",
   "image": "weather-draft.png",
-  "forecastIssued": "2026-12-06T06:31:16+00:00"
+  "forecastIssued": "2026-12-07T06:31:21+00:00"
  }
 }
