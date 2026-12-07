@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:55:15.116Z",
+ "updated": "2026-12-07T00:05:16.469Z",
  "items": [
   {
    "t": 1796583624628,
@@ -276,20 +276,6 @@
   },
   {
    "t": 1796516721434,
-   "src": "UDOT road sensor",
-   "text": "I-84 @ Weber Canyon: pavement 32°F, slushy. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796515435030,
-   "src": "UDOT",
-   "text": "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate: icy spots · none (snow)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796515435030,
    "src": "UDOT road sensor",
    "text": "I-84 @ Weber Canyon: pavement 32°F, slushy. Watch for ice.",
    "kind": "winter",
