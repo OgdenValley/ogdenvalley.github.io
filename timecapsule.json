@@ -1,5 +1,5 @@
 {
- "updated": "2026-10-28",
+ "updated": "2026-12-07",
  "note": "Valley Time Capsule entries. Newest first is decided by \"posted\"; \"featured\" is the one shown at the top.",
  "featured": "1920-artesian-park",
  "entries": [
@@ -390,6 +390,77 @@
      "url": "https://newspapers.lib.utah.edu/details?id=6417730"
     }
    ]
+  },
+  {
+   "id": "1926-11-hot-springs-sting",
+   "num": 13,
+   "town": "Utah Hot Springs",
+   "decade": "1920s",
+   "paper_date": "1926-11-29",
+   "when": "Utah Hot Springs, 10 miles north of Ogden, November 1926",
+   "ago": "100 years ago",
+   "title": "The kid had marked money. The resort had whiskey.",
+   "question": "Did your family ever tell stories about the old Utah Hot Springs?",
+   "source": "Ogden Standard-Examiner, Nov. 29, 1926",
+   "body": [
+    "100 years ago, federal Prohibition agents sent a teenager into the Utah Hot Springs, 10 miles north of Ogden, with marked bills. He said he bought a pint of liquor, and it was in his pocket when the officers came in. The marked money turned up on one of the owners.",
+    "Bond was $1,000 each, about $19,000 in today's money.",
+    "Closer to home: while Pineview's water is down, the old Pineview Express tracks are showing on the lakebed. Photo: Les Vierra."
+   ],
+   "posted": "2026-11-27",
+   "image": "utah-hot-springs-1926-prohibition-sting-valley-time-capsule.jpg",
+   "facebook": "",
+   "links": [
+    {
+     "label": "Nov. 29, 1926 story",
+     "url": "https://newspapers.lib.utah.edu/details?id=6416451"
+    },
+    {
+     "label": "Pineview Express tracks photo, Les Vierra",
+     "url": "pineview-reservoir-old-railroad-tracks-lakebed-les-vierra.jpg",
+     "plain": true
+    }
+   ]
+  },
+  {
+   "id": "1960s-nordic-valley-sledding-hill",
+   "num": 14,
+   "town": "Eden",
+   "decade": "1960s",
+   "paper_date": "1968-01-01",
+   "when": "Nordic Valley, 1960 to 1968",
+   "ago": "Valley History",
+   "title": "How a sledding hill became Nordic Valley",
+   "question": "Did you learn to ski at Nordic, or sled the old Silver Bell hill? Share your story, and an old photo if you have one.",
+   "source": "Ski Utah resort histories (2021, 2023); KSL; Nordic Valley's About page.",
+   "photoOnly": true,
+   "alt": "Ben La Moose in 1960s ski gear sledding on a toboggan in front of the red Silver Bell Ranch barn",
+   "body": [
+    "In 1960, Ogden developer Arthur Christiansen bought the 900-acre Silver Bell Ranch from Taylor Burton. Christiansen was president of the Utah Home Builders Association, and he planned the ranch as a summer retreat.",
+    "Valley families already had their own idea for it. In winter, the ranch's foothills were the place to sled and toboggan. In 1968, with help from locals, Christiansen put a tow rope on the favorite sledding hill. A double chairlift came a few years later, and Nordic Valley was born.",
+    "The name is a nod to Christiansen's Norwegian roots, and some runs still carry Nordic names. The Old Barn, the lodge everyone knows, was once a working hay barn on the ranch. Today it's where you rent skis, buy tickets and warm up with comfort food. Shauna, who runs this page, managed the Old Barn for several seasons.",
+    "Firsts and fun facts: Nordic Valley was one of the first resorts in Utah to offer night skiing. Tuesday \"Ladies Night\" let women ski free or half price. And before the 2002 Olympics, Austria's downhill skiers trained here."
+   ],
+   "posted": "2026-12-07",
+   "image": "vtc-14-nordic-valley.jpg",
+   "facebook": "",
+   "links": [
+    {
+     "label": "Ski Utah: The History of Nordic Valley",
+     "url": "https://skiutah.com/blog/ski-utah-resort-histories-nordic",
+     "plain": true
+    },
+    {
+     "label": "Ski Utah: Fixed Grip Chronicles, Nordic Valley",
+     "url": "https://www.skiutah.com/blog/authors/lexi/fixed-grip-chronicles-nordic",
+     "plain": true
+    },
+    {
+     "label": "Nordic Valley: About",
+     "url": "https://www.nordicvalley.ski/about/",
+     "plain": true
+    }
+   ]
   }
  ],
  "featured_schedule": [
@@ -412,6 +483,10 @@
   {
    "from": "2026-11-27",
    "id": "1926-11-sanitarium-ruins-last-fishing"
+  },
+  {
+   "from": "2026-12-07",
+   "id": "1960s-nordic-valley-sledding-hill"
   }
  ]
 }
