@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:17:22.978Z",
+ "updated": "2026-12-08T05:17:14.352Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -16,19 +16,19 @@
     {
      "s": 1796950800000,
      "e": 1796958000000,
-     "t": "Huntsville Planning Commission: Powder Beach rezone public hearing",
-     "loc": "Huntsville Town Hall, 7474 E 200 S, Huntsville, UT 84317",
+     "t": "Wolf Creek Water & Sewer Improvement District: board meeting and public hearing",
+     "loc": "Eden Park Community Center (Bowery), 2100 N 5600 E, Eden, UT 84310",
      "allDay": false,
-     "desc": "Public hearing on rezoning the Powder Beach parcels from Residential to Recreation. The Planning Commission recommends; the Town Council votes later. Zoom link at huntsvilleutah.gov when available. Source: Huntsville Town.",
+     "desc": "Board meeting and public hearing. Agenda not posted yet (last December's hearing covered the next year's budget and annual report). In person or by Zoom - call the district office for the link. Source: Wolf Creek Water & Sewer Improvement District Facebook event; utah.gov/pmn.",
      "url": ""
     },
     {
      "s": 1796950800000,
      "e": 1796958000000,
-     "t": "Wolf Creek Water & Sewer Improvement District: board meeting and public hearing",
-     "loc": "Eden Park Community Center (Bowery), 2100 N 5600 E, Eden, UT 84310",
+     "t": "Huntsville Planning Commission: Powder Beach rezone public hearing",
+     "loc": "Huntsville Town Hall, 7474 E 200 S, Huntsville, UT 84317",
      "allDay": false,
-     "desc": "Board meeting and public hearing. Agenda not posted yet (last December's hearing covered the next year's budget and annual report). In person or by Zoom - call the district office for the link. Source: Wolf Creek Water & Sewer Improvement District Facebook event; utah.gov/pmn.",
+     "desc": "Public hearing on rezoning the Powder Beach parcels from Residential to Recreation. The Planning Commission recommends; the Town Council votes later. Zoom link at huntsvilleutah.gov when available. Source: Huntsville Town.",
      "url": ""
     },
     {
@@ -849,26 +849,6 @@
      "allDay": true,
      "desc": "Join us in celebrating the creativity, talent, and hard work of our graduating art and design students at this capstone showcase. Featuring a diverse range of projects and artistic perspectives, the exhibition highlights the innovative work students have developed throughout their academic journey and offers a glimpse into the next generation of artists and designers.",
      "url": "https://www.weber.edu/shawgallery/upcoming.html",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796605200000,
-     "e": 1796619600000,
-     "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
-     "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
-     "url": "www.TheCarriageEstablishment.com",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796610600000,
-     "e": 1796617800000,
-     "t": "Deck the Hall! Wasatch Master Chorale Christmas Concert",
-     "loc": "The Ogden Tabernacle, 351 21st Street, Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Cross \"Attend a Christmas Concert\" off your holiday bucket list!\n\nJoin us at the Ogden Tabernacle for an evening of beautiful Christmas Music.\n\nOur concert features an amazing lineup of sacred and secular Christmas music that we know you'll enjoy.\n\nSee you there!",
-     "url": "https://www.facebook.com/share/1WcXyeGzsy/",
      "src": "Ogden Area Events (Visit Ogden)"
     },
     {
@@ -2971,36 +2951,6 @@
     "allDay": true,
     "desc": "Join us in celebrating the creativity, talent, and hard work of our graduating art and design students at this capstone showcase. Featuring a diverse range of projects and artistic perspectives, the exhibition highlights the innovative work students have developed throughout their academic journey and offers a glimpse into the next generation of artists and designers.",
     "url": "https://www.weber.edu/shawgallery/upcoming.html",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1796605200000,
-    "e": 1796619600000,
-    "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
-    "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
-    "url": "www.TheCarriageEstablishment.com",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1796610600000,
-    "e": 1796617800000,
-    "t": "Deck the Hall! Wasatch Master Chorale Christmas Concert",
-    "loc": "The Ogden Tabernacle, 351 21st Street, Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Cross \"Attend a Christmas Concert\" off your holiday bucket list!\n\nJoin us at the Ogden Tabernacle for an evening of beautiful Christmas Music.\n\nOur concert features an amazing lineup of sacred and secular Christmas music that we know you'll enjoy.\n\nSee you there!",
-    "url": "https://www.facebook.com/share/1WcXyeGzsy/",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1796610600000,
-    "e": 1796617800000,
-    "t": "Deck the Hall! Wasatch Master Chorale Christmas Concert",
-    "loc": "Ogden Tabernacle, 351 21st St., Ogden, UT",
-    "allDay": false,
-    "desc": "Cross \"Attend a Christmas Concert\" off your Christmastime bucket list!\n\nWe'll be presenting a fabulous evening of sacred and secular Christmas music for your Holiday enjoyment. Let us make this Christmas a treasured memory for you!\n\nSee you there!",
-    "url": "https://www.facebook.com/share/1WcXyeGzsy/",
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
