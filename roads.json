@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:55:16.130Z",
+ "updated": "2026-12-08T19:00:23.548Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1796756015000,
+   "updated": 1796756315000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796756015000,
+   "updated": 1796756315000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796756015000,
+   "updated": 1796756315000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -156,7 +156,15 @@
    "updated": 1796724204000
   }
  ],
- "alerts": [],
+ "alerts": [
+  {
+   "id": "2781",
+   "text": "Construction: Southbound I-15 between 200 North and Park Lane in Davis County will close nightly from 11 p.m. to 5 a.m. starting Tuesday, Dec. 8, through Friday, Dec. 11, for overhead sign installation. Drivers will detour to the Park Lane interchange via 200 North and Main Street. Expect travel delays and follow all t",
+   "important": false,
+   "starts": 1796756400000,
+   "ends": 1797009300000
+  }
+ ],
  "plows": [],
  "stations": [
   {

@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-08T18:35:17.206Z",
+ "updated": "2026-12-08T19:00:24.845Z",
  "items": [
+  {
+   "t": 1796756424844,
+   "src": "UDOT alert",
+   "text": "Construction: Southbound I-15 between 200 North and Park Lane in Davis County will close nightly from 11 p.m. to 5 a.m. starting Tuesday, Dec. 8, through Friday, Dec. 11, for overhead sign installation. Drivers will detour to the Park Lane interchange via 200 North and Main Street. Expect travel delays and follow all t",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1796747719180,
    "src": "UDOT",
@@ -71,7 +78,9 @@
    "39113": "I 84|Construction resumes Spring 2027: Eastbound traffic will use the new bridge, with two lanes open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
    "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge"
   },
-  "al": {},
+  "al": {
+   "2781": 1
+  },
   "cond": {
    "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln#327": "Dry · none",
    "SR-39 Ogden to Jct. SR-167 Trappers Loop#333": "icy spots · none",
