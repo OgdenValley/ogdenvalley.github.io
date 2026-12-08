@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:15:19.370Z",
+ "updated": "2026-12-08T16:17:34.113Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1796746475000,
+   "updated": 1796746595000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796746475000,
+   "updated": 1796746595000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796746475000,
+   "updated": 1796746595000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -140,16 +140,16 @@
    "updated": 1796720277000
   },
   {
-   "id": "338",
-   "road": "I-84 Uintah Jct to Jct SR-167 at Mountain Green",
+   "id": "426",
+   "road": "I-84 I-15 Jct at Riverdale to SR-89",
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
    "updated": 1796720277000
   },
   {
-   "id": "426",
-   "road": "I-84 I-15 Jct at Riverdale to SR-89",
+   "id": "338",
+   "road": "I-84 Uintah Jct to Jct SR-167 at Mountain Green",
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
