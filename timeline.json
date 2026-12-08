@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T00:20:19.548Z",
+ "updated": "2026-12-08T01:55:17.697Z",
  "items": [
   {
    "t": 1796685448367,
@@ -41,13 +41,6 @@
    "src": "UDOT",
    "text": "SR-167 Trappers Loop I-84 to Huntsville: Dry · none (Fair)",
    "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796608516739,
-   "src": "UDOT road sensor",
-   "text": "US-89 @ MP 406 Weber River: pavement 32°F, damp. Watch for ice.",
-   "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
