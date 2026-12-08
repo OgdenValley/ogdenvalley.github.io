@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:45:16.285Z",
+ "updated": "2026-12-08T13:05:18.780Z",
  "items": [
   {
    "t": 1796733916285,
@@ -35,34 +35,6 @@
    "text": "Weber County forecast: Monday good, voluntary action · Tuesday moderate, voluntary action · Wednesday moderate, voluntary action",
    "kind": "air",
    "link": "https://air.utah.gov/forecast.php?id=hv"
-  },
-  {
-   "t": 1796648717396,
-   "src": "UDOT",
-   "text": "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate: Dry · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796648717396,
-   "src": "UDOT",
-   "text": "SR-39 Ogden to Jct. SR-167 Trappers Loop: Dry · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796648717396,
-   "src": "UDOT",
-   "text": "SR-158 to Powder Mountain: Dry · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796648717396,
-   "src": "UDOT",
-   "text": "SR-167 Trappers Loop I-84 to Huntsville: Dry · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
