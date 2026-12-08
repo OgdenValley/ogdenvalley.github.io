@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T09:17:19.462Z",
+ "updated": "2026-12-08T14:17:18.051Z",
  "meetings": [
   {
    "body": "Ogden Valley City Council",
@@ -68,9 +68,9 @@
   }
  ],
  "pineview": {
-  "acreFeet": 2165.3,
+  "acreFeet": 2126.25,
   "percent": 2,
-  "date": "2026-12-03T07:00:00+00:00",
+  "date": "2026-12-07T07:00:00+00:00",
   "source": "U.S. Bureau of Reclamation",
   "link": "https://data.usbr.gov/location/437"
  },
