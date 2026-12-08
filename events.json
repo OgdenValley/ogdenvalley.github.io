@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:17:15.825Z",
+ "updated": "2026-12-08T19:17:13.729Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -16,19 +16,19 @@
     {
      "s": 1796950800000,
      "e": 1796958000000,
-     "t": "Wolf Creek Water & Sewer Improvement District: board meeting and public hearing",
-     "loc": "Eden Park Community Center (Bowery), 2100 N 5600 E, Eden, UT 84310",
+     "t": "Huntsville Planning Commission: Powder Beach rezone public hearing",
+     "loc": "Huntsville Town Hall, 7474 E 200 S, Huntsville, UT 84317",
      "allDay": false,
-     "desc": "Board meeting and public hearing. Agenda not posted yet (last December's hearing covered the next year's budget and annual report). In person or by Zoom - call the district office for the link. Source: Wolf Creek Water & Sewer Improvement District Facebook event; utah.gov/pmn.",
+     "desc": "Public hearing on rezoning the Powder Beach parcels from Residential to Recreation. The Planning Commission recommends; the Town Council votes later. Zoom link at huntsvilleutah.gov when available. Source: Huntsville Town.",
      "url": ""
     },
     {
      "s": 1796950800000,
      "e": 1796958000000,
-     "t": "Huntsville Planning Commission: Powder Beach rezone public hearing",
-     "loc": "Huntsville Town Hall, 7474 E 200 S, Huntsville, UT 84317",
+     "t": "Wolf Creek Water & Sewer Improvement District: board meeting and public hearing",
+     "loc": "Eden Park Community Center (Bowery), 2100 N 5600 E, Eden, UT 84310",
      "allDay": false,
-     "desc": "Public hearing on rezoning the Powder Beach parcels from Residential to Recreation. The Planning Commission recommends; the Town Council votes later. Zoom link at huntsvilleutah.gov when available. Source: Huntsville Town.",
+     "desc": "Board meeting and public hearing. Agenda not posted yet (last December's hearing covered the next year's budget and annual report). In person or by Zoom - call the district office for the link. Source: Wolf Creek Water & Sewer Improvement District Facebook event; utah.gov/pmn.",
      "url": ""
     },
     {
@@ -849,16 +849,6 @@
      "allDay": true,
      "desc": "Join us in celebrating the creativity, talent, and hard work of our graduating art and design students at this capstone showcase. Featuring a diverse range of projects and artistic perspectives, the exhibition highlights the innovative work students have developed throughout their academic journey and offers a glimpse into the next generation of artists and designers.",
      "url": "https://www.weber.edu/shawgallery/upcoming.html",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796661000000,
-     "e": 1796668200000,
-     "t": "Silversmithing – Jewelry Making Class",
-     "loc": "The Local Artisan Collective, 2371 Kiesel Ave, Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Looking to make your own unique jewelry? Or brush up on silversmithing skills? Then this is the class for you.\nWhat:\nJoin us for a morning of creating your own unique jewelry. You’ll learn the basics of jewelry making, including how to use different tools and materials, and how to create different types of jewelry, such as necklaces, bracelets, earrings, and rings. ALL skill levels are invited to class.\n\nClass registration is for the class and use of tools and equipment. Metal and stones are extra. They can be brought from home or bought at the store at the time of class. Whether you’re a begi",
-     "url": "https://localartisancollective.com/events/decmondayclasses/",
      "src": "Ogden Area Events (Visit Ogden)"
     },
     {
@@ -2951,16 +2941,6 @@
     "allDay": true,
     "desc": "Join us in celebrating the creativity, talent, and hard work of our graduating art and design students at this capstone showcase. Featuring a diverse range of projects and artistic perspectives, the exhibition highlights the innovative work students have developed throughout their academic journey and offers a glimpse into the next generation of artists and designers.",
     "url": "https://www.weber.edu/shawgallery/upcoming.html",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1796661000000,
-    "e": 1796668200000,
-    "t": "Silversmithing – Jewelry Making Class",
-    "loc": "The Local Artisan Collective, 2371 Kiesel Ave, Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Looking to make your own unique jewelry? Or brush up on silversmithing skills? Then this is the class for you.\nWhat:\nJoin us for a morning of creating your own unique jewelry. You’ll learn the basics of jewelry making, including how to use different tools and materials, and how to create different types of jewelry, such as necklaces, bracelets, earrings, and rings. ALL skill levels are invited to class.\n\nClass registration is for the class and use of tools and equipment. Metal and stones are extra. They can be brought from home or bought at the store at the time of class. Whether you’re a begi",
-    "url": "https://localartisancollective.com/events/decmondayclasses/",
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
