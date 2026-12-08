@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T01:17:18.676Z",
+ "updated": "2026-12-08T02:17:13.055Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -849,16 +849,6 @@
      "allDay": true,
      "desc": "Join us in celebrating the creativity, talent, and hard work of our graduating art and design students at this capstone showcase. Featuring a diverse range of projects and artistic perspectives, the exhibition highlights the innovative work students have developed throughout their academic journey and offers a glimpse into the next generation of artists and designers.",
      "url": "https://www.weber.edu/shawgallery/upcoming.html",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796572800000,
-     "e": 1796608800000,
-     "t": "Crystal Festival – A Rocks, Minerals, Gems & Crystal Show",
-     "loc": "The Monarch, 455 25th Street, Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Explore. Learn. Create. Play.\nJoin us for a ONE-DAY Crystal Festival packed with hands-on learning, interactive workshops, readers, crafts, and incredible vendors! There are so many reasons to come explore and play; free and open to the entire family.\nWhat to Expect\n• Workshops & Readers for kids and adults\n• Craft Corner & Hands-On Activities\n• Vendors offering crystals, gems, minerals, jewelry, fossils, cabochons, and more\n• A welcoming, interactive atmosphere designed for families, collectors, and curious minds of all ages\nThis one-day Crystal Festival is the perfect way to shop, learn, cre",
-     "url": "https://www.facebook.com/events/1412208817207318/?",
      "src": "Ogden Area Events (Visit Ogden)"
     },
     {
@@ -2909,6 +2899,16 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1801879200000,
+     "e": 1801886400000,
+     "t": "Friday Night Jazz",
+     "loc": "Two Bit Bistro, 2510 Washington Blvd., Ogden",
+     "allDay": false,
+     "desc": "Free show, all ages. Every Friday.",
+     "url": "",
+     "src": "Weekly regular"
+    },
+    {
      "s": 1806712200000,
      "e": 1806719400000,
      "t": "Music @ the Collective with Alli Brown",
@@ -2981,16 +2981,6 @@
     "allDay": true,
     "desc": "Join us in celebrating the creativity, talent, and hard work of our graduating art and design students at this capstone showcase. Featuring a diverse range of projects and artistic perspectives, the exhibition highlights the innovative work students have developed throughout their academic journey and offers a glimpse into the next generation of artists and designers.",
     "url": "https://www.weber.edu/shawgallery/upcoming.html",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1796572800000,
-    "e": 1796608800000,
-    "t": "Crystal Festival – A Rocks, Minerals, Gems & Crystal Show",
-    "loc": "The Monarch, 455 25th Street, Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Explore. Learn. Create. Play.\nJoin us for a ONE-DAY Crystal Festival packed with hands-on learning, interactive workshops, readers, crafts, and incredible vendors! There are so many reasons to come explore and play; free and open to the entire family.\nWhat to Expect\n• Workshops & Readers for kids and adults\n• Craft Corner & Hands-On Activities\n• Vendors offering crystals, gems, minerals, jewelry, fossils, cabochons, and more\n• A welcoming, interactive atmosphere designed for families, collectors, and curious minds of all ages\nThis one-day Crystal Festival is the perfect way to shop, learn, cre",
-    "url": "https://www.facebook.com/events/1412208817207318/?",
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
