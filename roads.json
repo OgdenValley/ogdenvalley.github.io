@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:15:16.090Z",
+ "updated": "2026-12-08T22:17:23.789Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1796768075000,
+   "updated": 1796768195000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796768075000,
+   "updated": 1796768195000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796768075000,
+   "updated": 1796768195000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -73,7 +73,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1796739173000
+   "updated": 1796742646000
   },
   {
    "id": "330",
@@ -81,7 +81,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1796739173000
+   "updated": 1796742646000
   },
   {
    "id": "331",
@@ -89,7 +89,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1796739173000
+   "updated": 1796742646000
   },
   {
    "id": "332",
@@ -97,23 +97,23 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1796739173000
+   "updated": 1796742646000
   },
   {
    "id": "333",
    "road": "SR-39 Ogden to Jct. SR-167 Trappers Loop",
-   "cond": "icy spots",
+   "cond": "wet",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1796739173000
+   "updated": 1796742646000
   },
   {
    "id": "334",
    "road": "SR-158 to Powder Mountain",
-   "cond": "icy spots",
-   "weather": "fog",
+   "cond": "wet",
+   "weather": "Fair",
    "restriction": "none",
-   "updated": 1796739173000
+   "updated": 1796742646000
   },
   {
    "id": "335",
@@ -121,15 +121,15 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1796739173000
+   "updated": 1796742646000
   },
   {
    "id": "336",
    "road": "SR-226 to Snowbasin",
-   "cond": "icy spots",
-   "weather": "fog",
+   "cond": "wet",
+   "weather": "Fair",
    "restriction": "none",
-   "updated": 1796739173000
+   "updated": 1796742646000
   },
   {
    "id": "337",
@@ -137,7 +137,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1796739173000
+   "updated": 1796742646000
   },
   {
    "id": "338",
@@ -145,7 +145,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1796739173000
+   "updated": 1796742646000
   },
   {
    "id": "426",
@@ -153,7 +153,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1796739173000
+   "updated": 1796742646000
   }
  ],
  "alerts": [
@@ -305,7 +305,7 @@
    "elev": 9000,
    "surface": null,
    "status": "",
-   "air": 18,
+   "air": 17,
    "closures": [],
    "seasonal": ""
   },

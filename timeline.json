@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-08T21:17:33.309Z",
+ "updated": "2026-12-08T22:17:28.258Z",
  "items": [
+  {
+   "t": 1796768248257,
+   "src": "UDOT",
+   "text": "SR-39 Ogden to Jct. SR-167 Trappers Loop: wet · none (Fair)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1796768248257,
+   "src": "UDOT",
+   "text": "SR-158 to Powder Mountain: wet · none (Fair)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1796768248257,
+   "src": "UDOT",
+   "text": "SR-226 to Snowbasin: wet · none (Fair)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1796756424844,
    "src": "UDOT alert",
@@ -86,10 +107,10 @@
    "US-89 From Lagoon to Jct. SR-193#330": "Dry · none",
    "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate#331": "Dry · none",
    "US-89 From Jct. SR-193 to I-84#332": "Dry · none",
-   "SR-39 Ogden to Jct. SR-167 Trappers Loop#333": "icy spots · none",
-   "SR-158 to Powder Mountain#334": "icy spots · none",
+   "SR-39 Ogden to Jct. SR-167 Trappers Loop#333": "wet · none",
+   "SR-158 to Powder Mountain#334": "wet · none",
    "SR-167 Trappers Loop I-84 to Huntsville#335": "Dry · none",
-   "SR-226 to Snowbasin#336": "icy spots · none",
+   "SR-226 to Snowbasin#336": "wet · none",
    "I-84 SR-167 at Mountain Green to Morgan#337": "Dry · none",
    "I-84 Uintah Jct to Jct SR-167 at Mountain Green#338": "Dry · none",
    "I-84 I-15 Jct at Riverdale to SR-89#426": "Dry · none"
