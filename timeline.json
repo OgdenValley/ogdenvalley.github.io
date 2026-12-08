@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-08T15:50:16.732Z",
+ "updated": "2026-12-08T16:05:19.795Z",
  "items": [
+  {
+   "t": 1796745919794,
+   "src": "UDOT",
+   "text": "SR-39 Ogden to Jct. SR-167 Trappers Loop: icy spots · none (Fair)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1796742919607,
    "src": "UDOT road sensor",
@@ -56,7 +63,7 @@
    "US-89 From Lagoon to Jct. SR-193#330": "Dry · none",
    "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate#331": "Dry · none",
    "US-89 From Jct. SR-193 to I-84#332": "Dry · none",
-   "SR-39 Ogden to Jct. SR-167 Trappers Loop#333": "Dry · none",
+   "SR-39 Ogden to Jct. SR-167 Trappers Loop#333": "icy spots · none",
    "SR-158 to Powder Mountain#334": "Dry · none",
    "SR-167 Trappers Loop I-84 to Huntsville#335": "Dry · none",
    "SR-226 to Snowbasin#336": "wet · none",
