@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:17:30.172Z",
+ "updated": "2026-12-08T20:17:29.281Z",
  "needed": true,
  "since": "2026-11-10T23:20:28.151Z",
  "reasons": [
@@ -11,10 +11,10 @@
   {
    "kind": "freeze",
    "key": "freeze:2026-12-08,2026-12-09,2026-12-10,2026-12-11,2026-12-12,2026-12-13,2026-12-14",
-   "text": "Hard freeze: lows of 25° or colder on 7 nights, as cold as 11° Saturday night."
+   "text": "Hard freeze: lows of 25° or colder on 7 nights, as cold as 12° Saturday night."
   }
  ],
- "forecastIssued": "2026-12-08T06:31:19+00:00",
+ "forecastIssued": "2026-12-08T18:31:26+00:00",
  "draft": {
   "made": "2026-12-08T14:17:30.172Z",
   "why": "New reason for a briefing: Hard freeze: lows of 25° or colder on 7 nights, as cold as 11° Saturday night.",
