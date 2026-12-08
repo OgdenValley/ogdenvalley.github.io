@@ -102,6 +102,9 @@
     sec("Help wanted in the Valley", d.jobs.length ? "<ul>" + d.jobs.map(function (j) { return "<li><b>" + esc(j.title) + "</b>" + (j.business ? " · " + esc(j.business) : "") + (j.town ? " · " + esc(j.town) : "") + (j.pay ? " · " + esc(j.pay) : "") + "</li>"; }).join("") + '</ul><p><a href="' + abs("jobs.html") + '">See the jobs and how to apply</a></p>' : "");
     if (d.spot) sec("Guess the Spot", img(d.spot.image, "Guess the Spot photo") + (d.spot.hint ? "<p>" + esc(d.spot.hint) + "</p>" : "") + '<p><a href="' + abs("guess-the-spot.html") + '">Make your guess</a></p>');
     if (d.winner) sec("Photo of the month", img(d.winner.image, d.winner.title || "Photo of the month") + "<p>" + esc(d.winner.title) + (d.winner.name ? " · Photo by " + esc(d.winner.name) : "") + "</p>");
+    var mp = monthPicks(d.start);
+    if (mp) sec("Valley Picks this month", "<ul>" + mp.map(function (x) { return "<li><b>" + esc(x[0]) + "</b>: " + esc(x[1]) + "</li>"; }).join("") + "</ul>" +
+      "<p>Check our local shops first. Then see the full list on our site.</p>" + '<p><a href="' + abs("valley-picks.html") + '">See Valley Picks</a></p>');
     sec(d.sponsors.length > 1 ? "Thanks to our sponsors" : "Thanks to our sponsor", d.sponsors.map(function (s) { return "<p>" + (s.link ? '<a href="' + esc(s.link) + '"><b>' + esc(s.name) + "</b></a>" : "<b>" + esc(s.name) + "</b>") + (s.line ? ": " + esc(s.line) : "") + "</p>" +
       ((s.photos || []).length ? "<p>" + s.photos.map(function (p) { return '<img src="' + esc(abs(p.src)) + '" alt="' + esc(p.alt || "") + '" width="190" style="width:190px;max-width:31%;height:auto;margin:0 4px 4px 0;border-radius:8px;vertical-align:top" loading="lazy">'; }).join("") + "</p>" : "") +
       (s.photosLink ? '<p><a href="' + esc(s.photosLink) + '">' + esc(s.photosText || "See the class") + "</a></p>" : ""); }).join(""));
@@ -111,6 +114,23 @@
     if (!web) out.push('<p style="font-size:14px;color:#4F6178;margin-top:24px">Ogden Valley Info &amp; Events · local support for Eden, Liberty and Huntsville since 2016 · <a href="' + abs("") + '">ogdenvalleyevent.com</a> · <a href="' + abs("newsletter.html") + '">Read this on the web</a></p>');
     return out.join("\n");
   }
+
+  /* Valley Picks, first newsletter of each month only. Names and notes only, plus one button to the
+     Valley Picks page: no Amazon links or prices in email (Amazon Associates rule). */
+  var PICKS_WINTER = [["Snow brush and ice scraper", "Clear the whole car, roof included, before you head down the canyon."],
+    ["Weather radio", "Gets National Weather Service alerts even when the power and internet are out."],
+    ["LED lanterns", "Safer than candles, and they light a whole room."]];
+  var PICKS_SPRING = [["Frost cloth", "Covers plants on cold nights in late spring and early fall."],
+    ["Deer netting", "Helps keep deer out of the garden and young trees."],
+    ["Binoculars", "A good first step before buying a telescope."]];
+  var PICKS_SUMMER = [["Red flashlight", "Red light lets your eyes stay used to the dark while you look around."],
+    ["Star chart", "Turn the wheel to the date and time to see what's overhead."],
+    ["Deer netting", "Helps keep deer out of the garden and young trees."]];
+  var PICKS_FALL = [["Car emergency kit", "A blanket, gloves, a flashlight and snacks in the car, in case you get stuck waiting for a plow."],
+    ["Portable phone charger", "Keeps your phone charged so you can see alerts and call for help."],
+    ["Frost cloth", "Covers plants on cold nights in late spring and early fall."]];
+  function monthPicks(day) { if (+day.slice(8, 10) > 7) return null; var m = +day.slice(5, 7);
+    return m === 12 || m <= 2 ? PICKS_WINTER : m <= 5 ? PICKS_SPRING : m <= 8 ? PICKS_SUMMER : PICKS_FALL; }
 
   var api = {collect: collect, render: render, roadsFromHTML: roadsFromHTML, range: range, ymd: ymd, addDays: addDays};
   root.OVE_NL = api;

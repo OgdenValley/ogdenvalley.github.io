@@ -3224,7 +3224,7 @@ window.OVE_PLACES = {
    "serves": "All of Ogden Valley",
    "blurb": "Drywall repairs, door repairs, home maintenance and DIY classes. Never schedules two projects at once, so your job always gets the full attention you're paying for.",
    "hours": "Mon-Fri, 9 a.m.-5 p.m.",
-   "phone": "801-917-4442",
+   "phone": "385-525-5600",
    "link": "https://icanfixthatut.com",
    "links": [{"label": "Facebook", "href": "https://www.facebook.com/profile.php?id=61595063423377"}, {"label": "Read their sponsor story", "href": "spotlight-yes-i-can-fix-that.html"}],
    "badges": ["Veteran owned", "Insured"],
