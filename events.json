@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:17:13.790Z",
+ "updated": "2026-12-09T02:17:13.634Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -873,16 +873,6 @@
     },
     {
      "s": 1796691600000,
-     "e": 1796695200000,
-     "t": "Studio 1 - Austad",
-     "loc": "",
-     "allDay": false,
-     "desc": "",
-     "url": "",
-     "src": "Treehouse Children's Museum"
-    },
-    {
-     "s": 1796691600000,
      "e": 1796698800000,
      "t": "Mystic Mondays: tarot readings",
      "loc": "Two Bit Bistro, 2510 Washington Blvd., Ogden",
@@ -910,6 +900,16 @@
      "desc": "Ralphie Parker wants just one thing for Christmas: an Official Red Ryder Carbine-Action 200-Shot Range Model Air Rifle. Based on the beloved holiday film, A Christmas Story: The Musical brings the leg lamp, the pink bunny suit, the triple-dog-dare and Ralphie's larger-than-life daydreams to the stage at The Ziegfeld Theater in a big, bright and hilarious holiday celebration. Music and lyrics by Benj Pasek and Justin Paul (Dear Evan Hansen, La La Land), book by Joseph Robinette, directed by Morgan Parry. Rated G and perfect for the whole family.\n\nPerformances: Dec. 4, 5, 7, 11, 12, 14, 17, 18, ",
      "url": "https://www.zigarts.com/shows/christmas-story",
      "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1796697000000,
+     "e": 1796700600000,
+     "t": "Studio 1 - Austad",
+     "loc": "",
+     "allDay": false,
+     "desc": "",
+     "url": "",
+     "src": "Treehouse Children's Museum"
     },
     {
      "s": 1796700600000,
@@ -2879,6 +2879,16 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1801965600000,
+     "e": 1801972800000,
+     "t": "Singles Mingle",
+     "loc": "Grounds for Coffee, 111 25th Street, Ogden",
+     "allDay": false,
+     "desc": "Free. Every Saturday.",
+     "url": "",
+     "src": "Weekly regular"
+    },
+    {
      "s": 1806712200000,
      "e": 1806719400000,
      "t": "Music @ the Collective with Alli Brown",
@@ -3815,16 +3825,6 @@
    }
   ],
   "treehouse": [
-   {
-    "s": 1796691600000,
-    "e": 1796695200000,
-    "t": "Studio 1 - Austad",
-    "loc": "",
-    "allDay": false,
-    "desc": "",
-    "url": "",
-    "src": "Treehouse Children's Museum"
-   },
    {
     "s": 1796697000000,
     "e": 1796700600000,
