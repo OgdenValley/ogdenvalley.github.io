@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:17:14.757Z",
+ "updated": "2026-12-09T01:17:13.790Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -859,16 +859,6 @@
      "allDay": true,
      "desc": "Join us in celebrating the creativity, talent, and hard work of our graduating art and design students at this capstone showcase. Featuring a diverse range of projects and artistic perspectives, the exhibition highlights the innovative work students have developed throughout their academic journey and offers a glimpse into the next generation of artists and designers.",
      "url": "https://www.weber.edu/shawgallery/upcoming.html",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796688000000,
-     "e": 1796691600000,
-     "t": "Inspire Dance Studio Winter Recital",
-     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Join us for our 2026 Winter Recital as our dancers showcase their routines for this season. Get excited for a magical night with our dance family.",
-     "url": "https://ogdenpet.com/events/category/series/inspire-dance-studio-winter-recital-26/peerys-egyptian-theater/",
      "src": "Ogden Area Events (Visit Ogden)"
     },
     {
@@ -2879,6 +2869,16 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1801962000000,
+     "e": 1801969200000,
+     "t": "Free live music & ice cream at Z's Sweets",
+     "loc": "Z's Sweets, 3920 Washington Blvd., Ogden",
+     "allDay": false,
+     "desc": "Free shows, all ages. Every Thursday, Friday and Saturday.",
+     "url": "",
+     "src": "Weekly regular"
+    },
+    {
      "s": 1806712200000,
      "e": 1806719400000,
      "t": "Music @ the Collective with Alli Brown",
@@ -2951,16 +2951,6 @@
     "allDay": true,
     "desc": "Join us in celebrating the creativity, talent, and hard work of our graduating art and design students at this capstone showcase. Featuring a diverse range of projects and artistic perspectives, the exhibition highlights the innovative work students have developed throughout their academic journey and offers a glimpse into the next generation of artists and designers.",
     "url": "https://www.weber.edu/shawgallery/upcoming.html",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1796688000000,
-    "e": 1796691600000,
-    "t": "Inspire Dance Studio Winter Recital",
-    "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Join us for our 2026 Winter Recital as our dancers showcase their routines for this season. Get excited for a magical night with our dance family.",
-    "url": "https://ogdenpet.com/events/category/series/inspire-dance-studio-winter-recital-26/peerys-egyptian-theater/",
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
