@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T02:05:15.182Z",
+ "updated": "2026-12-09T02:10:22.365Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1796781816000,
+   "updated": 1796782115000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796781816000,
+   "updated": 1796782115000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796781816000,
+   "updated": 1796782115000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -335,7 +335,7 @@
    "elev": 6600,
    "surface": 27,
    "status": "Dry",
-   "air": 22,
+   "air": 21,
    "closures": [],
    "seasonal": ""
   },
@@ -345,7 +345,7 @@
    "elev": 6050,
    "surface": 27,
    "status": "Dry",
-   "air": 22,
+   "air": 21,
    "closures": [],
    "seasonal": ""
   }
