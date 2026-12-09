@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:17:21.021Z",
+ "updated": "2026-12-09T17:17:16.091Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -16,19 +16,19 @@
     {
      "s": 1796950800000,
      "e": 1796958000000,
-     "t": "Huntsville Planning Commission: Powder Beach rezone public hearing",
-     "loc": "Huntsville Town Hall, 7474 E 200 S, Huntsville, UT 84317",
+     "t": "Wolf Creek Water & Sewer Improvement District: board meeting and public hearing",
+     "loc": "Eden Park Community Center (Bowery), 2100 N 5600 E, Eden, UT 84310",
      "allDay": false,
-     "desc": "Public hearing on rezoning the Powder Beach parcels from Residential to Recreation. The Planning Commission recommends; the Town Council votes later. Zoom link at huntsvilleutah.gov when available. Source: Huntsville Town.",
+     "desc": "Board meeting and public hearing. Agenda not posted yet (last December's hearing covered the next year's budget and annual report). In person or by Zoom - call the district office for the link. Source: Wolf Creek Water & Sewer Improvement District Facebook event; utah.gov/pmn.",
      "url": ""
     },
     {
      "s": 1796950800000,
      "e": 1796958000000,
-     "t": "Wolf Creek Water & Sewer Improvement District: board meeting and public hearing",
-     "loc": "Eden Park Community Center (Bowery), 2100 N 5600 E, Eden, UT 84310",
+     "t": "Huntsville Planning Commission: Powder Beach rezone public hearing",
+     "loc": "Huntsville Town Hall, 7474 E 200 S, Huntsville, UT 84317",
      "allDay": false,
-     "desc": "Board meeting and public hearing. Agenda not posted yet (last December's hearing covered the next year's budget and annual report). In person or by Zoom - call the district office for the link. Source: Wolf Creek Water & Sewer Improvement District Facebook event; utah.gov/pmn.",
+     "desc": "Public hearing on rezoning the Powder Beach parcels from Residential to Recreation. The Planning Commission recommends; the Town Council votes later. Zoom link at huntsvilleutah.gov when available. Source: Huntsville Town.",
      "url": ""
     },
     {
@@ -859,16 +859,6 @@
      "allDay": true,
      "desc": "Join us in celebrating the creativity, talent, and hard work of our graduating art and design students at this capstone showcase. Featuring a diverse range of projects and artistic perspectives, the exhibition highlights the innovative work students have developed throughout their academic journey and offers a glimpse into the next generation of artists and designers.",
      "url": "https://www.weber.edu/shawgallery/upcoming.html",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796745600000,
-     "e": 1796749200000,
-     "t": "Browning Gun Club Meeting",
-     "loc": "Union Station - Wattis Dumke Room, 2501 Wall Avenue, Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Club Meets every second Tuesday morning, Sept thru May at Union Station upstairs in the Wattis Dumke Room next to the Browning Gun Museum. Donuts and juice are served.\n\nJan 8, 2019 – Presenter & subject TBA\nFeb 12, 2019 – John Spangler – Subject TBA\nMar 12, 2019 – Presenter & subject TBA\nApr 9, 2019 – Presenter & Subject TBA\nMay 14, 2019 – Presenter & Subject TBA",
-     "url": "",
      "src": "Ogden Area Events (Visit Ogden)"
     },
     {
@@ -2289,6 +2279,16 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1799375400000,
+     "e": 1799382600000,
+     "t": "ONOG: Rachmaninoff's Symphony No. 3 - Austad",
+     "loc": "",
+     "allDay": false,
+     "desc": "",
+     "url": "",
+     "src": "Treehouse Children's Museum"
+    },
+    {
      "s": 1799379000000,
      "e": 1799391600000,
      "t": "Country Dancing",
@@ -2459,6 +2459,16 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1800066600000,
+     "e": 1800072000000,
+     "t": "New American Philharmonic Orchestra - Austad",
+     "loc": "",
+     "allDay": false,
+     "desc": "",
+     "url": "",
+     "src": "Treehouse Children's Museum"
+    },
+    {
      "s": 1800133200000,
      "e": 1800140400000,
      "t": "Craft n Cry",
@@ -2519,6 +2529,16 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1800559800000,
+     "e": 1800576000000,
+     "t": "Utah Theatre Association - VBC",
+     "loc": "",
+     "allDay": false,
+     "desc": "",
+     "url": "",
+     "src": "Treehouse Children's Museum"
+    },
+    {
      "s": 1800579600000,
      "e": 1800586800000,
      "t": "Free live music & ice cream at Z's Sweets",
@@ -2537,6 +2557,16 @@
      "desc": "Swing and line dancing, lessons 8:30-9 p.m., $6, all ages. Every Monday, Wednesday and Thursday.",
      "url": "",
      "src": "Weekly regular"
+    },
+    {
+     "s": 1800633600000,
+     "e": 1800658800000,
+     "t": "Utah Theatre Association - VBC",
+     "loc": "",
+     "allDay": false,
+     "desc": "",
+     "url": "",
+     "src": "Treehouse Children's Museum"
     },
     {
      "s": 1800664200000,
@@ -2567,6 +2597,16 @@
      "desc": "Free show, all ages. Every Friday.",
      "url": "",
      "src": "Weekly regular"
+    },
+    {
+     "s": 1800720000000,
+     "e": 1800732600000,
+     "t": "Utah Theatre Association - VBC",
+     "loc": "",
+     "allDay": false,
+     "desc": "",
+     "url": "",
+     "src": "Treehouse Children's Museum"
     },
     {
      "s": 1800723600000,
@@ -2617,6 +2657,16 @@
      "desc": "$5 readings. Every Monday.",
      "url": "",
      "src": "Weekly regular"
+    },
+    {
+     "s": 1800930600000,
+     "e": 1800937800000,
+     "t": "ONOG: BYU Ballroom Dance Company - Austad",
+     "loc": "",
+     "allDay": false,
+     "desc": "",
+     "url": "",
+     "src": "Treehouse Children's Museum"
     },
     {
      "s": 1800934200000,
@@ -2901,16 +2951,6 @@
     "allDay": true,
     "desc": "Join us in celebrating the creativity, talent, and hard work of our graduating art and design students at this capstone showcase. Featuring a diverse range of projects and artistic perspectives, the exhibition highlights the innovative work students have developed throughout their academic journey and offers a glimpse into the next generation of artists and designers.",
     "url": "https://www.weber.edu/shawgallery/upcoming.html",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1796745600000,
-    "e": 1796749200000,
-    "t": "Browning Gun Club Meeting",
-    "loc": "Union Station - Wattis Dumke Room, 2501 Wall Avenue, Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Club Meets every second Tuesday morning, Sept thru May at Union Station upstairs in the Wattis Dumke Room next to the Browning Gun Museum. Donuts and juice are served.\n\nJan 8, 2019 – Presenter & subject TBA\nFeb 12, 2019 – John Spangler – Subject TBA\nMar 12, 2019 – Presenter & subject TBA\nApr 9, 2019 – Presenter & Subject TBA\nMay 14, 2019 – Presenter & Subject TBA",
-    "url": "",
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
@@ -3849,6 +3889,66 @@
     "s": 1797732000000,
     "e": 1797739200000,
     "t": "Brendan Child Concert - Austad",
+    "loc": "",
+    "allDay": false,
+    "desc": "",
+    "url": "",
+    "src": "Treehouse Children's Museum"
+   },
+   {
+    "s": 1799375400000,
+    "e": 1799382600000,
+    "t": "ONOG: Rachmaninoff's Symphony No. 3 - Austad",
+    "loc": "",
+    "allDay": false,
+    "desc": "",
+    "url": "",
+    "src": "Treehouse Children's Museum"
+   },
+   {
+    "s": 1800066600000,
+    "e": 1800072000000,
+    "t": "New American Philharmonic Orchestra - Austad",
+    "loc": "",
+    "allDay": false,
+    "desc": "",
+    "url": "",
+    "src": "Treehouse Children's Museum"
+   },
+   {
+    "s": 1800559800000,
+    "e": 1800576000000,
+    "t": "Utah Theatre Association - VBC",
+    "loc": "",
+    "allDay": false,
+    "desc": "",
+    "url": "",
+    "src": "Treehouse Children's Museum"
+   },
+   {
+    "s": 1800633600000,
+    "e": 1800658800000,
+    "t": "Utah Theatre Association - VBC",
+    "loc": "",
+    "allDay": false,
+    "desc": "",
+    "url": "",
+    "src": "Treehouse Children's Museum"
+   },
+   {
+    "s": 1800720000000,
+    "e": 1800732600000,
+    "t": "Utah Theatre Association - VBC",
+    "loc": "",
+    "allDay": false,
+    "desc": "",
+    "url": "",
+    "src": "Treehouse Children's Museum"
+   },
+   {
+    "s": 1800930600000,
+    "e": 1800937800000,
+    "t": "ONOG: BYU Ballroom Dance Company - Austad",
     "loc": "",
     "allDay": false,
     "desc": "",
