@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:17:26.878Z",
+ "updated": "2026-12-09T22:20:23.258Z",
  "items": [
   {
    "t": 1796854520286,
@@ -84,27 +84,6 @@
    "text": "Weber County forecast: Tuesday moderate, voluntary action · Wednesday moderate, voluntary action · Thursday moderate, voluntary action",
    "kind": "air",
    "link": "https://air.utah.gov/forecast.php?id=hv"
-  },
-  {
-   "t": 1796768248257,
-   "src": "UDOT",
-   "text": "SR-39 Ogden to Jct. SR-167 Trappers Loop: wet · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796768248257,
-   "src": "UDOT",
-   "text": "SR-158 to Powder Mountain: wet · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796768248257,
-   "src": "UDOT",
-   "text": "SR-226 to Snowbasin: wet · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
