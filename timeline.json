@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:25:21.824Z",
+ "updated": "2026-12-09T12:45:18.958Z",
  "items": [
   {
    "t": 1796786116485,
@@ -96,13 +96,6 @@
    "t": 1796742919607,
    "src": "UDOT road sensor",
    "text": "SR-167 @ Trappers Loop: pavement 24°F, damp. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796733916285,
-   "src": "UDOT road sensor",
-   "text": "SR-39 @ MP 14 Pineview Dam: pavement 27°F, damp. Watch for ice.",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
