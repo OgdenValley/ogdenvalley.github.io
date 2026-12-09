@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:00:19.490Z",
+ "updated": "2026-12-09T06:40:18.530Z",
  "place": "Eden, Liberty and Huntsville area",
  "days": [
   {
@@ -8,9 +8,9 @@
    "md": "Dec 8",
    "high": null,
    "low": 21,
-   "pop": 2,
-   "short": "Mostly Cloudy",
-   "both": "Mostly Cloudy",
+   "pop": 7,
+   "short": "Patchy Fog",
+   "both": "Patchy Fog",
    "snow": false,
    "wind": "1 mph"
   },
@@ -18,76 +18,76 @@
    "date": "2026-12-09",
    "label": "Wed",
    "md": "Dec 9",
-   "high": 36,
-   "low": 20,
-   "pop": 3,
-   "short": "Mostly Sunny",
-   "both": "Mostly Sunny / Mostly Clear",
+   "high": 35,
+   "low": 21,
+   "pop": 7,
+   "short": "Patchy Fog then Mostly Sunny",
+   "both": "Patchy Fog then Mostly Sunny / Mostly Clear",
    "snow": false,
-   "wind": "1 mph"
+   "wind": "2 mph"
   },
   {
    "date": "2026-12-10",
    "label": "Thu",
    "md": "Dec 10",
-   "high": 43,
+   "high": 42,
    "low": 25,
-   "pop": 44,
-   "short": "Sunny",
-   "both": "Sunny / Partly Cloudy then Chance Light Snow",
+   "pop": 21,
+   "short": "Mostly Sunny",
+   "both": "Mostly Sunny / Mostly Clear then Slight Chance Light Snow",
    "snow": true,
-   "wind": "3 mph"
+   "wind": "1 to 5 mph"
   },
   {
    "date": "2026-12-11",
    "label": "Fri",
    "md": "Dec 11",
    "high": 34,
-   "low": 15,
-   "pop": 94,
+   "low": 14,
+   "pop": 84,
    "short": "Light Snow",
    "both": "Light Snow / Light Snow Likely",
    "snow": true,
-   "wind": "1 to 6 mph"
+   "wind": "1 to 5 mph"
   },
   {
    "date": "2026-12-12",
    "label": "Sat",
    "md": "Dec 12",
    "high": 27,
-   "low": 12,
-   "pop": 46,
+   "low": 11,
+   "pop": 44,
    "short": "Chance Light Snow",
-   "both": "Chance Light Snow / Slight Chance Light Snow then Mostly Cloudy",
+   "both": "Chance Light Snow / Mostly Cloudy then Slight Chance Light Snow",
    "snow": true,
-   "wind": "0 to 5 mph"
+   "wind": "0 to 3 mph"
   },
   {
    "date": "2026-12-13",
    "label": "Sun",
    "md": "Dec 13",
    "high": 27,
-   "low": 16,
-   "pop": 67,
+   "low": 18,
+   "pop": 65,
    "short": "Light Snow Likely",
    "both": "Light Snow Likely / Light Snow Likely",
    "snow": true,
-   "wind": "2 to 6 mph"
+   "wind": "1 to 5 mph"
   },
   {
    "date": "2026-12-14",
    "label": "Mon",
    "md": "Dec 14",
-   "high": 31,
-   "low": 19,
-   "pop": 42,
+   "high": 30,
+   "low": 18,
+   "pop": 35,
    "short": "Chance Light Snow",
    "both": "Chance Light Snow / Chance Light Snow",
    "snow": true,
-   "wind": "3 mph"
+   "wind": "2 mph"
   }
  ],
- "today": "Tonight: Mostly cloudy. Low around 21, with temperatures rising to around 24 overnight. East wind around 1 mph.",
+ "today": "Tonight: Patchy fog. Mostly cloudy. Low around 21, with temperatures rising to around 24 overnight. Northeast wind around 1 mph.",
  "valleySnowDays": [
   "Thu",
   "Fri",
@@ -95,9 +95,9 @@
   "Sun",
   "Mon"
  ],
- "snowLevelFt": 2100,
+ "snowLevelFt": 1900,
  "snowInches48": 0,
- "forecastIssued": "2026-12-08T18:31:26+00:00",
+ "forecastIssued": "2026-12-09T06:31:26+00:00",
  "link": "https://forecast.weather.gov/MapClick.php?lat=41.3013&lon=-111.8219",
  "source": "National Weather Service Salt Lake City",
  "status": {
