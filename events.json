@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T03:17:16.125Z",
+ "updated": "2026-12-09T04:17:15.877Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -16,19 +16,19 @@
     {
      "s": 1796950800000,
      "e": 1796958000000,
-     "t": "Huntsville Planning Commission: Powder Beach rezone public hearing",
-     "loc": "Huntsville Town Hall, 7474 E 200 S, Huntsville, UT 84317",
+     "t": "Wolf Creek Water & Sewer Improvement District: board meeting and public hearing",
+     "loc": "Eden Park Community Center (Bowery), 2100 N 5600 E, Eden, UT 84310",
      "allDay": false,
-     "desc": "Public hearing on rezoning the Powder Beach parcels from Residential to Recreation. The Planning Commission recommends; the Town Council votes later. Zoom link at huntsvilleutah.gov when available. Source: Huntsville Town.",
+     "desc": "Board meeting and public hearing. Agenda not posted yet (last December's hearing covered the next year's budget and annual report). In person or by Zoom - call the district office for the link. Source: Wolf Creek Water & Sewer Improvement District Facebook event; utah.gov/pmn.",
      "url": ""
     },
     {
      "s": 1796950800000,
      "e": 1796958000000,
-     "t": "Wolf Creek Water & Sewer Improvement District: board meeting and public hearing",
-     "loc": "Eden Park Community Center (Bowery), 2100 N 5600 E, Eden, UT 84310",
+     "t": "Huntsville Planning Commission: Powder Beach rezone public hearing",
+     "loc": "Huntsville Town Hall, 7474 E 200 S, Huntsville, UT 84317",
      "allDay": false,
-     "desc": "Board meeting and public hearing. Agenda not posted yet (last December's hearing covered the next year's budget and annual report). In person or by Zoom - call the district office for the link. Source: Wolf Creek Water & Sewer Improvement District Facebook event; utah.gov/pmn.",
+     "desc": "Public hearing on rezoning the Powder Beach parcels from Residential to Recreation. The Planning Commission recommends; the Town Council votes later. Zoom link at huntsvilleutah.gov when available. Source: Huntsville Town.",
      "url": ""
     },
     {
@@ -872,16 +872,6 @@
      "src": "Ogden Area Events (Visit Ogden)"
     },
     {
-     "s": 1796695200000,
-     "e": 1796702400000,
-     "t": "Inspire Dance Studio Winter Recital",
-     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Join us for our 2026 Winter Recital as our dancers showcase their routines for this season. Get excited for a magical night with our dance family.",
-     "url": "https://ogdenpet.com/events/category/series/inspire-dance-studio-winter-recital-26/peerys-egyptian-theater/",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
      "s": 1796697000000,
      "e": 1796706000000,
      "t": "A Christmas Story: The Musical",
@@ -890,16 +880,6 @@
      "desc": "Ralphie Parker wants just one thing for Christmas: an Official Red Ryder Carbine-Action 200-Shot Range Model Air Rifle. Based on the beloved holiday film, A Christmas Story: The Musical brings the leg lamp, the pink bunny suit, the triple-dog-dare and Ralphie's larger-than-life daydreams to the stage at The Ziegfeld Theater in a big, bright and hilarious holiday celebration. Music and lyrics by Benj Pasek and Justin Paul (Dear Evan Hansen, La La Land), book by Joseph Robinette, directed by Morgan Parry. Rated G and perfect for the whole family.\n\nPerformances: Dec. 4, 5, 7, 11, 12, 14, 17, 18, ",
      "url": "https://www.zigarts.com/shows/christmas-story",
      "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796697000000,
-     "e": 1796700600000,
-     "t": "Studio 1 - Austad",
-     "loc": "",
-     "allDay": false,
-     "desc": "",
-     "url": "",
-     "src": "Treehouse Children's Museum"
     },
     {
      "s": 1796700600000,
@@ -2964,16 +2944,6 @@
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
-    "s": 1796695200000,
-    "e": 1796702400000,
-    "t": "Inspire Dance Studio Winter Recital",
-    "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Join us for our 2026 Winter Recital as our dancers showcase their routines for this season. Get excited for a magical night with our dance family.",
-    "url": "https://ogdenpet.com/events/category/series/inspire-dance-studio-winter-recital-26/peerys-egyptian-theater/",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
     "s": 1796697000000,
     "e": 1796706000000,
     "t": "A Christmas Story: The Musical",
@@ -3815,16 +3785,6 @@
    }
   ],
   "treehouse": [
-   {
-    "s": 1796697000000,
-    "e": 1796700600000,
-    "t": "Studio 1 - Austad",
-    "loc": "",
-    "allDay": false,
-    "desc": "",
-    "url": "",
-    "src": "Treehouse Children's Museum"
-   },
    {
     "s": 1796783400000,
     "e": 1796790000000,
