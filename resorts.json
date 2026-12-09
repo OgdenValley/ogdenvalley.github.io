@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:17:30.007Z",
+ "updated": "2026-12-09T13:17:28.552Z",
  "note": "Numbers from each resort's own snow report. Check the resort before you go.",
  "resorts": [
   {
@@ -19,7 +19,7 @@
    "trailsTotal": 115,
    "resortUpdated": "Dec 08 5:52 AM MT",
    "open": true,
-   "checked": "2026-12-09T12:17:30.465Z",
+   "checked": "2026-12-09T13:17:29.091Z",
    "status": "ok"
   },
   {
@@ -57,13 +57,13 @@
    "name": "Nordic Valley",
    "link": "https://www.nordicvalley.ski/nordic-valley-weather-conditions-webcams/",
    "source": "Nordic Valley",
-   "new24": 0.1,
+   "new24": 0,
    "new48": 0.1,
    "new7d": 12.1,
    "base": 5,
    "season": 14.45,
    "open": false,
-   "checked": "2026-12-09T12:17:31.324Z",
+   "checked": "2026-12-09T13:17:29.950Z",
    "status": "ok"
   }
  ]
