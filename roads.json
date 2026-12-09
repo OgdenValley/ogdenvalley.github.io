@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:25:16.593Z",
+ "updated": "2026-12-09T01:27:52.585Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -283,7 +283,7 @@
    "name": "I-84 Rattlesnake Pass",
    "road": "I-84 Idaho Stateline to Blue Creek Summit",
    "elev": 5315,
-   "surface": 32,
+   "surface": 31,
    "status": "Dry",
    "air": 27,
    "closures": [],
@@ -305,7 +305,7 @@
    "elev": 9000,
    "surface": null,
    "status": "",
-   "air": 16,
+   "air": 17,
    "closures": [],
    "seasonal": ""
   },
@@ -325,7 +325,7 @@
    "elev": 8252,
    "surface": 27,
    "status": "Dry",
-   "air": 27,
+   "air": 26,
    "closures": [],
    "seasonal": ""
   },
@@ -333,7 +333,7 @@
    "name": "SR-226 Snowbasin",
    "road": "SR-226 to Snowbasin",
    "elev": 6600,
-   "surface": 28,
+   "surface": 27,
    "status": "Dry",
    "air": 22,
    "closures": [],
@@ -343,7 +343,7 @@
    "name": "SR-167 Trappers Loop Summit",
    "road": "SR-167 Trappers Loop I-84 to Huntsville",
    "elev": 6050,
-   "surface": 28,
+   "surface": 27,
    "status": "Dry",
    "air": 22,
    "closures": [],
