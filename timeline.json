@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:20:16.703Z",
+ "updated": "2026-12-09T16:40:19.905Z",
  "items": [
   {
    "t": 1796833052050,
@@ -82,20 +82,6 @@
    "t": 1796756424844,
    "src": "UDOT alert",
    "text": "Construction: Southbound I-15 between 200 North and Park Lane in Davis County will close nightly from 11 p.m. to 5 a.m. starting Tuesday, Dec. 8, through Friday, Dec. 11, for overhead sign installation. Drivers will detour to the Park Lane interchange via 200 North and Main Street. Expect travel delays and follow all t",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796747719180,
-   "src": "UDOT",
-   "text": "SR-158 to Powder Mountain: icy spots · none (fog)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796747719180,
-   "src": "UDOT",
-   "text": "SR-226 to Snowbasin: icy spots · none (fog)",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
   }
