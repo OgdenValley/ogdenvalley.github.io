@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:25:18.516Z",
+ "updated": "2026-12-09T15:17:27.043Z",
  "items": [
   {
    "t": 1796825717519,
@@ -97,13 +97,6 @@
    "src": "UDOT",
    "text": "SR-39 Ogden to Jct. SR-167 Trappers Loop: icy spots · none (Fair)",
    "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796742919607,
-   "src": "UDOT road sensor",
-   "text": "SR-167 @ Trappers Loop: pavement 24°F, damp. Watch for ice.",
-   "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
