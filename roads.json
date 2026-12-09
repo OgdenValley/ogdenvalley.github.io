@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:45:26.452Z",
+ "updated": "2026-12-09T21:50:18.704Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1796852615000,
+   "updated": 1796852915000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796852615000,
+   "updated": 1796852915000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796852615000,
+   "updated": 1796852915000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -116,14 +116,6 @@
    "updated": 1796823321000
   },
   {
-   "id": "426",
-   "road": "I-84 I-15 Jct at Riverdale to SR-89",
-   "cond": "Dry",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1796823321000
-  },
-  {
    "id": "332",
    "road": "US-89 From Jct. SR-193 to I-84",
    "cond": "Dry",
@@ -154,6 +146,14 @@
    "weather": "Fair",
    "restriction": "none",
    "updated": 1796823322000
+  },
+  {
+   "id": "426",
+   "road": "I-84 I-15 Jct at Riverdale to SR-89",
+   "cond": "Dry",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1796823321000
   }
  ],
  "alerts": [

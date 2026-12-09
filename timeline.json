@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:45:27.475Z",
+ "updated": "2026-12-09T21:50:20.033Z",
  "items": [
   {
    "t": 1796849418875,
@@ -116,11 +116,11 @@
    "SR-39 Ogden to Jct. SR-167 Trappers Loop#333": "wet · none",
    "I-84 SR-167 at Mountain Green to Morgan#337": "Dry · none",
    "I-84 Uintah Jct to Jct SR-167 at Mountain Green#338": "Dry · none",
-   "I-84 I-15 Jct at Riverdale to SR-89#426": "Dry · none",
    "US-89 From Jct. SR-193 to I-84#332": "Dry · none",
    "SR-158 to Powder Mountain#334": "Dry · none",
    "SR-167 Trappers Loop I-84 to Huntsville#335": "Dry · none",
-   "SR-226 to Snowbasin#336": "icy spots · none"
+   "SR-226 to Snowbasin#336": "icy spots · none",
+   "I-84 I-15 Jct at Riverdale to SR-89#426": "Dry · none"
   },
   "pass": {},
   "ice": {
