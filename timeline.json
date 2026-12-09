@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-08T23:17:32.054Z",
+ "updated": "2026-12-09T01:15:17.800Z",
  "items": [
+  {
+   "t": 1796778917799,
+   "src": "UDOT road sensor",
+   "text": "I-84 @ Weber Canyon: pavement 32°F, damp. Watch for ice.",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1796771852053,
    "src": "Utah Air Quality",
@@ -119,7 +126,7 @@
   "ice": {
    "I-84 @ MP 91 Devils Gate": 0,
    "I-84 @ MP 97 Peterson": 0,
-   "I-84 @ Weber Canyon": 0,
+   "I-84 @ Weber Canyon": 1,
    "North Ogden Divide": 0,
    "SR-158 @ MP 11.5 Powder Mountain": 0,
    "SR-167 @ Trappers Loop": 0,
