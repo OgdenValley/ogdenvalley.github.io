@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-10T19:50:23.338Z",
+ "updated": "2026-12-10T19:55:19.544Z",
  "items": [
+  {
+   "t": 1796932519544,
+   "src": "UDOT",
+   "text": "Cleared: 41.412292, -111.579844. Road Closure from 12/10/26 12:45 PM to 05/01/27 01:45 PM.",
+   "kind": "clear",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1796932223338,
    "src": "UDOT",
@@ -118,8 +125,7 @@
   "ev": {
    "39014": "SR 39|Day- and nighttime single lane closure with one-way alternating traffic for water pipeline replacement work.",
    "39113": "I 84|Construction resumes Spring 2027: Eastbound traffic will use the new bridge, with two lanes open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
-   "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
-   "40333": "41.412292, -111.579844|Road Closure from 12/10/26 12:45 PM to 05/01/27 01:45 PM."
+   "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge"
   },
   "al": {
    "2781": 1
