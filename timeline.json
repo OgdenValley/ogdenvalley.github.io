@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:50:23.871Z",
+ "updated": "2026-12-10T14:15:20.431Z",
  "items": [
   {
    "t": 1796905058739,
@@ -111,13 +111,6 @@
    "src": "UDOT",
    "text": "SR-39 Ogden to Jct. SR-167 Trappers Loop: wet · none (Fair)",
    "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796825717519,
-   "src": "UDOT road sensor",
-   "text": "SR-158 @ MP 11.5 Powder Mountain: pavement 24°F, damp. Watch for ice.",
-   "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
