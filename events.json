@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T04:17:14.118Z",
+ "updated": "2026-12-10T05:17:13.249Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -869,26 +869,6 @@
      "allDay": true,
      "desc": "Join us in celebrating the creativity, talent, and hard work of our graduating art and design students at this capstone showcase. Featuring a diverse range of projects and artistic perspectives, the exhibition highlights the innovative work students have developed throughout their academic journey and offers a glimpse into the next generation of artists and designers.",
      "url": "https://www.weber.edu/shawgallery/upcoming.html",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796778000000,
-     "e": 1796792400000,
-     "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
-     "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
-     "url": "www.TheCarriageEstablishment.com",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796783400000,
-     "e": 1796790600000,
-     "t": "Christmas with BYU Vocal Point & Noteworthy",
-     "loc": "Browning Center at Weber State, 3848 Harrison Blvd, Ogden, UT 84403",
-     "allDay": false,
-     "desc": "Christmas with BYU Vocal Point and Noteworthy in Ogden is a double bill of the two best collegiate a cappella ensembles on the planet, each bringing their own Christmas set to the Browning Center at WSU. Carols rearranged until they sound new, Christmas pop built from a bass line up, and a room carried by nothing but voices.",
-     "url": "https://www.onstageogden.org/show-item/byu-vocal-point-noteworthy-christmas/",
      "src": "Ogden Area Events (Visit Ogden)"
     },
     {
@@ -2934,26 +2914,6 @@
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
-    "s": 1796778000000,
-    "e": 1796792400000,
-    "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
-    "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
-    "url": "www.TheCarriageEstablishment.com",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1796783400000,
-    "e": 1796790600000,
-    "t": "Christmas with BYU Vocal Point & Noteworthy",
-    "loc": "Browning Center at Weber State, 3848 Harrison Blvd, Ogden, UT 84403",
-    "allDay": false,
-    "desc": "Christmas with BYU Vocal Point and Noteworthy in Ogden is a double bill of the two best collegiate a cappella ensembles on the planet, each bringing their own Christmas set to the Browning Center at WSU. Carols rearranged until they sound new, Christmas pop built from a bass line up, and a room carried by nothing but voices.",
-    "url": "https://www.onstageogden.org/show-item/byu-vocal-point-noteworthy-christmas/",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
     "s": 1796864400000,
     "e": 1796878800000,
     "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
@@ -3705,16 +3665,6 @@
    }
   ],
   "treehouse": [
-   {
-    "s": 1796783400000,
-    "e": 1796790000000,
-    "t": "ONOG: Christmas with BYU Vocal Point & Noteworthy - Austad",
-    "loc": "",
-    "allDay": false,
-    "desc": "",
-    "url": "",
-    "src": "Treehouse Children's Museum"
-   },
    {
     "s": 1796860800000,
     "e": 1796863500000,
