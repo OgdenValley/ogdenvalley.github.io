@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-10T05:35:19.800Z",
+ "updated": "2026-12-10T07:22:22.147Z",
  "items": [
+  {
+   "t": 1796887342147,
+   "src": "UDOT alert",
+   "text": "Crash: There is a crash NB I-15 at MP 346 (400 S, Weber County) all lanes are closed. Traffic is getting by on the right shoulder. Use caution and expect delays in the area.",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1796880919799,
    "src": "UDOT road sensor",
@@ -100,7 +107,8 @@
    "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge"
   },
   "al": {
-   "2781": 1
+   "2781": 1,
+   "2791": 1
   },
   "cond": {
    "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln#327": "Dry · none",
