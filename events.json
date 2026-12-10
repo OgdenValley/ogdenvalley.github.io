@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:17:15.920Z",
+ "updated": "2026-12-10T23:17:13.694Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -1930,16 +1930,6 @@
      "src": "Weekly regular"
     },
     {
-     "s": 1798252200000,
-     "e": 1798259400000,
-     "t": "BYU Ballroom Dance Co",
-     "loc": "Browning Center at Weber State, 3848 Harrison Blvd, Ogden, UT 84403",
-     "allDay": false,
-     "desc": "BYU brings its ballroom dance program to Ogden for a Monday night of spectacle, color, and motion that shines all the way to the back row. Thirty-two dancers move as one across the stage, and the whole show runs at the pace and scale of an international tour.",
-     "url": "https://www.onstageogden.org/show-item/byu-ballroom-dance-2027/",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
      "s": 1798318800000,
      "e": 1798326000000,
      "t": "Craft n Cry",
@@ -2097,6 +2087,16 @@
      "desc": "Swing and line dancing, lessons 8:30-9 p.m., $6, all ages. Every Monday, Wednesday and Thursday.",
      "url": "",
      "src": "Weekly regular"
+    },
+    {
+     "s": 1798765200000,
+     "e": 1798779600000,
+     "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+     "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
+     "url": "www.TheCarriageEstablishment.com",
+     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1798765200000,
@@ -3564,16 +3564,6 @@
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
-    "s": 1798252200000,
-    "e": 1798259400000,
-    "t": "BYU Ballroom Dance Co",
-    "loc": "Browning Center at Weber State, 3848 Harrison Blvd, Ogden, UT 84403",
-    "allDay": false,
-    "desc": "BYU brings its ballroom dance program to Ogden for a Monday night of spectacle, color, and motion that shines all the way to the back row. Thirty-two dancers move as one across the stage, and the whole show runs at the pace and scale of an international tour.",
-    "url": "https://www.onstageogden.org/show-item/byu-ballroom-dance-2027/",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
     "s": 1798333200000,
     "e": 1798347600000,
     "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
@@ -3661,6 +3651,16 @@
     "allDay": false,
     "desc": "Open Riding is FREE to the public, courtesy of the Golden Spike Event Center and Weber County. Riding with take place in the Riding Arena for all dates.\n\nOpen Riding is for exercising horses ONLY! No barrels, poles, lunge lining, cattle, lessons, or roping will be permitted during Open Riding.\n\nSchedule:\nDecember 2\nDecember 16\nDecember 30\nJanuary 13\nJanuary 20\nFebruary 17\n\nThis schedule is subject to change, due to event booking. Please call the GSEC Business Office to verify dates and times at (801) 399-8798 or check out our Facebook page!",
     "url": "",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1798765200000,
+    "e": 1798779600000,
+    "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+    "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
+    "url": "www.TheCarriageEstablishment.com",
     "src": "Ogden Area Events (Visit Ogden)"
    }
   ],
