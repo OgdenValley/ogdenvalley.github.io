@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:30:27.308Z",
+ "updated": "2026-12-10T19:35:18.919Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1796930975000,
+   "updated": 1796931275000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796930975000,
+   "updated": 1796931275000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796930975000,
+   "updated": 1796931275000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -73,63 +73,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1796891588000
-  },
-  {
-   "id": "331",
-   "road": "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate",
-   "cond": "Dry",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1796891588000
-  },
-  {
-   "id": "333",
-   "road": "SR-39 Ogden to Jct. SR-167 Trappers Loop",
-   "cond": "wet",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1796891588000
-  },
-  {
-   "id": "334",
-   "road": "SR-158 to Powder Mountain",
-   "cond": "Dry",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1796891588000
-  },
-  {
-   "id": "335",
-   "road": "SR-167 Trappers Loop I-84 to Huntsville",
-   "cond": "Dry",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1796891588000
-  },
-  {
-   "id": "336",
-   "road": "SR-226 to Snowbasin",
-   "cond": "Dry",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1796891588000
-  },
-  {
-   "id": "338",
-   "road": "I-84 Uintah Jct to Jct SR-167 at Mountain Green",
-   "cond": "Dry",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1796891588000
-  },
-  {
-   "id": "426",
-   "road": "I-84 I-15 Jct at Riverdale to SR-89",
-   "cond": "Dry",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1796891588000
+   "updated": 1796905513000
   },
   {
    "id": "330",
@@ -137,7 +81,15 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1796891588000
+   "updated": 1796905513000
+  },
+  {
+   "id": "331",
+   "road": "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate",
+   "cond": "Dry",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1796905513000
   },
   {
    "id": "332",
@@ -145,7 +97,39 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1796891588000
+   "updated": 1796905513000
+  },
+  {
+   "id": "333",
+   "road": "SR-39 Ogden to Jct. SR-167 Trappers Loop",
+   "cond": "wet",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1796905513000
+  },
+  {
+   "id": "334",
+   "road": "SR-158 to Powder Mountain",
+   "cond": "Dry",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1796905513000
+  },
+  {
+   "id": "335",
+   "road": "SR-167 Trappers Loop I-84 to Huntsville",
+   "cond": "Dry",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1796905513000
+  },
+  {
+   "id": "336",
+   "road": "SR-226 to Snowbasin",
+   "cond": "Dry",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1796905513000
   },
   {
    "id": "337",
@@ -153,7 +137,23 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1796891588000
+   "updated": 1796905513000
+  },
+  {
+   "id": "338",
+   "road": "I-84 Uintah Jct to Jct SR-167 at Mountain Green",
+   "cond": "Dry",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1796905513000
+  },
+  {
+   "id": "426",
+   "road": "I-84 I-15 Jct at Riverdale to SR-89",
+   "cond": "Dry",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1796905513000
   }
  ],
  "alerts": [
@@ -165,116 +165,123 @@
    "ends": 1797009300000
   }
  ],
- "plows": [],
+ "plows": [
+  {
+   "bearing": "135",
+   "lat": 41.13657,
+   "lng": -111.776539,
+   "updated": 1796931245000
+  }
+ ],
  "stations": [
   {
    "name": "I-84 @ MP 91 Devils Gate",
    "air": null,
-   "surface": 34.2,
+   "surface": 35.6,
    "status": "Dry",
    "gust": null,
    "lat": 41.1397,
    "lng": -111.8539,
-   "updated": 1796929800000,
+   "updated": 1796930400000,
    "ice": false
   },
   {
    "name": "I-84 @ MP 97 Peterson",
-   "air": 38.95,
-   "surface": 43,
+   "air": 39.54,
+   "surface": 43.9,
    "status": "Dry",
-   "gust": 5.7,
+   "gust": 6.36,
    "lat": 41.114,
    "lng": -111.7631,
-   "updated": 1796929800000,
+   "updated": 1796930400000,
    "ice": false
   },
   {
    "name": "I-84 @ Weber Canyon",
-   "air": 31.68,
-   "surface": 33.4,
+   "air": 31.4,
+   "surface": 33.6,
    "status": "Damp",
-   "gust": 9.86,
+   "gust": 10.3,
    "lat": 41.1379,
    "lng": -111.8868,
-   "updated": 1796929800000,
+   "updated": 1796930400000,
    "ice": false
   },
   {
    "name": "North Ogden Divide",
-   "air": 31.48,
-   "surface": 37.2,
+   "air": 31.89,
+   "surface": 37.9,
    "status": "",
-   "gust": 7.23,
+   "gust": 5.26,
    "lat": 41.3205,
    "lng": -111.8993,
-   "updated": 1796929800000,
+   "updated": 1796930400000,
    "ice": false
   },
   {
    "name": "SR-158 @ MP 11.5 Powder Mountain",
-   "air": 34.14,
-   "surface": 42.3,
+   "air": 34.03,
+   "surface": 42.8,
    "status": "Dry",
-   "gust": 13.79,
+   "gust": 12.67,
    "lat": 41.37884,
    "lng": -111.7841,
-   "updated": 1796929800000,
+   "updated": 1796930400000,
    "ice": false
   },
   {
    "name": "SR-167 @ Trappers Loop",
-   "air": 38.23,
-   "surface": 39.4,
+   "air": 38.82,
+   "surface": 39.7,
    "status": "Dry",
-   "gust": 4.16,
+   "gust": 2.85,
    "lat": 41.2058,
    "lng": -111.8166,
-   "updated": 1796929800000,
+   "updated": 1796930400000,
    "ice": false
   },
   {
    "name": "SR-39 @ MP 14 Pineview Dam",
-   "air": 34.09,
-   "surface": 31.5,
+   "air": 34.52,
+   "surface": 31.8,
    "status": "Damp",
-   "gust": 9.64,
+   "gust": 11.62,
    "lat": 41.2537,
    "lng": -111.8413,
-   "updated": 1796929800000,
+   "updated": 1796930400000,
    "ice": true
   },
   {
    "name": "SR-39 @ MP 17.5 Huntsville",
-   "air": 38.1,
-   "surface": 40.6,
+   "air": 39.15,
+   "surface": 41.5,
    "status": "Dry",
-   "gust": 3.51,
+   "gust": 3.73,
    "lat": 41.24793,
    "lng": -111.77576,
-   "updated": 1796929800000,
+   "updated": 1796930400000,
    "ice": false
   },
   {
    "name": "SR-39 @ MP 46 Monte Cristo",
-   "air": 27.28,
+   "air": 27.57,
    "surface": null,
    "status": "",
-   "gust": 19.75,
+   "gust": 21.98,
    "lat": 41.4446,
    "lng": -111.5056,
-   "updated": 1796929800000,
+   "updated": 1796930400000,
    "ice": false
   },
   {
    "name": "US-89 @ MP 406 Weber River",
-   "air": 38.12,
-   "surface": 46.2,
+   "air": 38.4,
+   "surface": 46.6,
    "status": "Dry",
-   "gust": 23.24,
+   "gust": 22.14,
    "lat": 41.1351,
    "lng": -111.91205,
-   "updated": 1796929800000,
+   "updated": 1796930400000,
    "ice": false
   }
  ],
