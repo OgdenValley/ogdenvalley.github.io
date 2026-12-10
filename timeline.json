@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:17:32.410Z",
+ "updated": "2026-12-10T17:00:29.761Z",
  "items": [
   {
    "t": 1796919452410,
@@ -104,13 +104,6 @@
    "src": "UDOT road sensor",
    "text": "SR-158 @ MP 11.5 Powder Mountain: pavement 31°F, damp. Watch for ice.",
    "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796835324288,
-   "src": "UDOT alert",
-   "text": "Crash: SB I-15 at MP 324 (N of 700 S, Clearfield) blocking 2 left lanes. Expect delays and use an alternate route.",
-   "kind": "road",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
