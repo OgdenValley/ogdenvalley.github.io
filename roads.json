@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:55:18.814Z",
+ "updated": "2026-12-10T11:00:21.915Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1796900015000,
+   "updated": 1796900377000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796900015000,
+   "updated": 1796900377000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796900015000,
+   "updated": 1796900377000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -166,7 +166,7 @@
   },
   {
    "id": "2791",
-   "text": "Crash: There is a crash NB I-15 at MP 346 (400 S, Weber County) all lanes are closed. Traffic is getting by on the right shoulder. Use caution and expect delays in the area.",
+   "text": "Crash Update: There is a crash NB I-15 at MP 346 (400 S, Weber County) the two left lanes are back open, the right lane remains closed. Use caution in the area.",
    "important": false,
    "starts": 1796887140000,
    "ends": 1796973480000
