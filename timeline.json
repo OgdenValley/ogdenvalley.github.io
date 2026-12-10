@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-10T19:45:17.546Z",
+ "updated": "2026-12-10T19:50:23.338Z",
  "items": [
+  {
+   "t": 1796932223338,
+   "src": "UDOT",
+   "text": "Crash or incident: 41.412292, -111.579844. Road Closure from 12/10/26 12:45 PM to 05/01/27 01:45 PM.",
+   "kind": "crash",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1796919452410,
    "src": "Utah Air Quality",
@@ -111,13 +118,13 @@
   "ev": {
    "39014": "SR 39|Day- and nighttime single lane closure with one-way alternating traffic for water pipeline replacement work.",
    "39113": "I 84|Construction resumes Spring 2027: Eastbound traffic will use the new bridge, with two lanes open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
-   "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge"
+   "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
+   "40333": "41.412292, -111.579844|Road Closure from 12/10/26 12:45 PM to 05/01/27 01:45 PM."
   },
   "al": {
    "2781": 1
   },
   "cond": {
-   "I-84 I-15 Jct at Riverdale to SR-89#426": "Dry · none",
    "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln#327": "Dry · none",
    "US-89 From Lagoon to Jct. SR-193#330": "Dry · none",
    "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate#331": "Dry · none",
@@ -127,7 +134,8 @@
    "SR-167 Trappers Loop I-84 to Huntsville#335": "Dry · none",
    "SR-226 to Snowbasin#336": "Dry · none",
    "I-84 SR-167 at Mountain Green to Morgan#337": "Dry · none",
-   "I-84 Uintah Jct to Jct SR-167 at Mountain Green#338": "Dry · none"
+   "I-84 Uintah Jct to Jct SR-167 at Mountain Green#338": "Dry · none",
+   "I-84 I-15 Jct at Riverdale to SR-89#426": "Dry · none"
   },
   "pass": {},
   "ice": {
