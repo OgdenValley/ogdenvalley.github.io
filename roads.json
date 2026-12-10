@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:55:16.238Z",
+ "updated": "2026-12-10T08:00:25.246Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1796889215000,
+   "updated": 1796889515000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796889215000,
+   "updated": 1796889515000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1796889215000,
+   "updated": 1796889515000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -67,14 +67,6 @@
   }
  ],
  "conditions": [
-  {
-   "id": "426",
-   "road": "I-84 I-15 Jct at Riverdale to SR-89",
-   "cond": "Dry",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1796862788000
-  },
   {
    "id": "336",
    "road": "SR-226 to Snowbasin",
@@ -100,25 +92,9 @@
    "updated": 1796862788000
   },
   {
-   "id": "332",
-   "road": "US-89 From Jct. SR-193 to I-84",
-   "cond": "Dry",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1796862788000
-  },
-  {
    "id": "333",
    "road": "SR-39 Ogden to Jct. SR-167 Trappers Loop",
    "cond": "wet",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1796862788000
-  },
-  {
-   "id": "331",
-   "road": "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate",
-   "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
    "updated": 1796862788000
@@ -140,16 +116,40 @@
    "updated": 1796862788000
   },
   {
-   "id": "338",
-   "road": "I-84 Uintah Jct to Jct SR-167 at Mountain Green",
+   "id": "337",
+   "road": "I-84 SR-167 at Mountain Green to Morgan",
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
    "updated": 1796862788000
   },
   {
-   "id": "337",
-   "road": "I-84 SR-167 at Mountain Green to Morgan",
+   "id": "426",
+   "road": "I-84 I-15 Jct at Riverdale to SR-89",
+   "cond": "Dry",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1796862788000
+  },
+  {
+   "id": "331",
+   "road": "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate",
+   "cond": "Dry",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1796862788000
+  },
+  {
+   "id": "332",
+   "road": "US-89 From Jct. SR-193 to I-84",
+   "cond": "Dry",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1796862788000
+  },
+  {
+   "id": "338",
+   "road": "I-84 Uintah Jct to Jct SR-167 at Mountain Green",
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
