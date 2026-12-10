@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:17:14.460Z",
+ "updated": "2026-12-10T04:17:14.118Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -16,19 +16,19 @@
     {
      "s": 1796950800000,
      "e": 1796958000000,
-     "t": "Huntsville Planning Commission: Powder Beach rezone public hearing",
-     "loc": "Huntsville Town Hall, 7474 E 200 S, Huntsville, UT 84317",
+     "t": "Wolf Creek Water & Sewer Improvement District: board meeting and public hearing",
+     "loc": "Eden Park Community Center (Bowery), 2100 N 5600 E, Eden, UT 84310",
      "allDay": false,
-     "desc": "Public hearing on rezoning the Powder Beach parcels from Residential to Recreation. The Planning Commission recommends; the Town Council votes later. Zoom link at huntsvilleutah.gov when available. Source: Huntsville Town.",
+     "desc": "Board meeting and public hearing. Agenda not posted yet (last December's hearing covered the next year's budget and annual report). In person or by Zoom - call the district office for the link. Source: Wolf Creek Water & Sewer Improvement District Facebook event; utah.gov/pmn.",
      "url": ""
     },
     {
      "s": 1796950800000,
      "e": 1796958000000,
-     "t": "Wolf Creek Water & Sewer Improvement District: board meeting and public hearing",
-     "loc": "Eden Park Community Center (Bowery), 2100 N 5600 E, Eden, UT 84310",
+     "t": "Huntsville Planning Commission: Powder Beach rezone public hearing",
+     "loc": "Huntsville Town Hall, 7474 E 200 S, Huntsville, UT 84317",
      "allDay": false,
-     "desc": "Board meeting and public hearing. Agenda not posted yet (last December's hearing covered the next year's budget and annual report). In person or by Zoom - call the district office for the link. Source: Wolf Creek Water & Sewer Improvement District Facebook event; utah.gov/pmn.",
+     "desc": "Public hearing on rezoning the Powder Beach parcels from Residential to Recreation. The Planning Commission recommends; the Town Council votes later. Zoom link at huntsvilleutah.gov when available. Source: Huntsville Town.",
      "url": ""
     },
     {
@@ -879,26 +879,6 @@
      "allDay": false,
      "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
      "url": "www.TheCarriageEstablishment.com",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796779800000,
-     "e": 1796788800000,
-     "t": "Rough Stock Practice",
-     "loc": "Golden Spike Event Center",
-     "allDay": false,
-     "desc": "Ready to ride? Join us at Golden Spike Arena for Rough Stock Practice! Riders of all skill levels are welcome to come out, get some practice, and sharpen their skills in the arena.\n\n📍 Location: Golden Spike Arena\n🕡 Start Time: 6:30 PM\n💲 Cost: $25 per bull/horse\n\n📅 Upcoming Practice Dates:November 16December 8, 22 & 29January 5 & 12February 17 & 23March 15, 22 & 30A few things to know before you ride:\n• All participants must sign a release waiver.\n• Participants under 18 must have a parent or guardian sign the waiver.\nWhether you're building confidence or looking to stay sharp, come join us",
-     "url": "",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796781600000,
-     "e": 1796788800000,
-     "t": "Caleb Chapman's Cool Yule",
-     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Feat. The Crescent Super Band w/ Special Guest: David Osmond and a tribute to Jaynie Nye.\n\nA holiday concert featuring jazz and big band holiday stylings of the wildly popular Crescent Super Band, and other killer bands from Caleb Chapman’s Soundhouse. Twenty-five teenagers from Utah can make a lot of noise – especially when they happen to be members of the Crescent Super Band. Under the direction of Grammy-nominated founder Caleb Chapman, the band has stunned audiences worldwide, from New York to the Netherlands. With a youthful energy and nearly unbelievable performance level, the band has f",
-     "url": "https://ogdenpet.com/event/caleb-chapmans-cool-yule-2026/peerys-egyptian-theater/",
      "src": "Ogden Area Events (Visit Ogden)"
     },
     {
@@ -2961,26 +2941,6 @@
     "allDay": false,
     "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
     "url": "www.TheCarriageEstablishment.com",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1796779800000,
-    "e": 1796788800000,
-    "t": "Rough Stock Practice",
-    "loc": "Golden Spike Event Center",
-    "allDay": false,
-    "desc": "Ready to ride? Join us at Golden Spike Arena for Rough Stock Practice! Riders of all skill levels are welcome to come out, get some practice, and sharpen their skills in the arena.\n\n📍 Location: Golden Spike Arena\n🕡 Start Time: 6:30 PM\n💲 Cost: $25 per bull/horse\n\n📅 Upcoming Practice Dates:November 16December 8, 22 & 29January 5 & 12February 17 & 23March 15, 22 & 30A few things to know before you ride:\n• All participants must sign a release waiver.\n• Participants under 18 must have a parent or guardian sign the waiver.\nWhether you're building confidence or looking to stay sharp, come join us",
-    "url": "",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1796781600000,
-    "e": 1796788800000,
-    "t": "Caleb Chapman's Cool Yule",
-    "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Feat. The Crescent Super Band w/ Special Guest: David Osmond and a tribute to Jaynie Nye.\n\nA holiday concert featuring jazz and big band holiday stylings of the wildly popular Crescent Super Band, and other killer bands from Caleb Chapman’s Soundhouse. Twenty-five teenagers from Utah can make a lot of noise – especially when they happen to be members of the Crescent Super Band. Under the direction of Grammy-nominated founder Caleb Chapman, the band has stunned audiences worldwide, from New York to the Netherlands. With a youthful energy and nearly unbelievable performance level, the band has f",
-    "url": "https://ogdenpet.com/event/caleb-chapmans-cool-yule-2026/peerys-egyptian-theater/",
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
