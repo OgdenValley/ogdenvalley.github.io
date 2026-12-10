@@ -1,8 +1,17 @@
 {
- "updated": "2026-12-10T07:30:14.888Z",
+ "updated": "2026-12-10T19:15:15.717Z",
  "weather": [],
  "fires": [],
- "city": [],
+ "city": [
+  {
+   "title": "Patterson St. from Eccles Ave to Brinker Ave., Eccles Ave from 30th St. to Patterson St., Van Buren Ave. from 30th St. to Patterson St.",
+   "link": "https://www.ogdencity.gov/AlertCenter.aspx?AID=2106",
+   "date": 1796929862000,
+   "text": "Emergency Water Outage",
+   "source": "Ogden City Alerts",
+   "sourceLink": "https://www.ogdencity.gov/AlertCenter.aspx"
+  }
+ ],
  "status": {
   "weather": "ok",
   "fires": "ok",
