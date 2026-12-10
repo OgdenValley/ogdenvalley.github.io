@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:17:23.664Z",
+ "updated": "2026-12-10T03:17:14.460Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -16,19 +16,19 @@
     {
      "s": 1796950800000,
      "e": 1796958000000,
-     "t": "Wolf Creek Water & Sewer Improvement District: board meeting and public hearing",
-     "loc": "Eden Park Community Center (Bowery), 2100 N 5600 E, Eden, UT 84310",
+     "t": "Huntsville Planning Commission: Powder Beach rezone public hearing",
+     "loc": "Huntsville Town Hall, 7474 E 200 S, Huntsville, UT 84317",
      "allDay": false,
-     "desc": "Board meeting and public hearing. Agenda not posted yet (last December's hearing covered the next year's budget and annual report). In person or by Zoom - call the district office for the link. Source: Wolf Creek Water & Sewer Improvement District Facebook event; utah.gov/pmn.",
+     "desc": "Public hearing on rezoning the Powder Beach parcels from Residential to Recreation. The Planning Commission recommends; the Town Council votes later. Zoom link at huntsvilleutah.gov when available. Source: Huntsville Town.",
      "url": ""
     },
     {
      "s": 1796950800000,
      "e": 1796958000000,
-     "t": "Huntsville Planning Commission: Powder Beach rezone public hearing",
-     "loc": "Huntsville Town Hall, 7474 E 200 S, Huntsville, UT 84317",
+     "t": "Wolf Creek Water & Sewer Improvement District: board meeting and public hearing",
+     "loc": "Eden Park Community Center (Bowery), 2100 N 5600 E, Eden, UT 84310",
      "allDay": false,
-     "desc": "Public hearing on rezoning the Powder Beach parcels from Residential to Recreation. The Planning Commission recommends; the Town Council votes later. Zoom link at huntsvilleutah.gov when available. Source: Huntsville Town.",
+     "desc": "Board meeting and public hearing. Agenda not posted yet (last December's hearing covered the next year's budget and annual report). In person or by Zoom - call the district office for the link. Source: Wolf Creek Water & Sewer Improvement District Facebook event; utah.gov/pmn.",
      "url": ""
     },
     {
@@ -869,16 +869,6 @@
      "allDay": true,
      "desc": "Join us in celebrating the creativity, talent, and hard work of our graduating art and design students at this capstone showcase. Featuring a diverse range of projects and artistic perspectives, the exhibition highlights the innovative work students have developed throughout their academic journey and offers a glimpse into the next generation of artists and designers.",
      "url": "https://www.weber.edu/shawgallery/upcoming.html",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796776200000,
-     "e": 1796783400000,
-     "t": "Free Community Craft night",
-     "loc": "The Local Artisan Collective, 2371 Kiesel Ave, Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Whether you paint, sew, draw, sculpt, write, knit, crochet, bead, or whatever your creative pursuit, bring your supplies and chat with new friends while we work on our latest projects. During the last 15–20 minutes of the event, everyone will be invited to share what they’ve been working on. If you’ve been struggling with a part of your project or would like to ask the group for feedback, this is the perfect time. This is an open forum for sharing ideas, offering support, and getting help from fellow makers.",
-     "url": "",
      "src": "Ogden Area Events (Visit Ogden)"
     },
     {
@@ -2879,6 +2869,16 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1802053800000,
+     "e": 1802061000000,
+     "t": "ONOG: The Peking Acrobats - Austad",
+     "loc": "",
+     "allDay": false,
+     "desc": "",
+     "url": "",
+     "src": "Treehouse Children's Museum"
+    },
+    {
      "s": 1806712200000,
      "e": 1806719400000,
      "t": "Music @ the Collective with Alli Brown",
@@ -2951,16 +2951,6 @@
     "allDay": true,
     "desc": "Join us in celebrating the creativity, talent, and hard work of our graduating art and design students at this capstone showcase. Featuring a diverse range of projects and artistic perspectives, the exhibition highlights the innovative work students have developed throughout their academic journey and offers a glimpse into the next generation of artists and designers.",
     "url": "https://www.weber.edu/shawgallery/upcoming.html",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1796776200000,
-    "e": 1796783400000,
-    "t": "Free Community Craft night",
-    "loc": "The Local Artisan Collective, 2371 Kiesel Ave, Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Whether you paint, sew, draw, sculpt, write, knit, crochet, bead, or whatever your creative pursuit, bring your supplies and chat with new friends while we work on our latest projects. During the last 15–20 minutes of the event, everyone will be invited to share what they’ve been working on. If you’ve been struggling with a part of your project or would like to ask the group for feedback, this is the perfect time. This is an open forum for sharing ideas, offering support, and getting help from fellow makers.",
-    "url": "",
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
@@ -3939,6 +3929,16 @@
     "s": 1801006200000,
     "e": 1801009800000,
     "t": "Honor Band - Austad",
+    "loc": "",
+    "allDay": false,
+    "desc": "",
+    "url": "",
+    "src": "Treehouse Children's Museum"
+   },
+   {
+    "s": 1802053800000,
+    "e": 1802061000000,
+    "t": "ONOG: The Peking Acrobats - Austad",
     "loc": "",
     "allDay": false,
     "desc": "",
