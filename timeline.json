@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:17:31.710Z",
+ "updated": "2026-12-10T15:50:28.390Z",
  "items": [
   {
    "t": 1796915719859,
@@ -112,13 +112,6 @@
    "text": "Weber County forecast: Wednesday moderate, voluntary action · Thursday moderate, voluntary action · Friday moderate, voluntary action",
    "kind": "air",
    "link": "https://air.utah.gov/forecast.php?id=hv"
-  },
-  {
-   "t": 1796831420336,
-   "src": "UDOT",
-   "text": "SR-39 Ogden to Jct. SR-167 Trappers Loop: wet · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
