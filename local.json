@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-11T04:17:25.206Z",
+ "updated": "2026-12-11T05:17:17.837Z",
  "meetings": [
-  {
-   "body": "Huntsville Town Planning Commission",
-   "title": "Planning Meeting and Public Hearing",
-   "start": 1796950800000,
-   "link": "https://huntsvilleutah.gov/upcoming-events",
-   "source": "Huntsville Town website (the official agenda is posted on the Utah Public Notice Website closer to the date)"
-  },
   {
    "body": "Weber County Commission",
    "title": "Public Notice of Vacancy for the Ogden Valley Transmitter & Recreation Special Service District (Ogden Valley TV Board)",
@@ -72,8 +65,8 @@
   "Ogden Valley Planning Commission": "ok",
   "Huntsville Town Council": "ok",
   "Weber County Commission": "ok",
-  "Huntsville Town website": "ok",
-  "snow": "ok",
+  "Huntsville Town website": "no meetings found",
+  "snow": "failed",
   "pineview": "ok"
  }
 }
