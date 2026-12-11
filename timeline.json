@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-11T22:15:21.941Z",
+ "updated": "2026-12-11T22:30:23.016Z",
  "items": [
+  {
+   "t": 1797028223016,
+   "src": "UDOT",
+   "text": "Crash or incident: I-84. Crash, WB I-84 at MP 96 (Peterson). Left Shoulder Blocked.",
+   "kind": "crash",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1797027321940,
    "src": "UDOT road sensor",
@@ -349,7 +356,8 @@
   "ev": {
    "39014": "SR 39|Day- and nighttime single lane closure with one-way alternating traffic for water pipeline replacement work.",
    "39113": "I 84|Construction resumes Spring 2027: Eastbound traffic will use the new bridge, with two lanes open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
-   "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge"
+   "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
+   "40461": "I-84|Crash, WB I-84 at MP 96 (Peterson). Left Shoulder Blocked."
   },
   "al": {},
   "cond": {
@@ -378,9 +386,7 @@
    "SR-39 @ MP 46 Monte Cristo": 0,
    "US-89 @ MP 406 Weber River": 1
   },
-  "nws": {
-   "Special Weather Statement|2026-12-11T13:55:00-07:00|2026-12-11T15:30:00-07:00": 1
-  },
+  "nws": {},
   "air": "December 11, 2026 8:33 AM|Good/Unrestricted,Good/Unrestricted,Good/Unrestricted"
  }
 }
