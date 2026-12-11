@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T02:17:14.639Z",
+ "updated": "2026-12-11T03:17:15.219Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -880,26 +880,6 @@
      "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
      "url": "www.TheCarriageEstablishment.com",
      "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796866200000,
-     "e": 1796869800000,
-     "t": "Yoga",
-     "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Our certified instructor will provide an invigorating workout and help improve mental wellness. This low-impact activity promotes relaxation and helps reduce stress. Don’t forget your yoga mat!",
-     "url": "https://weberpl.events.mylibrary.digital/",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796869800000,
-     "e": 1796872500000,
-     "t": "Energy Dance - Austad",
-     "loc": "",
-     "allDay": false,
-     "desc": "",
-     "url": "",
-     "src": "Treehouse Children's Museum"
     },
     {
      "s": 1796873400000,
@@ -2924,16 +2904,6 @@
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
-    "s": 1796866200000,
-    "e": 1796869800000,
-    "t": "Yoga",
-    "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Our certified instructor will provide an invigorating workout and help improve mental wellness. This low-impact activity promotes relaxation and helps reduce stress. Don’t forget your yoga mat!",
-    "url": "https://weberpl.events.mylibrary.digital/",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
     "s": 1796950800000,
     "e": 1796965200000,
     "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
@@ -3665,16 +3635,6 @@
    }
   ],
   "treehouse": [
-   {
-    "s": 1796869800000,
-    "e": 1796872500000,
-    "t": "Energy Dance - Austad",
-    "loc": "",
-    "allDay": false,
-    "desc": "",
-    "url": "",
-    "src": "Treehouse Children's Museum"
-   },
    {
     "s": 1797004800000,
     "e": 1797010200000,
