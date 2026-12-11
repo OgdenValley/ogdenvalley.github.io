@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T05:17:41.230Z",
+ "updated": "2026-12-11T15:17:45.624Z",
  "pages": {
   "404.html": {
    "posted": "2026-10-06",
@@ -168,8 +168,8 @@
   },
   "safety.html": {
    "posted": "2026-10-07",
-   "updated": "2026-12-01",
-   "hash": "c9e59af08bad"
+   "updated": "2026-12-11",
+   "hash": "5a21bd1e6d38"
   },
   "scavenger-hunt.html": {
    "posted": "2026-10-07",
@@ -323,8 +323,8 @@
   },
   "snow.html": {
    "posted": "2026-11-03",
-   "updated": "2026-11-03",
-   "hash": "c73ded9243e7"
+   "updated": "2026-12-11",
+   "hash": "2b86654742d6"
   },
   "meetings.html": {
    "posted": "2026-11-03",
@@ -375,6 +375,11 @@
    "posted": "2026-12-07",
    "updated": "2026-12-07",
    "hash": "98fdba3cd7ce"
+  },
+  "christmas-history.html": {
+   "posted": "2026-12-11",
+   "updated": "2026-12-11",
+   "hash": "aeca2bbdae62"
   }
  }
 }
