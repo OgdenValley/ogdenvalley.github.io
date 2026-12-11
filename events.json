@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:17:13.903Z",
+ "updated": "2026-12-11T01:17:24.603Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -870,16 +870,6 @@
      "desc": "Join us in celebrating the creativity, talent, and hard work of our graduating art and design students at this capstone showcase. Featuring a diverse range of projects and artistic perspectives, the exhibition highlights the innovative work students have developed throughout their academic journey and offers a glimpse into the next generation of artists and designers.",
      "url": "https://www.weber.edu/shawgallery/upcoming.html",
      "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796860800000,
-     "e": 1796863500000,
-     "t": "Energy Dance - Austad",
-     "loc": "",
-     "allDay": false,
-     "desc": "",
-     "url": "",
-     "src": "Treehouse Children's Museum"
     },
     {
      "s": 1796864400000,
@@ -2839,6 +2829,16 @@
      "src": "Treehouse Children's Museum"
     },
     {
+     "s": 1802134800000,
+     "e": 1802142000000,
+     "t": "Mystic Mondays: tarot readings",
+     "loc": "Two Bit Bistro, 2510 Washington Blvd., Ogden",
+     "allDay": false,
+     "desc": "$5 readings. Every Monday.",
+     "url": "",
+     "src": "Weekly regular"
+    },
+    {
      "s": 1806712200000,
      "e": 1806719400000,
      "t": "Music @ the Collective with Alli Brown",
@@ -3665,16 +3665,6 @@
    }
   ],
   "treehouse": [
-   {
-    "s": 1796860800000,
-    "e": 1796863500000,
-    "t": "Energy Dance - Austad",
-    "loc": "",
-    "allDay": false,
-    "desc": "",
-    "url": "",
-    "src": "Treehouse Children's Museum"
-   },
    {
     "s": 1796869800000,
     "e": 1796872500000,
