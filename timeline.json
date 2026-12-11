@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-11T20:40:22.010Z",
+ "updated": "2026-12-11T20:45:21.288Z",
  "items": [
+  {
+   "t": 1797021921287,
+   "src": "UDOT",
+   "text": "Cleared: US 89. Crash, NB US-89 at SR-193, Layton. Right Lane (of 3 Lanes) Blocked, Right Shoulder Blocked.",
+   "kind": "clear",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1797021921287,
+   "src": "UDOT road sensor",
+   "text": "US-89 @ MP 406 Weber River: pavement 29°F, snow. Watch for ice.",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1797021622009,
    "src": "UDOT",
@@ -244,8 +258,7 @@
   "ev": {
    "39014": "SR 39|Day- and nighttime single lane closure with one-way alternating traffic for water pipeline replacement work.",
    "39113": "I 84|Construction resumes Spring 2027: Eastbound traffic will use the new bridge, with two lanes open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
-   "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
-   "40430": "US 89|Crash, NB US-89 at SR-193, Layton. Right Lane (of 3 Lanes) Blocked, Right Shoulder Blocked."
+   "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge"
   },
   "al": {},
   "cond": {
@@ -272,7 +285,7 @@
    "SR-39 @ MP 14 Pineview Dam": 1,
    "SR-39 @ MP 17.5 Huntsville": 1,
    "SR-39 @ MP 46 Monte Cristo": 0,
-   "US-89 @ MP 406 Weber River": 0
+   "US-89 @ MP 406 Weber River": 1
   },
   "nws": {},
   "air": "December 11, 2026 8:33 AM|Good/Unrestricted,Good/Unrestricted,Good/Unrestricted"
