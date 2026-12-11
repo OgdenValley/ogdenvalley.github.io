@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:17:22.473Z",
+ "updated": "2026-12-11T18:17:18.491Z",
  "meetings": [
   {
    "body": "Weber County Commission",
@@ -32,7 +32,7 @@
     "date": "2026-12-10"
    },
    "water": {
-    "value": 3.1,
+    "value": 3.2,
     "date": "2026-12-10"
    },
    "link": "https://wcc.sc.egov.usda.gov/nwcc/site?sitenum=333",
@@ -46,7 +46,7 @@
     "date": "2026-12-10"
    },
    "water": {
-    "value": 5.8,
+    "value": 5.9,
     "date": "2026-12-10"
    },
    "link": "https://wcc.sc.egov.usda.gov/nwcc/site?sitenum=634",
@@ -66,7 +66,7 @@
   "Huntsville Town Council": "ok",
   "Weber County Commission": "ok",
   "Huntsville Town website": "no meetings found",
-  "snow": "failed",
+  "snow": "ok",
   "pineview": "ok"
  }
 }
