@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-11T21:35:24.735Z",
+ "updated": "2026-12-11T21:50:19.294Z",
  "items": [
+  {
+   "t": 1797025819294,
+   "src": "UDOT",
+   "text": "I-84 SR-167 at Mountain Green to Morgan: slushy · none (snow)",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1797024924734,
    "src": "UDOT road sensor",
@@ -347,7 +354,7 @@
    "SR-158 to Powder Mountain#334": "snow covered · none",
    "SR-167 Trappers Loop I-84 to Huntsville#335": "icy spots · none",
    "SR-226 to Snowbasin#336": "snow covered · none",
-   "I-84 SR-167 at Mountain Green to Morgan#337": "wet · none",
+   "I-84 SR-167 at Mountain Green to Morgan#337": "slushy · none",
    "I-84 Uintah Jct to Jct SR-167 at Mountain Green#338": "slushy · none",
    "I-84 I-15 Jct at Riverdale to SR-89#426": "wet · none"
   },
