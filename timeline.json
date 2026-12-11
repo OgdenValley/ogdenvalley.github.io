@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-11T23:20:21.558Z",
+ "updated": "2026-12-11T23:25:21.617Z",
  "items": [
+  {
+   "t": 1797031521616,
+   "src": "UDOT road sensor",
+   "text": "SR-158 @ MP 11.5 Powder Mountain: pavement 18°F, snow. Watch for ice.",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1797031045894,
    "src": "Utah Air Quality",
@@ -393,7 +400,7 @@
    "I-84 @ MP 97 Peterson": 1,
    "I-84 @ Weber Canyon": 1,
    "North Ogden Divide": 0,
-   "SR-158 @ MP 11.5 Powder Mountain": 0,
+   "SR-158 @ MP 11.5 Powder Mountain": 1,
    "SR-167 @ Trappers Loop": 1,
    "SR-39 @ MP 14 Pineview Dam": 1,
    "SR-39 @ MP 17.5 Huntsville": 1,
