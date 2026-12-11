@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T03:55:17.243Z",
+ "updated": "2026-12-11T04:00:23.293Z",
  "items": [
   {
    "t": 1796961317243,
@@ -103,13 +103,6 @@
    "t": 1796879760733,
    "src": "UDOT road sensor",
    "text": "I-84 @ MP 91 Devils Gate: pavement 31°F, damp. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796874918636,
-   "src": "UDOT road sensor",
-   "text": "I-84 @ Weber Canyon: pavement 32°F, damp. Watch for ice.",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
