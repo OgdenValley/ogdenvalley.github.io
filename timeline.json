@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:55:17.723Z",
+ "updated": "2026-12-11T20:00:33.149Z",
  "items": [
   {
    "t": 1797018917723,
@@ -139,13 +139,6 @@
    "src": "UDOT road sensor",
    "text": "SR-39 @ MP 14 Pineview Dam: pavement 31°F, damp. Watch for ice.",
    "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796932519544,
-   "src": "UDOT",
-   "text": "Cleared: 41.412292, -111.579844. Road Closure from 12/10/26 12:45 PM to 05/01/27 01:45 PM.",
-   "kind": "clear",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
