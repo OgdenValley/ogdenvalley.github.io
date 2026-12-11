@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-11T20:55:20.122Z",
+ "updated": "2026-12-11T21:00:23.856Z",
  "items": [
+  {
+   "t": 1797022823855,
+   "src": "UDOT",
+   "text": "Cleared: US 89. Crash, NB US-89 at SR-193, Layton. Right Lane (of 3 Lanes) Blocked, Right Shoulder Blocked.",
+   "kind": "clear",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1797022823855,
+   "src": "National Weather Service",
+   "text": "Special Weather Statement until Fri 3:30 PM · Great Salt Lake Desert and Mountains; Tooele and Rush Valleys; Northern Wasatch Front; Salt Lake Valley; Utah Valley; Wa",
+   "kind": "weather",
+   "link": "https://www.weather.gov/slc/"
+  },
   {
    "t": 1797022520121,
    "src": "UDOT",
@@ -279,8 +293,7 @@
   "ev": {
    "39014": "SR 39|Day- and nighttime single lane closure with one-way alternating traffic for water pipeline replacement work.",
    "39113": "I 84|Construction resumes Spring 2027: Eastbound traffic will use the new bridge, with two lanes open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
-   "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
-   "40435": "US 89|Crash, NB US-89 at SR-193, Layton. Right Lane (of 3 Lanes) Blocked, Right Shoulder Blocked."
+   "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge"
   },
   "al": {},
   "cond": {
@@ -309,7 +322,9 @@
    "SR-39 @ MP 46 Monte Cristo": 0,
    "US-89 @ MP 406 Weber River": 1
   },
-  "nws": {},
+  "nws": {
+   "Special Weather Statement|2026-12-11T13:55:00-07:00|2026-12-11T15:30:00-07:00": 1
+  },
   "air": "December 11, 2026 8:33 AM|Good/Unrestricted,Good/Unrestricted,Good/Unrestricted"
  }
 }

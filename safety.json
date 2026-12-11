@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-11T20:20:16.820Z",
- "weather": [],
+ "updated": "2026-12-11T21:00:19.867Z",
+ "weather": [
+  {
+   "event": "Special Weather Statement",
+   "severity": "Moderate",
+   "headline": "Special Weather Statement issued December 11 at 1:55PM MST by NWS Salt Lake City UT",
+   "area": "Great Salt Lake Desert and Mountains; Tooele and Rush Valleys; Northern Wasatch Front; Salt Lake Valley; Utah Valley; Wasatch Back; Wasatch Mountains I-80 North; Wasatch Mountains South of I-80; Western Uinta Mountains; Wasatch Plateau/Book Cliffs",
+   "starts": "2026-12-11T13:55:00-07:00",
+   "ends": "2026-12-11T15:30:00-07:00",
+   "text": "At 155 PM MST, Doppler radar was tracking an area of heavy snow along\na line from 7 miles north of Emigration Canyon to 12 miles southwest\nof Skull Valley, moving south at 30 mph.\n\nLocations impacted include...\nSalt Lake City, West Valley City, Sandy, Murray, Bountiful, Tooele,\nFarmington, Grantsville, Park City, Morgan, Dugway English Village,\nHeber City, West Jordan, Orem, Taylorsville, South Jordan, Lehi,\nDraper, Riverton and Pleasant Grove.\n\nVisibilities will drop quickly to less than a quarter of a mile in\nthis heavy snow.\n\nWind gusts 20-30mph will locally reduce visibility across roadways\nwith blowing snow.\n\nThis includes the following highways...\nInterstate 84 near mile marker 102. Interstate 80 in Utah between\nmile markers 69 and 119...and between mile markers 123 and 149.\nInterstate 15 between mile markers 272 and 325. US Route 40 between\nmile markers 0 and 23.",
+   "instruction": "Monitor the weather situation closely and be alert for threatening\nweather conditions.\n\nIcy roads are possible as the snow melts on the roads then quickly\nrefreezes.\n\nConditions can deteriorate rapidly in winter weather situations. Be\nprepared for snow or ice covered roads. Slow down and allow extra\ntime when traveling.",
+   "link": "https://forecast.weather.gov/MapClick.php?lat=41.3013&lon=-111.8219",
+   "source": "National Weather Service"
+  }
+ ],
  "fires": [],
  "city": [],
  "status": {
