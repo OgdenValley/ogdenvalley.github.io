@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:45:19.709Z",
+ "updated": "2026-12-11T19:51:53.190Z",
  "items": [
   {
    "t": 1797018319708,
@@ -139,13 +139,6 @@
    "src": "UDOT",
    "text": "Cleared: 41.412292, -111.579844. Road Closure from 12/10/26 12:45 PM to 05/01/27 01:45 PM.",
    "kind": "clear",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796932223338,
-   "src": "UDOT",
-   "text": "Crash or incident: 41.412292, -111.579844. Road Closure from 12/10/26 12:45 PM to 05/01/27 01:45 PM.",
-   "kind": "crash",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
