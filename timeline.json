@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-11T20:35:21.396Z",
+ "updated": "2026-12-11T20:40:22.010Z",
  "items": [
+  {
+   "t": 1797021622009,
+   "src": "UDOT",
+   "text": "Crash or incident: US 89. Crash, NB US-89 at SR-193, Layton. Right Lane (of 3 Lanes) Blocked, Right Shoulder Blocked.",
+   "kind": "crash",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1797021321395,
    "src": "UDOT",
@@ -237,7 +244,8 @@
   "ev": {
    "39014": "SR 39|Day- and nighttime single lane closure with one-way alternating traffic for water pipeline replacement work.",
    "39113": "I 84|Construction resumes Spring 2027: Eastbound traffic will use the new bridge, with two lanes open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
-   "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge"
+   "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
+   "40430": "US 89|Crash, NB US-89 at SR-193, Layton. Right Lane (of 3 Lanes) Blocked, Right Shoulder Blocked."
   },
   "al": {},
   "cond": {
