@@ -3,6 +3,16 @@
   "items": [
     {
       "type": "update",
+      "date": "2026-12-10T20:00:00-07:00",
+      "ends": "2026-12-13T12:00:00-07:00",
+      "title": "Ben's Weather Update: 3 to 6 inches of snow Friday into Saturday",
+      "summary": "Snow is headed for the Valley. The National Weather Service expects 3 to 6 inches on the Valley floor Friday into Saturday, most of it Friday and early Friday night. Friday: snow likely (70%), mainly 8 a.m. to 5 p.m., about 1 inch, high near 31°. Friday night: snow mainly before 8 p.m. (40%), 1 to 3 inches, low near 17°. Saturday: a chance of snow (40%), 1 to 2 inches, high near 25°. Saturday night: low near 12°, the coldest night this week. Sunday: partly sunny, high near 25°, with a chance of snow late Sunday night. No watches or warnings are out right now. Go slow, leave extra time, and bundle up. Forecasts change; we'll update.",
+      "image": "ogden-valley-weather-update-snow-dec-10-2026.jpg",
+      "alt": "Ben's Weather Update: Ben the moose shoveling snow and saying Go slow. 3 to 6 inches of snow Friday into Saturday on the Valley floor. Friday 31, snow likely 70%, about 1 inch; Friday night low 17, 1 to 3 inches; Saturday 25, 1 to 2 inches; Sunday 25, partly sunny, Saturday night low 12.",
+      "source": "National Weather Service Salt Lake City forecast for 4 miles NW of Huntsville, issued 11:41 a.m. MST Dec. 10, 2026"
+    },
+    {
+      "type": "update",
       "date": "2026-12-04T16:55:00-07:00",
       "ends": "2026-12-06T05:00:00-07:00",
       "title": "Weather alert: Winter Weather Advisory until 5 a.m. Sun., Dec. 6",
