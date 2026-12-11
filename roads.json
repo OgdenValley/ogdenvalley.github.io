@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:05:17.338Z",
+ "updated": "2026-12-11T19:10:28.052Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797015815000,
+   "updated": 1797016115000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797015815000,
+   "updated": 1797016115000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797015815000,
+   "updated": 1797016115000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -159,28 +159,22 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "16",
-   "lat": 41.36604,
-   "lng": -111.783107,
-   "updated": 1797015868000
+   "bearing": "70",
+   "lat": 41.379371,
+   "lng": -111.782909,
+   "updated": 1797016168000
   },
   {
-   "bearing": "263",
-   "lat": 41.217623,
-   "lng": -111.798191,
-   "updated": 1797015873000
+   "bearing": "316",
+   "lat": 41.208569,
+   "lng": -111.836657,
+   "updated": 1797016173000
   },
   {
-   "bearing": "63",
-   "lat": 41.104708,
-   "lng": -111.924475,
-   "updated": 1797015865000
-  },
-  {
-   "bearing": "63",
-   "lat": 41.10424,
-   "lng": -111.925602,
-   "updated": 1797015866000
+   "bearing": "349",
+   "lat": 41.127334,
+   "lng": -111.910695,
+   "updated": 1797016165000
   }
  ],
  "stations": [
@@ -310,7 +304,7 @@
    "name": "I-84 Whites Valley",
    "road": "I-84 Blue Creek Summit to Tremonton",
    "elev": 5295,
-   "surface": 35,
+   "surface": 34,
    "status": "Dry",
    "air": 31,
    "closures": [],
