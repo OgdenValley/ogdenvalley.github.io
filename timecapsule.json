@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-11",
  "note": "Valley Time Capsule entries. Newest first is decided by \"posted\"; \"featured\" is the one shown at the top.",
  "featured": "1920-artesian-park",
  "entries": [
@@ -471,6 +471,41 @@
      "plain": true
     }
    ]
+  },
+  {
+   "id": "1913-eden-store-pioneer-christmas",
+   "num": 15,
+   "town": "Eden",
+   "decade": "1910s",
+   "paper_date": "1913-01-01",
+   "when": "Huntsville and Eden, 1860 to 1913",
+   "ago": "Valley History · Christmas",
+   "title": "Christmas in Ogden Valley, pioneer style",
+   "question": "Did your family keep an old-country Christmas food or tradition? Share your story, and an old photo if you have one.",
+   "source": "Andrew H. Hedges, \"When Men and Mountains Meet\"; the \"Early Life in Eden\" historical marker; The Ogden Valley News (2007, 2023). Photo: Eden Store, 1913, used by permission, Utah Historical Society",
+   "photoOnly": true,
+   "alt": "1913 photo of the Eden Store, a white two-story building, with five women seated in front",
+   "body": [
+    "The Valley sits about 1,000 feet higher than Ogden, and the early winters were brutal. Huntsville got five feet of snow in 1865–66 and again in 1874–75. On Jan. 19, 1883, Bishop Francis Hammond estimated it was nearly 60 below.",
+    "At Hunt's fort, in that first hard winter of 1860, Emily Hunt gave birth to a daughter, Rosetta, before the new year. She was one of the first children born in the Valley.",
+    "By 1891, Eden had a place to celebrate. Elisha Wilbur's store had a dance hall upstairs with a hardwood floor. Men paid 25 cents and women got in free. Babies slept on the stage behind the band while neighbors danced the waltz, polka and schottische to fiddle and organ, sometimes with three feet of snow outside.",
+    "Sarah Jane Burnett, born in 1868, remembered Eden's Christmas festivities all her life. The Wilbur store building still stands north of Eden Park. This photo of the store was taken in 1913."
+   ],
+   "posted": "2026-12-11",
+   "image": "eden-store-1913-photo.jpg",
+   "facebook": "",
+   "links": [
+    {
+     "label": "Read all five Christmas in the Valley stories",
+     "url": "christmas-history.html",
+     "plain": true
+    },
+    {
+     "label": "Ogden in a snowstorm, May 22, 1876 (The New York Public Library)",
+     "url": "ogden-1876-snowstorm-stereo.jpg",
+     "plain": true
+    }
+   ]
   }
  ],
  "featured_schedule": [
@@ -497,6 +532,10 @@
   {
    "from": "2026-12-07",
    "id": "1960s-nordic-valley-sledding-hill"
+  },
+  {
+   "from": "2026-12-11",
+   "id": "1913-eden-store-pioneer-christmas"
   }
  ]
 }
