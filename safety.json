@@ -1,17 +1,8 @@
 {
- "updated": "2026-12-11T11:00:25.023Z",
+ "updated": "2026-12-11T15:05:17.191Z",
  "weather": [],
  "fires": [],
- "city": [
-  {
-   "title": "Quincy Ave from 37th St. to Bel Mar Dr.",
-   "link": "https://www.ogdencity.gov/AlertCenter.aspx?AID=2107",
-   "date": 1796986594000,
-   "text": "Emergency Water Shutdown",
-   "source": "Ogden City Alerts",
-   "sourceLink": "https://www.ogdencity.gov/AlertCenter.aspx"
-  }
- ],
+ "city": [],
  "status": {
   "weather": "ok",
   "fires": "ok",
