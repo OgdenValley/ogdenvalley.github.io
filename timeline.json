@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:17:25.894Z",
+ "updated": "2026-12-11T23:20:21.558Z",
  "items": [
   {
    "t": 1797031045894,
@@ -364,13 +364,6 @@
    "text": "I-84 @ MP 91 Devils Gate: pavement 32°F, damp. Watch for ice.",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796944656717,
-   "src": "Utah Air Quality",
-   "text": "Weber County forecast: Thursday moderate, voluntary action · Friday good, voluntary action · Saturday good",
-   "kind": "air",
-   "link": "https://air.utah.gov/forecast.php?id=hv"
   }
  ],
  "seen": {
