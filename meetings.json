@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T20:17:23.507Z",
+ "updated": "2026-12-11T20:52:10.553Z",
  "source": "Utah Public Notice Website (utah.gov/pmn)",
  "bodies": [
   {
@@ -934,13 +934,13 @@
    "link": "https://www.utah.gov/pmn/sitemap/notice/1130305.html"
   },
   {
-   "title": "Huntsville Town Meeting Schedule 2027",
+   "title": "Huntsville Town Annual Meeting Schedule 2027",
    "start": 1798786800000,
    "end": null,
    "place": "7474 East 200 South, Huntsville, UT 84317",
    "canceled": false,
    "files": [],
-   "read": 1797020243507,
+   "read": 1797022330553,
    "id": "1130571",
    "bodyId": 313,
    "body": "Huntsville Town Council",
@@ -948,13 +948,13 @@
    "link": "https://www.utah.gov/pmn/sitemap/notice/1130571.html"
   },
   {
-   "title": "Annual Meeting Schedule 2027",
+   "title": "Huntsville Town Annual Meeting Schedule 2027",
    "start": 1798830000000,
    "end": null,
    "place": "7474 East 200 South, Huntsville, UT 84317",
    "canceled": false,
    "files": [],
-   "read": 1797020243507,
+   "read": 1797022330553,
    "id": "1130569",
    "bodyId": 314,
    "body": "Huntsville Planning Commission",

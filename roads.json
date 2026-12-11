@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T20:50:18.832Z",
+ "updated": "2026-12-11T20:52:12.451Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -12,6 +12,24 @@
  },
  "events": [
   {
+   "id": "40433",
+   "type": "accidentsAndIncidents",
+   "sub": "traffic incident",
+   "road": "US 89",
+   "dir": "EB",
+   "desc": "Crash, EB Highway 89 MP 404.7. No Lanes Blocked.",
+   "loc": "",
+   "county": "Davis",
+   "full": false,
+   "severity": "Minor",
+   "reported": 1797021461000,
+   "updated": 1797022278000,
+   "ends": null,
+   "lat": 41.1137466430664,
+   "lng": -111.908889770508,
+   "detour": ""
+  },
+  {
    "id": "39014",
    "type": "roadwork",
    "sub": "traffic construction",
@@ -23,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797022115000,
+   "updated": 1797022295000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797022115000,
+   "updated": 1797022295000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +77,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797022115000,
+   "updated": 1797022295000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -159,40 +177,34 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "91",
-   "lat": 41.262103,
-   "lng": -111.743388,
-   "updated": 1797021852000
+   "bearing": "281",
+   "lat": 41.138636,
+   "lng": -111.831787,
+   "updated": 1797022166000
   },
   {
-   "bearing": "101",
-   "lat": 41.136807,
-   "lng": -111.79117,
-   "updated": 1797021856000
+   "bearing": "154",
+   "lat": 41.138802,
+   "lng": -111.915032,
+   "updated": 1797022134000
   },
   {
-   "bearing": "333",
-   "lat": 41.130142,
-   "lng": -111.909059,
-   "updated": 1797021849000
+   "bearing": "153",
+   "lat": 41.139172,
+   "lng": -111.915309,
+   "updated": 1797022137000
   },
   {
-   "bearing": "338",
-   "lat": 41.129408,
-   "lng": -111.908578,
-   "updated": 1797021842000
+   "bearing": "205",
+   "lat": 41.248709,
+   "lng": -111.761724,
+   "updated": 1797022150000
   },
   {
-   "bearing": "270",
-   "lat": 41.349119,
-   "lng": -111.815016,
-   "updated": 1797021869000
-  },
-  {
-   "bearing": "271",
-   "lat": 41.261989,
-   "lng": -111.733856,
-   "updated": 1797021880000
+   "bearing": "276",
+   "lat": 41.139203,
+   "lng": -111.836739,
+   "updated": 1797022188000
   }
  ],
  "stations": [

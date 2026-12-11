@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T20:17:21.354Z",
+ "updated": "2026-12-11T20:51:58.891Z",
  "meetings": [
   {
    "body": "Weber County Commission",
@@ -10,7 +10,7 @@
   },
   {
    "body": "Huntsville Town Council",
-   "title": "Huntsville Town Meeting Schedule 2027",
+   "title": "Huntsville Town Annual Meeting Schedule 2027",
    "start": 1798786800000,
    "link": "https://www.utah.gov/pmn/sitemap/notice/1130571.html",
    "source": "Utah Public Notice Website"
@@ -73,7 +73,7 @@
   "Huntsville Town Council": "ok",
   "Weber County Commission": "ok",
   "Huntsville Town website": "no meetings found",
-  "snow": "ok",
+  "snow": "failed",
   "pineview": "ok"
  }
 }

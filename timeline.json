@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-11T20:50:20.071Z",
+ "updated": "2026-12-11T20:52:14.724Z",
  "items": [
+  {
+   "t": 1797022334723,
+   "src": "UDOT",
+   "text": "Crash or incident: US 89. Crash, EB Highway 89 MP 404.7. No Lanes Blocked.",
+   "kind": "crash",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1797021921287,
    "src": "UDOT",
@@ -258,7 +265,8 @@
   "ev": {
    "39014": "SR 39|Day- and nighttime single lane closure with one-way alternating traffic for water pipeline replacement work.",
    "39113": "I 84|Construction resumes Spring 2027: Eastbound traffic will use the new bridge, with two lanes open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
-   "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge"
+   "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
+   "40433": "US 89|Crash, EB Highway 89 MP 404.7. No Lanes Blocked."
   },
   "al": {},
   "cond": {
