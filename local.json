@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:17:16.636Z",
+ "updated": "2026-12-11T09:17:17.807Z",
  "meetings": [
   {
    "body": "Weber County Commission",
@@ -15,11 +15,11 @@
    "elev": 7690,
    "depth": {
     "value": 18,
-    "date": "2026-12-09"
+    "date": "2026-12-10"
    },
    "water": {
-    "value": 5.7,
-    "date": "2026-12-09"
+    "value": 5.8,
+    "date": "2026-12-10"
    },
    "link": "https://wcc.sc.egov.usda.gov/nwcc/site?sitenum=332",
    "source": "USDA NRCS SNOTEL"
@@ -29,11 +29,11 @@
    "elev": 5970,
    "depth": {
     "value": 12,
-    "date": "2026-12-09"
+    "date": "2026-12-10"
    },
    "water": {
-    "value": 3.2,
-    "date": "2026-12-09"
+    "value": 3.1,
+    "date": "2026-12-10"
    },
    "link": "https://wcc.sc.egov.usda.gov/nwcc/site?sitenum=333",
    "source": "USDA NRCS SNOTEL"
@@ -42,12 +42,12 @@
    "name": "Monte Cristo",
    "elev": 8930,
    "depth": {
-    "value": 27,
-    "date": "2026-12-09"
+    "value": 26,
+    "date": "2026-12-10"
    },
    "water": {
     "value": 5.8,
-    "date": "2026-12-09"
+    "date": "2026-12-10"
    },
    "link": "https://wcc.sc.egov.usda.gov/nwcc/site?sitenum=634",
    "source": "USDA NRCS SNOTEL"
@@ -66,7 +66,7 @@
   "Huntsville Town Council": "ok",
   "Weber County Commission": "ok",
   "Huntsville Town website": "no meetings found",
-  "snow": "failed",
+  "snow": "ok",
   "pineview": "ok"
  }
 }
