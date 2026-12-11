@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-11T18:17:41.231Z",
+ "updated": "2026-12-11T18:25:18.910Z",
  "items": [
+  {
+   "t": 1797013518910,
+   "src": "UDOT road sensor",
+   "text": "SR-39 @ MP 14 Pineview Dam: pavement 32°F, damp. Watch for ice.",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1797009319739,
    "src": "UDOT road sensor",
@@ -135,7 +142,7 @@
    "North Ogden Divide": 0,
    "SR-158 @ MP 11.5 Powder Mountain": 1,
    "SR-167 @ Trappers Loop": 0,
-   "SR-39 @ MP 14 Pineview Dam": 0,
+   "SR-39 @ MP 14 Pineview Dam": 1,
    "SR-39 @ MP 17.5 Huntsville": 0,
    "SR-39 @ MP 46 Monte Cristo": 0,
    "US-89 @ MP 406 Weber River": 0
