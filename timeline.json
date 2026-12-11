@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:17:26.944Z",
+ "updated": "2026-12-11T16:20:17.702Z",
  "items": [
   {
    "t": 1797005846943,
@@ -91,13 +91,6 @@
    "text": "Crash or incident: 41.412292, -111.579844. Road Closure from 12/10/26 12:45 PM to 05/01/27 01:45 PM.",
    "kind": "crash",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796919452410,
-   "src": "Utah Air Quality",
-   "text": "Weber County forecast: Thursday moderate, voluntary action · Friday moderate, voluntary action · Saturday good",
-   "kind": "air",
-   "link": "https://air.utah.gov/forecast.php?id=hv"
   }
  ],
  "seen": {
