@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:00:22.444Z",
+ "updated": "2026-12-12T20:05:34.538Z",
  "items": [
   {
    "t": 1797104119474,
@@ -530,13 +530,6 @@
    "t": 1797020123759,
    "src": "UDOT road sensor",
    "text": "US-89 @ MP 406 Weber River: pavement 32°F, damp. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797019523973,
-   "src": "UDOT road sensor",
-   "text": "SR-39 @ MP 14 Pineview Dam: pavement 31°F, wet. Watch for ice.",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
