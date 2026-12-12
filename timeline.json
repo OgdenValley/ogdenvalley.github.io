@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T23:17:28.080Z",
+ "updated": "2026-12-12T23:30:21.655Z",
  "items": [
   {
    "t": 1797117319605,
@@ -405,13 +405,6 @@
    "src": "UDOT",
    "text": "Cleared: I-84. Crash, WB I-84 at MP 96 (Peterson). Left Lane (of 2 Lanes) Blocked, Left Shoulder Blocked.",
    "kind": "clear",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797031521616,
-   "src": "UDOT road sensor",
-   "text": "SR-158 @ MP 11.5 Powder Mountain: pavement 18°F, snow. Watch for ice.",
-   "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
