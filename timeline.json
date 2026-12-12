@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:05:34.538Z",
+ "updated": "2026-12-12T20:15:28.388Z",
  "items": [
   {
    "t": 1797104119474,
@@ -524,13 +524,6 @@
    "src": "UDOT",
    "text": "I-84 I-15 Jct at Riverdale to SR-89: wet · none (snow)",
    "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797020123759,
-   "src": "UDOT road sensor",
-   "text": "US-89 @ MP 406 Weber River: pavement 32°F, damp. Watch for ice.",
-   "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
