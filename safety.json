@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-12T20:00:17.629Z",
- "weather": [],
+ "updated": "2026-12-12T23:10:15.001Z",
+ "weather": [
+  {
+   "event": "Special Weather Statement",
+   "severity": "Moderate",
+   "headline": "Special Weather Statement issued December 12 at 4:09PM MST by NWS Salt Lake City UT",
+   "area": "Northern Wasatch Front; Salt Lake Valley; Wasatch Mountains I-80 North; Wasatch Mountains South of I-80",
+   "starts": "2026-12-12T16:09:00-07:00",
+   "ends": "2026-12-12T17:00:00-07:00",
+   "text": "At 409 PM MST, Doppler radar was tracking an area of heavy snow.\n\nLocations impacted include...\nSalt Lake City, West Valley City, Bountiful, South Salt Lake, North\nSalt Lake, Summit Park, Canyon Rim, Millcreek, East Millcreek, Salt\nLake City International Airport, Mount Olympus, Emigration Canyon,\nMill Creek Canyon, Magna, University Of Utah, Sugarhouse and\nParleys Summit.\n\nThis includes the following highways...\nInterstate 80 in Utah between mile markers 109 and 119...and between\nmile markers 123 and 141. Interstate 15 between mile markers 303 and\n314.",
+   "instruction": "Monitor the weather situation closely and be alert for threatening\nweather conditions.\n\nConditions can deteriorate rapidly in winter weather situations. Be\nprepared for snow or ice covered roads. Slow down and allow extra\ntime when traveling.",
+   "link": "https://forecast.weather.gov/MapClick.php?lat=41.3013&lon=-111.8219",
+   "source": "National Weather Service"
+  }
+ ],
  "fires": [],
  "city": [],
  "status": {
