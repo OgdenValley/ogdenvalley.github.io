@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T02:45:16.990Z",
+ "updated": "2026-12-12T02:50:16.116Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797043416000,
+   "updated": 1797043715000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797043416000,
+   "updated": 1797043715000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797043416000,
+   "updated": 1797043715000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -71,49 +71,49 @@
    "id": "327",
    "road": "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln",
    "cond": "wet",
-   "weather": "snow",
+   "weather": "Fair",
    "restriction": "none",
-   "updated": 1797016243000
+   "updated": 1797016707000
   },
   {
    "id": "330",
    "road": "US-89 From Lagoon to Jct. SR-193",
-   "cond": "slushy",
-   "weather": "snow",
+   "cond": "wet",
+   "weather": "Fair",
    "restriction": "none",
-   "updated": 1797016243000
+   "updated": 1797016707000
   },
   {
    "id": "331",
    "road": "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate",
-   "cond": "patchy snow",
-   "weather": "snow",
+   "cond": "icy spots",
+   "weather": "Fair",
    "restriction": "none",
-   "updated": 1797016243000
+   "updated": 1797016707000
   },
   {
    "id": "332",
    "road": "US-89 From Jct. SR-193 to I-84",
    "cond": "wet",
-   "weather": "snow",
+   "weather": "Fair",
    "restriction": "none",
-   "updated": 1797016243000
+   "updated": 1797016707000
   },
   {
    "id": "333",
    "road": "SR-39 Ogden to Jct. SR-167 Trappers Loop",
-   "cond": "slushy",
-   "weather": "snow",
+   "cond": "icy spots",
+   "weather": "Fair",
    "restriction": "none",
-   "updated": 1797016243000
+   "updated": 1797016707000
   },
   {
    "id": "334",
    "road": "SR-158 to Powder Mountain",
-   "cond": "snow covered",
-   "weather": "snow",
+   "cond": "icy spots",
+   "weather": "Fair",
    "restriction": "none",
-   "updated": 1797016243000
+   "updated": 1797016707000
   },
   {
    "id": "335",
@@ -121,15 +121,15 @@
    "cond": "icy spots",
    "weather": "snow",
    "restriction": "none",
-   "updated": 1797016243000
+   "updated": 1797016707000
   },
   {
    "id": "336",
    "road": "SR-226 to Snowbasin",
-   "cond": "snow covered",
-   "weather": "snow",
+   "cond": "icy spots",
+   "weather": "Fair",
    "restriction": "none",
-   "updated": 1797016243000
+   "updated": 1797016707000
   },
   {
    "id": "337",
@@ -137,7 +137,7 @@
    "cond": "icy spots",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1797016243000
+   "updated": 1797016707000
   },
   {
    "id": "338",
@@ -145,7 +145,7 @@
    "cond": "icy spots",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1797016243000
+   "updated": 1797016707000
   },
   {
    "id": "426",
@@ -153,28 +153,28 @@
    "cond": "icy spots",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1797016243000
+   "updated": 1797016707000
   }
  ],
  "alerts": [],
  "plows": [
   {
-   "bearing": "158",
-   "lat": 41.24185,
-   "lng": -111.775018,
-   "updated": 1797043183000
+   "bearing": "232",
+   "lat": 41.211174,
+   "lng": -111.811121,
+   "updated": 1797043483000
   },
   {
-   "bearing": "240",
-   "lat": 41.229922,
-   "lng": -111.788464,
-   "updated": 1797043126000
+   "bearing": "211",
+   "lat": 41.206837,
+   "lng": -111.816257,
+   "updated": 1797043426000
   },
   {
-   "bearing": "269",
-   "lat": 41.260952,
-   "lng": -111.713233,
-   "updated": 1797043143000
+   "bearing": "271",
+   "lat": 41.262357,
+   "lng": -111.759406,
+   "updated": 1797043473000
   }
  ],
  "stations": [
@@ -296,7 +296,7 @@
    "elev": 5315,
    "surface": 27,
    "status": "Dry",
-   "air": 25,
+   "air": 24,
    "closures": [],
    "seasonal": ""
   },
@@ -306,7 +306,7 @@
    "elev": 5295,
    "surface": 28,
    "status": "Dry",
-   "air": 26,
+   "air": 25,
    "closures": [],
    "seasonal": ""
   },
@@ -344,8 +344,8 @@
    "name": "SR-226 Snowbasin",
    "road": "SR-226 to Snowbasin",
    "elev": 6600,
-   "surface": 25,
-   "status": "Slush",
+   "surface": 24,
+   "status": "Snow",
    "air": 23,
    "closures": [],
    "seasonal": ""
@@ -354,8 +354,8 @@
    "name": "SR-167 Trappers Loop Summit",
    "road": "SR-167 Trappers Loop I-84 to Huntsville",
    "elev": 6050,
-   "surface": 25,
-   "status": "Slush",
+   "surface": 24,
+   "status": "Snow",
    "air": 23,
    "closures": [],
    "seasonal": ""
