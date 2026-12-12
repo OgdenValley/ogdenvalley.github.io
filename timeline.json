@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-12T04:05:23.725Z",
+ "updated": "2026-12-12T04:30:35.279Z",
  "items": [
+  {
+   "t": 1797049835279,
+   "src": "UDOT",
+   "text": "Crash or incident: I-84. Crash, WB I-84 at US-89 Jct (South Weber). No Lanes Blocked.",
+   "kind": "crash",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1797048323725,
    "src": "UDOT",
@@ -447,7 +454,8 @@
   "ev": {
    "39014": "SR 39|Day- and nighttime single lane closure with one-way alternating traffic for water pipeline replacement work.",
    "39113": "I 84|Construction resumes Spring 2027: Eastbound traffic will use the new bridge, with two lanes open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
-   "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge"
+   "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
+   "40559": "I-84|Crash, WB I-84 at US-89 Jct (South Weber). No Lanes Blocked."
   },
   "al": {
    "2795": 1

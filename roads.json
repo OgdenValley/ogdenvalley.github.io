@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T04:25:16.820Z",
+ "updated": "2026-12-12T04:30:34.761Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -12,6 +12,24 @@
  },
  "events": [
   {
+   "id": "40559",
+   "type": "accidentsAndIncidents",
+   "sub": "traffic incident",
+   "road": "I-84",
+   "dir": "WB",
+   "desc": "Crash, WB I-84 at US-89 Jct (South Weber). No Lanes Blocked.",
+   "loc": "",
+   "county": "Weber",
+   "full": false,
+   "severity": "Minor",
+   "reported": 1797047580000,
+   "updated": 1797049744000,
+   "ends": null,
+   "lat": 41.1372413635254,
+   "lng": -111.914329528809,
+   "detour": ""
+  },
+  {
    "id": "39014",
    "type": "roadwork",
    "sub": "traffic construction",
@@ -23,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797049416000,
+   "updated": 1797049715000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797049416000,
+   "updated": 1797049715000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +77,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797049416000,
+   "updated": 1797049715000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
