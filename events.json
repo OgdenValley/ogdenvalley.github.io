@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T05:17:13.443Z",
+ "updated": "2026-12-12T07:17:14.431Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -842,26 +842,6 @@
      "desc": "Free. Lighted cottages and displays around the Municipal Building, Nov. 28 through Jan. 1.",
      "url": "https://visitogden.com/events/signature/christmas-village",
      "src": "Visit Ogden Christmas Village page and Ogden City Christmas Village page, checked Nov. 27, 2026"
-    },
-    {
-     "s": 1796367600000,
-     "e": 1796972400000,
-     "t": "BFA Thesis Exhibition",
-     "loc": "Kimball Arts Building | Shaw Gallery",
-     "allDay": true,
-     "desc": "Join us in celebrating the creativity, talent, and hard work of our graduating art and design students at this capstone showcase. Featuring a diverse range of projects and artistic perspectives, the exhibition highlights the innovative work students have developed throughout their academic journey and offers a glimpse into the next generation of artists and designers.",
-     "url": "https://www.weber.edu/shawgallery/upcoming.html",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796959800000,
-     "e": 1796972400000,
-     "t": "Country Dancing",
-     "loc": "Neptune Skating Center, 2770 Washington Blvd., Ogden",
-     "allDay": false,
-     "desc": "Swing and line dancing, lessons 8:30-9 p.m., $6, all ages. Every Monday, Wednesday and Thursday.",
-     "url": "",
-     "src": "Weekly regular"
     },
     {
      "s": 1796990400000,
@@ -2833,16 +2813,6 @@
     "allDay": true,
     "desc": "Ogden City’s Christmas Village illuminates downtown Ogden with its magnificent festive lights every year from the Saturday after Thanksgiving through January 1st.\n\nLights are turned on daily at 5 p.m. They are turned off at 10 p.m. Sunday through Thursday and at midnight on Friday and Saturday. Lights are on Christmas Eve, Christmas Day, and New Years.Enjoy the stage entertainment Monday- Saturday 6-8 pm\nSanta visits the Christmas Village Monday through Friday from 6pm to 9pm, and on Saturday from 5pm to 9pm. Starting November 28th through December 23rd.\n*Opening Day, Santa will be in his cast",
     "url": "https://www.ogdencity.com/452/Christmas-Village",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1796367600000,
-    "e": 1796972400000,
-    "t": "BFA Thesis Exhibition",
-    "loc": "Kimball Arts Building | Shaw Gallery",
-    "allDay": true,
-    "desc": "Join us in celebrating the creativity, talent, and hard work of our graduating art and design students at this capstone showcase. Featuring a diverse range of projects and artistic perspectives, the exhibition highlights the innovative work students have developed throughout their academic journey and offers a glimpse into the next generation of artists and designers.",
-    "url": "https://www.weber.edu/shawgallery/upcoming.html",
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
