@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T17:45:22.204Z",
+ "updated": "2026-12-12T17:50:16.525Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797097415000,
+   "updated": 1797097715000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797097415000,
+   "updated": 1797097715000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797097415000,
+   "updated": 1797097715000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -167,40 +167,22 @@
  ],
  "plows": [
   {
-   "bearing": "328",
-   "lat": 41.219715,
-   "lng": -111.851841,
-   "updated": 1797097159000
+   "bearing": "75",
+   "lat": 41.254269,
+   "lng": -111.838989,
+   "updated": 1797097761000
   },
   {
-   "bearing": "301",
-   "lat": 41.220277,
-   "lng": -111.852909,
-   "updated": 1797097163000
+   "bearing": "89",
+   "lat": 41.261012,
+   "lng": -111.708595,
+   "updated": 1797097723000
   },
   {
-   "bearing": "1",
-   "lat": 41.273991,
-   "lng": -111.820537,
-   "updated": 1797097192000
-  },
-  {
-   "bearing": "10",
-   "lat": 41.127758,
-   "lng": -111.906194,
-   "updated": 1797097165000
-  },
-  {
-   "bearing": "242",
-   "lat": 41.105732,
-   "lng": -111.922142,
-   "updated": 1797097151000
-  },
-  {
-   "bearing": "357",
-   "lat": 41.127945,
-   "lng": -111.906188,
-   "updated": 1797097175000
+   "bearing": "32",
+   "lat": 41.338215,
+   "lng": -111.8261,
+   "updated": 1797097771000
   }
  ],
  "stations": [
@@ -342,7 +324,7 @@
    "elev": 9000,
    "surface": null,
    "status": "",
-   "air": 10,
+   "air": 11,
    "closures": [],
    "seasonal": ""
   },
@@ -360,9 +342,9 @@
    "name": "SR-158 Powder Mountain",
    "road": "SR-158 to Powder Mountain",
    "elev": 8252,
-   "surface": 23,
+   "surface": 24,
    "status": "Wet",
-   "air": 13,
+   "air": 14,
    "closures": [],
    "seasonal": ""
   },
