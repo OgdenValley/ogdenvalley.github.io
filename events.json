@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:17:12.237Z",
+ "updated": "2026-12-12T05:17:13.443Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -851,16 +851,6 @@
      "allDay": true,
      "desc": "Join us in celebrating the creativity, talent, and hard work of our graduating art and design students at this capstone showcase. Featuring a diverse range of projects and artistic perspectives, the exhibition highlights the innovative work students have developed throughout their academic journey and offers a glimpse into the next generation of artists and designers.",
      "url": "https://www.weber.edu/shawgallery/upcoming.html",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1796950800000,
-     "e": 1796965200000,
-     "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
-     "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
-     "url": "www.TheCarriageEstablishment.com",
      "src": "Ogden Area Events (Visit Ogden)"
     },
     {
@@ -2853,16 +2843,6 @@
     "allDay": true,
     "desc": "Join us in celebrating the creativity, talent, and hard work of our graduating art and design students at this capstone showcase. Featuring a diverse range of projects and artistic perspectives, the exhibition highlights the innovative work students have developed throughout their academic journey and offers a glimpse into the next generation of artists and designers.",
     "url": "https://www.weber.edu/shawgallery/upcoming.html",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1796950800000,
-    "e": 1796965200000,
-    "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
-    "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
-    "url": "www.TheCarriageEstablishment.com",
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {

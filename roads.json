@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T05:15:19.035Z",
+ "updated": "2026-12-12T05:17:23.861Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797052416000,
+   "updated": 1797052535000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797052416000,
+   "updated": 1797052535000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797052416000,
+   "updated": 1797052535000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -68,12 +68,20 @@
  ],
  "conditions": [
   {
+   "id": "327",
+   "road": "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln",
+   "cond": "wet",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1797027090000
+  },
+  {
    "id": "330",
    "road": "US-89 From Lagoon to Jct. SR-193",
    "cond": "wet",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1797016707000
+   "updated": 1797027090000
   },
   {
    "id": "331",
@@ -81,55 +89,7 @@
    "cond": "icy spots",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1797016707000
-  },
-  {
-   "id": "333",
-   "road": "SR-39 Ogden to Jct. SR-167 Trappers Loop",
-   "cond": "icy spots",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1797016707000
-  },
-  {
-   "id": "334",
-   "road": "SR-158 to Powder Mountain",
-   "cond": "icy spots",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1797016707000
-  },
-  {
-   "id": "335",
-   "road": "SR-167 Trappers Loop I-84 to Huntsville",
-   "cond": "icy spots",
-   "weather": "snow",
-   "restriction": "none",
-   "updated": 1797016707000
-  },
-  {
-   "id": "336",
-   "road": "SR-226 to Snowbasin",
-   "cond": "icy spots",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1797016707000
-  },
-  {
-   "id": "337",
-   "road": "I-84 SR-167 at Mountain Green to Morgan",
-   "cond": "icy spots",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1797016707000
-  },
-  {
-   "id": "327",
-   "road": "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln",
-   "cond": "wet",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1797016707000
+   "updated": 1797027090000
   },
   {
    "id": "332",
@@ -137,7 +97,47 @@
    "cond": "wet",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1797016707000
+   "updated": 1797027090000
+  },
+  {
+   "id": "333",
+   "road": "SR-39 Ogden to Jct. SR-167 Trappers Loop",
+   "cond": "icy spots",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1797027090000
+  },
+  {
+   "id": "334",
+   "road": "SR-158 to Powder Mountain",
+   "cond": "icy spots",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1797027090000
+  },
+  {
+   "id": "335",
+   "road": "SR-167 Trappers Loop I-84 to Huntsville",
+   "cond": "icy spots",
+   "weather": "snow",
+   "restriction": "none",
+   "updated": 1797027090000
+  },
+  {
+   "id": "336",
+   "road": "SR-226 to Snowbasin",
+   "cond": "icy spots",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1797027090000
+  },
+  {
+   "id": "337",
+   "road": "I-84 SR-167 at Mountain Green to Morgan",
+   "cond": "icy spots",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1797027090000
   },
   {
    "id": "338",
@@ -145,7 +145,7 @@
    "cond": "icy spots",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1797016707000
+   "updated": 1797027090000
   },
   {
    "id": "426",
@@ -153,7 +153,7 @@
    "cond": "icy spots",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1797016707000
+   "updated": 1797027090000
   }
  ],
  "alerts": [
@@ -167,34 +167,34 @@
  ],
  "plows": [
   {
-   "bearing": "215",
-   "lat": 41.29764,
-   "lng": -111.825623,
-   "updated": 1797052174000
+   "bearing": "211",
+   "lat": 41.2703,
+   "lng": -111.821418,
+   "updated": 1797052476000
   },
   {
-   "bearing": "86",
-   "lat": 41.137057,
-   "lng": -111.883573,
-   "updated": 1797052175000
+   "bearing": "97",
+   "lat": 41.138876,
+   "lng": -111.814561,
+   "updated": 1797052475000
   },
   {
-   "bearing": "118",
-   "lat": 41.137222,
-   "lng": -111.88527,
-   "updated": 1797052170000
+   "bearing": "96",
+   "lat": 41.138993,
+   "lng": -111.816559,
+   "updated": 1797052470000
   },
   {
-   "bearing": "241",
-   "lat": 41.237185,
-   "lng": -111.778565,
-   "updated": 1797052162000
+   "bearing": "231",
+   "lat": 41.2155,
+   "lng": -111.803199,
+   "updated": 1797052462000
   },
   {
-   "bearing": "110",
-   "lat": 41.250545,
-   "lng": -111.798299,
-   "updated": 1797052165000
+   "bearing": "46",
+   "lat": 41.262191,
+   "lng": -111.761154,
+   "updated": 1797052465000
   }
  ],
  "stations": [
