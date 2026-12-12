@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:40:17.829Z",
+ "updated": "2026-12-12T20:45:21.592Z",
  "items": [
   {
    "t": 1797104119474,
@@ -427,27 +427,6 @@
    "text": "Crash or incident: US 89. Crash, EB Highway 89 MP 404.7. No Lanes Blocked.",
    "kind": "crash",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797021921287,
-   "src": "UDOT",
-   "text": "Cleared: US 89. Crash, NB US-89 at SR-193, Layton. Right Lane (of 3 Lanes) Blocked, Right Shoulder Blocked.",
-   "kind": "clear",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797021921287,
-   "src": "UDOT road sensor",
-   "text": "US-89 @ MP 406 Weber River: pavement 29°F, snow. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797021622009,
-   "src": "UDOT",
-   "text": "Crash or incident: US 89. Crash, NB US-89 at SR-193, Layton. Right Lane (of 3 Lanes) Blocked, Right Shoulder Blocked.",
-   "kind": "crash",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
@@ -481,7 +460,7 @@
    "SR-158 @ MP 11.5 Powder Mountain": 1,
    "SR-167 @ Trappers Loop": 1,
    "SR-39 @ MP 14 Pineview Dam": 1,
-   "SR-39 @ MP 17.5 Huntsville": 1,
+   "SR-39 @ MP 17.5 Huntsville": 0,
    "SR-39 @ MP 46 Monte Cristo": 0,
    "US-89 @ MP 406 Weber River": 0
   },
