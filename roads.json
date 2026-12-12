@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T00:45:20.439Z",
+ "updated": "2026-12-12T00:50:15.258Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797036275000,
+   "updated": 1797036515000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797036275000,
+   "updated": 1797036515000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797036275000,
+   "updated": 1797036515000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -73,71 +73,7 @@
    "cond": "wet",
    "weather": "snow",
    "restriction": "none",
-   "updated": 1797007917000
-  },
-  {
-   "id": "331",
-   "road": "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate",
-   "cond": "patchy snow",
-   "weather": "snow",
-   "restriction": "none",
-   "updated": 1797007917000
-  },
-  {
-   "id": "332",
-   "road": "US-89 From Jct. SR-193 to I-84",
-   "cond": "wet",
-   "weather": "snow",
-   "restriction": "none",
-   "updated": 1797007917000
-  },
-  {
-   "id": "333",
-   "road": "SR-39 Ogden to Jct. SR-167 Trappers Loop",
-   "cond": "slushy",
-   "weather": "snow",
-   "restriction": "none",
-   "updated": 1797007917000
-  },
-  {
-   "id": "334",
-   "road": "SR-158 to Powder Mountain",
-   "cond": "snow covered",
-   "weather": "snow",
-   "restriction": "none",
-   "updated": 1797007917000
-  },
-  {
-   "id": "335",
-   "road": "SR-167 Trappers Loop I-84 to Huntsville",
-   "cond": "icy spots",
-   "weather": "snow",
-   "restriction": "none",
-   "updated": 1797007917000
-  },
-  {
-   "id": "337",
-   "road": "I-84 SR-167 at Mountain Green to Morgan",
-   "cond": "slushy",
-   "weather": "snow",
-   "restriction": "none",
-   "updated": 1797007917000
-  },
-  {
-   "id": "338",
-   "road": "I-84 Uintah Jct to Jct SR-167 at Mountain Green",
-   "cond": "slushy",
-   "weather": "snow",
-   "restriction": "none",
-   "updated": 1797007917000
-  },
-  {
-   "id": "426",
-   "road": "I-84 I-15 Jct at Riverdale to SR-89",
-   "cond": "wet",
-   "weather": "snow",
-   "restriction": "none",
-   "updated": 1797007917000
+   "updated": 1797010691000
   },
   {
    "id": "330",
@@ -145,7 +81,47 @@
    "cond": "slushy",
    "weather": "snow",
    "restriction": "none",
-   "updated": 1797007917000
+   "updated": 1797010691000
+  },
+  {
+   "id": "331",
+   "road": "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate",
+   "cond": "patchy snow",
+   "weather": "snow",
+   "restriction": "none",
+   "updated": 1797010691000
+  },
+  {
+   "id": "332",
+   "road": "US-89 From Jct. SR-193 to I-84",
+   "cond": "wet",
+   "weather": "snow",
+   "restriction": "none",
+   "updated": 1797010691000
+  },
+  {
+   "id": "333",
+   "road": "SR-39 Ogden to Jct. SR-167 Trappers Loop",
+   "cond": "slushy",
+   "weather": "snow",
+   "restriction": "none",
+   "updated": 1797010691000
+  },
+  {
+   "id": "334",
+   "road": "SR-158 to Powder Mountain",
+   "cond": "snow covered",
+   "weather": "snow",
+   "restriction": "none",
+   "updated": 1797010691000
+  },
+  {
+   "id": "335",
+   "road": "SR-167 Trappers Loop I-84 to Huntsville",
+   "cond": "icy spots",
+   "weather": "snow",
+   "restriction": "none",
+   "updated": 1797010691000
   },
   {
    "id": "336",
@@ -153,16 +129,40 @@
    "cond": "snow covered",
    "weather": "snow",
    "restriction": "none",
-   "updated": 1797007917000
+   "updated": 1797010691000
+  },
+  {
+   "id": "337",
+   "road": "I-84 SR-167 at Mountain Green to Morgan",
+   "cond": "slushy",
+   "weather": "snow",
+   "restriction": "none",
+   "updated": 1797010691000
+  },
+  {
+   "id": "338",
+   "road": "I-84 Uintah Jct to Jct SR-167 at Mountain Green",
+   "cond": "slushy",
+   "weather": "snow",
+   "restriction": "none",
+   "updated": 1797010691000
+  },
+  {
+   "id": "426",
+   "road": "I-84 I-15 Jct at Riverdale to SR-89",
+   "cond": "wet",
+   "weather": "snow",
+   "restriction": "none",
+   "updated": 1797010691000
   }
  ],
  "alerts": [],
  "plows": [
   {
-   "bearing": "350",
-   "lat": 41.361806,
-   "lng": -111.785001,
-   "updated": 1797035940000
+   "bearing": "273",
+   "lat": 41.377207,
+   "lng": -111.785827,
+   "updated": 1797036240000
   },
   {
    "bearing": "281",
@@ -171,10 +171,10 @@
    "updated": 1797035332000
   },
   {
-   "bearing": "181",
-   "lat": 41.278165,
-   "lng": -111.820523,
-   "updated": 1797035966000
+   "bearing": "146",
+   "lat": 41.254808,
+   "lng": -111.84275,
+   "updated": 1797036236000
   }
  ],
  "stations": [
