@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:17:25.101Z",
+ "updated": "2026-12-12T16:17:27.524Z",
  "items": [
   {
    "t": 1797088645100,
@@ -553,13 +553,6 @@
    "text": "SR-158 to Powder Mountain: icy spots · none (fog)",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797005846943,
-   "src": "Utah Air Quality",
-   "text": "Weber County forecast: Friday good · Saturday good · Sunday good",
-   "kind": "air",
-   "link": "https://air.utah.gov/forecast.php?id=hv"
   }
  ],
  "seen": {
