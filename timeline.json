@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T10:30:29.800Z",
+ "updated": "2026-12-12T10:55:20.459Z",
  "items": [
   {
    "t": 1797065717466,
@@ -544,13 +544,6 @@
    "t": 1796992517656,
    "src": "UDOT road sensor",
    "text": "US-89 @ MP 406 Weber River: pavement 32°F, damp. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796986516946,
-   "src": "UDOT road sensor",
-   "text": "SR-158 @ MP 11.5 Powder Mountain: pavement 26°F, damp. Watch for ice.",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
