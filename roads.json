@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:05:20.929Z",
+ "updated": "2026-12-12T03:10:20.165Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797044616000,
+   "updated": 1797044915000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797044616000,
+   "updated": 1797044915000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797044616000,
+   "updated": 1797044915000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -159,7 +159,7 @@
  "alerts": [
   {
    "id": "2795",
-   "text": "Nevada I-80 Closed: I-80 is CLOSED in both directions between Battle Mountain and Elko, Nevada. Please visit nvroads.com for more information.",
+   "text": "Nevada I-80 Closed: I-80 is CLOSED in both directions at Carlin Tunnels, NV. Please visit nvroads.com for more information.",
    "important": true,
    "starts": 1797043740000,
    "ends": 1797130080000
@@ -167,22 +167,16 @@
  ],
  "plows": [
   {
-   "bearing": "201",
-   "lat": 41.180115,
-   "lng": -111.808464,
-   "updated": 1797044661000
+   "bearing": "167",
+   "lat": 41.152486,
+   "lng": -111.79629,
+   "updated": 1797044908000
   },
   {
-   "bearing": "202",
-   "lat": 41.179564,
-   "lng": -111.808756,
-   "updated": 1797044668000
-  },
-  {
-   "bearing": "325",
-   "lat": 41.28926,
-   "lng": -111.825295,
-   "updated": 1797044643000
+   "bearing": "320",
+   "lat": 41.317789,
+   "lng": -111.826385,
+   "updated": 1797044950000
   }
  ],
  "stations": [
