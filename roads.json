@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T16:17:25.115Z",
+ "updated": "2026-12-12T16:20:15.949Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797092195000,
+   "updated": 1797092375000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797092195000,
+   "updated": 1797092375000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797092195000,
+   "updated": 1797092375000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -167,22 +167,40 @@
  ],
  "plows": [
   {
-   "bearing": "16",
-   "lat": 41.298117,
-   "lng": -111.825227,
-   "updated": 1797092025000
+   "bearing": "342",
+   "lat": 41.331187,
+   "lng": -111.825522,
+   "updated": 1797092355000
   },
   {
-   "bearing": "267",
-   "lat": 41.142307,
-   "lng": -111.812201,
-   "updated": 1797092047000
+   "bearing": "64",
+   "lat": 41.141862,
+   "lng": -111.815573,
+   "updated": 1797092311000
   },
   {
-   "bearing": "194",
-   "lat": 41.340972,
-   "lng": -111.82541,
-   "updated": 1797091999000
+   "bearing": "177",
+   "lat": 41.313046,
+   "lng": -111.825336,
+   "updated": 1797092379000
+  },
+  {
+   "bearing": "181",
+   "lat": 41.101045,
+   "lng": -111.910421,
+   "updated": 1797092364000
+  },
+  {
+   "bearing": "175",
+   "lat": 41.106416,
+   "lng": -111.910239,
+   "updated": 1797092332000
+  },
+  {
+   "bearing": "62",
+   "lat": 41.248135,
+   "lng": -111.888584,
+   "updated": 1797092361000
   }
  ],
  "stations": [
@@ -353,8 +371,8 @@
    "road": "SR-226 to Snowbasin",
    "elev": 6600,
    "surface": 23,
-   "status": "Wet",
-   "air": 20,
+   "status": "Snow",
+   "air": 19,
    "closures": [],
    "seasonal": ""
   },
@@ -363,8 +381,8 @@
    "road": "SR-167 Trappers Loop I-84 to Huntsville",
    "elev": 6050,
    "surface": 23,
-   "status": "Wet",
-   "air": 20,
+   "status": "Snow",
+   "air": 19,
    "closures": [],
    "seasonal": ""
   }
