@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T04:35:15.725Z",
+ "updated": "2026-12-12T04:40:17.901Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -12,24 +12,6 @@
  },
  "events": [
   {
-   "id": "40561",
-   "type": "accidentsAndIncidents",
-   "sub": "traffic incident",
-   "road": "I-84",
-   "dir": "WB",
-   "desc": "Crash, EB I-84 at US-89 Jct (South Weber). Right Shoulder Blocked.",
-   "loc": "",
-   "county": "Weber",
-   "full": false,
-   "severity": "Minor",
-   "reported": 1797047580000,
-   "updated": 1797050043000,
-   "ends": null,
-   "lat": 41.1372413635254,
-   "lng": -111.914329528809,
-   "detour": ""
-  },
-  {
    "id": "39014",
    "type": "roadwork",
    "sub": "traffic construction",
@@ -41,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797050018000,
+   "updated": 1797050375000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -59,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797050018000,
+   "updated": 1797050375000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -77,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797050018000,
+   "updated": 1797050375000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -185,16 +167,22 @@
  ],
  "plows": [
   {
-   "bearing": "89",
-   "lat": 41.205694,
-   "lng": -111.82413,
-   "updated": 1797049783000
+   "bearing": "204",
+   "lat": 41.147926,
+   "lng": -111.795583,
+   "updated": 1797050383000
   },
   {
-   "bearing": "221",
-   "lat": 41.256873,
-   "lng": -111.838426,
-   "updated": 1797049783000
+   "bearing": "226",
+   "lat": 41.245487,
+   "lng": -111.892426,
+   "updated": 1797050344000
+  },
+  {
+   "bearing": "16",
+   "lat": 41.366016,
+   "lng": -111.783147,
+   "updated": 1797050356000
   }
  ],
  "stations": [
