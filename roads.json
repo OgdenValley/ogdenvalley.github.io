@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:15:18.927Z",
+ "updated": "2026-12-12T18:17:23.890Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797099215000,
+   "updated": 1797099335000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797099215000,
+   "updated": 1797099335000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797099215000,
+   "updated": 1797099335000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -67,14 +67,6 @@
   }
  ],
  "conditions": [
-  {
-   "id": "327",
-   "road": "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln",
-   "cond": "icy spots",
-   "weather": "snow",
-   "restriction": "none",
-   "updated": 1797069128000
-  },
   {
    "id": "330",
    "road": "US-89 From Lagoon to Jct. SR-193",
@@ -154,6 +146,14 @@
    "weather": "snow",
    "restriction": "none",
    "updated": 1797069128000
+  },
+  {
+   "id": "327",
+   "road": "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln",
+   "cond": "icy spots",
+   "weather": "snow",
+   "restriction": "none",
+   "updated": 1797069128000
   }
  ],
  "alerts": [
@@ -173,28 +173,10 @@
    "updated": 1797098187000
   },
   {
-   "bearing": "158",
-   "lat": 41.372767,
-   "lng": -111.781414,
-   "updated": 1797098957000
-  },
-  {
-   "bearing": "91",
-   "lat": 41.262082,
-   "lng": -111.74012,
-   "updated": 1797098976000
-  },
-  {
-   "bearing": "92",
-   "lat": 41.262172,
-   "lng": -111.747656,
-   "updated": 1797098946000
-  },
-  {
-   "bearing": "183",
-   "lat": 41.122594,
-   "lng": -111.908405,
-   "updated": 1797098930000
+   "bearing": "260",
+   "lat": 41.355442,
+   "lng": -111.793273,
+   "updated": 1797099257000
   }
  ],
  "stations": [
