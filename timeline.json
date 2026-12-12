@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:55:20.357Z",
+ "updated": "2026-12-12T21:00:29.716Z",
  "items": [
   {
    "t": 1797104119474,
@@ -392,20 +392,6 @@
    "text": "I-84 @ MP 97 Peterson: pavement 30°F, damp. Watch for ice.",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797022823855,
-   "src": "UDOT",
-   "text": "Cleared: US 89. Crash, NB US-89 at SR-193, Layton. Right Lane (of 3 Lanes) Blocked, Right Shoulder Blocked.",
-   "kind": "clear",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797022823855,
-   "src": "National Weather Service",
-   "text": "Special Weather Statement until Fri 3:30 PM · Great Salt Lake Desert and Mountains; Tooele and Rush Valleys; Northern Wasatch Front; Salt Lake Valley; Utah Valley; Wa",
-   "kind": "weather",
-   "link": "https://www.weather.gov/slc/"
   }
  ],
  "seen": {
