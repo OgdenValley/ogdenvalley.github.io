@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-12T23:10:16.843Z",
+ "updated": "2026-12-12T23:15:19.605Z",
  "items": [
+  {
+   "t": 1797117319605,
+   "src": "UDOT road sensor",
+   "text": "US-89 @ MP 406 Weber River: pavement 29°F, wet. Watch for ice.",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1797117016842,
    "src": "National Weather Service",
@@ -413,20 +420,6 @@
    "text": "Weber County forecast: Friday good · Saturday good · Sunday good",
    "kind": "air",
    "link": "https://air.utah.gov/forecast.php?id=hv"
-  },
-  {
-   "t": 1797030918936,
-   "src": "UDOT road sensor",
-   "text": "I-84 @ MP 91 Devils Gate: pavement 30°F, wet. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797030918936,
-   "src": "UDOT road sensor",
-   "text": "US-89 @ MP 406 Weber River: pavement 32°F, wet. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
@@ -462,7 +455,7 @@
    "SR-39 @ MP 14 Pineview Dam": 1,
    "SR-39 @ MP 17.5 Huntsville": 1,
    "SR-39 @ MP 46 Monte Cristo": 0,
-   "US-89 @ MP 406 Weber River": 0
+   "US-89 @ MP 406 Weber River": 1
   },
   "nws": {
    "Special Weather Statement|2026-12-12T16:09:00-07:00|2026-12-12T17:00:00-07:00": 1
