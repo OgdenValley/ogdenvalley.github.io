@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:10:22.568Z",
+ "updated": "2026-12-12T19:15:21.773Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -167,128 +167,122 @@
  ],
  "plows": [
   {
-   "bearing": "65",
-   "lat": 41.353297,
-   "lng": -111.79971,
-   "updated": 1797102260000
-  },
-  {
-   "bearing": "88",
-   "lat": 41.108012,
-   "lng": -111.914173,
-   "updated": 1797102286000
+   "bearing": "59",
+   "lat": 41.379178,
+   "lng": -111.783473,
+   "updated": 1797102864000
   }
  ],
  "stations": [
   {
    "name": "I-84 @ MP 91 Devils Gate",
    "air": null,
-   "surface": 28.9,
-   "status": "Dry",
+   "surface": 26.1,
+   "status": "Snow",
    "gust": null,
    "lat": 41.1397,
    "lng": -111.8539,
-   "updated": 1797101400000,
-   "ice": false
+   "updated": 1797102000000,
+   "ice": true
   },
   {
    "name": "I-84 @ MP 97 Peterson",
-   "air": 28.28,
-   "surface": 32.9,
+   "air": 27.62,
+   "surface": 33.3,
    "status": "Dry",
-   "gust": 11.62,
+   "gust": 13.37,
    "lat": 41.114,
    "lng": -111.7631,
-   "updated": 1797101400000,
+   "updated": 1797102000000,
    "ice": false
   },
   {
    "name": "I-84 @ Weber Canyon",
-   "air": 23.54,
-   "surface": 28.8,
-   "status": "Damp",
-   "gust": 20.17,
+   "air": 22.94,
+   "surface": 27.1,
+   "status": "Wet",
+   "gust": 21.7,
    "lat": 41.1379,
    "lng": -111.8868,
-   "updated": 1797101400000,
+   "updated": 1797102000000,
    "ice": true
   },
   {
    "name": "North Ogden Divide",
-   "air": 20.03,
-   "surface": 19.6,
+   "air": 19.34,
+   "surface": 19,
    "status": "",
-   "gust": 21.48,
+   "gust": 20.82,
    "lat": 41.3205,
    "lng": -111.8993,
-   "updated": 1797101400000,
+   "updated": 1797102000000,
    "ice": false
   },
   {
    "name": "SR-158 @ MP 11.5 Powder Mountain",
-   "air": 12.93,
-   "surface": 21.7,
-   "status": "Damp",
-   "gust": 13.79,
+   "air": 12.53,
+   "surface": 18.7,
+   "status": "Snow",
+   "gust": 10.43,
    "lat": 41.37884,
    "lng": -111.7841,
-   "updated": 1797101400000,
+   "updated": 1797102000000,
    "ice": true
   },
   {
    "name": "SR-167 @ Trappers Loop",
-   "air": 20.86,
-   "surface": 24.6,
+   "air": 20.63,
+   "surface": 25,
    "status": "Wet",
-   "gust": 12.93,
+   "gust": 15.34,
    "lat": 41.2058,
    "lng": -111.8166,
-   "updated": 1797101400000,
+   "updated": 1797102000000,
    "ice": true
   },
   {
    "name": "SR-39 @ MP 14 Pineview Dam",
-   "air": 27.15,
-   "surface": 29.1,
-   "status": "Wet",
-   "gust": 13.15,
+   "air": 25.78,
+   "surface": 26.2,
+   "status": "Damp",
+   "gust": 15.34,
    "lat": 41.2537,
    "lng": -111.8413,
-   "updated": 1797101400000,
+   "updated": 1797102000000,
    "ice": true
   },
   {
    "name": "SR-39 @ MP 17.5 Huntsville",
-   "air": 29.01,
-   "surface": 30.7,
+   "air": 29.94,
+   "surface": 31.5,
    "status": "Wet",
-   "gust": 5.7,
+   "gust": 10.52,
    "lat": 41.24793,
    "lng": -111.77576,
-   "updated": 1797101400000,
+   "updated": 1797102000000,
    "ice": true
   },
   {
    "name": "SR-39 @ MP 46 Monte Cristo",
-   "air": 9.55,
+   "air": 10.67,
    "surface": null,
    "status": "",
-   "gust": 16.77,
+   "gust": 21.98,
    "lat": 41.4446,
    "lng": -111.5056,
-   "updated": 1797101400000,
+   "updated": 1797102000000,
    "ice": false
   },
   {
    "name": "US-89 @ MP 406 Weber River",
-   "air": 27.4,
-   "surface": 27.7,
-   "status": "Dry",
+   "air": 27.32,
+   "surface": 31.3,
+   "status": "Wet",
    "gust": 14.47,
    "lat": 41.1351,
    "lng": -111.91205,
-   "updated": 1797101400000,
-   "ice": false
+   "updated": 1797102000000,
+   "ice": true
   }
  ],
  "passes": [
@@ -298,7 +292,7 @@
    "elev": 5315,
    "surface": 29,
    "status": "Dry",
-   "air": 25,
+   "air": 26,
    "closures": [],
    "seasonal": ""
   },
@@ -318,7 +312,7 @@
    "elev": 9000,
    "surface": null,
    "status": "",
-   "air": 10,
+   "air": 11,
    "closures": [],
    "seasonal": ""
   },
@@ -336,8 +330,8 @@
    "name": "SR-158 Powder Mountain",
    "road": "SR-158 to Powder Mountain",
    "elev": 8252,
-   "surface": 22,
-   "status": "Damp",
+   "surface": 19,
+   "status": "Snow",
    "air": 13,
    "closures": [],
    "seasonal": ""
