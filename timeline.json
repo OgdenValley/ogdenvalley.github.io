@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T13:17:48.512Z",
+ "updated": "2026-12-12T14:05:19.968Z",
  "items": [
   {
    "t": 1797080722108,
@@ -553,13 +553,6 @@
    "text": "Weber County forecast: Friday good · Saturday good · Sunday good",
    "kind": "air",
    "link": "https://air.utah.gov/forecast.php?id=hv"
-  },
-  {
-   "t": 1796997919006,
-   "src": "UDOT road sensor",
-   "text": "US-89 @ MP 406 Weber River: pavement 32°F, damp. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
