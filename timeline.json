@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-12T02:50:17.772Z",
+ "updated": "2026-12-12T02:55:19.329Z",
  "items": [
+  {
+   "t": 1797044119328,
+   "src": "UDOT alert",
+   "text": "Nevada I-80 Closed: I-80 is CLOSED in both directions between Battle Mountain and Elko, Nevada. Please visit nvroads.com for more information.",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1797043817771,
    "src": "UDOT",
@@ -449,7 +456,9 @@
    "39113": "I 84|Construction resumes Spring 2027: Eastbound traffic will use the new bridge, with two lanes open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
    "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge"
   },
-  "al": {},
+  "al": {
+   "2795": 1
+  },
   "cond": {
    "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln#327": "wet · none",
    "US-89 From Lagoon to Jct. SR-193#330": "wet · none",
