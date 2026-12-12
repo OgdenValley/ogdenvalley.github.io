@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:55:26.315Z",
+ "updated": "2026-12-12T19:00:22.996Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -312,7 +312,7 @@
    "elev": 9000,
    "surface": null,
    "status": "",
-   "air": 10,
+   "air": null,
    "closures": [],
    "seasonal": ""
   },
@@ -332,7 +332,7 @@
    "elev": 8252,
    "surface": 23,
    "status": "Wet",
-   "air": 13,
+   "air": null,
    "closures": [],
    "seasonal": ""
   },
