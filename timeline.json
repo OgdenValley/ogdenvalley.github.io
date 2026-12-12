@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:17:26.503Z",
+ "updated": "2026-12-12T18:35:25.466Z",
  "items": [
   {
    "t": 1797095120201,
@@ -544,20 +544,6 @@
    "t": 1797015023085,
    "src": "UDOT",
    "text": "SR-226 to Snowbasin: patchy snow · none (snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797014123906,
-   "src": "UDOT road sensor",
-   "text": "I-84 @ Weber Canyon: pavement 32°F, damp. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797014123906,
-   "src": "UDOT road sensor",
-   "text": "SR-167 @ Trappers Loop: pavement 31°F, damp. Watch for ice.",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
