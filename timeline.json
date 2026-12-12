@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:45:18.191Z",
+ "updated": "2026-12-12T22:50:17.086Z",
  "items": [
   {
    "t": 1797115518190,
@@ -409,13 +409,6 @@
   },
   {
    "t": 1797030918936,
-   "src": "UDOT road sensor",
-   "text": "US-89 @ MP 406 Weber River: pavement 32°F, wet. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797029126443,
    "src": "UDOT road sensor",
    "text": "US-89 @ MP 406 Weber River: pavement 32°F, wet. Watch for ice.",
    "kind": "winter",
