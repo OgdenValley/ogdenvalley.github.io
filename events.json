@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:17:15.957Z",
+ "updated": "2026-12-12T20:17:14.939Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -842,16 +842,6 @@
      "desc": "Free. Lighted cottages and displays around the Municipal Building, Nov. 28 through Jan. 1.",
      "url": "https://visitogden.com/events/signature/christmas-village",
      "src": "Visit Ogden Christmas Village page and Ogden City Christmas Village page, checked Nov. 27, 2026"
-    },
-    {
-     "s": 1797013800000,
-     "e": 1797019200000,
-     "t": "Fall Graduation - Austad",
-     "loc": "",
-     "allDay": false,
-     "desc": "",
-     "url": "",
-     "src": "Treehouse Children's Museum"
     },
     {
      "s": 1797022800000,
@@ -3507,16 +3497,6 @@
    }
   ],
   "treehouse": [
-   {
-    "s": 1797013800000,
-    "e": 1797019200000,
-    "t": "Fall Graduation - Austad",
-    "loc": "",
-    "allDay": false,
-    "desc": "",
-    "url": "",
-    "src": "Treehouse Children's Museum"
-   },
    {
     "s": 1797022800000,
     "e": 1797028200000,
