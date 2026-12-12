@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:05:19.689Z",
+ "updated": "2026-12-12T19:10:22.568Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -318,7 +318,7 @@
    "elev": 9000,
    "surface": null,
    "status": "",
-   "air": null,
+   "air": 10,
    "closures": [],
    "seasonal": ""
   },
@@ -336,9 +336,9 @@
    "name": "SR-158 Powder Mountain",
    "road": "SR-158 to Powder Mountain",
    "elev": 8252,
-   "surface": 23,
-   "status": "Wet",
-   "air": null,
+   "surface": 22,
+   "status": "Damp",
+   "air": 13,
    "closures": [],
    "seasonal": ""
   },
