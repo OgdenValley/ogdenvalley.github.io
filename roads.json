@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:45:21.014Z",
+ "updated": "2026-12-12T18:50:22.378Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -167,10 +167,10 @@
  ],
  "plows": [
   {
-   "bearing": "322",
-   "lat": 41.373432,
-   "lng": -111.781833,
-   "updated": 1797100752000
+   "bearing": "270",
+   "lat": 41.378863,
+   "lng": -111.784808,
+   "updated": 1797101045000
   }
  ],
  "stations": [
@@ -312,7 +312,7 @@
    "elev": 9000,
    "surface": null,
    "status": "",
-   "air": 11,
+   "air": 10,
    "closures": [],
    "seasonal": ""
   },
