@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T16:17:27.524Z",
+ "updated": "2026-12-12T16:50:20.502Z",
  "items": [
   {
    "t": 1797088645100,
@@ -546,13 +546,6 @@
    "text": "SR-158 @ MP 11.5 Powder Mountain: pavement 26°F, damp. Watch for ice.",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797007818253,
-   "src": "UDOT",
-   "text": "SR-158 to Powder Mountain: icy spots · none (fog)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
@@ -566,16 +559,16 @@
   },
   "cond": {
    "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln#327": "icy spots · none",
+   "US-89 From Lagoon to Jct. SR-193#330": "icy spots · none",
    "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate#331": "icy spots · none",
+   "US-89 From Jct. SR-193 to I-84#332": "icy spots · none",
+   "SR-39 Ogden to Jct. SR-167 Trappers Loop#333": "icy spots · none",
+   "SR-158 to Powder Mountain#334": "icy spots · none",
    "SR-167 Trappers Loop I-84 to Huntsville#335": "icy spots · none",
    "SR-226 to Snowbasin#336": "icy spots · none",
    "I-84 SR-167 at Mountain Green to Morgan#337": "icy spots · none",
    "I-84 Uintah Jct to Jct SR-167 at Mountain Green#338": "icy spots · none",
-   "I-84 I-15 Jct at Riverdale to SR-89#426": "icy spots · none",
-   "US-89 From Lagoon to Jct. SR-193#330": "icy spots · none",
-   "US-89 From Jct. SR-193 to I-84#332": "icy spots · none",
-   "SR-39 Ogden to Jct. SR-167 Trappers Loop#333": "icy spots · none",
-   "SR-158 to Powder Mountain#334": "icy spots · none"
+   "I-84 I-15 Jct at Riverdale to SR-89#426": "icy spots · none"
   },
   "pass": {},
   "ice": {
