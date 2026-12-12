@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T06:05:19.086Z",
+ "updated": "2026-12-12T06:10:20.851Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797055416000,
+   "updated": 1797055775000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797055416000,
+   "updated": 1797055775000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797055416000,
+   "updated": 1797055775000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -173,22 +173,22 @@
    "updated": 1797054276000
   },
   {
-   "bearing": "96",
-   "lat": 41.137882,
-   "lng": -111.802666,
-   "updated": 1797055472000
+   "bearing": "312",
+   "lat": 41.113395,
+   "lng": -111.761578,
+   "updated": 1797055772000
   },
   {
-   "bearing": "97",
-   "lat": 41.137788,
-   "lng": -111.803118,
-   "updated": 1797055474000
+   "bearing": "290",
+   "lat": 41.111412,
+   "lng": -111.755496,
+   "updated": 1797055744000
   },
   {
-   "bearing": "116",
-   "lat": 41.169983,
-   "lng": -111.804336,
-   "updated": 1797055484000
+   "bearing": "267",
+   "lat": 41.142467,
+   "lng": -111.809179,
+   "updated": 1797055784000
   }
  ],
  "stations": [
@@ -310,7 +310,7 @@
    "elev": 5315,
    "surface": 26,
    "status": "Dry",
-   "air": 23,
+   "air": 25,
    "closures": [],
    "seasonal": ""
   },
@@ -360,7 +360,7 @@
    "elev": 6600,
    "surface": 23,
    "status": "Wet",
-   "air": 21,
+   "air": 20,
    "closures": [],
    "seasonal": ""
   },
@@ -370,7 +370,7 @@
    "elev": 6050,
    "surface": 23,
    "status": "Wet",
-   "air": 21,
+   "air": 20,
    "closures": [],
    "seasonal": ""
   }
