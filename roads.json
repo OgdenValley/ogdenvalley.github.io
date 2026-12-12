@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T08:45:17.842Z",
+ "updated": "2026-12-12T08:50:17.473Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797065016000,
+   "updated": 1797065315000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797065016000,
+   "updated": 1797065315000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797065016000,
+   "updated": 1797065315000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -78,14 +78,6 @@
   {
    "id": "330",
    "road": "US-89 From Lagoon to Jct. SR-193",
-   "cond": "icy spots",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1797037683000
-  },
-  {
-   "id": "331",
-   "road": "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate",
    "cond": "icy spots",
    "weather": "Fair",
    "restriction": "none",
@@ -111,14 +103,6 @@
    "id": "334",
    "road": "SR-158 to Powder Mountain",
    "cond": "icy spots",
-   "weather": "snow",
-   "restriction": "none",
-   "updated": 1797037683000
-  },
-  {
-   "id": "335",
-   "road": "SR-167 Trappers Loop I-84 to Huntsville",
-   "cond": "patchy snow",
    "weather": "snow",
    "restriction": "none",
    "updated": 1797037683000
@@ -154,6 +138,22 @@
    "weather": "Fair",
    "restriction": "none",
    "updated": 1797037683000
+  },
+  {
+   "id": "331",
+   "road": "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate",
+   "cond": "icy spots",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1797037683000
+  },
+  {
+   "id": "335",
+   "road": "SR-167 Trappers Loop I-84 to Huntsville",
+   "cond": "patchy snow",
+   "weather": "snow",
+   "restriction": "none",
+   "updated": 1797037683000
   }
  ],
  "alerts": [
@@ -167,16 +167,16 @@
  ],
  "plows": [
   {
-   "bearing": "254",
-   "lat": 41.254283,
-   "lng": -111.839096,
-   "updated": 1797064775000
+   "bearing": "31",
+   "lat": 41.27019,
+   "lng": -111.821474,
+   "updated": 1797065075000
   },
   {
-   "bearing": "164",
-   "lat": 41.183623,
-   "lng": -111.807738,
-   "updated": 1797064756000
+   "bearing": "234",
+   "lat": 41.146212,
+   "lng": -111.79807,
+   "updated": 1797065086000
   }
  ],
  "stations": [
