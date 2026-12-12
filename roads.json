@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T04:55:16.073Z",
+ "updated": "2026-12-12T05:00:27.678Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797051275000,
+   "updated": 1797051515000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797051275000,
+   "updated": 1797051515000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797051275000,
+   "updated": 1797051515000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -167,34 +167,28 @@
  ],
  "plows": [
   {
-   "bearing": "78",
-   "lat": 41.248897,
-   "lng": -111.884366,
-   "updated": 1797051250000
+   "bearing": "192",
+   "lat": 41.346485,
+   "lng": -111.82106,
+   "updated": 1797051569000
   },
   {
-   "bearing": "256",
-   "lat": 41.355084,
-   "lng": -111.797049,
-   "updated": 1797051286000
+   "bearing": "276",
+   "lat": 41.138837,
+   "lng": -111.812121,
+   "updated": 1797051575000
   },
   {
-   "bearing": "332",
-   "lat": 41.107225,
-   "lng": -111.748114,
-   "updated": 1797051275000
+   "bearing": "277",
+   "lat": 41.138701,
+   "lng": -111.809561,
+   "updated": 1797051570000
   },
   {
-   "bearing": "331",
-   "lat": 41.105648,
-   "lng": -111.746909,
-   "updated": 1797051270000
-  },
-  {
-   "bearing": "245",
-   "lat": 41.16928,
-   "lng": -111.808739,
-   "updated": 1797051292000
+   "bearing": "21",
+   "lat": 41.199246,
+   "lng": -111.819142,
+   "updated": 1797051562000
   }
  ],
  "stations": [
@@ -316,7 +310,7 @@
    "elev": 5315,
    "surface": 25,
    "status": "Dry",
-   "air": 23,
+   "air": 25,
    "closures": [],
    "seasonal": ""
   },
@@ -326,7 +320,7 @@
    "elev": 5295,
    "surface": 27,
    "status": "Dry",
-   "air": 24,
+   "air": 25,
    "closures": [],
    "seasonal": ""
   },
@@ -364,8 +358,8 @@
    "name": "SR-226 Snowbasin",
    "road": "SR-226 to Snowbasin",
    "elev": 6600,
-   "surface": 24,
-   "status": "Wet",
+   "surface": 23,
+   "status": "Slush",
    "air": 21,
    "closures": [],
    "seasonal": ""
@@ -374,8 +368,8 @@
    "name": "SR-167 Trappers Loop Summit",
    "road": "SR-167 Trappers Loop I-84 to Huntsville",
    "elev": 6050,
-   "surface": 24,
-   "status": "Wet",
+   "surface": 23,
+   "status": "Slush",
    "air": 21,
    "closures": [],
    "seasonal": ""
