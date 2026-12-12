@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:45:22.687Z",
+ "updated": "2026-12-12T20:00:22.444Z",
  "items": [
   {
    "t": 1797104119474,
@@ -537,13 +537,6 @@
    "t": 1797019523973,
    "src": "UDOT road sensor",
    "text": "SR-39 @ MP 14 Pineview Dam: pavement 31°F, wet. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797018917723,
-   "src": "UDOT road sensor",
-   "text": "SR-39 @ MP 17.5 Huntsville: pavement 31°F, damp. Watch for ice.",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
