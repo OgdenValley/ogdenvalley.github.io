@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-12T03:35:25.934Z",
+ "updated": "2026-12-12T03:55:19.814Z",
  "items": [
+  {
+   "t": 1797047719814,
+   "src": "UDOT",
+   "text": "Crash or incident: I-84. Crash, WB I-84 at US-89 Jct (South Weber). No Lanes Blocked.",
+   "kind": "crash",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1797044119328,
    "src": "UDOT alert",
@@ -427,20 +434,14 @@
    "text": "SR-39 Ogden to Jct. SR-167 Trappers Loop: Dry · none (Fair)",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1796961317243,
-   "src": "UDOT road sensor",
-   "text": "I-84 @ MP 91 Devils Gate: pavement 31°F, damp. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
   "ev": {
    "39014": "SR 39|Day- and nighttime single lane closure with one-way alternating traffic for water pipeline replacement work.",
    "39113": "I 84|Construction resumes Spring 2027: Eastbound traffic will use the new bridge, with two lanes open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
-   "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge"
+   "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
+   "40547": "I-84|Crash, WB I-84 at US-89 Jct (South Weber). No Lanes Blocked."
   },
   "al": {
    "2795": 1
