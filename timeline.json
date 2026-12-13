@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T00:17:26.859Z",
+ "updated": "2026-12-13T00:25:21.165Z",
  "items": [
   {
    "t": 1797121046858,
@@ -412,13 +412,6 @@
    "src": "UDOT",
    "text": "I-84 I-15 Jct at Riverdale to SR-89: icy spots · none (Fair)",
    "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797035117388,
-   "src": "UDOT road sensor",
-   "text": "I-84 @ MP 91 Devils Gate: pavement 30°F, damp. Watch for ice.",
-   "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
