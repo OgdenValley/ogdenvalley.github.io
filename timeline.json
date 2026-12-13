@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T02:55:17.580Z",
+ "updated": "2026-12-13T03:00:27.080Z",
  "items": [
   {
    "t": 1797129915852,
@@ -384,13 +384,6 @@
    "src": "UDOT",
    "text": "Crash or incident: I-84. Crash, WB I-84 at US-89 Jct (South Weber). No Lanes Blocked.",
    "kind": "crash",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797044119328,
-   "src": "UDOT alert",
-   "text": "Nevada I-80 Closed: I-80 is CLOSED in both directions between Battle Mountain and Elko, Nevada. Please visit nvroads.com for more information.",
-   "kind": "road",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
