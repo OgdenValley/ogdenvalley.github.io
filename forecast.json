@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:55:17.066Z",
+ "updated": "2026-12-13T05:25:17.277Z",
  "place": "Eden, Liberty and Huntsville area",
  "days": [
   {
@@ -8,21 +8,21 @@
    "md": "Dec 12",
    "high": null,
    "low": 9,
-   "pop": 16,
-   "short": "Slight Chance Light Snow then Partly Cloudy",
-   "both": "Slight Chance Light Snow then Partly Cloudy",
-   "snow": true,
-   "wind": "1 mph"
+   "pop": 8,
+   "short": "Partly Cloudy",
+   "both": "Partly Cloudy",
+   "snow": false,
+   "wind": "2 mph"
   },
   {
    "date": "2026-12-13",
    "label": "Sun",
    "md": "Dec 13",
    "high": 25,
-   "low": 18,
-   "pop": 60,
-   "short": "Partly Sunny then Chance Light Snow",
-   "both": "Partly Sunny then Chance Light Snow / Light Snow Likely",
+   "low": 19,
+   "pop": 53,
+   "short": "Mostly Sunny then Chance Light Snow",
+   "both": "Mostly Sunny then Chance Light Snow / Chance Light Snow",
    "snow": true,
    "wind": "1 to 5 mph"
   },
@@ -31,12 +31,12 @@
    "label": "Mon",
    "md": "Dec 14",
    "high": 32,
-   "low": 25,
-   "pop": 23,
-   "short": "Slight Chance Light Snow",
-   "both": "Slight Chance Light Snow / Slight Chance Light Snow then Mostly Cloudy",
+   "low": 27,
+   "pop": 38,
+   "short": "Chance Light Snow",
+   "both": "Chance Light Snow / Slight Chance Light Snow then Mostly Cloudy",
    "snow": true,
-   "wind": "1 mph"
+   "wind": "2 mph"
   },
   {
    "date": "2026-12-15",
@@ -87,17 +87,16 @@
    "wind": "0 mph"
   }
  ],
- "today": "Tonight: A slight chance of snow before 11pm. Partly cloudy. Low around 9, with temperatures rising to around 11 overnight. East northeast wind around 1 mph. Chance of precipitation is 20%. Little or no snow accumulation expected.",
+ "today": "Tonight: Partly cloudy. Low around 9, with temperatures rising to around 11 overnight. Southeast wind around 2 mph.",
  "valleySnowDays": [
-  "Sat",
   "Sun",
   "Mon",
   "Tue",
   "Fri"
  ],
  "snowLevelFt": 0,
- "snowInches48": 2.4,
- "forecastIssued": "2026-12-13T04:41:28+00:00",
+ "snowInches48": 1.7,
+ "forecastIssued": "2026-12-12T18:31:25+00:00",
  "link": "https://forecast.weather.gov/MapClick.php?lat=41.3013&lon=-111.8219",
  "source": "National Weather Service Salt Lake City",
  "status": {
