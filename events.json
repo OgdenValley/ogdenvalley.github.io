@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T02:17:13.618Z",
+ "updated": "2026-12-13T03:17:13.589Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -842,16 +842,6 @@
      "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
      "url": "www.TheCarriageEstablishment.com",
      "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1797037200000,
-     "e": 1797044400000,
-     "t": "Free live music & ice cream at Z's Sweets",
-     "loc": "Z's Sweets, 3920 Washington Blvd., Ogden",
-     "allDay": false,
-     "desc": "Free shows, all ages. Every Thursday, Friday and Saturday.",
-     "url": "",
-     "src": "Weekly regular"
     },
     {
      "s": 1797040800000,
