@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:30:22.996Z",
+ "updated": "2026-12-13T21:35:17.653Z",
  "items": [
   {
    "t": 1797195917418,
@@ -216,62 +216,6 @@
    "src": "UDOT road sensor",
    "text": "I-84 @ Weber Canyon: pavement 32°F, damp. Watch for ice.",
    "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797111062272,
-   "src": "UDOT",
-   "text": "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln: wet · none (snow)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797111062272,
-   "src": "UDOT",
-   "text": "US-89 From Lagoon to Jct. SR-193: wet · none (snow)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797111062272,
-   "src": "UDOT",
-   "text": "US-89 From Jct. SR-193 to I-84: wet · none (snow)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797111062272,
-   "src": "UDOT",
-   "text": "SR-39 Ogden to Jct. SR-167 Trappers Loop: slushy · none (snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797111062272,
-   "src": "UDOT",
-   "text": "SR-167 Trappers Loop I-84 to Huntsville: icy spots · none (snow)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797111062272,
-   "src": "UDOT",
-   "text": "I-84 SR-167 at Mountain Green to Morgan: wet · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797111062272,
-   "src": "UDOT",
-   "text": "I-84 Uintah Jct to Jct SR-167 at Mountain Green: wet · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797111062272,
-   "src": "UDOT",
-   "text": "I-84 I-15 Jct at Riverdale to SR-89: Dry · none (Fair)",
-   "kind": "road",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
