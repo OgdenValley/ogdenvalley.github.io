@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:40:16.878Z",
+ "updated": "2026-12-13T04:45:18.134Z",
  "items": [
   {
    "t": 1797131123356,
@@ -349,13 +349,6 @@
    "src": "UDOT road sensor",
    "text": "I-84 @ MP 91 Devils Gate: pavement 28°F, damp. Watch for ice.",
    "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797050419469,
-   "src": "UDOT",
-   "text": "Cleared: I-84. Crash, EB I-84 at US-89 Jct (South Weber). Right Shoulder Blocked.",
-   "kind": "clear",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
