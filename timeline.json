@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:05:18.472Z",
+ "updated": "2026-12-13T23:10:18.872Z",
  "items": [
   {
    "t": 1797195917418,
@@ -175,13 +175,6 @@
    "text": "US-89 @ MP 406 Weber River: pavement 29°F, wet. Watch for ice.",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797117016842,
-   "src": "National Weather Service",
-   "text": "Special Weather Statement until Sat 5:00 PM · Northern Wasatch Front; Salt Lake Valley; Wasatch Mountains I-80 North; Wasatch Mountains South of I-80",
-   "kind": "weather",
-   "link": "https://www.weather.gov/slc/"
   }
  ],
  "seen": {
