@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T13:35:21.178Z",
+ "updated": "2026-12-13T15:17:27.882Z",
  "items": [
   {
    "t": 1797147131563,
@@ -252,13 +252,6 @@
    "text": "SR-167 Trappers Loop I-84 to Huntsville: patchy snow · none (snow)",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797088645100,
-   "src": "Utah Air Quality",
-   "text": "Weber County forecast: Saturday good · Sunday good · Monday good",
-   "kind": "air",
-   "link": "https://air.utah.gov/forecast.php?id=hv"
   }
  ],
  "seen": {
