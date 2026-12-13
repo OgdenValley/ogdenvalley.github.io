@@ -1219,5 +1219,13 @@
   "lat": 41.29914,
   "lng": -111.81247,
   "county": "Weber"
+ },
+ "Ogden Union Station 2501 Wall Ave. Ogden, Ut. 84401": null,
+ "Ogden Eccles Conference Center, 2415 Washington Blvd., Ogden, UT 84401": null,
+ "The Local Artisan Collective, 2371 Kiesel Ave, Ogden, Utah 84401": null,
+ "The Monarch, 455 25th St, Ogden, UT 84401": {
+  "lat": 41.21999,
+  "lng": -111.96854,
+  "county": "Weber"
  }
 }
