@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T05:15:16.341Z",
+ "updated": "2026-12-13T05:17:34.142Z",
  "items": [
   {
    "t": 1797131123356,
@@ -341,13 +341,6 @@
    "t": 1797053719720,
    "src": "UDOT",
    "text": "I-84 SR-167 at Mountain Green to Morgan: slushy · none (snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797052520241,
-   "src": "UDOT road sensor",
-   "text": "I-84 @ MP 91 Devils Gate: pavement 28°F, damp. Watch for ice.",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
