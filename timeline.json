@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T03:55:21.111Z",
+ "updated": "2026-12-13T04:10:18.322Z",
  "items": [
   {
    "t": 1797131123356,
@@ -377,13 +377,6 @@
    "src": "UDOT",
    "text": "Crash or incident: I-84. Crash, WB I-84 at US-89 Jct (South Weber). No Lanes Blocked.",
    "kind": "crash",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797048323725,
-   "src": "UDOT",
-   "text": "Cleared: I-84. Crash, EB I-84 at US-89 Jct (South Weber). Right Shoulder Blocked.",
-   "kind": "clear",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
