@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:35:17.653Z",
+ "updated": "2026-12-13T22:00:28.518Z",
  "items": [
   {
    "t": 1797195917418,
@@ -208,13 +208,6 @@
    "t": 1797113119337,
    "src": "UDOT road sensor",
    "text": "I-84 @ MP 97 Peterson: pavement 30°F, damp. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797112521121,
-   "src": "UDOT road sensor",
-   "text": "I-84 @ Weber Canyon: pavement 32°F, damp. Watch for ice.",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
