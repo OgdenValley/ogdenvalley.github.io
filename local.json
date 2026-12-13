@@ -1,11 +1,18 @@
 {
- "updated": "2026-12-12T23:17:17.412Z",
+ "updated": "2026-12-13T04:17:18.713Z",
  "meetings": [
   {
    "body": "Weber County Commission",
    "title": "Weber County Commission Meeting",
    "start": 1797354000000,
    "link": "https://www.utah.gov/pmn/sitemap/notice/1130675.html",
+   "source": "Utah Public Notice Website"
+  },
+  {
+   "body": "Ogden Valley City Council",
+   "title": "NOTICE OF OGDEN VALLEY COUNCIL MEETING - December 15, 2026, 6pm",
+   "start": 1797382800000,
+   "link": "https://www.utah.gov/pmn/sitemap/notice/1130731.html",
    "source": "Utah Public Notice Website"
   },
   {
