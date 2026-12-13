@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:45:16.495Z",
+ "updated": "2026-12-13T07:45:56.695Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -100,14 +100,6 @@
    "updated": 1797120089000
   },
   {
-   "id": "333",
-   "road": "SR-39 Ogden to Jct. SR-167 Trappers Loop",
-   "cond": "icy spots",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1797120089000
-  },
-  {
    "id": "334",
    "road": "SR-158 to Powder Mountain",
    "cond": "patchy snow",
@@ -154,6 +146,14 @@
    "weather": "Fair",
    "restriction": "none",
    "updated": 1797120089000
+  },
+  {
+   "id": "333",
+   "road": "SR-39 Ogden to Jct. SR-167 Trappers Loop",
+   "cond": "icy spots",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1797120089000
   }
  ],
  "alerts": [
@@ -167,10 +167,10 @@
  ],
  "plows": [
   {
-   "bearing": "100",
-   "lat": 41.139338,
-   "lng": -111.85094,
-   "updated": 1797147570000
+   "bearing": "274",
+   "lat": 41.139275,
+   "lng": -111.836555,
+   "updated": 1797147870000
   }
  ],
  "stations": [
