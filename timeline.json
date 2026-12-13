@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:15:16.802Z",
+ "updated": "2026-12-13T21:30:22.996Z",
  "items": [
   {
    "t": 1797195917418,
@@ -272,13 +272,6 @@
    "src": "UDOT",
    "text": "I-84 I-15 Jct at Riverdale to SR-89: Dry · none (Fair)",
    "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797110720248,
-   "src": "UDOT road sensor",
-   "text": "SR-39 @ MP 17.5 Huntsville: pavement 29°F, wet. Watch for ice.",
-   "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
