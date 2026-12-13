@@ -1,17 +1,8 @@
 {
- "updated": "2026-12-13T17:50:13.943Z",
+ "updated": "2026-12-13T22:05:16.744Z",
  "weather": [],
  "fires": [],
- "city": [
-  {
-   "title": "Adams Ave from 28th St to 29th. St",
-   "link": "https://www.ogdencity.gov/AlertCenter.aspx?AID=2108",
-   "date": 1797184007000,
-   "text": "Emergency Water Shutdown",
-   "source": "Ogden City Alerts",
-   "sourceLink": "https://www.ogdencity.gov/AlertCenter.aspx"
-  }
- ],
+ "city": [],
  "status": {
   "weather": "ok",
   "fires": "ok",
