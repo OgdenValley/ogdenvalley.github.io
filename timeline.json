@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T16:17:30.559Z",
+ "updated": "2026-12-13T17:10:17.930Z",
  "items": [
   {
    "t": 1797178650559,
@@ -229,34 +229,6 @@
    "t": 1797102923178,
    "src": "UDOT road sensor",
    "text": "US-89 @ MP 406 Weber River: pavement 31°F, wet. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797095120201,
-   "src": "UDOT",
-   "text": "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate: patchy snow · none (snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797095120201,
-   "src": "UDOT",
-   "text": "SR-39 Ogden to Jct. SR-167 Trappers Loop: patchy snow · none (snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797095120201,
-   "src": "UDOT",
-   "text": "SR-158 to Powder Mountain: patchy snow · none (snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797095120201,
-   "src": "UDOT",
-   "text": "SR-167 Trappers Loop I-84 to Huntsville: patchy snow · none (snow)",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
