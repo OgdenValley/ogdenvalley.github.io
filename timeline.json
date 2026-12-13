@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T22:45:22.021Z",
+ "updated": "2026-12-13T23:05:18.472Z",
  "items": [
   {
    "t": 1797195917418,
@@ -182,13 +182,6 @@
    "text": "Special Weather Statement until Sat 5:00 PM · Northern Wasatch Front; Salt Lake Valley; Wasatch Mountains I-80 North; Wasatch Mountains South of I-80",
    "kind": "weather",
    "link": "https://www.weather.gov/slc/"
-  },
-  {
-   "t": 1797116718054,
-   "src": "UDOT road sensor",
-   "text": "I-84 @ MP 91 Devils Gate: pavement 27°F, snow. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
