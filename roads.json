@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T00:35:18.549Z",
+ "updated": "2026-12-13T00:40:14.966Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797122075000,
+   "updated": 1797122375000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797122075000,
+   "updated": 1797122375000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797122075000,
+   "updated": 1797122375000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -167,28 +167,28 @@
  ],
  "plows": [
   {
-   "bearing": "249",
-   "lat": 41.138254,
-   "lng": -111.875636,
-   "updated": 1797122011000
+   "bearing": "74",
+   "lat": 41.137597,
+   "lng": -111.890737,
+   "updated": 1797122371000
   },
   {
-   "bearing": "187",
-   "lat": 41.249972,
-   "lng": -111.761243,
-   "updated": 1797122065000
+   "bearing": "240",
+   "lat": 41.230492,
+   "lng": -111.787135,
+   "updated": 1797122335000
   },
   {
-   "bearing": "178",
-   "lat": 41.252456,
-   "lng": -111.761172,
-   "updated": 1797122075000
+   "bearing": "310",
+   "lat": 41.254234,
+   "lng": -111.80872,
+   "updated": 1797122370000
   },
   {
-   "bearing": "83",
-   "lat": 41.377232,
-   "lng": -111.784436,
-   "updated": 1797122058000
+   "bearing": "224",
+   "lat": 41.363241,
+   "lng": -111.784706,
+   "updated": 1797122298000
   }
  ],
  "stations": [
@@ -308,7 +308,7 @@
    "name": "I-84 Rattlesnake Pass",
    "road": "I-84 Idaho Stateline to Blue Creek Summit",
    "elev": 5315,
-   "surface": 28,
+   "surface": 27,
    "status": "Dry",
    "air": 24,
    "closures": [],
@@ -320,7 +320,7 @@
    "elev": 5295,
    "surface": 27,
    "status": "Dry",
-   "air": 23,
+   "air": 22,
    "closures": [],
    "seasonal": ""
   },
@@ -360,7 +360,7 @@
    "elev": 6600,
    "surface": 22,
    "status": "Wet",
-   "air": 18,
+   "air": 17,
    "closures": [],
    "seasonal": ""
   },
@@ -370,7 +370,7 @@
    "elev": 6050,
    "surface": 22,
    "status": "Wet",
-   "air": 18,
+   "air": 17,
    "closures": [],
    "seasonal": ""
   }
