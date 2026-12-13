@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:55:24.955Z",
+ "updated": "2026-12-13T02:18:59.404Z",
  "items": [
   {
    "t": 1797126619720,
@@ -418,27 +418,6 @@
    "t": 1797043817771,
    "src": "UDOT",
    "text": "SR-226 to Snowbasin: icy spots · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797041845578,
-   "src": "UDOT",
-   "text": "I-84 SR-167 at Mountain Green to Morgan: icy spots · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797041845578,
-   "src": "UDOT",
-   "text": "I-84 Uintah Jct to Jct SR-167 at Mountain Green: icy spots · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797041845578,
-   "src": "UDOT",
-   "text": "I-84 I-15 Jct at Riverdale to SR-89: icy spots · none (Fair)",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
   }

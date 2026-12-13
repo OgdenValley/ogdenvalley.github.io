@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:17:12.783Z",
+ "updated": "2026-12-13T02:17:13.618Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -832,26 +832,6 @@
      "desc": "Free. Lighted cottages and displays around the Municipal Building, Nov. 28 through Jan. 1.",
      "url": "https://visitogden.com/events/signature/christmas-village",
      "src": "Visit Ogden Christmas Village page and Ogden City Christmas Village page, checked Nov. 27, 2026"
-    },
-    {
-     "s": 1797033600000,
-     "e": 1797040800000,
-     "t": "Dinos in the Snow (Week 1)",
-     "loc": "George S. Eccles Dinosaur Park, 1544 Park Blvd., Ogden",
-     "allDay": false,
-     "desc": "Dec. 11 and 12: holiday lights, photos with the Grinch, crafts, storytelling and treats. Tickets at dinosaurpark.org.",
-     "url": "https://dinosaurpark.org/dinos-in-the-snow/",
-     "src": "dinosaurpark.org, checked Dec. 2, 2026"
-    },
-    {
-     "s": 1797035400000,
-     "e": 1797040800000,
-     "t": "Steppin' The Ogden Way dance class",
-     "loc": "Marshall White Center, 222 28th Street, Ogden",
-     "allDay": false,
-     "desc": "R&B, hip hop, Southern country and soul line dancing, $10 or free for members. Every Friday.",
-     "url": "",
-     "src": "Weekly regular"
     },
     {
      "s": 1797037200000,
