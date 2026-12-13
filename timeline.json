@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T02:45:15.852Z",
+ "updated": "2026-12-13T02:53:10.405Z",
  "items": [
   {
    "t": 1797129915852,
@@ -390,41 +390,6 @@
    "t": 1797044119328,
    "src": "UDOT alert",
    "text": "Nevada I-80 Closed: I-80 is CLOSED in both directions between Battle Mountain and Elko, Nevada. Please visit nvroads.com for more information.",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797043817771,
-   "src": "UDOT",
-   "text": "US-89 From Lagoon to Jct. SR-193: wet · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797043817771,
-   "src": "UDOT",
-   "text": "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate: icy spots · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797043817771,
-   "src": "UDOT",
-   "text": "SR-39 Ogden to Jct. SR-167 Trappers Loop: icy spots · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797043817771,
-   "src": "UDOT",
-   "text": "SR-158 to Powder Mountain: icy spots · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797043817771,
-   "src": "UDOT",
-   "text": "SR-226 to Snowbasin: icy spots · none (Fair)",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
   }
