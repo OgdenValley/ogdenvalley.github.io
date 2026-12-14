@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:17:45.624Z",
+ "updated": "2026-12-14T23:17:44.104Z",
  "pages": {
   "404.html": {
    "posted": "2026-10-06",
@@ -83,8 +83,8 @@
   },
   "index.html": {
    "posted": "2026-10-06",
-   "updated": "2026-11-18",
-   "hash": "5926d5253543"
+   "updated": "2026-12-14",
+   "hash": "d4acf8170fa2"
   },
   "jobs.html": {
    "posted": "2026-10-07",
@@ -380,6 +380,11 @@
    "posted": "2026-12-11",
    "updated": "2026-12-11",
    "hash": "aeca2bbdae62"
+  },
+  "valley-sips.html": {
+   "posted": "2026-12-14",
+   "updated": "2026-12-14",
+   "hash": "ac68f400b78d"
   }
  }
 }
