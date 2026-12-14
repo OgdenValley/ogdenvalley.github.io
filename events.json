@@ -1,18 +1,9 @@
 {
- "updated": "2026-12-14T03:17:14.681Z",
+ "updated": "2026-12-14T04:17:14.459Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
    "events": [
-    {
-     "s": 1797127200000,
-     "e": 1797132600000,
-     "t": "High Vibe Breathwork & Halo Sound Bath",
-     "loc": "5471 E 2300 N, Eden, UT 84310",
-     "allDay": false,
-     "desc": "Breathwork and sound bath. Source: Facebook event.",
-     "url": ""
-    },
     {
      "s": 1797192000000,
      "e": 1797199200000,
@@ -813,16 +804,6 @@
      "desc": "Free. Lighted cottages and displays around the Municipal Building, Nov. 28 through Jan. 1.",
      "url": "https://visitogden.com/events/signature/christmas-village",
      "src": "Visit Ogden Christmas Village page and Ogden City Christmas Village page, checked Nov. 27, 2026"
-    },
-    {
-     "s": 1797127200000,
-     "e": 1797134400000,
-     "t": "Singles Mingle",
-     "loc": "Grounds for Coffee, 111 25th Street, Ogden",
-     "allDay": false,
-     "desc": "Free. Every Saturday.",
-     "url": "",
-     "src": "Weekly regular"
     },
     {
      "s": 1797129000000,
@@ -2849,6 +2830,16 @@
      "loc": "Z's Sweets, 3920 Washington Blvd., Ogden",
      "allDay": false,
      "desc": "Free shows, all ages. Every Thursday, Friday and Saturday.",
+     "url": "",
+     "src": "Weekly regular"
+    },
+    {
+     "s": 1802403000000,
+     "e": 1802415600000,
+     "t": "Country Dancing",
+     "loc": "Neptune Skating Center, 2770 Washington Blvd., Ogden",
+     "allDay": false,
+     "desc": "Swing and line dancing, lessons 8:30-9 p.m., $6, all ages. Every Monday, Wednesday and Thursday.",
      "url": "",
      "src": "Weekly regular"
     },
