@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T07:27:19.770Z",
+ "updated": "2026-12-14T07:32:22.230Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797233195000,
+   "updated": 1797233495000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797233195000,
+   "updated": 1797233495000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797233195000,
+   "updated": 1797233495000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -159,22 +159,22 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "272",
-   "lat": 41.245666,
-   "lng": -111.768466,
-   "updated": 1797233054000
+   "bearing": "270",
+   "lat": 41.259438,
+   "lng": -111.821565,
+   "updated": 1797233384000
   },
   {
-   "bearing": "272",
-   "lat": 41.249631,
-   "lng": -111.793608,
-   "updated": 1797233069000
+   "bearing": "264",
+   "lat": 41.253986,
+   "lng": -111.847909,
+   "updated": 1797233369000
   },
   {
-   "bearing": "240",
-   "lat": 41.23772,
-   "lng": -111.777321,
-   "updated": 1797233070000
+   "bearing": "232",
+   "lat": 41.215615,
+   "lng": -111.803011,
+   "updated": 1797233370000
   }
  ],
  "stations": [
@@ -344,9 +344,9 @@
    "name": "SR-226 Snowbasin",
    "road": "SR-226 to Snowbasin",
    "elev": 6600,
-   "surface": 21,
+   "surface": 22,
    "status": "Wet",
-   "air": 16,
+   "air": 17,
    "closures": [],
    "seasonal": ""
   },
@@ -354,9 +354,9 @@
    "name": "SR-167 Trappers Loop Summit",
    "road": "SR-167 Trappers Loop I-84 to Huntsville",
    "elev": 6050,
-   "surface": 21,
+   "surface": 22,
    "status": "Wet",
-   "air": 16,
+   "air": 17,
    "closures": [],
    "seasonal": ""
   }
