@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T02:17:13.413Z",
+ "updated": "2026-12-14T03:17:14.681Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -813,16 +813,6 @@
      "desc": "Free. Lighted cottages and displays around the Municipal Building, Nov. 28 through Jan. 1.",
      "url": "https://visitogden.com/events/signature/christmas-village",
      "src": "Visit Ogden Christmas Village page and Ogden City Christmas Village page, checked Nov. 27, 2026"
-    },
-    {
-     "s": 1797123600000,
-     "e": 1797130800000,
-     "t": "Free live music & ice cream at Z's Sweets",
-     "loc": "Z's Sweets, 3920 Washington Blvd., Ogden",
-     "allDay": false,
-     "desc": "Free shows, all ages. Every Thursday, Friday and Saturday.",
-     "url": "",
-     "src": "Weekly regular"
     },
     {
      "s": 1797127200000,
