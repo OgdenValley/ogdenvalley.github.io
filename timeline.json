@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T07:55:19.400Z",
+ "updated": "2026-12-14T08:15:20.279Z",
  "items": [
   {
    "t": 1797234919399,
@@ -166,20 +166,20 @@
   "cond": {
    "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln#327": "Dry · none",
    "US-89 From Lagoon to Jct. SR-193#330": "Dry · none",
+   "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate#331": "patchy snow · none",
    "US-89 From Jct. SR-193 to I-84#332": "Dry · none",
    "SR-39 Ogden to Jct. SR-167 Trappers Loop#333": "wet · none",
-   "I-84 SR-167 at Mountain Green to Morgan#337": "Dry · none",
-   "I-84 I-15 Jct at Riverdale to SR-89#426": "Dry · none",
-   "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate#331": "patchy snow · none",
    "SR-158 to Powder Mountain#334": "patchy snow · none",
    "SR-167 Trappers Loop I-84 to Huntsville#335": "wet · none",
    "SR-226 to Snowbasin#336": "snow covered · none",
-   "I-84 Uintah Jct to Jct SR-167 at Mountain Green#338": "wet · none"
+   "I-84 SR-167 at Mountain Green to Morgan#337": "Dry · none",
+   "I-84 Uintah Jct to Jct SR-167 at Mountain Green#338": "wet · none",
+   "I-84 I-15 Jct at Riverdale to SR-89#426": "Dry · none"
   },
   "pass": {},
   "ice": {
    "I-84 @ MP 91 Devils Gate": 0,
-   "I-84 @ MP 97 Peterson": 1,
+   "I-84 @ MP 97 Peterson": 0,
    "I-84 @ Weber Canyon": 1,
    "North Ogden Divide": 0,
    "SR-158 @ MP 11.5 Powder Mountain": 1,
