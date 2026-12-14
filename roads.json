@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T13:55:17.885Z",
+ "updated": "2026-12-14T14:00:29.928Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797256415000,
+   "updated": 1797256775000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797256415000,
+   "updated": 1797256775000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797256415000,
+   "updated": 1797256775000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -159,46 +159,28 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "341",
-   "lat": 41.129061,
-   "lng": -111.908278,
-   "updated": 1797256158000
+   "bearing": "273",
+   "lat": 41.140285,
+   "lng": -111.84301,
+   "updated": 1797256748000
   },
   {
-   "bearing": "332",
-   "lat": 41.133358,
-   "lng": -111.911153,
-   "updated": 1797256183000
+   "bearing": "264",
+   "lat": 41.139427,
+   "lng": -111.849725,
+   "updated": 1797256778000
   },
   {
-   "bearing": "90",
-   "lat": 41.26223,
-   "lng": -111.753704,
-   "updated": 1797256174000
+   "bearing": "113",
+   "lat": 41.24564,
+   "lng": -111.769309,
+   "updated": 1797256771000
   },
   {
-   "bearing": "25",
-   "lat": 41.279369,
-   "lng": -111.658417,
-   "updated": 1797254886000
-  },
-  {
-   "bearing": "91",
-   "lat": 41.262296,
-   "lng": -111.753157,
-   "updated": 1797256169000
-  },
-  {
-   "bearing": "94",
-   "lat": 41.254459,
-   "lng": -111.859793,
-   "updated": 1797256171000
-  },
-  {
-   "bearing": "158",
-   "lat": 41.299897,
-   "lng": -111.825772,
-   "updated": 1797256171000
+   "bearing": "139",
+   "lat": 41.255153,
+   "lng": -111.810082,
+   "updated": 1797256771000
   }
  ],
  "stations": [
@@ -320,7 +302,7 @@
    "elev": 5315,
    "surface": 25,
    "status": "Dry",
-   "air": 25,
+   "air": 24,
    "closures": [],
    "seasonal": ""
   },
@@ -360,7 +342,7 @@
    "elev": 8252,
    "surface": 19,
    "status": "Wet",
-   "air": 18,
+   "air": null,
    "closures": [],
    "seasonal": ""
   },
