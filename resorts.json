@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:17:28.495Z",
+ "updated": "2026-12-14T18:17:26.769Z",
  "note": "Numbers from each resort's own snow report. Check the resort before you go.",
  "resorts": [
   {
@@ -20,7 +20,8 @@
    "resortUpdated": "Dec 14 5:09 AM MT",
    "open": true,
    "checked": "2026-12-14T17:17:29.008Z",
-   "status": "ok"
+   "status": "couldn't update",
+   "error": "HTTP 504"
   },
   {
    "id": "powder",
@@ -63,7 +64,7 @@
    "base": 4.9,
    "season": 17.95,
    "open": false,
-   "checked": "2026-12-14T17:17:30.145Z",
+   "checked": "2026-12-14T18:18:28.947Z",
    "status": "ok"
   }
  ]

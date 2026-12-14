@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:17:17.509Z",
+ "updated": "2026-12-14T18:17:15.237Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -2014,6 +2014,16 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1799600400000,
+     "e": 1799625600000,
+     "t": "Cardboard Exchange Mega Expo",
+     "loc": "Golden Spike Event Center, 1000 N 1200 W, Ogden, UT 84404",
+     "allDay": false,
+     "desc": "Join us for an epic Trading Card Show packed with Pokémon, Yu-Gi-Oh!, Lorcana, Magic: The Gathering, One Piece, sports cards, memorabilia, plushies, Funko Pops, games, and giveaways! Hobby vendors will offer cards, comics, action figures, and all kinds of collectibles.\n\nAdmission to the public is free!\n10 am - 5 pm both days!",
+     "url": "https://static.xx.fbcdn.net/images/emoji.php/v9/t50/1/16/1f525.png",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
      "s": 1799715600000,
      "e": 1799722800000,
      "t": "Mystic Mondays: tarot readings",
@@ -3589,6 +3599,16 @@
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
+    "s": 1799600400000,
+    "e": 1799625600000,
+    "t": "Cardboard Exchange Mega Expo",
+    "loc": "Golden Spike Event Center, 1000 N 1200 W, Ogden, UT 84404",
+    "allDay": false,
+    "desc": "Join us for an epic Trading Card Show packed with Pokémon, Yu-Gi-Oh!, Lorcana, Magic: The Gathering, One Piece, sports cards, memorabilia, plushies, Funko Pops, games, and giveaways! Hobby vendors will offer cards, comics, action figures, and all kinds of collectibles.\n\nAdmission to the public is free!\n10 am - 5 pm both days!",
+    "url": "https://static.xx.fbcdn.net/images/emoji.php/v9/t50/1/16/1f525.png",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
     "s": 1799769600000,
     "e": 1799773200000,
     "t": "Browning Gun Club Meeting",
@@ -3836,16 +3856,6 @@
     "allDay": false,
     "desc": "Carlos y Charlos brings border music to Ogden the way it was meant to be played: a small ensemble, bajo sexto and diatonic acordeón up front, polkas and rancheras built for moving feet on Friday nights. This is a Los Angeles trio with a direct line to the giants of Norteño. Los Alegres de Terán, Carlos y José, Santiago Jiménez Sr., Narciso Martínez. They don’t treat the songbook como un museo. They treat it como casa.",
     "url": "https://www.onstageogden.org/show-item/carlos-y-charlos/",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1801328400000,
-    "e": 1801364400000,
-    "t": "Crystal Festival - Ogden",
-    "loc": "The Monarch, 455 25th Street, Ogden, UT 84401",
-    "allDay": false,
-    "desc": "The Crystal Festival is a rock, mineral, gem, fossil and crystal show featuring a diverse group of vendors with the highest quality rocks, minerals, gems, crystals, fossils and more. Fun for the whole family, with a kids corner, Geology Walk and Scavenger Hunt, microscope lab and coloring tables. Come shop thousands of new minerals, gems, and crystals straight from Brazil. Free admission, free parking, family friendly.",
-    "url": "https://www.CrystalFestival.org",
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
