@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:17:21.609Z",
+ "updated": "2026-12-14T21:17:15.000Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -59,6 +59,16 @@
      "desc": "Tours at 1 and 3 p.m., $20. Every Friday, Saturday and Sunday.",
      "url": "",
      "src": "Weekly regular"
+    },
+    {
+     "s": 1797710400000,
+     "e": 1797724800000,
+     "t": "Charity Event",
+     "loc": "Huntsville Town, UT",
+     "allDay": false,
+     "desc": "",
+     "url": "https://huntsvilleutah.gov/upcoming-events",
+     "src": "Huntsville Town"
     },
     {
      "s": 1797710400000,
@@ -4001,6 +4011,16 @@
    }
   ],
   "huntsville": [
+   {
+    "s": 1797710400000,
+    "e": 1797724800000,
+    "t": "Charity Event",
+    "loc": "Huntsville Town, UT",
+    "allDay": false,
+    "desc": "",
+    "url": "https://huntsvilleutah.gov/upcoming-events",
+    "src": "Huntsville Town"
+   },
    {
     "s": 1809151200000,
     "e": 1809324000000,
