@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T18:17:15.237Z",
+ "updated": "2026-12-14T19:17:13.579Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -804,16 +804,6 @@
      "desc": "Free. Lighted cottages and displays around the Municipal Building, Nov. 28 through Jan. 1.",
      "url": "https://visitogden.com/events/signature/christmas-village",
      "src": "Visit Ogden Christmas Village page and Ogden City Christmas Village page, checked Nov. 27, 2026"
-    },
-    {
-     "s": 1797181200000,
-     "e": 1797188400000,
-     "t": "Breakfast with Santa",
-     "loc": "1335 W 12th Street, Ogden, UT 84404",
-     "allDay": false,
-     "desc": "Breakfast with Santa.",
-     "url": "https://www.facebook.com/events/1137700262050457/",
-     "src": "OVE events sweep, Nov. 4, 2026"
     },
     {
      "s": 1797210000000,
