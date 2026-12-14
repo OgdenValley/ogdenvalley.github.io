@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T03:00:25.191Z",
+ "updated": "2026-12-14T03:05:15.876Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797217175000,
+   "updated": 1797217416000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797217175000,
+   "updated": 1797217416000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797217175000,
+   "updated": 1797217416000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -159,10 +159,16 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "232",
-   "lat": 41.216536,
-   "lng": -111.801437,
-   "updated": 1797216860000
+   "bearing": "188",
+   "lat": 41.171088,
+   "lng": -111.812252,
+   "updated": 1797217160000
+  },
+  {
+   "bearing": "358",
+   "lat": 41.313463,
+   "lng": -111.825322,
+   "updated": 1797217126000
   }
  ],
  "stations": [
@@ -179,24 +185,24 @@
   },
   {
    "name": "I-84 @ MP 97 Peterson",
-   "air": 21.52,
+   "air": 21.56,
    "surface": 24.6,
    "status": "Dry",
-   "gust": 9.86,
+   "gust": 8.77,
    "lat": 41.114,
    "lng": -111.7631,
-   "updated": 1797216000000,
+   "updated": 1797216600000,
    "ice": false
   },
   {
    "name": "I-84 @ Weber Canyon",
-   "air": 23.65,
-   "surface": 25.2,
+   "air": 23.39,
+   "surface": 25,
    "status": "Damp",
-   "gust": 15.56,
+   "gust": 19.73,
    "lat": 41.1379,
    "lng": -111.8868,
-   "updated": 1797216000000,
+   "updated": 1797216600000,
    "ice": true
   },
   {
@@ -212,24 +218,24 @@
   },
   {
    "name": "SR-158 @ MP 11.5 Powder Mountain",
-   "air": 9.5,
-   "surface": 14.2,
+   "air": 9.49,
+   "surface": 14,
    "status": "Wet",
-   "gust": 15.28,
+   "gust": 16.39,
    "lat": 41.37884,
    "lng": -111.7841,
-   "updated": 1797216000000,
+   "updated": 1797216600000,
    "ice": true
   },
   {
    "name": "SR-167 @ Trappers Loop",
-   "air": 18.03,
-   "surface": 23.2,
+   "air": 18.14,
+   "surface": 23,
    "status": "Dry",
-   "gust": 6.36,
+   "gust": 9.86,
    "lat": 41.2058,
    "lng": -111.8166,
-   "updated": 1797216000000,
+   "updated": 1797216600000,
    "ice": false
   },
   {
@@ -237,43 +243,43 @@
    "air": 25.23,
    "surface": 25.2,
    "status": "Dry",
-   "gust": 14.25,
+   "gust": 21.26,
    "lat": 41.2537,
    "lng": -111.8413,
-   "updated": 1797216000000,
+   "updated": 1797216600000,
    "ice": false
   },
   {
    "name": "SR-39 @ MP 17.5 Huntsville",
-   "air": 22.71,
-   "surface": 25.5,
+   "air": 22.6,
+   "surface": 25.2,
    "status": "Dry",
    "gust": 5.48,
    "lat": 41.24793,
    "lng": -111.77576,
-   "updated": 1797216000000,
+   "updated": 1797216600000,
    "ice": false
   },
   {
    "name": "SR-39 @ MP 46 Monte Cristo",
-   "air": 5.46,
+   "air": 5.47,
    "surface": null,
    "status": "",
-   "gust": 24.59,
+   "gust": 23.85,
    "lat": 41.4446,
    "lng": -111.5056,
-   "updated": 1797216000000,
+   "updated": 1797216600000,
    "ice": false
   },
   {
    "name": "US-89 @ MP 406 Weber River",
-   "air": 28.09,
-   "surface": 29.5,
+   "air": 27.85,
+   "surface": 29.1,
    "status": "Dry",
-   "gust": 10.3,
+   "gust": 14.25,
    "lat": 41.1351,
    "lng": -111.91205,
-   "updated": 1797216000000,
+   "updated": 1797216600000,
    "ice": false
   }
  ],
@@ -292,9 +298,9 @@
    "name": "I-84 Whites Valley",
    "road": "I-84 Blue Creek Summit to Tremonton",
    "elev": 5295,
-   "surface": 27,
+   "surface": 26,
    "status": "Dry",
-   "air": 24,
+   "air": 23,
    "closures": [],
    "seasonal": ""
   },
@@ -322,8 +328,8 @@
    "name": "SR-158 Powder Mountain",
    "road": "SR-158 to Powder Mountain",
    "elev": 8252,
-   "surface": 14,
-   "status": "Wet",
+   "surface": null,
+   "status": "",
    "air": 10,
    "closures": [],
    "seasonal": ""
