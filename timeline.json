@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T02:35:18.078Z",
+ "updated": "2026-12-14T02:45:19.989Z",
  "items": [
   {
    "t": 1797215718077,
@@ -140,13 +140,6 @@
    "text": "I-84 @ MP 97 Peterson: pavement 23°F, snow. Watch for ice.",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797129915852,
-   "src": "UDOT road sensor",
-   "text": "I-84 @ MP 91 Devils Gate: pavement 24°F, snow. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
@@ -157,7 +150,6 @@
   },
   "al": {},
   "cond": {
-   "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln#327": "Dry · none",
    "US-89 From Lagoon to Jct. SR-193#330": "Dry · none",
    "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate#331": "patchy snow · none",
    "US-89 From Jct. SR-193 to I-84#332": "Dry · none",
@@ -167,6 +159,7 @@
    "SR-226 to Snowbasin#336": "patchy snow · none",
    "I-84 SR-167 at Mountain Green to Morgan#337": "Dry · none",
    "I-84 Uintah Jct to Jct SR-167 at Mountain Green#338": "Dry · none",
+   "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln#327": "Dry · none",
    "I-84 I-15 Jct at Riverdale to SR-89#426": "Dry · none"
   },
   "pass": {},
