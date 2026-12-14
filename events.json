@@ -1,19 +1,9 @@
 {
- "updated": "2026-12-14T21:17:15.000Z",
+ "updated": "2026-12-14T22:17:14.896Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
    "events": [
-    {
-     "s": 1797192000000,
-     "e": 1797199200000,
-     "t": "New World Distillery tasting tour",
-     "loc": "New World Distillery, Eden",
-     "allDay": false,
-     "desc": "Tours at 1 and 3 p.m., $20. Every Friday, Saturday and Sunday.",
-     "url": "",
-     "src": "Weekly regular"
-    },
     {
      "s": 1797206400000,
      "e": 1797211800000,
@@ -1983,16 +1973,6 @@
      "src": "OVE events sweep, Nov. 4, 2026"
     },
     {
-     "s": 1799524800000,
-     "e": 1799532000000,
-     "t": "ACR Chariot Races",
-     "loc": "Golden Spike Event Center",
-     "allDay": false,
-     "desc": "Entrance is $10/person CASH ONLY\nTickets can be purchased at the Gate at the XC-Track Gates open at 12:00 PM\nFor more information, visit\nhttps://www.facebook.com/americanchariotracing",
-     "url": "https://www.facebook.com/americanchariotracing?__cft__[0]=AZgyYfaU25lyrWSt-B90vLG9MhO0qSPhEfhRdb5VbQ72C8b4LvNQgIxEPtcyIV-Ql_MnIxP2iXMAYbHXXv1J6vDF315TS4dZfBBy95E8LOfxj9hprj9dtydSAGxwRxgkWSTa&amp;__tn__=q",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
      "s": 1799528400000,
      "e": 1799535600000,
      "t": "Craft n Cry",
@@ -2353,6 +2333,16 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1800558000000,
+     "e": 1800586800000,
+     "t": "Blue Compass RV Show",
+     "loc": "Golden Spike Event Center",
+     "allDay": false,
+     "desc": "Largest selection of America's premium brands\n\nSpecial interest rates for show buyers\n\nMaximum value for your trade\n\nExclusive show offers\n\nShow is free",
+     "url": "https://www.bluecompassrv.com/locations/utah/ogden",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
      "s": 1800559800000,
      "e": 1800576000000,
      "t": "Utah Theatre Association - VBC",
@@ -2403,6 +2393,16 @@
      "src": "Treehouse Children's Museum"
     },
     {
+     "s": 1800644400000,
+     "e": 1800673200000,
+     "t": "Blue Compass RV Show",
+     "loc": "Golden Spike Event Center",
+     "allDay": false,
+     "desc": "Largest selection of America's premium brands\n\nSpecial interest rates for show buyers\n\nMaximum value for your trade\n\nExclusive show offers\n\nShow is free",
+     "url": "https://www.bluecompassrv.com/locations/utah/ogden",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
      "s": 1800664200000,
      "e": 1800669600000,
      "t": "Steppin' The Ogden Way dance class",
@@ -2451,6 +2451,16 @@
      "desc": "Winter farmers market; more dates to follow.",
      "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
      "src": "OVE events sweep, Nov. 4, 2026"
+    },
+    {
+     "s": 1800730800000,
+     "e": 1800759600000,
+     "t": "Blue Compass RV Show",
+     "loc": "Golden Spike Event Center",
+     "allDay": false,
+     "desc": "Largest selection of America's premium brands\n\nSpecial interest rates for show buyers\n\nMaximum value for your trade\n\nExclusive show offers\n\nShow is free",
+     "url": "https://www.bluecompassrv.com/locations/utah/ogden",
+     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1800734400000,
@@ -2641,26 +2651,6 @@
      "desc": "Free show, all ages. Every Friday.",
      "url": "",
      "src": "Weekly regular"
-    },
-    {
-     "s": 1801276200000,
-     "e": 1801283400000,
-     "t": "Carlos Y Charlos",
-     "loc": "The Monarch, 455 25th Street, Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Carlos y Charlos brings border music to Ogden the way it was meant to be played: a small ensemble, bajo sexto and diatonic acordeón up front, polkas and rancheras built for moving feet on Friday nights. This is a Los Angeles trio with a direct line to the giants of Norteño. Los Alegres de Terán, Carlos y José, Santiago Jiménez Sr., Narciso Martínez. They don’t treat the songbook como un museo. They treat it como casa.",
-     "url": "https://www.onstageogden.org/show-item/carlos-y-charlos/",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1801328400000,
-     "e": 1801364400000,
-     "t": "Crystal Festival - Ogden",
-     "loc": "The Monarch, 455 25th Street, Ogden, UT 84401",
-     "allDay": false,
-     "desc": "The Crystal Festival is a rock, mineral, gem, fossil and crystal show featuring a diverse group of vendors with the highest quality rocks, minerals, gems, crystals, fossils and more. Fun for the whole family, with a kids corner, Geology Walk and Scavenger Hunt, microscope lab and coloring tables. Come shop thousands of new minerals, gems, and crystals straight from Brazil. Free admission, free parking, family friendly.",
-     "url": "https://www.CrystalFestival.org",
-     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1801342800000,
@@ -3608,16 +3598,6 @@
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
-    "s": 1799524800000,
-    "e": 1799532000000,
-    "t": "ACR Chariot Races",
-    "loc": "Golden Spike Event Center",
-    "allDay": false,
-    "desc": "Entrance is $10/person CASH ONLY\nTickets can be purchased at the Gate at the XC-Track Gates open at 12:00 PM\nFor more information, visit\nhttps://www.facebook.com/americanchariotracing",
-    "url": "https://www.facebook.com/americanchariotracing?__cft__[0]=AZgyYfaU25lyrWSt-B90vLG9MhO0qSPhEfhRdb5VbQ72C8b4LvNQgIxEPtcyIV-Ql_MnIxP2iXMAYbHXXv1J6vDF315TS4dZfBBy95E8LOfxj9hprj9dtydSAGxwRxgkWSTa&amp;__tn__=q",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
     "s": 1799600400000,
     "e": 1799625600000,
     "t": "Cardboard Exchange Mega Expo",
@@ -3788,6 +3768,16 @@
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
+    "s": 1800558000000,
+    "e": 1800586800000,
+    "t": "Blue Compass RV Show",
+    "loc": "Golden Spike Event Center",
+    "allDay": false,
+    "desc": "Largest selection of America's premium brands\n\nSpecial interest rates for show buyers\n\nMaximum value for your trade\n\nExclusive show offers\n\nShow is free",
+    "url": "https://www.bluecompassrv.com/locations/utah/ogden",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
     "s": 1800574200000,
     "e": 1800577800000,
     "t": "Ogden Trails Network Committee Meeting",
@@ -3795,6 +3785,26 @@
     "allDay": false,
     "desc": "Ogden Trails Network Committee Meeting",
     "url": "",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1800644400000,
+    "e": 1800673200000,
+    "t": "Blue Compass RV Show",
+    "loc": "Golden Spike Event Center",
+    "allDay": false,
+    "desc": "Largest selection of America's premium brands\n\nSpecial interest rates for show buyers\n\nMaximum value for your trade\n\nExclusive show offers\n\nShow is free",
+    "url": "https://www.bluecompassrv.com/locations/utah/ogden",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1800730800000,
+    "e": 1800759600000,
+    "t": "Blue Compass RV Show",
+    "loc": "Golden Spike Event Center",
+    "allDay": false,
+    "desc": "Largest selection of America's premium brands\n\nSpecial interest rates for show buyers\n\nMaximum value for your trade\n\nExclusive show offers\n\nShow is free",
+    "url": "https://www.bluecompassrv.com/locations/utah/ogden",
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
@@ -3865,26 +3875,6 @@
     "allDay": false,
     "desc": "Ogden City Landmarks Commission",
     "url": "http://www.ogdencity.com/index.php?module=ibcms&fxn=plan.main",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1801276200000,
-    "e": 1801283400000,
-    "t": "Carlos Y Charlos",
-    "loc": "The Monarch, 455 25th Street, Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Carlos y Charlos brings border music to Ogden the way it was meant to be played: a small ensemble, bajo sexto and diatonic acordeón up front, polkas and rancheras built for moving feet on Friday nights. This is a Los Angeles trio with a direct line to the giants of Norteño. Los Alegres de Terán, Carlos y José, Santiago Jiménez Sr., Narciso Martínez. They don’t treat the songbook como un museo. They treat it como casa.",
-    "url": "https://www.onstageogden.org/show-item/carlos-y-charlos/",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1801328400000,
-    "e": 1801364400000,
-    "t": "Crystal Festival - Ogden",
-    "loc": "The Monarch, 455 25th Street, Ogden, UT 84401",
-    "allDay": false,
-    "desc": "The Crystal Festival is a rock, mineral, gem, fossil and crystal show featuring a diverse group of vendors with the highest quality rocks, minerals, gems, crystals, fossils and more. Fun for the whole family, with a kids corner, Geology Walk and Scavenger Hunt, microscope lab and coloring tables. Come shop thousands of new minerals, gems, and crystals straight from Brazil. Free admission, free parking, family friendly.",
-    "url": "https://www.CrystalFestival.org",
     "src": "Ogden Area Events (Visit Ogden)"
    }
   ],
