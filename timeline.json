@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-14T13:50:16.868Z",
+ "updated": "2026-12-14T16:17:35.849Z",
  "items": [
+  {
+   "t": 1797265055849,
+   "src": "Utah Air Quality",
+   "text": "Weber County forecast: Monday good · Tuesday good · Wednesday good",
+   "kind": "air",
+   "link": "https://air.utah.gov/forecast.php?id=hv"
+  },
   {
    "t": 1797253528696,
    "src": "UDOT",
@@ -182,13 +189,6 @@
    "text": "I-84 I-15 Jct at Riverdale to SR-89: Dry · none (Fair)",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797178650559,
-   "src": "Utah Air Quality",
-   "text": "Weber County forecast: Sunday good · Monday good · Tuesday good",
-   "kind": "air",
-   "link": "https://air.utah.gov/forecast.php?id=hv"
   }
  ],
  "seen": {
@@ -225,6 +225,6 @@
    "US-89 @ MP 406 Weber River": 1
   },
   "nws": {},
-  "air": "December 13, 2026 4:23 PM|Good/Unrestricted,Good/Unrestricted,Good/Unrestricted"
+  "air": "December 14, 2026 8:29 AM|Good/Unrestricted,Good/Unrestricted,Good/Unrestricted"
  }
 }
