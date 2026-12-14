@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:30:20.013Z",
+ "updated": "2026-12-14T10:35:16.289Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797244115000,
+   "updated": 1797244416000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797244115000,
+   "updated": 1797244416000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797244115000,
+   "updated": 1797244416000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -159,44 +159,44 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "98",
-   "lat": 41.261491,
-   "lng": -111.725033,
-   "updated": 1797243854000
+   "bearing": "165",
+   "lat": 41.26275,
+   "lng": -111.761523,
+   "updated": 1797244483000
   }
  ],
  "stations": [
   {
    "name": "I-84 @ MP 91 Devils Gate",
    "air": null,
-   "surface": 25,
+   "surface": 24.8,
    "status": "Dry",
    "gust": null,
    "lat": 41.1397,
    "lng": -111.8539,
-   "updated": 1797243000000,
+   "updated": 1797243600000,
    "ice": false
   },
   {
    "name": "I-84 @ MP 97 Peterson",
-   "air": 22.43,
+   "air": 22.4,
    "surface": 24.3,
    "status": "Damp",
-   "gust": 9.86,
+   "gust": 9.64,
    "lat": 41.114,
    "lng": -111.7631,
-   "updated": 1797243000000,
+   "updated": 1797243600000,
    "ice": true
   },
   {
    "name": "I-84 @ Weber Canyon",
-   "air": 23.66,
-   "surface": 25.2,
+   "air": 23.41,
+   "surface": 25,
    "status": "Damp",
-   "gust": 5.92,
+   "gust": 9.43,
    "lat": 41.1379,
    "lng": -111.8868,
-   "updated": 1797243000000,
+   "updated": 1797243600000,
    "ice": true
   },
   {
@@ -212,57 +212,57 @@
   },
   {
    "name": "SR-158 @ MP 11.5 Powder Mountain",
-   "air": 14.67,
-   "surface": 14.5,
+   "air": 14.78,
+   "surface": 15.3,
    "status": "Snow",
-   "gust": 7.45,
+   "gust": 5.59,
    "lat": 41.37884,
    "lng": -111.7841,
-   "updated": 1797243000000,
+   "updated": 1797243600000,
    "ice": true
   },
   {
    "name": "SR-167 @ Trappers Loop",
-   "air": 18.02,
-   "surface": 21.6,
+   "air": 18.14,
+   "surface": 21.7,
    "status": "Wet",
-   "gust": 7.45,
+   "gust": 6.36,
    "lat": 41.2058,
    "lng": -111.8166,
-   "updated": 1797243000000,
+   "updated": 1797243600000,
    "ice": true
   },
   {
    "name": "SR-39 @ MP 14 Pineview Dam",
-   "air": 24.14,
-   "surface": 24.6,
+   "air": 23.84,
+   "surface": 24.4,
    "status": "Wet",
-   "gust": 5.92,
+   "gust": 9.86,
    "lat": 41.2537,
    "lng": -111.8413,
-   "updated": 1797243000000,
+   "updated": 1797243600000,
    "ice": true
   },
   {
    "name": "SR-39 @ MP 17.5 Huntsville",
-   "air": 22.85,
+   "air": 22.7,
    "surface": 24.4,
    "status": "Wet",
-   "gust": 3.73,
+   "gust": 2.63,
    "lat": 41.24793,
    "lng": -111.77576,
-   "updated": 1797243000000,
+   "updated": 1797243600000,
    "ice": true
   },
   {
    "name": "SR-39 @ MP 46 Monte Cristo",
-   "air": 10.35,
+   "air": 10.53,
    "surface": null,
    "status": "",
-   "gust": 20.49,
+   "gust": 20.12,
    "lat": 41.4446,
    "lng": -111.5056,
-   "updated": 1797243000000,
+   "updated": 1797243600000,
    "ice": false
   },
   {
@@ -270,10 +270,10 @@
    "air": 26.92,
    "surface": 28.2,
    "status": "Dry",
-   "gust": 6.36,
+   "gust": 5.7,
    "lat": 41.1351,
    "lng": -111.91205,
-   "updated": 1797243000000,
+   "updated": 1797243600000,
    "ice": false
   }
  ],
@@ -294,7 +294,7 @@
    "elev": 5295,
    "surface": 25,
    "status": "Wet",
-   "air": 23,
+   "air": 22,
    "closures": [],
    "seasonal": ""
   },
@@ -304,7 +304,7 @@
    "elev": 9000,
    "surface": null,
    "status": "",
-   "air": 10,
+   "air": 11,
    "closures": [],
    "seasonal": ""
   },
