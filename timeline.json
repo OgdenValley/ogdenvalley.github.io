@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:40:22.833Z",
+ "updated": "2026-12-14T01:55:18.728Z",
  "items": [
   {
    "t": 1797207446301,
@@ -125,20 +125,6 @@
    "src": "UDOT road sensor",
    "text": "I-84 @ MP 91 Devils Gate: pavement 24°F, snow. Watch for ice.",
    "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797126619720,
-   "src": "UDOT",
-   "text": "US-89 From Lagoon to Jct. SR-193: icy spots · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797126619720,
-   "src": "UDOT",
-   "text": "US-89 From Jct. SR-193 to I-84: icy spots · none (Fair)",
-   "kind": "road",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
