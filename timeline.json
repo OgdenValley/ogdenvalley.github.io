@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:20:18.525Z",
+ "updated": "2026-12-14T01:40:22.833Z",
  "items": [
   {
    "t": 1797207446301,
@@ -138,20 +138,6 @@
    "t": 1797126619720,
    "src": "UDOT",
    "text": "US-89 From Jct. SR-193 to I-84: icy spots · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797125719447,
-   "src": "UDOT",
-   "text": "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate: icy spots · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797125719447,
-   "src": "UDOT",
-   "text": "I-84 I-15 Jct at Riverdale to SR-89: icy spots · none (Fair)",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
   }
