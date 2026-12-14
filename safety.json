@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T07:05:17.644Z",
+ "updated": "2026-12-14T07:50:14.838Z",
  "weather": [],
  "fires": [],
  "city": [],
  "status": {
   "weather": "ok",
   "fires": "ok",
-  "Ogden City Alerts": "failed"
+  "Ogden City Alerts": "ok"
  }
 }
