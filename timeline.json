@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T13:00:28.965Z",
+ "updated": "2026-12-15T13:10:17.038Z",
  "items": [
   {
    "t": 1797329725904,
@@ -203,27 +203,6 @@
    "text": "Weber County forecast: Monday good · Tuesday good · Wednesday good",
    "kind": "air",
    "link": "https://air.utah.gov/forecast.php?id=hv"
-  },
-  {
-   "t": 1797253528696,
-   "src": "UDOT",
-   "text": "SR-39 Ogden to Jct. SR-167 Trappers Loop: slushy · none (snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797253528696,
-   "src": "UDOT",
-   "text": "SR-167 Trappers Loop I-84 to Huntsville: icy spots · none (snow)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797253528696,
-   "src": "UDOT",
-   "text": "I-84 Uintah Jct to Jct SR-167 at Mountain Green: icy spots · none (snow)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
