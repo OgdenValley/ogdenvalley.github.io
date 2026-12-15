@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:05:13.754Z",
+ "updated": "2026-12-15T05:30:22.850Z",
  "items": [
   {
    "t": 1797311113754,
@@ -223,13 +223,6 @@
    "src": "UDOT",
    "text": "I-84 Uintah Jct to Jct SR-167 at Mountain Green: wet · none (snow)",
    "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797225917294,
-   "src": "UDOT road sensor",
-   "text": "SR-39 @ MP 14 Pineview Dam: pavement 25°F, damp. Watch for ice.",
-   "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
