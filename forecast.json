@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-15T01:15:18.920Z",
+ "updated": "2026-12-15T01:17:19.278Z",
  "place": "Eden, Liberty and Huntsville area",
  "days": [
   {
    "date": "2026-12-14",
    "label": "Mon",
    "md": "Dec 14",
-   "high": 33,
+   "high": null,
    "low": 27,
-   "pop": 18,
-   "short": "Slight Chance Light Snow",
-   "both": "Slight Chance Light Snow / Mostly Cloudy",
-   "snow": true,
+   "pop": 9,
+   "short": "Mostly Cloudy",
+   "both": "Mostly Cloudy",
+   "snow": false,
    "wind": "2 mph"
   },
   {
@@ -87,9 +87,8 @@
    "wind": "2 to 6 mph"
   }
  ],
- "today": "Today: A slight chance of snow before 5pm. Mostly cloudy, with a high near 33. South southwest wind around 2 mph. Chance of precipitation is 20%.",
+ "today": "Tonight: Mostly cloudy. Low around 27, with temperatures rising to around 29 overnight. East southeast wind around 2 mph.",
  "valleySnowDays": [
-  "Mon",
   "Tue",
   "Fri",
   "Sat",
