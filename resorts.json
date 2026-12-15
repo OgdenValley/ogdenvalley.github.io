@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:17:25.939Z",
+ "updated": "2026-12-15T16:17:34.135Z",
  "note": "Numbers from each resort's own snow report. Check the resort before you go.",
  "resorts": [
   {
@@ -13,13 +13,13 @@
    "new7d": 16,
    "base": 36,
    "season": 72,
-   "liftsOpen": 10,
+   "liftsOpen": 8,
    "liftsTotal": 13,
    "trailsOpen": 60,
    "trailsTotal": 115,
    "resortUpdated": "Dec 15 5:04 AM MT",
    "open": true,
-   "checked": "2026-12-15T15:17:26.390Z",
+   "checked": "2026-12-15T16:17:34.693Z",
    "status": "ok"
   },
   {
@@ -63,7 +63,7 @@
    "base": 4.9,
    "season": 17.95,
    "open": false,
-   "checked": "2026-12-15T15:17:27.601Z",
+   "checked": "2026-12-15T16:17:36.051Z",
    "status": "ok"
   }
  ]
