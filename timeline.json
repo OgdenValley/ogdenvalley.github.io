@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T07:35:22.486Z",
+ "updated": "2026-12-15T07:55:20.259Z",
  "items": [
   {
    "t": 1797319517607,
@@ -210,13 +210,6 @@
    "text": "I-84 @ MP 97 Peterson: pavement 25°F, damp. Watch for ice.",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797234919399,
-   "src": "UDOT road sensor",
-   "text": "I-84 @ MP 97 Peterson: pavement 25°F, damp. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
@@ -246,7 +239,7 @@
    "I-84 @ Weber Canyon": 0,
    "North Ogden Divide": 0,
    "SR-158 @ MP 11.5 Powder Mountain": 1,
-   "SR-167 @ Trappers Loop": 1,
+   "SR-167 @ Trappers Loop": 0,
    "SR-39 @ MP 14 Pineview Dam": 1,
    "SR-39 @ MP 17.5 Huntsville": 1,
    "SR-39 @ MP 46 Monte Cristo": 0,
