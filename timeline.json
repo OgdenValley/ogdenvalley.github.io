@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T06:15:17.006Z",
+ "updated": "2026-12-15T06:35:24.728Z",
  "items": [
   {
    "t": 1797315317006,
@@ -217,20 +217,6 @@
    "text": "SR-226 to Snowbasin: snow covered · none (snow)",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797230120342,
-   "src": "UDOT",
-   "text": "SR-39 Ogden to Jct. SR-167 Trappers Loop: wet · none (snow)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797230120342,
-   "src": "UDOT",
-   "text": "I-84 Uintah Jct to Jct SR-167 at Mountain Green: wet · none (snow)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
@@ -257,7 +243,7 @@
   "ice": {
    "I-84 @ MP 91 Devils Gate": 1,
    "I-84 @ MP 97 Peterson": 1,
-   "I-84 @ Weber Canyon": 1,
+   "I-84 @ Weber Canyon": 0,
    "North Ogden Divide": 0,
    "SR-158 @ MP 11.5 Powder Mountain": 1,
    "SR-167 @ Trappers Loop": 1,
