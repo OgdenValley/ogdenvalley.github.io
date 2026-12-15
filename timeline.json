@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T11:35:24.159Z",
+ "updated": "2026-12-15T13:00:28.965Z",
  "items": [
   {
    "t": 1797329725904,
@@ -223,13 +223,6 @@
    "src": "UDOT",
    "text": "I-84 Uintah Jct to Jct SR-167 at Mountain Green: icy spots · none (snow)",
    "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797252918969,
-   "src": "UDOT road sensor",
-   "text": "US-89 @ MP 406 Weber River: pavement 28°F, damp. Watch for ice.",
-   "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
