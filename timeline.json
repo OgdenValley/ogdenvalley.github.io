@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-15T04:50:24.361Z",
+ "updated": "2026-12-15T05:05:21.508Z",
  "items": [
+  {
+   "t": 1797311121508,
+   "src": "UDOT",
+   "text": "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln: Dry · none (Fair)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1797311121508,
+   "src": "UDOT",
+   "text": "US-89 From Lagoon to Jct. SR-193: Dry · none (Fair)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1797311121508,
+   "src": "UDOT",
+   "text": "US-89 From Jct. SR-193 to I-84: Dry · none (Fair)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1797310224361,
    "src": "UDOT",
@@ -220,10 +241,10 @@
   },
   "al": {},
   "cond": {
-   "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln#327": "wet · none",
-   "US-89 From Lagoon to Jct. SR-193#330": "wet · none",
+   "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln#327": "Dry · none",
+   "US-89 From Lagoon to Jct. SR-193#330": "Dry · none",
    "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate#331": "wet · none",
-   "US-89 From Jct. SR-193 to I-84#332": "wet · none",
+   "US-89 From Jct. SR-193 to I-84#332": "Dry · none",
    "SR-39 Ogden to Jct. SR-167 Trappers Loop#333": "wet · none",
    "SR-158 to Powder Mountain#334": "patchy snow · none",
    "SR-167 Trappers Loop I-84 to Huntsville#335": "wet · none",
