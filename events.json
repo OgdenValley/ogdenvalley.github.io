@@ -1,18 +1,9 @@
 {
- "updated": "2026-12-15T01:17:15.743Z",
+ "updated": "2026-12-15T02:17:15.363Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
    "events": [
-    {
-     "s": 1797206400000,
-     "e": 1797211800000,
-     "t": "Chordettes Christmas Concert at Hearthside",
-     "loc": "Hearthside Event Center, 5612 E 2200 N, Eden, UT 84310",
-     "allDay": false,
-     "desc": "The Chordettes' annual Christmas concert at the historic Hearthside in Eden. All are invited!\n\nConcert times: Sun. Dec. 13 at 5 p.m., Sun. Dec. 13 at 7 p.m., Mon. Dec. 14 at 7 p.m.\nCost: Free\nFacebook event: https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
-     "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events"
-    },
     {
      "s": 1797213600000,
      "e": 1797219000000,
@@ -2869,6 +2860,16 @@
      "loc": "Z's Sweets, 3920 Washington Blvd., Ogden",
      "allDay": false,
      "desc": "Free shows, all ages. Every Thursday, Friday and Saturday.",
+     "url": "",
+     "src": "Weekly regular"
+    },
+    {
+     "s": 1802484000000,
+     "e": 1802491200000,
+     "t": "Friday Night Jazz",
+     "loc": "Two Bit Bistro, 2510 Washington Blvd., Ogden",
+     "allDay": false,
+     "desc": "Free show, all ages. Every Friday.",
      "url": "",
      "src": "Weekly regular"
     },
