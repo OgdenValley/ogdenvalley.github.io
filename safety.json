@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-15T09:50:18.558Z",
- "weather": [],
+ "updated": "2026-12-15T21:05:23.354Z",
+ "weather": [
+  {
+   "event": "Special Weather Statement",
+   "severity": "Moderate",
+   "headline": "Special Weather Statement issued December 15 at 2:03PM MST by NWS Salt Lake City UT",
+   "area": "Great Salt Lake Desert and Mountains; Tooele and Rush Valleys; Eastern Box Elder County; Northern Wasatch Front; Cache Valley/Utah Portion; Wasatch Back; Wasatch Mountains I-80 North",
+   "starts": "2026-12-15T14:03:00-07:00",
+   "ends": "2026-12-15T15:15:00-07:00",
+   "text": "At 203 PM MST, Doppler radar was tracking an area of heavy snow along\na line from 6 miles east of Utah State University to 12 miles east of\nUtah Test and Training Range North, moving southeast at 35 mph.\nExpect a rapid onset o snow with visibility dropping to 1 mile or\nless and wind gusts of 30 to 50 mph.\n\nLocations impacted include...\nOgden, Layton, Logan, Farmington, Brigham City, Tremonton, Hill Air\nForce Base, Cache, Roy, Clearfield, Kaysville, Syracuse, Clinton,\nNorth Ogden, South Ogden, Smithfield, Washington Terrace, Riverdale\nand Hyrum.\n\nThis includes the following highways...\nInterstate 84 between mile markers 39 and 42...and between mile\nmarkers 82 and 102. US Route 89 between mile markers 459 and 475.\nInterstate 80 in Utah between mile markers 60 and 87. Interstate 15\nbetween mile markers 323 and 384.",
+   "instruction": "Monitor the weather situation closely and be alert for threatening\nweather conditions.\n\nThis area of heavy snow may intensify. Continue to monitor this\nsituation for potential warnings.",
+   "link": "https://forecast.weather.gov/MapClick.php?lat=41.3013&lon=-111.8219",
+   "source": "National Weather Service"
+  }
+ ],
  "fires": [],
  "city": [],
  "status": {
