@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T00:17:32.319Z",
+ "updated": "2026-12-15T02:35:22.493Z",
  "items": [
   {
    "t": 1797290250665,
@@ -180,27 +180,6 @@
    "t": 1797221718643,
    "src": "UDOT road sensor",
    "text": "SR-167 @ Trappers Loop: pavement 22°F, damp. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797215718077,
-   "src": "UDOT",
-   "text": "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate: patchy snow · none (snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797215718077,
-   "src": "UDOT",
-   "text": "SR-158 to Powder Mountain: patchy snow · none (Fair)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797215718077,
-   "src": "UDOT",
-   "text": "SR-226 to Snowbasin: patchy snow · none (snow)",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
