@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-15T22:00:31.003Z",
+ "updated": "2026-12-15T22:05:22.178Z",
  "items": [
+  {
+   "t": 1797372322178,
+   "src": "UDOT road sensor",
+   "text": "I-84 @ Weber Canyon: pavement 31°F, slushy. Watch for ice.",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1797372322178,
+   "src": "UDOT road sensor",
+   "text": "SR-39 @ MP 17.5 Huntsville: pavement 31°F, wet. Watch for ice.",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1797372031002,
    "src": "National Weather Service",
@@ -236,12 +250,12 @@
   "ice": {
    "I-84 @ MP 91 Devils Gate": 0,
    "I-84 @ MP 97 Peterson": 0,
-   "I-84 @ Weber Canyon": 0,
+   "I-84 @ Weber Canyon": 1,
    "North Ogden Divide": 0,
    "SR-158 @ MP 11.5 Powder Mountain": 1,
    "SR-167 @ Trappers Loop": 1,
    "SR-39 @ MP 14 Pineview Dam": 1,
-   "SR-39 @ MP 17.5 Huntsville": 0,
+   "SR-39 @ MP 17.5 Huntsville": 1,
    "SR-39 @ MP 46 Monte Cristo": 0,
    "US-89 @ MP 406 Weber River": 0
   },
