@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T13:45:18.508Z",
+ "updated": "2026-12-15T13:50:16.210Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797342216000,
+   "updated": 1797342515000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797342216000,
+   "updated": 1797342515000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797342216000,
+   "updated": 1797342515000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -159,16 +159,22 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "323",
-   "lat": 41.373982,
-   "lng": -111.782559,
-   "updated": 1797341967000
+   "bearing": "244",
+   "lat": 41.379261,
+   "lng": -111.783289,
+   "updated": 1797342273000
   },
   {
    "bearing": "128",
    "lat": 41.267346,
    "lng": -111.681778,
    "updated": 1797341924000
+  },
+  {
+   "bearing": "250",
+   "lat": 41.262481,
+   "lng": -111.761539,
+   "updated": 1797342264000
   }
  ],
  "stations": [
@@ -298,7 +304,7 @@
    "name": "I-84 Whites Valley",
    "road": "I-84 Blue Creek Summit to Tremonton",
    "elev": 5295,
-   "surface": 31,
+   "surface": 30,
    "status": "Dry",
    "air": 30,
    "closures": [],
@@ -338,7 +344,7 @@
    "name": "SR-226 Snowbasin",
    "road": "SR-226 to Snowbasin",
    "elev": 6600,
-   "surface": 28,
+   "surface": 29,
    "status": "Wet",
    "air": 28,
    "closures": [],
@@ -348,7 +354,7 @@
    "name": "SR-167 Trappers Loop Summit",
    "road": "SR-167 Trappers Loop I-84 to Huntsville",
    "elev": 6050,
-   "surface": 28,
+   "surface": 29,
    "status": "Wet",
    "air": 28,
    "closures": [],
