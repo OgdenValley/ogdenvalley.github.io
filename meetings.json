@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T22:17:23.626Z",
+ "updated": "2026-12-15T23:17:26.823Z",
  "source": "Utah Public Notice Website (utah.gov/pmn)",
  "bodies": [
   {
@@ -421,29 +421,6 @@
    "link": "https://www.utah.gov/pmn/sitemap/notice/1125157.html"
   },
   {
-   "title": "Meeting of the Board of Commissioners of Weber County Utah",
-   "start": 1796068800000,
-   "end": 1796076000000,
-   "place": "2380 Washington Blvd, Weber County Commission Office, Ste. 360, Ogden, UT 84401",
-   "items": [
-    "Discussion and/or action for approval of minutes for the Commission Work Sessions held on November 20, 2026, a",
-    "Discussion regarding Payroll/HRIS/Financial System",
-    "Discussion regarding Summit Pass Road Maintenance Agreement",
-    "Discussion regarding Audit Committee Policy",
-    "Discussion regarding a donation to Eden Valley Trails Trust",
-    "Closed session to discuss the purchase, exchange, or lease or real property",
-    "Discussion regarding Federal Grant"
-   ],
-   "canceled": false,
-   "files": [],
-   "read": 1797365851010,
-   "id": "1126575",
-   "bodyId": 2167,
-   "body": "Weber County Commission",
-   "short": "County Commission",
-   "link": "https://www.utah.gov/pmn/sitemap/notice/1126575.html"
-  },
-  {
    "title": "NOTICE OF OGDEN VALLEY COUNCIL WORK SESSION - November 30, 2026, 2pm",
    "start": 1796072400000,
    "end": 1796079600000,
@@ -765,20 +742,6 @@
    "link": "https://www.utah.gov/pmn/sitemap/notice/1129793.html"
   },
   {
-   "title": "Public Notice of Vacancy for the Ogden Valley Transmitter & Recreation Special Service District (Ogden Valley TV Board)",
-   "start": 1797001200000,
-   "end": 1799625600000,
-   "place": "2380 Washington Blvd., Suite 360, Ogden, UT 84401",
-   "canceled": false,
-   "files": [],
-   "read": 1797365851010,
-   "id": "1130311",
-   "bodyId": 2167,
-   "body": "Weber County Commission",
-   "short": "County Commission",
-   "link": "https://www.utah.gov/pmn/sitemap/notice/1130311.html"
-  },
-  {
    "title": "Public Notice of Vacancy on the Liberty Cemetery Maintenance District Board of Trustees",
    "start": 1797001200000,
    "end": 1799625600000,
@@ -791,6 +754,20 @@
    "body": "Weber County Commission",
    "short": "County Commission",
    "link": "https://www.utah.gov/pmn/sitemap/notice/1130305.html"
+  },
+  {
+   "title": "Public Notice of Vacancy for the Ogden Valley Transmitter & Recreation Special Service District (Ogden Valley TV Board)",
+   "start": 1797001200000,
+   "end": 1799625600000,
+   "place": "2380 Washington Blvd., Suite 360, Ogden, UT 84401",
+   "canceled": false,
+   "files": [],
+   "read": 1797365851010,
+   "id": "1130311",
+   "bodyId": 2167,
+   "body": "Weber County Commission",
+   "short": "County Commission",
+   "link": "https://www.utah.gov/pmn/sitemap/notice/1130311.html"
   },
   {
    "title": "Meeting of the Board of Commissioners of Weber County Utah",
@@ -813,7 +790,7 @@
    ],
    "canceled": false,
    "files": [],
-   "read": 1797355045988,
+   "read": 1797376646823,
    "id": "1130653",
    "bodyId": 2167,
    "body": "Weber County Commission",
@@ -901,12 +878,26 @@
    ],
    "canceled": false,
    "files": [],
-   "read": 1797373043626,
+   "read": 1797376646823,
    "id": "1130731",
    "bodyId": 9431,
    "body": "Ogden Valley City Council",
    "short": "OV City Council",
    "link": "https://www.utah.gov/pmn/sitemap/notice/1130731.html"
+  },
+  {
+   "title": "Public Notice of Vacancy on the Little Mountain Service Area Board",
+   "start": 1797606000000,
+   "end": 1800230400000,
+   "place": "2380 Washington Blvd., Suite 360, Ogden, UT 84401",
+   "canceled": false,
+   "files": [],
+   "read": 1797376646823,
+   "id": "1131473",
+   "bodyId": 2167,
+   "body": "Weber County Commission",
+   "short": "County Commission",
+   "link": "https://www.utah.gov/pmn/sitemap/notice/1131473.html"
   },
   {
    "title": "Huntsville Town Annual Meeting Schedule 2027",
@@ -915,7 +906,7 @@
    "place": "7474 East 200 South, Huntsville, UT 84317",
    "canceled": false,
    "files": [],
-   "read": 1797373043626,
+   "read": 1797376646823,
    "id": "1130571",
    "bodyId": 313,
    "body": "Huntsville Town Council",
@@ -929,7 +920,7 @@
    "place": "7474 East 200 South, Huntsville, UT 84317",
    "canceled": false,
    "files": [],
-   "read": 1797373043626,
+   "read": 1797376646823,
    "id": "1130569",
    "bodyId": 314,
    "body": "Huntsville Planning Commission",
