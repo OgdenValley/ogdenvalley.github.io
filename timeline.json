@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-15T03:25:22.973Z",
+ "updated": "2026-12-15T04:15:18.670Z",
  "items": [
+  {
+   "t": 1797308118669,
+   "src": "UDOT road sensor",
+   "text": "SR-158 @ MP 11.5 Powder Mountain: pavement 24°F, slushy. Watch for ice.",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1797290250665,
    "src": "Utah Air Quality",
@@ -175,13 +182,6 @@
    "text": "SR-39 @ MP 17.5 Huntsville: pavement 25°F, damp. Watch for ice.",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797221718643,
-   "src": "UDOT road sensor",
-   "text": "SR-167 @ Trappers Loop: pavement 22°F, damp. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
@@ -210,7 +210,7 @@
    "I-84 @ MP 97 Peterson": 0,
    "I-84 @ Weber Canyon": 0,
    "North Ogden Divide": 0,
-   "SR-158 @ MP 11.5 Powder Mountain": 0,
+   "SR-158 @ MP 11.5 Powder Mountain": 1,
    "SR-167 @ Trappers Loop": 1,
    "SR-39 @ MP 14 Pineview Dam": 1,
    "SR-39 @ MP 17.5 Huntsville": 1,
