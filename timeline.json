@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:17:30.666Z",
+ "updated": "2026-12-15T00:17:32.319Z",
  "items": [
   {
    "t": 1797290250665,
@@ -203,13 +203,6 @@
    "text": "SR-226 to Snowbasin: patchy snow · none (snow)",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797207446301,
-   "src": "Utah Air Quality",
-   "text": "Weber County forecast: Sunday good · Monday good · Tuesday good",
-   "kind": "air",
-   "link": "https://air.utah.gov/forecast.php?id=hv"
   }
  ],
  "seen": {
