@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-15T22:45:34.947Z",
+ "updated": "2026-12-15T22:50:20.086Z",
  "items": [
+  {
+   "t": 1797375020085,
+   "src": "National Weather Service",
+   "text": "Special Weather Statement until Tue 4:45 PM · Wasatch Back; Wasatch Mountains South of I-80; Western Uinta Mountains; Wasatch Plateau/Book Cliffs; Western Uinta Basin",
+   "kind": "weather",
+   "link": "https://www.weather.gov/slc/"
+  },
   {
    "t": 1797374734946,
    "src": "UDOT",
@@ -262,7 +269,6 @@
   },
   "al": {},
   "cond": {
-   "I-84 I-15 Jct at Riverdale to SR-89#426": "wet · none",
    "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln#327": "wet · none",
    "US-89 From Lagoon to Jct. SR-193#330": "wet · none",
    "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate#331": "snow covered · none",
@@ -272,7 +278,8 @@
    "SR-167 Trappers Loop I-84 to Huntsville#335": "snow covered · none",
    "SR-226 to Snowbasin#336": "snow covered · none",
    "I-84 SR-167 at Mountain Green to Morgan#337": "wet · none",
-   "I-84 Uintah Jct to Jct SR-167 at Mountain Green#338": "wet · none"
+   "I-84 Uintah Jct to Jct SR-167 at Mountain Green#338": "wet · none",
+   "I-84 I-15 Jct at Riverdale to SR-89#426": "wet · none"
   },
   "pass": {},
   "ice": {
@@ -288,6 +295,7 @@
    "US-89 @ MP 406 Weber River": 0
   },
   "nws": {
+   "Special Weather Statement|2026-12-15T15:48:00-07:00|2026-12-15T16:45:00-07:00": 1,
    "Special Weather Statement|2026-12-15T14:54:00-07:00|2026-12-15T16:00:00-07:00": 1
   },
   "air": "December 15, 2026 8:29 AM|Good/Unrestricted,Good/Voluntary,Moderate/Voluntary"

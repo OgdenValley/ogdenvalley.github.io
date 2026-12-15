@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-15T22:15:26.755Z",
+ "updated": "2026-12-15T22:50:17.293Z",
  "weather": [
+  {
+   "event": "Special Weather Statement",
+   "severity": "Moderate",
+   "headline": "Special Weather Statement issued December 15 at 3:48PM MST by NWS Salt Lake City UT",
+   "area": "Wasatch Back; Wasatch Mountains South of I-80; Western Uinta Mountains; Wasatch Plateau/Book Cliffs; Western Uinta Basin; Southwest Wyoming",
+   "starts": "2026-12-15T15:48:00-07:00",
+   "ends": "2026-12-15T16:45:00-07:00",
+   "text": "At 348 PM MST, Doppler radar was tracking an area of heavy snow and\ngusty winds along a line from 19 miles southeast of Evanston to near\nWasatch Mountain State Park, moving southeast at 35 mph. Expect a\nrapid drop in visibility below 1 mile, with isolated visibility\nreduction to 1/4 mile or less mainly over mountain passes. Wind gusts\nof 30 to 50 mph will also accompany this band of snow.\n\nLocations impacted include...\nPark City, Heber City, Heber, Kamas, Oakley, Francis, Daniel,\nTabiona, Mirror Lake, Samak, Fruitland, Timber Lakes, Wasatch\nMountain State Park, Big Cottonwood Canyon, Little Cottonwood\nCanyon, Midway, Charleston, Alta and Wallsburg.\n\nThis includes the following highways...\nMirror Lake Highway between mile markers 0 and 54. Utah Route 35\nbetween mile markers 0 and 49. US Route 40 between mile markers 5 and\n67.",
+   "instruction": "Monitor the weather situation closely and be alert for threatening\nweather conditions.\n\nIcy roads are possible as the snow melts on the roads then quickly\nrefreezes, especially over mountain passes.",
+   "link": "https://forecast.weather.gov/MapClick.php?lat=41.3013&lon=-111.8219",
+   "source": "National Weather Service"
+  },
   {
    "event": "Special Weather Statement",
    "severity": "Moderate",
