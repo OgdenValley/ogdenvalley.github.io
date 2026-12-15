@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:35:22.338Z",
+ "updated": "2026-12-15T23:40:27.113Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797377615000,
+   "updated": 1797377915000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797377615000,
+   "updated": 1797377915000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797377615000,
+   "updated": 1797377915000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -159,40 +159,40 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "73",
-   "lat": 41.137383,
-   "lng": -111.891724,
-   "updated": 1797377644000
+   "bearing": "96",
+   "lat": 41.138628,
+   "lng": -111.81185,
+   "updated": 1797377974000
   },
   {
-   "bearing": "73",
-   "lat": 41.137535,
-   "lng": -111.891261,
-   "updated": 1797377645000
+   "bearing": "96",
+   "lat": 41.13862,
+   "lng": -111.811258,
+   "updated": 1797377975000
   },
   {
-   "bearing": "90",
-   "lat": 41.355231,
-   "lng": -111.794445,
-   "updated": 1797377641000
+   "bearing": "5",
+   "lat": 41.37109,
+   "lng": -111.781045,
+   "updated": 1797377971000
   },
   {
-   "bearing": "359",
-   "lat": 41.109292,
-   "lng": -111.909118,
-   "updated": 1797377645000
+   "bearing": "290",
+   "lat": 41.211026,
+   "lng": -111.844128,
+   "updated": 1797377959000
   },
   {
-   "bearing": "358",
-   "lat": 41.109407,
-   "lng": -111.909182,
-   "updated": 1797377643000
+   "bearing": "87",
+   "lat": 41.108046,
+   "lng": -111.913537,
+   "updated": 1797377971000
   },
   {
-   "bearing": "266",
-   "lat": 41.217485,
-   "lng": -111.793325,
-   "updated": 1797377479000
+   "bearing": "239",
+   "lat": 41.254844,
+   "lng": -111.865748,
+   "updated": 1797377952000
   }
  ],
  "stations": [
