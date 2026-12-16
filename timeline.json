@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T04:35:27.353Z",
+ "updated": "2026-12-16T04:45:29.547Z",
  "items": [
   {
    "t": 1797390051808,
@@ -321,13 +321,6 @@
    "src": "UDOT",
    "text": "I-84 I-15 Jct at Riverdale to SR-89: Dry · none (Fair)",
    "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797309917318,
-   "src": "UDOT road sensor",
-   "text": "I-84 @ Weber Canyon: pavement 32°F, damp. Watch for ice.",
-   "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
