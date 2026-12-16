@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:17:31.877Z",
+ "updated": "2026-12-16T21:35:51.296Z",
  "items": [
   {
    "t": 1797455851877,
@@ -307,62 +307,6 @@
    "src": "UDOT road sensor",
    "text": "SR-39 @ MP 14 Pineview Dam: pavement 32°F, slushy. Watch for ice.",
    "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797370523160,
-   "src": "UDOT",
-   "text": "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln: wet · none (snow)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797370523160,
-   "src": "UDOT",
-   "text": "US-89 From Lagoon to Jct. SR-193: wet · none (snow)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797370523160,
-   "src": "UDOT",
-   "text": "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate: slushy · none (snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797370523160,
-   "src": "UDOT",
-   "text": "US-89 From Jct. SR-193 to I-84: wet · none (snow)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797370523160,
-   "src": "UDOT",
-   "text": "SR-39 Ogden to Jct. SR-167 Trappers Loop: slushy · none (snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797370523160,
-   "src": "UDOT",
-   "text": "SR-158 to Powder Mountain: snow covered · none (snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797370523160,
-   "src": "UDOT",
-   "text": "SR-226 to Snowbasin: slushy · none (snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797370523160,
-   "src": "UDOT",
-   "text": "I-84 I-15 Jct at Riverdale to SR-89: wet · none (snow)",
-   "kind": "road",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
