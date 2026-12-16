@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:55:26.200Z",
+ "updated": "2026-12-16T22:00:33.861Z",
  "items": [
   {
    "t": 1797455851877,
@@ -287,13 +287,6 @@
    "text": "SR-39 @ MP 17.5 Huntsville: pavement 31°F, wet. Watch for ice.",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797372031002,
-   "src": "National Weather Service",
-   "text": "Special Weather Statement until Tue 4:00 PM · Great Salt Lake Desert and Mountains; Tooele and Rush Valleys; Northern Wasatch Front; Salt Lake Valley; Utah Valley; Wa",
-   "kind": "weather",
-   "link": "https://www.weather.gov/slc/"
   }
  ],
  "seen": {
