@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T04:45:29.547Z",
+ "updated": "2026-12-16T04:50:27.817Z",
  "items": [
   {
    "t": 1797390051808,
@@ -299,27 +299,6 @@
    "t": 1797311113754,
    "src": "UDOT",
    "text": "US-89 From Jct. SR-193 to I-84: Dry · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797310224361,
-   "src": "UDOT",
-   "text": "SR-158 to Powder Mountain: patchy snow · none (snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797310224361,
-   "src": "UDOT",
-   "text": "SR-226 to Snowbasin: patchy snow · none (snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797310224361,
-   "src": "UDOT",
-   "text": "I-84 I-15 Jct at Riverdale to SR-89: Dry · none (Fair)",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
   }
