@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:25:27.412Z",
+ "updated": "2026-12-16T00:30:30.731Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797380675000,
+   "updated": 1797380915000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797380675000,
+   "updated": 1797380915000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797380675000,
+   "updated": 1797380915000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -156,25 +156,45 @@
    "updated": 1797349243000
   }
  ],
- "alerts": [],
+ "alerts": [
+  {
+   "id": "2801",
+   "text": "Crash: The left 2 lanes are blocked on SB I-15 at MP 348 (Farr West, Weber County). Expect delays or use an alternate if possible.",
+   "important": true,
+   "starts": 1797380820000,
+   "ends": 1797467160000
+  }
+ ],
  "plows": [
   {
-   "bearing": "31",
-   "lat": 41.2232,
-   "lng": -111.788925,
-   "updated": 1797380352000
+   "bearing": "115",
+   "lat": 41.247688,
+   "lng": -111.77563,
+   "updated": 1797380652000
   },
   {
-   "bearing": "110",
-   "lat": 41.245909,
-   "lng": -111.770318,
-   "updated": 1797380353000
+   "bearing": "91",
+   "lat": 41.261883,
+   "lng": -111.729264,
+   "updated": 1797380653000
   },
   {
-   "bearing": "96",
-   "lat": 41.352205,
-   "lng": -111.803487,
-   "updated": 1797380364000
+   "bearing": "74",
+   "lat": 41.360927,
+   "lng": -111.786063,
+   "updated": 1797380634000
+  },
+  {
+   "bearing": "181",
+   "lat": 41.101759,
+   "lng": -111.910411,
+   "updated": 1797380638000
+  },
+  {
+   "bearing": "181",
+   "lat": 41.101457,
+   "lng": -111.910449,
+   "updated": 1797380637000
   }
  ],
  "stations": [
