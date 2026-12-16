@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:40:25.783Z",
+ "updated": "2026-12-16T01:45:25.025Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797384816000,
+   "updated": 1797385416000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797384816000,
+   "updated": 1797385416000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797384816000,
+   "updated": 1797385416000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -167,56 +167,62 @@
  ],
  "plows": [
   {
-   "bearing": "337",
-   "lat": 41.226125,
-   "lng": -111.789688,
-   "updated": 1797385107000
+   "bearing": "226",
+   "lat": 41.238409,
+   "lng": -111.775978,
+   "updated": 1797385437000
   },
   {
-   "bearing": "272",
-   "lat": 41.137874,
-   "lng": -111.884792,
-   "updated": 1797385163000
+   "bearing": "80",
+   "lat": 41.137248,
+   "lng": -111.914219,
+   "updated": 1797385404000
   },
   {
-   "bearing": "239",
-   "lat": 41.241623,
-   "lng": -111.899657,
-   "updated": 1797385159000
+   "bearing": "91",
+   "lat": 41.235964,
+   "lng": -111.926325,
+   "updated": 1797385467000
+  },
+  {
+   "bearing": "271",
+   "lat": 41.262242,
+   "lng": -111.750275,
+   "updated": 1797385458000
   }
  ],
  "stations": [
   {
    "name": "I-84 @ MP 91 Devils Gate",
    "air": null,
-   "surface": 30.4,
+   "surface": 30.7,
    "status": "Dry",
    "gust": null,
    "lat": 41.1397,
    "lng": -111.8539,
-   "updated": 1797383400000,
+   "updated": 1797384600000,
    "ice": false
   },
   {
    "name": "I-84 @ MP 97 Peterson",
-   "air": 30.56,
-   "surface": 30.4,
+   "air": 30.45,
+   "surface": 30.2,
    "status": "Damp",
-   "gust": 26.96,
+   "gust": 20.6,
    "lat": 41.114,
    "lng": -111.7631,
-   "updated": 1797384000000,
+   "updated": 1797384600000,
    "ice": true
   },
   {
    "name": "I-84 @ Weber Canyon",
-   "air": 25.96,
-   "surface": 30.6,
+   "air": 26.19,
+   "surface": 30.7,
    "status": "Wet",
-   "gust": 16,
+   "gust": 14.69,
    "lat": 41.1379,
    "lng": -111.8868,
-   "updated": 1797384000000,
+   "updated": 1797384600000,
    "ice": true
   },
   {
@@ -232,46 +238,46 @@
   },
   {
    "name": "SR-158 @ MP 11.5 Powder Mountain",
-   "air": 15.55,
+   "air": 15.54,
    "surface": 18,
    "status": "Wet",
-   "gust": 30.18,
+   "gust": 23.47,
    "lat": 41.37884,
    "lng": -111.7841,
-   "updated": 1797384000000,
+   "updated": 1797384600000,
    "ice": true
   },
   {
    "name": "SR-167 @ Trappers Loop",
-   "air": 23.7,
+   "air": 23.69,
    "surface": 24.6,
    "status": "Slushy",
-   "gust": 21.26,
+   "gust": 26.08,
    "lat": 41.2058,
    "lng": -111.8166,
-   "updated": 1797384000000,
+   "updated": 1797384600000,
    "ice": true
   },
   {
    "name": "SR-39 @ MP 14 Pineview Dam",
-   "air": 29.95,
-   "surface": 28.2,
+   "air": 29.99,
+   "surface": 28.8,
    "status": "Wet",
-   "gust": 9.86,
+   "gust": 8.55,
    "lat": 41.2537,
    "lng": -111.8413,
-   "updated": 1797384000000,
+   "updated": 1797384600000,
    "ice": true
   },
   {
    "name": "SR-39 @ MP 17.5 Huntsville",
-   "air": 29.37,
-   "surface": 28,
+   "air": 29.22,
+   "surface": 27.9,
    "status": "Wet",
-   "gust": 16,
+   "gust": 17.54,
    "lat": 41.24793,
    "lng": -111.77576,
-   "updated": 1797384000000,
+   "updated": 1797384600000,
    "ice": true
   },
   {
@@ -279,21 +285,21 @@
    "air": 12.12,
    "surface": null,
    "status": "",
-   "gust": 36.51,
+   "gust": 27.2,
    "lat": 41.4446,
    "lng": -111.5056,
-   "updated": 1797384000000,
+   "updated": 1797384600000,
    "ice": false
   },
   {
    "name": "US-89 @ MP 406 Weber River",
-   "air": 28.11,
-   "surface": 31.1,
+   "air": 28.61,
+   "surface": 31.5,
    "status": "Wet",
-   "gust": 6.36,
+   "gust": 11.84,
    "lat": 41.1351,
    "lng": -111.91205,
-   "updated": 1797384000000,
+   "updated": 1797384600000,
    "ice": true
   }
  ],
