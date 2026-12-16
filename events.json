@@ -1,18 +1,9 @@
 {
- "updated": "2026-12-16T03:17:15.686Z",
+ "updated": "2026-12-16T04:17:17.465Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
    "events": [
-    {
-     "s": 1797300000000,
-     "e": 1797305400000,
-     "t": "Chordettes Christmas Concert at Hearthside",
-     "loc": "Hearthside Event Center, 5612 E 2200 N, Eden, UT 84310",
-     "allDay": false,
-     "desc": "The Chordettes' annual Christmas concert at the historic Hearthside in Eden. All are invited!\n\nConcert times: Sun. Dec. 13 at 5 p.m., Sun. Dec. 13 at 7 p.m., Mon. Dec. 14 at 7 p.m.\nCost: Free\nFacebook event: https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
-     "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events"
-    },
     {
      "s": 1797469200000,
      "e": 1797478200000,
@@ -827,16 +818,6 @@
      "src": "Ogden Area Events (Visit Ogden)"
     },
     {
-     "s": 1797300000000,
-     "e": 1797308100000,
-     "t": "Imagine Ballet Theatre Presents: The Nutcracker",
-     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Join us for the holiday tradition of Clara dancing through her meeting of the Rat King, the Snow Queen, and finally into land of the Sugarplum Fairy. Raymond Van Mason choreographed Imagine Ballet Theatre's Production of The Nutcracker in 2007, which has been in Ogden for 19 years now. The show features local community dancers, guest artists spanning the Wasatch Front, and live music from the New American Philharmonic Orchestra.\n\nAct quick, this is the last year to see the current version of the set before the new design arrives for next year's 20th anniversary!\n\nAges 3+ are welcome.",
-     "url": "https://ogdenpet.com/events/category/series/imagine-ballet-theatres-the-nutcracker-2026/peerys-egyptian-theater/",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
      "s": 1797301800000,
      "e": 1797310800000,
      "t": "A Christmas Story: The Musical",
@@ -854,16 +835,6 @@
      "allDay": false,
      "desc": "Cross \"Attend a Christmas Concert\" off your holiday bucket list!\n\nJoin us at the Ogden Tabernacle for an evening of beautiful Christmas Music.\n\nOur concert features an amazing lineup of sacred and secular Christmas music that we know you'll enjoy.\n\nSee you there!",
      "url": "https://www.facebook.com/share/1BLSUq83gr/",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1797301800000,
-     "e": 1797307200000,
-     "t": "The Forgotten Carols",
-     "loc": "Dee Event Center, 4444 Event Center Dr, Ogden, UT 84408",
-     "allDay": false,
-     "desc": "The Forgotten Carols Musical features breathtaking performances of heartwarming melodies and laugh-out-loud entertainment within a timeless Christmas story. Hear your favorite songs, like \"Homeless,\" from Michael McLean's original hit album, sung by incredible musical theater performers. Immerse yourself in the magic of the holiday season as you witness the story of the Forgotten Carols coming to life on stage. Don't miss out on this incredible in-person event that will leave you feeling uplifted and filled with joy. Join us!\n\nRecommended for ages 5 and older.",
-     "url": "https://weber.evenue.net/events/FC",
      "src": "Ogden Area Events (Visit Ogden)"
     },
     {
@@ -2950,16 +2921,6 @@
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
-    "s": 1797300000000,
-    "e": 1797308100000,
-    "t": "Imagine Ballet Theatre Presents: The Nutcracker",
-    "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Join us for the holiday tradition of Clara dancing through her meeting of the Rat King, the Snow Queen, and finally into land of the Sugarplum Fairy. Raymond Van Mason choreographed Imagine Ballet Theatre's Production of The Nutcracker in 2007, which has been in Ogden for 19 years now. The show features local community dancers, guest artists spanning the Wasatch Front, and live music from the New American Philharmonic Orchestra.\n\nAct quick, this is the last year to see the current version of the set before the new design arrives for next year's 20th anniversary!\n\nAges 3+ are welcome.",
-    "url": "https://ogdenpet.com/events/category/series/imagine-ballet-theatres-the-nutcracker-2026/peerys-egyptian-theater/",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
     "s": 1797301800000,
     "e": 1797310800000,
     "t": "A Christmas Story: The Musical",
@@ -2977,16 +2938,6 @@
     "allDay": false,
     "desc": "Cross \"Attend a Christmas Concert\" off your holiday bucket list!\n\nJoin us at the Ogden Tabernacle for an evening of beautiful Christmas Music.\n\nOur concert features an amazing lineup of sacred and secular Christmas music that we know you'll enjoy.\n\nSee you there!",
     "url": "https://www.facebook.com/share/1BLSUq83gr/",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1797301800000,
-    "e": 1797307200000,
-    "t": "The Forgotten Carols",
-    "loc": "Dee Event Center, 4444 Event Center Dr, Ogden, UT 84408",
-    "allDay": false,
-    "desc": "The Forgotten Carols Musical features breathtaking performances of heartwarming melodies and laugh-out-loud entertainment within a timeless Christmas story. Hear your favorite songs, like \"Homeless,\" from Michael McLean's original hit album, sung by incredible musical theater performers. Immerse yourself in the magic of the holiday season as you witness the story of the Forgotten Carols coming to life on stage. Don't miss out on this incredible in-person event that will leave you feeling uplifted and filled with joy. Join us!\n\nRecommended for ages 5 and older.",
-    "url": "https://weber.evenue.net/events/FC",
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
