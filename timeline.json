@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:45:38.168Z",
+ "updated": "2026-12-16T21:55:26.200Z",
  "items": [
   {
    "t": 1797455851877,
@@ -294,20 +294,6 @@
    "text": "Special Weather Statement until Tue 4:00 PM · Great Salt Lake Desert and Mountains; Tooele and Rush Valleys; Northern Wasatch Front; Salt Lake Valley; Utah Valley; Wa",
    "kind": "weather",
    "link": "https://www.weather.gov/slc/"
-  },
-  {
-   "t": 1797371722285,
-   "src": "UDOT road sensor",
-   "text": "SR-167 @ Trappers Loop: pavement 30°F, wet. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797371722285,
-   "src": "UDOT road sensor",
-   "text": "SR-39 @ MP 14 Pineview Dam: pavement 32°F, slushy. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
