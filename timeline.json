@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:30:28.980Z",
+ "updated": "2026-12-16T16:45:32.884Z",
  "items": [
   {
    "t": 1797437859302,
@@ -350,13 +350,6 @@
    "text": "Special Weather Statement until Tue 3:15 PM · Great Salt Lake Desert and Mountains; Tooele and Rush Valleys; Eastern Box Elder County; Northern Wasatch Front; Cache V",
    "kind": "weather",
    "link": "https://www.weather.gov/slc/"
-  },
-  {
-   "t": 1797353125529,
-   "src": "UDOT road sensor",
-   "text": "SR-158 @ MP 11.5 Powder Mountain: pavement 26°F, wet. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
