@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T04:25:24.885Z",
+ "updated": "2026-12-16T04:30:35.142Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797395016000,
+   "updated": 1797395375000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797395016000,
+   "updated": 1797395375000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797395016000,
+   "updated": 1797395375000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -159,28 +159,28 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "280",
-   "lat": 41.136366,
-   "lng": -111.899124,
-   "updated": 1797395081000
+   "bearing": "83",
+   "lat": 41.136976,
+   "lng": -111.883303,
+   "updated": 1797395351000
   },
   {
-   "bearing": "112",
-   "lat": 41.193616,
-   "lng": -111.816681,
-   "updated": 1797395080000
+   "bearing": "192",
+   "lat": 41.17218,
+   "lng": -111.811967,
+   "updated": 1797395320000
   },
   {
-   "bearing": "140",
-   "lat": 41.16967,
-   "lng": -111.811706,
-   "updated": 1797395087000
+   "bearing": "178",
+   "lat": 41.143046,
+   "lng": -111.800217,
+   "updated": 1797395387000
   },
   {
-   "bearing": "196",
-   "lat": 41.17339,
-   "lng": -111.811539,
-   "updated": 1797395052000
+   "bearing": "166",
+   "lat": 41.15027,
+   "lng": -111.795615,
+   "updated": 1797395322000
   }
  ],
  "stations": [
@@ -301,8 +301,8 @@
    "road": "I-84 Idaho Stateline to Blue Creek Summit",
    "elev": 5315,
    "surface": 24,
-   "status": "Wet",
-   "air": 27,
+   "status": "Snow",
+   "air": 28,
    "closures": [],
    "seasonal": ""
   },
