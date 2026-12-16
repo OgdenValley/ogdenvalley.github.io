@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:10:03.829Z",
+ "updated": "2026-12-16T02:17:14.486Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -2871,6 +2871,16 @@
      "loc": "Z's Sweets, 3920 Washington Blvd., Ogden",
      "allDay": false,
      "desc": "Free shows, all ages. Every Thursday, Friday and Saturday.",
+     "url": "",
+     "src": "Weekly regular"
+    },
+    {
+     "s": 1802570400000,
+     "e": 1802577600000,
+     "t": "Singles Mingle",
+     "loc": "Grounds for Coffee, 111 25th Street, Ogden",
+     "allDay": false,
+     "desc": "Free. Every Saturday.",
      "url": "",
      "src": "Weekly regular"
     },
