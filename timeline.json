@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-16T01:55:31.605Z",
+ "updated": "2026-12-16T02:05:35.732Z",
  "items": [
+  {
+   "t": 1797386735732,
+   "src": "UDOT road sensor",
+   "text": "US-89 @ MP 406 Weber River: pavement 32°F, wet. Watch for ice.",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1797381320149,
    "src": "UDOT road sensor",
@@ -323,9 +330,7 @@
    "39113": "I 84|Construction resumes Spring 2027: Eastbound traffic will use the new bridge, with two lanes open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
    "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge"
   },
-  "al": {
-   "2801": 1
-  },
+  "al": {},
   "cond": {
    "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln#327": "wet · none",
    "US-89 From Lagoon to Jct. SR-193#330": "wet · none",
@@ -350,7 +355,7 @@
    "SR-39 @ MP 14 Pineview Dam": 1,
    "SR-39 @ MP 17.5 Huntsville": 1,
    "SR-39 @ MP 46 Monte Cristo": 0,
-   "US-89 @ MP 406 Weber River": 0
+   "US-89 @ MP 406 Weber River": 1
   },
   "nws": {},
   "air": "December 15, 2026 3:33 PM|Good/Unrestricted,Good/Voluntary,Moderate/Voluntary"
