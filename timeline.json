@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T22:35:24.503Z",
+ "updated": "2026-12-16T22:50:31.114Z",
  "items": [
   {
    "t": 1797455851877,
@@ -236,34 +236,6 @@
    "t": 1797375328069,
    "src": "UDOT road sensor",
    "text": "I-84 @ Weber Canyon: pavement 32°F, wet. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797375020085,
-   "src": "National Weather Service",
-   "text": "Special Weather Statement until Tue 4:45 PM · Wasatch Back; Wasatch Mountains South of I-80; Western Uinta Mountains; Wasatch Plateau/Book Cliffs; Western Uinta Basin",
-   "kind": "weather",
-   "link": "https://www.weather.gov/slc/"
-  },
-  {
-   "t": 1797374734946,
-   "src": "UDOT",
-   "text": "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate: snow covered · none (blowing snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797374734946,
-   "src": "UDOT",
-   "text": "SR-167 Trappers Loop I-84 to Huntsville: snow covered · none (blowing snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797374734946,
-   "src": "UDOT",
-   "text": "SR-226 to Snowbasin: snow covered · none (snow)",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
