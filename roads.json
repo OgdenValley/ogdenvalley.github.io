@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:40:28.529Z",
+ "updated": "2026-12-16T18:45:31.724Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797446376000,
+   "updated": 1797446675000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797446376000,
+   "updated": 1797446675000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797446376000,
+   "updated": 1797446675000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -67,14 +67,6 @@
   }
  ],
  "conditions": [
-  {
-   "id": "327",
-   "road": "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln",
-   "cond": "Dry",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1797416764000
-  },
   {
    "id": "330",
    "road": "US-89 From Lagoon to Jct. SR-193",
@@ -87,14 +79,6 @@
    "id": "331",
    "road": "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate",
    "cond": "wet",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1797416764000
-  },
-  {
-   "id": "332",
-   "road": "US-89 From Jct. SR-193 to I-84",
-   "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
    "updated": 1797416764000
@@ -140,16 +124,32 @@
    "updated": 1797416764000
   },
   {
-   "id": "338",
-   "road": "I-84 Uintah Jct to Jct SR-167 at Mountain Green",
+   "id": "426",
+   "road": "I-84 I-15 Jct at Riverdale to SR-89",
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
    "updated": 1797416764000
   },
   {
-   "id": "426",
-   "road": "I-84 I-15 Jct at Riverdale to SR-89",
+   "id": "327",
+   "road": "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln",
+   "cond": "Dry",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1797416764000
+  },
+  {
+   "id": "332",
+   "road": "US-89 From Jct. SR-193 to I-84",
+   "cond": "Dry",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1797416764000
+  },
+  {
+   "id": "338",
+   "road": "I-84 Uintah Jct to Jct SR-167 at Mountain Green",
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
@@ -169,34 +169,34 @@
   {
    "name": "I-84 @ MP 91 Devils Gate",
    "air": null,
-   "surface": 22.5,
+   "surface": 22.6,
    "status": "Dry",
    "gust": null,
    "lat": 41.1397,
    "lng": -111.8539,
-   "updated": 1797445200000,
+   "updated": 1797445800000,
    "ice": false
   },
   {
    "name": "I-84 @ MP 97 Peterson",
-   "air": 27.22,
-   "surface": 30,
+   "air": 27.26,
+   "surface": 31.1,
    "status": "Dry",
    "gust": 3.95,
    "lat": 41.114,
    "lng": -111.7631,
-   "updated": 1797445200000,
+   "updated": 1797445800000,
    "ice": false
   },
   {
    "name": "I-84 @ Weber Canyon",
-   "air": 19.19,
-   "surface": 21.2,
+   "air": 20.15,
+   "surface": 22.1,
    "status": "Damp",
-   "gust": 9.86,
+   "gust": 10.3,
    "lat": 41.1379,
    "lng": -111.8868,
-   "updated": 1797445200000,
+   "updated": 1797445800000,
    "ice": true
   },
   {
@@ -212,68 +212,68 @@
   },
   {
    "name": "SR-158 @ MP 11.5 Powder Mountain",
-   "air": 22.59,
-   "surface": 27.1,
+   "air": 21.96,
+   "surface": 27.7,
    "status": "Wet",
-   "gust": 8.94,
+   "gust": 11.92,
    "lat": 41.37884,
    "lng": -111.7841,
-   "updated": 1797445200000,
+   "updated": 1797445800000,
    "ice": true
   },
   {
    "name": "SR-167 @ Trappers Loop",
-   "air": 24.04,
-   "surface": 26.6,
+   "air": 25.11,
+   "surface": 27,
    "status": "Wet",
    "gust": 3.95,
    "lat": 41.2058,
    "lng": -111.8166,
-   "updated": 1797445200000,
+   "updated": 1797445800000,
    "ice": true
   },
   {
    "name": "SR-39 @ MP 14 Pineview Dam",
-   "air": 20.79,
-   "surface": 20.8,
+   "air": 21.8,
+   "surface": 21.4,
    "status": "Damp",
-   "gust": 10.96,
+   "gust": 9.21,
    "lat": 41.2537,
    "lng": -111.8413,
-   "updated": 1797445200000,
+   "updated": 1797445800000,
    "ice": true
   },
   {
    "name": "SR-39 @ MP 17.5 Huntsville",
-   "air": 25.93,
-   "surface": 27.5,
+   "air": 26.58,
+   "surface": 27.9,
    "status": "Damp",
-   "gust": 2.41,
+   "gust": 1.75,
    "lat": 41.24793,
    "lng": -111.77576,
-   "updated": 1797445200000,
+   "updated": 1797445800000,
    "ice": true
   },
   {
    "name": "SR-39 @ MP 46 Monte Cristo",
-   "air": 13.49,
+   "air": 13.67,
    "surface": null,
    "status": "",
-   "gust": 10.81,
+   "gust": 11.55,
    "lat": 41.4446,
    "lng": -111.5056,
-   "updated": 1797445200000,
+   "updated": 1797445800000,
    "ice": false
   },
   {
    "name": "US-89 @ MP 406 Weber River",
-   "air": 25.9,
-   "surface": 32.9,
+   "air": 26.03,
+   "surface": 33.6,
    "status": "Dry",
-   "gust": 21.48,
+   "gust": 19.51,
    "lat": 41.1351,
    "lng": -111.91205,
-   "updated": 1797445200000,
+   "updated": 1797445800000,
    "ice": false
   }
  ],
@@ -282,7 +282,7 @@
    "name": "I-84 Rattlesnake Pass",
    "road": "I-84 Idaho Stateline to Blue Creek Summit",
    "elev": 5315,
-   "surface": 29,
+   "surface": 30,
    "status": "Dry",
    "air": 30,
    "closures": [],
@@ -292,7 +292,7 @@
    "name": "I-84 Whites Valley",
    "road": "I-84 Blue Creek Summit to Tremonton",
    "elev": 5295,
-   "surface": 31,
+   "surface": 33,
    "status": "Dry",
    "air": 28,
    "closures": [],
@@ -322,8 +322,8 @@
    "name": "SR-158 Powder Mountain",
    "road": "SR-158 to Powder Mountain",
    "elev": 8252,
-   "surface": 27,
-   "status": "Wet",
+   "surface": null,
+   "status": "",
    "air": 23,
    "closures": [],
    "seasonal": ""
@@ -334,7 +334,7 @@
    "elev": 6600,
    "surface": 27,
    "status": "Wet",
-   "air": 24,
+   "air": 25,
    "closures": [],
    "seasonal": ""
   },
@@ -344,7 +344,7 @@
    "elev": 6050,
    "surface": 27,
    "status": "Wet",
-   "air": 24,
+   "air": 25,
    "closures": [],
    "seasonal": ""
   }
