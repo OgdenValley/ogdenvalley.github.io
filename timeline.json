@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:30:34.586Z",
+ "updated": "2026-12-16T23:50:43.713Z",
  "items": [
   {
    "t": 1797463048864,
@@ -201,13 +201,6 @@
    "t": 1797378925509,
    "src": "UDOT road sensor",
    "text": "US-89 @ MP 406 Weber River: pavement 32°F, wet. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797378330933,
-   "src": "UDOT road sensor",
-   "text": "I-84 @ MP 91 Devils Gate: pavement 31°F, wet. Watch for ice.",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
