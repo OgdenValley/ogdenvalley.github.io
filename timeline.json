@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-16T00:30:31.794Z",
+ "updated": "2026-12-16T00:35:20.149Z",
  "items": [
+  {
+   "t": 1797381320149,
+   "src": "UDOT road sensor",
+   "text": "US-89 @ MP 406 Weber River: pavement 32°F, wet. Watch for ice.",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1797381031794,
    "src": "UDOT alert",
@@ -320,17 +327,17 @@
    "2801": 1
   },
   "cond": {
+   "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln#327": "wet · none",
    "US-89 From Lagoon to Jct. SR-193#330": "wet · none",
    "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate#331": "snow covered · none",
    "US-89 From Jct. SR-193 to I-84#332": "wet · none",
    "SR-39 Ogden to Jct. SR-167 Trappers Loop#333": "slushy · none",
+   "SR-158 to Powder Mountain#334": "snow covered · none",
    "SR-167 Trappers Loop I-84 to Huntsville#335": "snow covered · none",
    "SR-226 to Snowbasin#336": "snow covered · none",
    "I-84 SR-167 at Mountain Green to Morgan#337": "wet · none",
-   "I-84 I-15 Jct at Riverdale to SR-89#426": "wet · none",
-   "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln#327": "wet · none",
-   "SR-158 to Powder Mountain#334": "snow covered · none",
-   "I-84 Uintah Jct to Jct SR-167 at Mountain Green#338": "wet · none"
+   "I-84 Uintah Jct to Jct SR-167 at Mountain Green#338": "wet · none",
+   "I-84 I-15 Jct at Riverdale to SR-89#426": "wet · none"
   },
   "pass": {},
   "ice": {
@@ -343,7 +350,7 @@
    "SR-39 @ MP 14 Pineview Dam": 1,
    "SR-39 @ MP 17.5 Huntsville": 1,
    "SR-39 @ MP 46 Monte Cristo": 0,
-   "US-89 @ MP 406 Weber River": 0
+   "US-89 @ MP 406 Weber River": 1
   },
   "nws": {},
   "air": "December 15, 2026 3:33 PM|Good/Unrestricted,Good/Voluntary,Moderate/Voluntary"
