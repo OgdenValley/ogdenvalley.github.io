@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T22:05:26.813Z",
+ "updated": "2026-12-16T22:25:34.920Z",
  "items": [
   {
    "t": 1797455851877,
@@ -264,13 +264,6 @@
    "t": 1797374734946,
    "src": "UDOT",
    "text": "SR-226 to Snowbasin: snow covered · none (snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797373526140,
-   "src": "UDOT road sensor",
-   "text": "US-89 @ MP 406 Weber River: pavement 33°F, ice. Watch for ice.",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
