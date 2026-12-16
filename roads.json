@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:25:20.842Z",
+ "updated": "2026-12-16T16:30:27.592Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797438215000,
+   "updated": 1797438575000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797438215000,
+   "updated": 1797438575000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797438215000,
+   "updated": 1797438575000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -108,25 +108,9 @@
    "updated": 1797408794000
   },
   {
-   "id": "334",
-   "road": "SR-158 to Powder Mountain",
-   "cond": "icy spots",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1797408794000
-  },
-  {
    "id": "335",
    "road": "SR-167 Trappers Loop I-84 to Huntsville",
    "cond": "Dry",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1797408794000
-  },
-  {
-   "id": "336",
-   "road": "SR-226 to Snowbasin",
-   "cond": "icy spots",
    "weather": "Fair",
    "restriction": "none",
    "updated": 1797408794000
@@ -140,16 +124,32 @@
    "updated": 1797408794000
   },
   {
-   "id": "338",
-   "road": "I-84 Uintah Jct to Jct SR-167 at Mountain Green",
+   "id": "426",
+   "road": "I-84 I-15 Jct at Riverdale to SR-89",
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
    "updated": 1797408794000
   },
   {
-   "id": "426",
-   "road": "I-84 I-15 Jct at Riverdale to SR-89",
+   "id": "334",
+   "road": "SR-158 to Powder Mountain",
+   "cond": "icy spots",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1797408794000
+  },
+  {
+   "id": "336",
+   "road": "SR-226 to Snowbasin",
+   "cond": "icy spots",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1797408794000
+  },
+  {
+   "id": "338",
+   "road": "I-84 Uintah Jct to Jct SR-167 at Mountain Green",
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
@@ -159,22 +159,28 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "210",
-   "lat": 41.147723,
-   "lng": -111.795767,
-   "updated": 1797438266000
+   "bearing": "264",
+   "lat": 41.13815,
+   "lng": -111.859719,
+   "updated": 1797438556000
   },
   {
-   "bearing": "269",
-   "lat": 41.253833,
-   "lng": -111.852347,
-   "updated": 1797438274000
+   "bearing": "231",
+   "lat": 41.246863,
+   "lng": -111.890448,
+   "updated": 1797438544000
   },
   {
-   "bearing": "188",
-   "lat": 41.262311,
-   "lng": -111.76166,
-   "updated": 1797438285000
+   "bearing": "240",
+   "lat": 41.230272,
+   "lng": -111.787754,
+   "updated": 1797438555000
+  },
+  {
+   "bearing": "276",
+   "lat": 41.137988,
+   "lng": -111.863053,
+   "updated": 1797438548000
   }
  ],
  "stations": [
