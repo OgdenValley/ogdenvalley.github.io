@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-17T13:00:29.297Z",
+ "updated": "2026-12-17T15:45:28.451Z",
  "weather": [],
  "fires": [],
  "city": [
+  {
+   "title": "Jackson Ave. from 25th St. to 26th St.",
+   "link": "https://www.ogdencity.gov/AlertCenter.aspx?AID=2111",
+   "date": 1797522167000,
+   "text": "Emergency water shutdown",
+   "source": "Ogden City Alerts",
+   "sourceLink": "https://www.ogdencity.gov/AlertCenter.aspx"
+  },
   {
    "title": "750 N, 800 N, and 850 N from Jefferson Ave to Liberty Ave",
    "link": "https://www.ogdencity.gov/AlertCenter.aspx?AID=2110",
