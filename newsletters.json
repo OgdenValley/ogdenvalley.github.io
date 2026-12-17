@@ -1,6 +1,469 @@
 {
- "updated": "2026-12-10T13:17:52.569Z",
+ "updated": "2026-12-17T13:17:59.843Z",
  "issues": [
+  {
+   "start": "2026-12-17",
+   "end": "2026-12-24",
+   "made": "2026-12-17T13:17:59.803Z",
+   "featured": [],
+   "news": [],
+   "events": [
+    {
+     "day": "2026-12-17",
+     "items": [
+      {
+       "time": "All day",
+       "t": "La Vrille: public art by elparo",
+       "url": "https://www.weber.edu/shawgallery/upcoming.html",
+       "loc": "Dumke Arts Plaza"
+      },
+      {
+       "time": "All day",
+       "t": "Hilton Garden Inn Community Food Drive",
+       "url": "https://www.hilton.com/en/hotels/ogdwbgi-hilton-garden-inn-ogden-ut/",
+       "loc": "Hilton Garden Inn"
+      },
+      {
+       "time": "All day",
+       "t": "Words/Inspired by Books - Community Art Show",
+       "url": "https://www.ogdencity.gov/2581/Community-Art-Show",
+       "loc": "Ogden Union Station"
+      },
+      {
+       "time": "All day",
+       "t": "Christmas Village",
+       "url": "https://www.ogdencity.com/452/Christmas-Village",
+       "loc": "Municipal Gardens"
+      },
+      {
+       "time": "6:30 p.m.",
+       "t": "Ogden's Christmas Village (open daily)",
+       "url": "https://visitogden.com/events/signature/christmas-village",
+       "loc": "Ogden Municipal Gardens"
+      },
+      {
+       "time": "4 p.m.",
+       "t": "OCA Workshop: Fabric Soft Sculpture with Alix Twiggs Wright",
+       "url": "https://ogdencontemporaryarts-bloom.kindful.com/e/fabric-soft-sculpture-with-alix-twiggs-wright",
+       "loc": "Monarch Studio 32"
+      },
+      {
+       "time": "4:30 p.m.",
+       "t": "Ogden Trails Network Committee Meeting",
+       "url": "",
+       "loc": "2549 Washington Blvd."
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+       "url": "www.TheCarriageEstablishment.com",
+       "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Free live music & ice cream at Z's Sweets",
+       "url": "",
+       "loc": "Z's Sweets"
+      },
+      {
+       "time": "7:30 p.m.",
+       "t": "Holiday Pops Concert",
+       "url": "https://www.onstageogden.org/show-item/holiday-pops-2026/",
+       "loc": "Browning Center at Weber State"
+      },
+      {
+       "time": "7:30 p.m.",
+       "t": "Utah Symphony: Holiday Pops Extravaganza - Austad",
+       "url": "",
+       "loc": ""
+      },
+      {
+       "time": "8:30 p.m.",
+       "t": "Country Dancing",
+       "url": "",
+       "loc": "Neptune Skating Center"
+      }
+     ]
+    },
+    {
+     "day": "2026-12-18",
+     "items": [
+      {
+       "time": "5 a.m.",
+       "t": "Dinos in the Snow",
+       "url": "https://dinosaurpark.org/dinos-in-the-snow/",
+       "loc": "Ogden Dinosaur Park"
+      },
+      {
+       "time": "1 p.m.",
+       "t": "New World Distillery tasting tour",
+       "url": "",
+       "loc": "New World Distillery"
+      },
+      {
+       "time": "3 p.m.",
+       "t": "Radiate Vendor Markets - Christmas Market",
+       "url": "",
+       "loc": "Golden Spike Event Center"
+      },
+      {
+       "time": "5 p.m.",
+       "t": "Dinos in the Snow (Week 2)",
+       "url": "https://dinosaurpark.org/dinos-in-the-snow/",
+       "loc": "George S. Eccles Dinosaur Park"
+      },
+      {
+       "time": "5:30 p.m.",
+       "t": "Steppin' The Ogden Way dance class",
+       "url": "",
+       "loc": "Marshall White Center"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+       "url": "www.TheCarriageEstablishment.com",
+       "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Free live music & ice cream at Z's Sweets",
+       "url": "",
+       "loc": "Z's Sweets"
+      },
+      {
+       "time": "7 p.m.",
+       "t": "He is Born | Family Nativity Concert",
+       "url": "https://www.brendanchildmusic.com/he-is-born",
+       "loc": "Austad Auditorium"
+      },
+      {
+       "time": "7 p.m.",
+       "t": "Imagine Ballet Theatre Presents: The Nutcracker",
+       "url": "https://ogdenpet.com/events/category/series/imagine-ballet-theatres-the-nutcracker-2026/peerys-egyptian-theater/",
+       "loc": "Peery's Egyptian Theater"
+      },
+      {
+       "time": "7 p.m.",
+       "t": "Brendan Child Concert - Austad",
+       "url": "",
+       "loc": ""
+      },
+      {
+       "time": "7 p.m.",
+       "t": "Friday Night Jazz",
+       "url": "",
+       "loc": "Two Bit Bistro"
+      },
+      {
+       "time": "7:30 p.m.",
+       "t": "A Christmas Story: The Musical",
+       "url": "https://www.zigarts.com/shows/christmas-story",
+       "loc": "The Ziegfeld Theater"
+      }
+     ]
+    },
+    {
+     "day": "2026-12-19",
+     "items": [
+      {
+       "time": "5 a.m.",
+       "t": "Dinos in the Snow",
+       "url": "https://dinosaurpark.org/dinos-in-the-snow/",
+       "loc": "Ogden Dinosaur Park"
+      },
+      {
+       "time": "9 a.m.",
+       "t": "Radiate Vendor Markets - Christmas Market",
+       "url": "",
+       "loc": "Golden Spike Event Center"
+      },
+      {
+       "time": "11 a.m.",
+       "t": "Winterfest",
+       "url": "https://www.facebook.com/events/2205779760317384",
+       "loc": "Ogden Union Station"
+      },
+      {
+       "time": "1 p.m.",
+       "t": "Charity Event",
+       "url": "https://huntsvilleutah.gov/upcoming-events",
+       "loc": "Huntsville Town"
+      },
+      {
+       "time": "1 p.m.",
+       "t": "New World Distillery tasting tour",
+       "url": "",
+       "loc": "New World Distillery"
+      },
+      {
+       "time": "1 p.m.",
+       "t": "Imagine Ballet Theatre Presents: The Nutcracker",
+       "url": "https://ogdenpet.com/events/category/series/imagine-ballet-theatres-the-nutcracker-2026/peerys-egyptian-theater/",
+       "loc": "Peery's Egyptian Theater"
+      },
+      {
+       "time": "2 p.m.",
+       "t": "Cinema Saturday Feature Films",
+       "url": "",
+       "loc": "Ogden Valley Library @ 131 S 7400 E"
+      },
+      {
+       "time": "2 p.m.",
+       "t": "Craft n Cry",
+       "url": "",
+       "loc": "Kaffe Mercantile"
+      },
+      {
+       "time": "3 p.m.",
+       "t": "Brendan Child Concert - Austad",
+       "url": "",
+       "loc": ""
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+       "url": "www.TheCarriageEstablishment.com",
+       "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Free live music & ice cream at Z's Sweets",
+       "url": "",
+       "loc": "Z's Sweets"
+      },
+      {
+       "time": "7 p.m.",
+       "t": "He is Born | Family Nativity Concert",
+       "url": "https://www.brendanchildmusic.com/he-is-born",
+       "loc": "Austad Auditorium"
+      }
+     ]
+    },
+    {
+     "day": "2026-12-20",
+     "items": [
+      {
+       "time": "10 a.m.",
+       "t": "Yule Tea Social",
+       "url": "https://cello-guitar-zjnc.squarespace.com/config/pages/67ff04fec2e2ec04205e4f97",
+       "loc": "Wild Shape Bakery"
+      },
+      {
+       "time": "1 p.m.",
+       "t": "New World Distillery tasting tour",
+       "url": "",
+       "loc": "New World Distillery"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+       "url": "www.TheCarriageEstablishment.com",
+       "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue"
+      },
+      {
+       "time": "8:30 p.m.",
+       "t": "Candlelight: Christmas Carols on Strings",
+       "url": "https://feverup.com/m/402749",
+       "loc": "The Monarch"
+      }
+     ]
+    },
+    {
+     "day": "2026-12-21",
+     "items": [
+      {
+       "time": "5 p.m.",
+       "t": "Busy",
+       "url": "",
+       "loc": ""
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+       "url": "www.TheCarriageEstablishment.com",
+       "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Mystic Mondays: tarot readings",
+       "url": "",
+       "loc": "Two Bit Bistro"
+      },
+      {
+       "time": "7:30 p.m.",
+       "t": "A Christmas Story: The Musical",
+       "url": "https://www.zigarts.com/shows/christmas-story",
+       "loc": "The Ziegfeld Theater"
+      },
+      {
+       "time": "8:30 p.m.",
+       "t": "Country Dancing",
+       "url": "",
+       "loc": "Neptune Skating Center"
+      }
+     ]
+    },
+    {
+     "day": "2026-12-22",
+     "items": [
+      {
+       "time": "1:30 p.m.",
+       "t": "Gentle Movements",
+       "url": "https://weberpl.events.mylibrary.digital/",
+       "loc": "Main Library"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+       "url": "www.TheCarriageEstablishment.com",
+       "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue"
+      },
+      {
+       "time": "6:30 p.m.",
+       "t": "Rough Stock Practice",
+       "url": "",
+       "loc": "Golden Spike Event Center"
+      },
+      {
+       "time": "7 p.m.",
+       "t": "The Johnson Files: An Improvised Christmas",
+       "url": "https://ogdenpet.com/event/the-johnson-files-an-improvised-christmas-2026/peerys-egyptian-theater/",
+       "loc": "Peery's Egyptian Theater"
+      }
+     ]
+    },
+    {
+     "day": "2026-12-23",
+     "items": [
+      {
+       "time": "10 a.m.",
+       "t": "Muppet Christmas Carol Sing-Along",
+       "url": "https://ogdenpet.com/events/category/series/muppet-christmas-carol-sing-along-2026-1/peerys-egyptian-theater/",
+       "loc": "Peery's Egyptian Theater"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Wednesday Night Hikers",
+       "url": "https://www.meetup.com/webercountyoutdoors/",
+       "loc": "Varies"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+       "url": "www.TheCarriageEstablishment.com",
+       "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue"
+      },
+      {
+       "time": "6:30 p.m.",
+       "t": "Yoga",
+       "url": "https://weberpl.events.mylibrary.digital/",
+       "loc": "Main Library"
+      },
+      {
+       "time": "8:30 p.m.",
+       "t": "Country Dancing",
+       "url": "",
+       "loc": "Neptune Skating Center"
+      }
+     ]
+    },
+    {
+     "day": "2026-12-24",
+     "items": [
+      {
+       "time": "4:30 p.m.",
+       "t": "Ogden City Landmarks Commission",
+       "url": "http://www.ogdencity.com/index.php?module=ibcms&fxn=plan.main",
+       "loc": "2549 Washington Blvd."
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+       "url": "www.TheCarriageEstablishment.com",
+       "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Free live music & ice cream at Z's Sweets",
+       "url": "",
+       "loc": "Z's Sweets"
+      },
+      {
+       "time": "8:30 p.m.",
+       "t": "Country Dancing",
+       "url": "",
+       "loc": "Neptune Skating Center"
+      }
+     ]
+    }
+   ],
+   "weather": [
+    {
+     "type": "update",
+     "date": "2026-12-10T20:00:00-07:00",
+     "title": "Ben's Weather Update: 3 to 6 inches of snow Friday into Saturday",
+     "summary": "Snow is headed for the Valley. The National Weather Service expects 3 to 6 inches on the Valley floor Friday into Saturday, most of it Friday and early Friday night. Friday: snow likely (70%), mainly 8 a.m. to 5 p.m., about 1 inch, high near 31°. Friday night: snow mainly before 8 p.m. (40%), 1 to 3 inches, low near 17°. Saturday: a chance of snow (40%), 1 to 2 inches, high near 25°. Saturday night: low near 12°, the coldest night this week. Sunday: partly sunny, high near 25°, with a chance of snow late Sunday night. No watches or warnings are out right now. Go slow, leave extra time, and bundle up. Forecasts change; we'll update.",
+     "image": "ogden-valley-weather-update-snow-dec-10-2026.jpg",
+     "alt": "Ben's Weather Update: Ben the moose shoveling snow and saying Go slow. 3 to 6 inches of snow Friday into Saturday on the Valley floor. Friday 31, snow likely 70%, about 1 inch; Friday night low 17, 1 to 3 inches; Saturday 25, 1 to 2 inches; Sunday 25, partly sunny, Saturday night low 12.",
+     "source": "National Weather Service Salt Lake City forecast for 4 miles NW of Huntsville, issued 11:41 a.m. MST Dec. 10, 2026"
+    }
+   ],
+   "roads": [
+    {
+     "title": "Monte Cristo (SR-39) closed for winter",
+     "text": "Closed starting Friday, Nov. 27, at 11 a.m., until at least spring.",
+     "image": "roadwork-2026-11-27-monte-cristo-closed.png",
+     "alt": "Monte Cristo Highway SR-39 closed for winter from milepost 37 near Ant Flat Road to milepost 56 near Woodruff, starting Friday, Nov. 27, 2026 at 11 a.m., until spring"
+    },
+    {
+     "title": "Ogden Canyon lane closure (SR-39)",
+     "text": "In place now: one lane closed through April 2027. The closure started Monday, Nov. 2, from The Oaks to the Ogden Canyon Water Treatment Plant. Dates can still change, so check udottraffic.utah.gov before you drive.",
+     "image": "roadwork-2026-11-02-ogden-canyon-pipeline.png",
+     "alt": "Ogden Canyon lane closure: one lane of SR-39 closed for about a quarter mile between The Oaks Restaurant and the Ogden Canyon Water Treatment Plant, alternating traffic 24/7, 5 to 10 minute delays, as early as Nov. 2, 2026 through April 2027"
+    }
+   ],
+   "fresh": [],
+   "jobs": [],
+   "spot": {
+    "image": "spot-2026-12-02.jpg",
+    "hint": "Every color of the rainbow, lined up and waiting for someone to light them. Where in the Valley are we?"
+   },
+   "winner": {
+    "image": "photo-2026-11-danica-mickelson-zindel-wolf-creek.jpg",
+    "title": "Wolf Creek",
+    "name": "Danica Mickelson Zindel"
+   },
+   "sponsors": [
+    {
+     "name": "Yes, I Can Fix That",
+     "link": "https://icanfixthatut.com",
+     "line": "Veteran-owned handyman serving all of Ogden Valley: drywall, doors, home maintenance and DIY classes.",
+     "photos": [
+      {
+       "src": "yicft-class-1-practice-boards.jpg",
+       "alt": "Lisa smiling next to the Yes, I Can Fix That wiring practice boards"
+      },
+      {
+       "src": "yicft-class-2-test-before-you-touch.jpg",
+       "alt": "Lisa holding the light fixture up to the ceiling box"
+      },
+      {
+       "src": "yicft-class-3-mount-the-light.jpg",
+       "alt": "Lisa on a step stool finishing her new light fixture with a drill"
+      }
+     ],
+     "photosLink": "https://icanfixthatut.com/learn.html",
+     "photosText": "Learn to fix it yourself: Lisa's first in-home electrical lesson, from practice boards to her new light"
+    }
+   ],
+   "forms": {
+    "event": "https://docs.google.com/forms/d/e/1FAIpQLSdq-tr_1dUMWJvoD06p9oZAXQWuK5-SnkucboHFwVEFmeZSZg/viewform",
+    "photo": "https://docs.google.com/forms/d/e/1FAIpQLSe9nppeo6jqEILr9SLywvxZ3jgXA-7V0RiaQ3DSvzk0VCst8A/viewform",
+    "business": "https://docs.google.com/forms/d/e/1FAIpQLSc-jh9kRzlErQ1jv698LT4prqLnCWFkdoJy6Bj5KcUeCZCL7A/viewform",
+    "jobs": "https://docs.google.com/forms/d/e/1FAIpQLScOzyUB6XfbZWbwNCMR1FIAjCyWWt-aQFQSGKN2pR5YJvtwkw/viewform",
+    "report": "https://docs.google.com/forms/d/e/1FAIpQLSeeDFHHAo4biQ0t4BzoG0TmCzcFgXUc5iBN33pOrKYpmK1Eng/viewform"
+   }
+  },
   {
    "start": "2026-12-10",
    "end": "2026-12-17",
