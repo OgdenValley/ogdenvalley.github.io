@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:50:23.909Z",
+ "updated": "2026-12-17T14:18:40.407Z",
  "items": [
   {
    "t": 1797500123868,
@@ -98,41 +98,6 @@
    "text": "Weber County forecast: Wednesday good, voluntary action · Thursday moderate, voluntary action · Friday moderate, voluntary action",
    "kind": "air",
    "link": "https://air.utah.gov/forecast.php?id=hv"
-  },
-  {
-   "t": 1797430676254,
-   "src": "UDOT",
-   "text": "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln: Dry · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797430676254,
-   "src": "UDOT",
-   "text": "US-89 From Lagoon to Jct. SR-193: Dry · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797430676254,
-   "src": "UDOT",
-   "text": "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate: icy spots · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797430676254,
-   "src": "UDOT",
-   "text": "US-89 From Jct. SR-193 to I-84: Dry · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797430676254,
-   "src": "UDOT",
-   "text": "SR-167 Trappers Loop I-84 to Huntsville: Dry · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {

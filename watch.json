@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:17:44.102Z",
+ "updated": "2026-12-17T14:18:28.141Z",
  "needed": true,
  "since": "2026-11-10T23:20:28.151Z",
  "reasons": [
@@ -10,8 +10,8 @@
   },
   {
    "kind": "freeze",
-   "key": "freeze:2026-12-17,2026-12-18,2026-12-21,2026-12-22",
-   "text": "Hard freeze: lows of 25° or colder on 4 nights, as cold as 5° Tuesday night."
+   "key": "freeze:2026-12-17,2026-12-18,2026-12-21,2026-12-22,2026-12-23",
+   "text": "Hard freeze: lows of 25° or colder on 5 nights, as cold as 3° Wednesday night."
   },
   {
    "kind": "wet",
@@ -21,8 +21,8 @@
  ],
  "forecastIssued": "2026-12-17T06:31:24+00:00",
  "draft": {
-  "made": "2026-12-17T09:17:44.102Z",
-  "why": "New reason for a briefing: Hard freeze: lows of 25° or colder on 4 nights, as cold as 5° Tuesday night.",
+  "made": "2026-12-17T14:18:28.141Z",
+  "why": "New reason for a briefing: Hard freeze: lows of 25° or colder on 5 nights, as cold as 3° Wednesday night.",
   "image": "weather-draft.png",
   "forecastIssued": "2026-12-17T06:31:24+00:00"
  }
