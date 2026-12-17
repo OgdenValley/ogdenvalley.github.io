@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:43:22.797Z",
+ "updated": "2026-12-17T04:17:18.877Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -825,16 +825,6 @@
      "allDay": false,
      "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
      "url": "www.TheCarriageEstablishment.com",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1797386400000,
-     "e": 1797393600000,
-     "t": "Wasatch Audubon Monthly Program",
-     "loc": "Ogden Nature Center, 966 W. 12th Street, Ogden, UT 84404",
-     "allDay": false,
-     "desc": "The Audubon Society presents a different speaker or slide show every month. Meetings are hybrid - in person and Zoom. Please visit www.wasatchaudubon.org or call the Ogden Nature Center for details at 801-621-7595.",
-     "url": "http://www.wasatchaudubon.org",
      "src": "Ogden Area Events (Visit Ogden)"
     },
     {
@@ -2878,16 +2868,6 @@
     "allDay": false,
     "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
     "url": "www.TheCarriageEstablishment.com",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1797386400000,
-    "e": 1797393600000,
-    "t": "Wasatch Audubon Monthly Program",
-    "loc": "Ogden Nature Center, 966 W. 12th Street, Ogden, UT 84404",
-    "allDay": false,
-    "desc": "The Audubon Society presents a different speaker or slide show every month. Meetings are hybrid - in person and Zoom. Please visit www.wasatchaudubon.org or call the Ogden Nature Center for details at 801-621-7595.",
-    "url": "http://www.wasatchaudubon.org",
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
