@@ -1,17 +1,8 @@
 {
- "updated": "2026-12-17T21:05:24.011Z",
+ "updated": "2026-12-17T22:05:23.540Z",
  "weather": [],
  "fires": [],
- "city": [
-  {
-   "title": "28th St. from Monroe Blvd. to Quincy Ave., Monroe Blvd. from 28th St. to 29th St.",
-   "link": "https://www.ogdencity.gov/AlertCenter.aspx?AID=2112",
-   "date": 1797531211000,
-   "text": "Emergency Water Outage",
-   "source": "Ogden City Alerts",
-   "sourceLink": "https://www.ogdencity.gov/AlertCenter.aspx"
-  }
- ],
+ "city": [],
  "status": {
   "weather": "ok",
   "fires": "ok",
