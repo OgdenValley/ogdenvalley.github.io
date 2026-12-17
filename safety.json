@@ -1,8 +1,17 @@
 {
- "updated": "2026-12-17T12:30:31.893Z",
+ "updated": "2026-12-17T13:00:29.297Z",
  "weather": [],
  "fires": [],
- "city": [],
+ "city": [
+  {
+   "title": "750 N, 800 N, and 850 N from Jefferson Ave to Liberty Ave",
+   "link": "https://www.ogdencity.gov/AlertCenter.aspx?AID=2110",
+   "date": 1797512253000,
+   "text": "Emergency Water Shutdown",
+   "source": "Ogden City Alerts",
+   "sourceLink": "https://www.ogdencity.gov/AlertCenter.aspx"
+  }
+ ],
  "status": {
   "weather": "ok",
   "fires": "ok",
