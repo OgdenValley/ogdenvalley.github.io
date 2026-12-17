@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:50:43.713Z",
+ "updated": "2026-12-17T00:00:36.014Z",
  "items": [
   {
    "t": 1797463048864,
@@ -195,13 +195,6 @@
    "src": "UDOT alert",
    "text": "Crash: The left 2 lanes are blocked on SB I-15 at MP 348 (Farr West, Weber County). Expect delays or use an alternate if possible.",
    "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797378925509,
-   "src": "UDOT road sensor",
-   "text": "US-89 @ MP 406 Weber River: pavement 32°F, wet. Watch for ice.",
-   "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
