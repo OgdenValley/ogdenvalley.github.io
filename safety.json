@@ -1,8 +1,25 @@
 {
- "updated": "2026-12-17T17:50:25.989Z",
+ "updated": "2026-12-17T18:15:40.344Z",
  "weather": [],
  "fires": [],
- "city": [],
+ "city": [
+  {
+   "title": "750 N, 800 N, and 850 N from Jefferson Ave to Liberty Ave",
+   "link": "https://www.ogdencity.gov/AlertCenter.aspx?AID=2110",
+   "date": 1797531284000,
+   "text": "Emergency Water Shutdown",
+   "source": "Ogden City Alerts",
+   "sourceLink": "https://www.ogdencity.gov/AlertCenter.aspx"
+  },
+  {
+   "title": "28th St. from Monroe Blvd. to Quincy Ave., Monroe Blvd. from 28th St. to 29th St.",
+   "link": "https://www.ogdencity.gov/AlertCenter.aspx?AID=2112",
+   "date": 1797531211000,
+   "text": "Emergency Water Outage",
+   "source": "Ogden City Alerts",
+   "sourceLink": "https://www.ogdencity.gov/AlertCenter.aspx"
+  }
+ ],
  "status": {
   "weather": "ok",
   "fires": "ok",
