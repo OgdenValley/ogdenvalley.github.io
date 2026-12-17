@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:15:27.783Z",
+ "updated": "2026-12-17T08:05:26.259Z",
  "items": [
   {
    "t": 1797491126948,
@@ -188,20 +188,6 @@
    "src": "UDOT",
    "text": "SR-226 to Snowbasin: icy spots · none (Fair)",
    "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797408048867,
-   "src": "UDOT",
-   "text": "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate: patchy snow · none (snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797408048867,
-   "src": "UDOT",
-   "text": "SR-226 to Snowbasin: snow covered · none (Fair)",
-   "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
  ],

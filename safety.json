@@ -1,17 +1,8 @@
 {
- "updated": "2026-12-17T07:30:17.559Z",
+ "updated": "2026-12-17T08:05:21.782Z",
  "weather": [],
  "fires": [],
- "city": [
-  {
-   "title": "800 N from Liberty Ave to 850 N",
-   "link": "https://www.ogdencity.gov/AlertCenter.aspx?AID=2109",
-   "date": 1797476703000,
-   "text": "Emergency Water Shutdown",
-   "source": "Ogden City Alerts",
-   "sourceLink": "https://www.ogdencity.gov/AlertCenter.aspx"
-  }
- ],
+ "city": [],
  "status": {
   "weather": "ok",
   "fires": "ok",
