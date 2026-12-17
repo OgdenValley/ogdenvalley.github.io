@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:48:06.177Z",
+ "updated": "2026-12-17T13:20:28.488Z",
  "items": [
   {
    "t": 1797500123868,
@@ -160,48 +160,6 @@
    "src": "UDOT road sensor",
    "text": "US-89 @ MP 406 Weber River: pavement 23°F, damp. Watch for ice.",
    "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797427065760,
-   "src": "UDOT",
-   "text": "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln: icy spots · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797427065760,
-   "src": "UDOT",
-   "text": "US-89 From Lagoon to Jct. SR-193: icy spots · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797427065760,
-   "src": "UDOT",
-   "text": "US-89 From Jct. SR-193 to I-84: icy spots · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797427065760,
-   "src": "UDOT",
-   "text": "SR-39 Ogden to Jct. SR-167 Trappers Loop: icy spots · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797427065760,
-   "src": "UDOT",
-   "text": "SR-158 to Powder Mountain: icy spots · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797427065760,
-   "src": "UDOT",
-   "text": "SR-226 to Snowbasin: icy spots · none (Fair)",
-   "kind": "road",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
