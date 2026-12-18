@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:45:22.417Z",
+ "updated": "2026-12-18T12:50:32.770Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797597816000,
+   "updated": 1797598115000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797597816000,
+   "updated": 1797598115000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797597816000,
+   "updated": 1797598115000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -67,14 +67,6 @@
   }
  ],
  "conditions": [
-  {
-   "id": "426",
-   "road": "I-84 I-15 Jct at Riverdale to SR-89",
-   "cond": "Dry",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1797499029000
-  },
   {
    "id": "327",
    "road": "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln",
@@ -150,6 +142,14 @@
   {
    "id": "338",
    "road": "I-84 Uintah Jct to Jct SR-167 at Mountain Green",
+   "cond": "Dry",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1797571357000
+  },
+  {
+   "id": "426",
+   "road": "I-84 I-15 Jct at Riverdale to SR-89",
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
@@ -275,7 +275,7 @@
    "name": "I-84 Rattlesnake Pass",
    "road": "I-84 Idaho Stateline to Blue Creek Summit",
    "elev": 5315,
-   "surface": 28,
+   "surface": 27,
    "status": "Dry",
    "air": 28,
    "closures": [],
@@ -285,7 +285,7 @@
    "name": "I-84 Whites Valley",
    "road": "I-84 Blue Creek Summit to Tremonton",
    "elev": 5295,
-   "surface": 25,
+   "surface": 26,
    "status": "Dry",
    "air": 23,
    "closures": [],
@@ -325,7 +325,7 @@
    "name": "SR-226 Snowbasin",
    "road": "SR-226 to Snowbasin",
    "elev": 6600,
-   "surface": 21,
+   "surface": 22,
    "status": "Dry",
    "air": 19,
    "closures": [],
@@ -335,7 +335,7 @@
    "name": "SR-167 Trappers Loop Summit",
    "road": "SR-167 Trappers Loop I-84 to Huntsville",
    "elev": 6050,
-   "surface": 21,
+   "surface": 22,
    "status": "Dry",
    "air": 19,
    "closures": [],
