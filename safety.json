@@ -1,8 +1,17 @@
 {
- "updated": "2026-12-18T12:05:25.290Z",
+ "updated": "2026-12-18T15:45:21.606Z",
  "weather": [],
  "fires": [],
- "city": [],
+ "city": [
+  {
+   "title": "Monroe Blvd. from 6th St. to 7th St.",
+   "link": "https://www.ogdencity.gov/AlertCenter.aspx?AID=2113",
+   "date": 1797608711000,
+   "text": "Emergency water shutdown",
+   "source": "Ogden City Alerts",
+   "sourceLink": "https://www.ogdencity.gov/AlertCenter.aspx"
+  }
+ ],
  "status": {
   "weather": "ok",
   "fires": "ok",
