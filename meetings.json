@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:17:31.391Z",
+ "updated": "2026-12-18T21:17:35.522Z",
  "source": "Utah Public Notice Website (utah.gov/pmn)",
  "bodies": [
   {
@@ -450,20 +450,6 @@
    "link": "https://www.utah.gov/pmn/sitemap/notice/1126735.html"
   },
   {
-   "title": "Public Notice of Vacancy on the Weber Area Dispatch 911 & Emergency Services District",
-   "start": 1796137200000,
-   "end": 1798761600000,
-   "place": "2380 Washington Blvd., Suite 360, Ogden, UT 84401",
-   "canceled": false,
-   "files": [],
-   "read": 1797625051391,
-   "id": "1126993",
-   "bodyId": 2167,
-   "body": "Weber County Commission",
-   "short": "County Commission",
-   "link": "https://www.utah.gov/pmn/sitemap/notice/1126993.html"
-  },
-  {
    "title": "Weber County Commission Meeting",
    "start": 1796144400000,
    "end": null,
@@ -742,20 +728,6 @@
    "link": "https://www.utah.gov/pmn/sitemap/notice/1129793.html"
   },
   {
-   "title": "Public Notice of Vacancy on the Liberty Cemetery Maintenance District Board of Trustees",
-   "start": 1797001200000,
-   "end": 1799625600000,
-   "place": "2380 Washington Blvd., Suite 360, Ogden, UT 84401",
-   "canceled": false,
-   "files": [],
-   "read": 1797625051391,
-   "id": "1130305",
-   "bodyId": 2167,
-   "body": "Weber County Commission",
-   "short": "County Commission",
-   "link": "https://www.utah.gov/pmn/sitemap/notice/1130305.html"
-  },
-  {
    "title": "Public Notice of Vacancy for the Ogden Valley Transmitter & Recreation Special Service District (Ogden Valley TV Board)",
    "start": 1797001200000,
    "end": 1799625600000,
@@ -768,6 +740,20 @@
    "body": "Weber County Commission",
    "short": "County Commission",
    "link": "https://www.utah.gov/pmn/sitemap/notice/1130311.html"
+  },
+  {
+   "title": "Public Notice of Vacancy on the Liberty Cemetery Maintenance District Board of Trustees",
+   "start": 1797001200000,
+   "end": 1799625600000,
+   "place": "2380 Washington Blvd., Suite 360, Ogden, UT 84401",
+   "canceled": false,
+   "files": [],
+   "read": 1797625051391,
+   "id": "1130305",
+   "bodyId": 2167,
+   "body": "Weber County Commission",
+   "short": "County Commission",
+   "link": "https://www.utah.gov/pmn/sitemap/notice/1130305.html"
   },
   {
    "title": "Meeting of the Board of Commissioners of Weber County Utah",
@@ -900,13 +886,32 @@
    "link": "https://www.utah.gov/pmn/sitemap/notice/1131473.html"
   },
   {
+   "title": "Pineview West Sewer Improvement District Meeting",
+   "start": 1797893100000,
+   "end": 1797894900000,
+   "place": "2380 Washington Blvd., Suite 360, Commission Conference Room, Ogden, UT 84401",
+   "items": [
+    "Request for approval of the minutes for the meeting held on November 9, 2026.",
+    "Appointing new Board Member: Chad Meyerhoffer - Board Member Questions",
+    "Public Comments"
+   ],
+   "canceled": false,
+   "files": [],
+   "read": 1797628655522,
+   "id": "1132123",
+   "bodyId": 2167,
+   "body": "Weber County Commission",
+   "short": "County Commission",
+   "link": "https://www.utah.gov/pmn/sitemap/notice/1132123.html"
+  },
+  {
    "title": "Huntsville Town Annual Meeting Schedule 2027",
    "start": 1798786800000,
    "end": null,
    "place": "7474 East 200 South, Huntsville, UT 84317",
    "canceled": false,
    "files": [],
-   "read": 1797625051391,
+   "read": 1797628655522,
    "id": "1130571",
    "bodyId": 313,
    "body": "Huntsville Town Council",
@@ -920,7 +925,7 @@
    "place": "7474 East 200 South, Huntsville, UT 84317",
    "canceled": false,
    "files": [],
-   "read": 1797625051391,
+   "read": 1797628655522,
    "id": "1130569",
    "bodyId": 314,
    "body": "Huntsville Planning Commission",
