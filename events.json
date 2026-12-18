@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:17:21.749Z",
+ "updated": "2026-12-18T20:17:24.372Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -1769,6 +1769,16 @@
     {
      "s": 1799454600000,
      "e": 1799460000000,
+     "t": "Historic 25th Street Walking Tour",
+     "loc": "Ogden Union Station, 2501 Wall Ave, Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Join local expert, Rich Koski, as he takes you on a guided walk from Union Station to the Monarch Building in the Nine Rails Creative District.\n\nEarly Weber County and Ogden history including the role of the fur traders and mountain men establishing the first European-American settlement in Utah.\n\nAmong the historical facts and anecdotes provided by your guide you’ll learn about:\n\nArrival of the Mormon Pioneers and establishment of Ogden as an agricultural community.\nOgden’s emergence as the Crossroads of the West following the completion of the Transcontinental Railroad and an overview of the",
+     "url": "https://www.visitogden.com/things-to-do/guided-tours/guided-tour/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1799454600000,
+     "e": 1799460000000,
      "t": "Steppin' The Ogden Way dance class",
      "loc": "Marshall White Center, 222 28th Street, Ogden",
      "allDay": false,
@@ -2324,16 +2334,6 @@
      "allDay": false,
      "desc": "Largest selection of America's premium brands\n\nSpecial interest rates for show buyers\n\nMaximum value for your trade\n\nExclusive show offers\n\nShow is free",
      "url": "https://www.bluecompassrv.com/locations/utah/ogden",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1800734400000,
-     "e": 1800741600000,
-     "t": "ACR Chariot Races",
-     "loc": "Golden Spike Event Center",
-     "allDay": false,
-     "desc": "Entrance is $10/person CASH ONLY\nTickets can be purchased at the Gate at the XC-Track Gates open at 12:00 PM\nFor more information, visit\nhttps://www.facebook.com/americanchariotracing",
-     "url": "https://www.facebook.com/americanchariotracing?__cft__[0]=AZgyYfaU25lyrWSt-B90vLG9MhO0qSPhEfhRdb5VbQ72C8b4LvNQgIxEPtcyIV-Ql_MnIxP2iXMAYbHXXv1J6vDF315TS4dZfBBy95E8LOfxj9hprj9dtydSAGxwRxgkWSTa&amp;__tn__=q",
      "src": "Ogden Area Events (Visit Ogden)"
     },
     {
@@ -3352,6 +3352,16 @@
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
+    "s": 1799454600000,
+    "e": 1799460000000,
+    "t": "Historic 25th Street Walking Tour",
+    "loc": "Ogden Union Station, 2501 Wall Ave, Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Join local expert, Rich Koski, as he takes you on a guided walk from Union Station to the Monarch Building in the Nine Rails Creative District.\n\nEarly Weber County and Ogden history including the role of the fur traders and mountain men establishing the first European-American settlement in Utah.\n\nAmong the historical facts and anecdotes provided by your guide you’ll learn about:\n\nArrival of the Mormon Pioneers and establishment of Ogden as an agricultural community.\nOgden’s emergence as the Crossroads of the West following the completion of the Transcontinental Railroad and an overview of the",
+    "url": "https://www.visitogden.com/things-to-do/guided-tours/guided-tour/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
     "s": 1799514000000,
     "e": 1799521200000,
     "t": "Copper Bowl Metalsmithing Class",
@@ -3589,16 +3599,6 @@
     "allDay": false,
     "desc": "Largest selection of America's premium brands\n\nSpecial interest rates for show buyers\n\nMaximum value for your trade\n\nExclusive show offers\n\nShow is free",
     "url": "https://www.bluecompassrv.com/locations/utah/ogden",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1800734400000,
-    "e": 1800741600000,
-    "t": "ACR Chariot Races",
-    "loc": "Golden Spike Event Center",
-    "allDay": false,
-    "desc": "Entrance is $10/person CASH ONLY\nTickets can be purchased at the Gate at the XC-Track Gates open at 12:00 PM\nFor more information, visit\nhttps://www.facebook.com/americanchariotracing",
-    "url": "https://www.facebook.com/americanchariotracing?__cft__[0]=AZgyYfaU25lyrWSt-B90vLG9MhO0qSPhEfhRdb5VbQ72C8b4LvNQgIxEPtcyIV-Ql_MnIxP2iXMAYbHXXv1J6vDF315TS4dZfBBy95E8LOfxj9hprj9dtydSAGxwRxgkWSTa&amp;__tn__=q",
     "src": "Ogden Area Events (Visit Ogden)"
    }
   ],
