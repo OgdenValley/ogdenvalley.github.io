@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:17:50.698Z",
+ "updated": "2026-12-18T22:46:55.748Z",
  "source": "Utah Public Notice Website (utah.gov/pmn)",
  "bodies": [
   {
@@ -450,33 +450,6 @@
    "link": "https://www.utah.gov/pmn/sitemap/notice/1126735.html"
   },
   {
-   "title": "Weber County Commission Meeting",
-   "start": 1796144400000,
-   "end": null,
-   "place": "2380 Washington Blvd., Chambers, Ogden, UT 84401",
-   "items": [
-    "Request for approval of purchase orders in the amount of $214,154.20.",
-    "Request for approval of warrants #109929-109989, and #499280-499350 in the amount of $580,402.60.",
-    "Summary of warrants and purchase orders.",
-    "Request for approval of the minutes for the meeting held on November 3, 2026.",
-    "Request for approval of a letter from the Weber County Commission to the USDA Natural Resources Conservation S",
-    "Request for approval of a donation of impact fees in the amount of $27,500 to Eden Valley Trails Trust for a g",
-    "Request for approval of Weber County Policy 4-100 Audit Committee.",
-    "Request for approval of the ratification of a contract by and between Weber County and Wadman Corporation for ",
-    "Presentation and request for approval of Visit Ogden's 2026 Annual Report and 2027 Strategic Plan. Presenter: ",
-    "Request for approval of a resolution of the County Commissioners of Weber County appointing trustees to the bo",
-    "Request for approval of a contract by and between Weber County and Marriott Construction for the construction "
-   ],
-   "canceled": false,
-   "files": [],
-   "read": 1797625051391,
-   "id": "1126585",
-   "bodyId": 2167,
-   "body": "Weber County Commission",
-   "short": "County Commission",
-   "link": "https://www.utah.gov/pmn/sitemap/notice/1126585.html"
-  },
-  {
    "title": "NOTICE OF OGDEN VALLEY COUNCIL MEETING - December 1, 2026, 6pm",
    "start": 1796173200000,
    "end": 1796180400000,
@@ -897,12 +870,40 @@
    ],
    "canceled": false,
    "files": [],
-   "read": 1797632270698,
+   "read": 1797634015748,
    "id": "1132123",
    "bodyId": 2167,
    "body": "Weber County Commission",
    "short": "County Commission",
    "link": "https://www.utah.gov/pmn/sitemap/notice/1132123.html"
+  },
+  {
+   "title": "Weber County Commission Meeting",
+   "start": 1797958800000,
+   "end": null,
+   "place": "2380 Washington Blvd., Chambers, Ogden, UT 84401",
+   "items": [
+    "Request for approval of purchase orders in the amount of $88,999.83.",
+    "Request for approval of warrants.",
+    "Summary of warrants and purchase orders.",
+    "Request from Human Resources for approval of the following policies: - HR Policy 4-200 Leave Practices - HR Po",
+    "Request for approval of Local Transportation Funding Agreement by and between Weber County and West Haven City",
+    "Request for approval of Local Transportation Funding Agreement by and between Weber County and West Haven City",
+    "Request for approval of Local Transportation Funding Agreement by and between Weber County and South Ogden Cit",
+    "Request for approval of Local Transportation Funding Agreement by and between Weber County and Riverdale City ",
+    "Request for approval of Local Transportation Funding Agreement by and between Weber County and Pleasant View C",
+    "Request for approval of a contract by and between Weber County and SportSites, Inc. regarding assignment of th",
+    "Request for approval of a contract by and between Weber County and Vegas Productions Inc., to hold the Jordan ",
+    "Request for approval of an amendment to an inter-local agreement by and between Weber County and Utah State Un"
+   ],
+   "canceled": false,
+   "files": [],
+   "read": 1797634015748,
+   "id": "1132155",
+   "bodyId": 2167,
+   "body": "Weber County Commission",
+   "short": "County Commission",
+   "link": "https://www.utah.gov/pmn/sitemap/notice/1132155.html"
   },
   {
    "title": "Huntsville Town Annual Meeting Schedule 2027",
@@ -911,7 +912,7 @@
    "place": "7474 East 200 South, Huntsville, UT 84317",
    "canceled": false,
    "files": [],
-   "read": 1797632270698,
+   "read": 1797634015748,
    "id": "1130571",
    "bodyId": 313,
    "body": "Huntsville Town Council",
@@ -925,7 +926,7 @@
    "place": "7474 East 200 South, Huntsville, UT 84317",
    "canceled": false,
    "files": [],
-   "read": 1797632270698,
+   "read": 1797634015748,
    "id": "1130569",
    "bodyId": 314,
    "body": "Huntsville Planning Commission",
