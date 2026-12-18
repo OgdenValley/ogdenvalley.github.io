@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:35:24.526Z",
+ "updated": "2026-12-18T02:40:57.318Z",
  "items": [
   {
    "t": 1797553522691,
@@ -55,20 +55,6 @@
    "src": "UDOT road sensor",
    "text": "I-84 @ MP 91 Devils Gate: pavement 23°F, damp. Watch for ice.",
    "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797474942128,
-   "src": "UDOT",
-   "text": "SR-158 to Powder Mountain: Dry · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797474942128,
-   "src": "UDOT",
-   "text": "SR-226 to Snowbasin: wet · none (Fair)",
-   "kind": "road",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
