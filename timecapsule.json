@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-17",
  "note": "Valley Time Capsule entries. Newest first is decided by \"posted\"; \"featured\" is the one shown at the top.",
  "featured": "1920-artesian-park",
  "entries": [
@@ -506,6 +506,34 @@
      "plain": true
     }
    ]
+  },
+  {
+   "id": "1922-12-huntsville-holiday-week",
+   "num": 16,
+   "town": "Huntsville",
+   "decade": "1920s",
+   "paper_date": "1922-12-26",
+   "when": "Huntsville, Christmas to New Year’s 1922",
+   "ago": "104 years ago this week",
+   "title": "Huntsville’s holiday week, 1922",
+   "question": "What holiday traditions does your family keep in the Valley?",
+   "source": "Ogden Standard-Examiner, Dec. 26, 1922",
+   "body": [
+    "On Dec. 26, 1922, the Ogden Standard-Examiner reported that Huntsville “has outlined an extensive program for the holiday period.” The week started on Christmas Day with a children’s dance in the afternoon and a dance for the older folks in the evening.",
+    "Dec. 26: a program and banquet for the “old folks” at 2 p.m., and that evening a show, “Captain Racket,” put on by the Y.M.I.A.",
+    "Dec. 27: the choir sang the cantata “The Prince of Peace” at 7:30 p.m., followed by a dance. Dec. 28: a dance for old and young, under the direction of the bishopric. Dec. 30: a picture show at 7:30 p.m.",
+    "New Year’s Day, Jan. 1, 1923: a dance for children at 2 p.m. and a dance at 8 p.m."
+   ],
+   "posted": "2026-12-23",
+   "image": "vtc-16-1922-huntsville-holiday-week.jpg",
+   "facebook": "",
+   "links": [
+    {
+     "label": "Dec. 26, 1922 story",
+     "url": "https://newspapers.lib.utah.edu/details?id=7295258"
+    }
+   ],
+   "hideUntilPosted": true
   }
  ],
  "featured_schedule": [
@@ -536,6 +564,10 @@
   {
    "from": "2026-12-11",
    "id": "1913-eden-store-pioneer-christmas"
+  },
+  {
+   "from": "2026-12-23",
+   "id": "1922-12-huntsville-holiday-week"
   }
  ]
 }
