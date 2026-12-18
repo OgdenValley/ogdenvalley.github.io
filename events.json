@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:17:41.907Z",
+ "updated": "2026-12-18T19:17:21.749Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -766,16 +766,6 @@
      "allDay": true,
      "desc": "elparo has created large-scale site-responsive sculptures all over the world. La Vrille is his debut work in the United States.",
      "url": "https://www.weber.edu/shawgallery/upcoming.html",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1794553200000,
-     "e": 1797663600000,
-     "t": "Hilton Garden Inn Community Food Drive",
-     "loc": "Hilton Garden Inn, Ogden, 2271 S. Washington Blvd., Ogden, Ut. 84401",
-     "allDay": true,
-     "desc": "A Season of Giving: Community Food Drive at Hilton Garden Inn Ogden\n\nJoin Hilton Garden Inn Ogden this holiday season as we come together to support our neighbors in need!\n\nFrom **November 9 through December 18, 2026**, we're hosting a community food drive benefiting **Joyce Hansen Hall Food Bank**, part of Catholic Community Services of Northern Utah.\n\nWe invite local residents, businesses, hotel guests, and visitors to help us fill our donation barrels with nonperishable food items. Every contribution, big or small, helps support individuals and families facing food insecurity in our communi",
-     "url": "https://www.hilton.com/en/hotels/ogdwbgi-hilton-garden-inn-ogden-ut/",
      "src": "Ogden Area Events (Visit Ogden)"
     },
     {
@@ -2337,6 +2327,16 @@
      "src": "Ogden Area Events (Visit Ogden)"
     },
     {
+     "s": 1800734400000,
+     "e": 1800741600000,
+     "t": "ACR Chariot Races",
+     "loc": "Golden Spike Event Center",
+     "allDay": false,
+     "desc": "Entrance is $10/person CASH ONLY\nTickets can be purchased at the Gate at the XC-Track Gates open at 12:00 PM\nFor more information, visit\nhttps://www.facebook.com/americanchariotracing",
+     "url": "https://www.facebook.com/americanchariotracing?__cft__[0]=AZgyYfaU25lyrWSt-B90vLG9MhO0qSPhEfhRdb5VbQ72C8b4LvNQgIxEPtcyIV-Ql_MnIxP2iXMAYbHXXv1J6vDF315TS4dZfBBy95E8LOfxj9hprj9dtydSAGxwRxgkWSTa&amp;__tn__=q",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
      "s": 1800738000000,
      "e": 1800745200000,
      "t": "Craft n Cry",
@@ -2779,16 +2779,6 @@
     "allDay": true,
     "desc": "elparo has created large-scale site-responsive sculptures all over the world. La Vrille is his debut work in the United States.",
     "url": "https://www.weber.edu/shawgallery/upcoming.html",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1794553200000,
-    "e": 1797663600000,
-    "t": "Hilton Garden Inn Community Food Drive",
-    "loc": "Hilton Garden Inn, Ogden, 2271 S. Washington Blvd., Ogden, Ut. 84401",
-    "allDay": true,
-    "desc": "A Season of Giving: Community Food Drive at Hilton Garden Inn Ogden\n\nJoin Hilton Garden Inn Ogden this holiday season as we come together to support our neighbors in need!\n\nFrom **November 9 through December 18, 2026**, we're hosting a community food drive benefiting **Joyce Hansen Hall Food Bank**, part of Catholic Community Services of Northern Utah.\n\nWe invite local residents, businesses, hotel guests, and visitors to help us fill our donation barrels with nonperishable food items. Every contribution, big or small, helps support individuals and families facing food insecurity in our communi",
-    "url": "https://www.hilton.com/en/hotels/ogdwbgi-hilton-garden-inn-ogden-ut/",
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
@@ -3599,6 +3589,16 @@
     "allDay": false,
     "desc": "Largest selection of America's premium brands\n\nSpecial interest rates for show buyers\n\nMaximum value for your trade\n\nExclusive show offers\n\nShow is free",
     "url": "https://www.bluecompassrv.com/locations/utah/ogden",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1800734400000,
+    "e": 1800741600000,
+    "t": "ACR Chariot Races",
+    "loc": "Golden Spike Event Center",
+    "allDay": false,
+    "desc": "Entrance is $10/person CASH ONLY\nTickets can be purchased at the Gate at the XC-Track Gates open at 12:00 PM\nFor more information, visit\nhttps://www.facebook.com/americanchariotracing",
+    "url": "https://www.facebook.com/americanchariotracing?__cft__[0]=AZgyYfaU25lyrWSt-B90vLG9MhO0qSPhEfhRdb5VbQ72C8b4LvNQgIxEPtcyIV-Ql_MnIxP2iXMAYbHXXv1J6vDF315TS4dZfBBy95E8LOfxj9hprj9dtydSAGxwRxgkWSTa&amp;__tn__=q",
     "src": "Ogden Area Events (Visit Ogden)"
    }
   ],
