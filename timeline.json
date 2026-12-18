@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:17:38.368Z",
+ "updated": "2026-12-18T16:35:24.871Z",
  "items": [
   {
    "t": 1797610658367,
@@ -49,13 +49,6 @@
    "text": "Weber County forecast: Thursday moderate, voluntary action · Friday moderate, voluntary action · Saturday moderate, voluntary action",
    "kind": "air",
    "link": "https://air.utah.gov/forecast.php?id=hv"
-  },
-  {
-   "t": 1797525193131,
-   "src": "UDOT",
-   "text": "SR-226 to Snowbasin: Dry · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
