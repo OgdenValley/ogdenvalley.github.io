@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:05:45.941Z",
+ "updated": "2026-12-18T09:35:34.907Z",
  "items": [
   {
    "t": 1797553522691,
@@ -28,20 +28,6 @@
    "text": "Weber County forecast: Thursday moderate, voluntary action · Friday moderate, voluntary action · Saturday moderate, voluntary action",
    "kind": "air",
    "link": "https://air.utah.gov/forecast.php?id=hv"
-  },
-  {
-   "t": 1797500123868,
-   "src": "UDOT",
-   "text": "SR-226 to Snowbasin: icy spots · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797500123868,
-   "src": "UDOT",
-   "text": "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate: Dry · none (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
