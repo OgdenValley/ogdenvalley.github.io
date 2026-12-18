@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-18T16:05:35.213Z",
+ "updated": "2026-12-18T16:15:28.708Z",
  "items": [
+  {
+   "t": 1797610528708,
+   "src": "UDOT",
+   "text": "Cleared: I-84. Crash, EB I-84, W of Weber Canyon Rest Area. No Lanes Blocked.",
+   "kind": "clear",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1797608723536,
    "src": "UDOT road sensor",
@@ -55,8 +62,7 @@
   "ev": {
    "39014": "SR 39|Day- and nighttime single lane closure with one-way alternating traffic for water pipeline replacement work.",
    "39113": "I 84|Construction resumes Spring 2027: Eastbound traffic will use the new bridge, with two lanes open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
-   "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
-   "41137": "I-84|Crash, EB I-84, W of Weber Canyon Rest Area. No Lanes Blocked."
+   "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge"
   },
   "al": {},
   "cond": {
