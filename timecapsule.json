@@ -534,6 +534,143 @@
     }
    ],
    "hideUntilPosted": true
+  },
+  {
+   "id": "1927-01-new-years-cold",
+   "num": 17,
+   "town": "Huntsville",
+   "decade": "1920s",
+   "paper_date": "1927-01-01",
+   "when": "Huntsville, New Year’s 1927",
+   "ago": "100 years ago this week",
+   "title": "New Year’s 1927: six below in Huntsville",
+   "question": "What’s the coldest New Year’s you remember in the Valley?",
+   "source": "Ogden Standard-Examiner, Jan. 1, 1927",
+   "body": [
+    "On Jan. 1, 1927, the Ogden Standard-Examiner reported that Huntsville rang in the new year at about six below zero at midnight, while Ogden sat at 10 above. By 8 the next morning, Ogden had warmed to 18 above.",
+    "The paper said there had been a little thawing Friday, up to 33 degrees, and it remembered that the year before, Ogden had a rose blooming outdoors on New Year’s Day."
+   ],
+   "posted": "2027-01-01",
+   "image": "vtc-17-1927-new-years-cold.jpg",
+   "facebook": "",
+   "links": [
+    {
+     "label": "Jan. 1, 1927 story",
+     "url": "https://newspapers.lib.utah.edu/details?id=6514055"
+    }
+   ],
+   "hideUntilPosted": true
+  },
+  {
+   "id": "1927-01-johansen-guernseys",
+   "num": 18,
+   "town": "Huntsville and Eden",
+   "decade": "1920s",
+   "paper_date": "1927-01-09",
+   "when": "Huntsville and Eden, January 1927",
+   "ago": "100 years ago this week",
+   "title": "Huntsville votes for its road boss, and the Valley’s Guernseys",
+   "question": "Who in your family farmed or ran cows in the Valley?",
+   "source": "Ogden Standard-Examiner, Jan. 9, 1927",
+   "body": [
+    "A Huntsville report dated Jan. 8, 1927, said four men applied to be the district’s road supervisor, so the town held a ballot. Peter Johansen won the final vote 79 to 23 over H.C. Wangsgard, and the county commission was to appoint him at its Monday meeting. Arthur Wangsgard and Lorenzo Brunker were nominated but withdrew.",
+    "The same report called the Valley the center of the Guernsey dairy industry in Utah. Huntsville sent 21 head and Eden 16 to the Ogden stock show, and the McKay brothers and John Felt and Son each took prizes.",
+    "Also in the report: Hans Christiansen, in his ninety-first year, was recovering and expected home from the hospital the next week, and four inches of snow lay from Cobble Creek to the mouth of the Narrows."
+   ],
+   "posted": "2027-01-08",
+   "image": "vtc-18-1927-johansen-guernseys.jpg",
+   "facebook": "",
+   "links": [
+    {
+     "label": "Jan. 9, 1927 story",
+     "url": "https://newspapers.lib.utah.edu/details?id=6517533"
+    }
+   ],
+   "hideUntilPosted": true
+  },
+  {
+   "id": "1927-01-hans-christensen",
+   "num": 19,
+   "town": "Huntsville",
+   "decade": "1920s",
+   "paper_date": "1927-01-14",
+   "when": "Huntsville, January 1927",
+   "ago": "100 years ago this week",
+   "title": "Hans Christensen, 54 years in Huntsville",
+   "question": "Do you know a Valley family that has been here for generations?",
+   "source": "Ogden Standard-Examiner, Jan. 14, 1927",
+   "body": [
+    "On Jan. 14, 1927, the Ogden Standard-Examiner reported the death of Hans Christensen, 91, a Huntsville resident for 54 years, after five weeks’ illness. Born in Denmark in 1836, he was a veteran of the 1864 war between Denmark and Germany. His wife had died three years earlier.",
+    "He was survived by daughters Mrs. Peter A. Peterson and Matilda Christensen, two grandchildren and four great-grandchildren. Services were at the Huntsville meeting house with Bishop William McEntire presiding, and burial in the Huntsville cemetery.",
+    "Just days earlier, a Huntsville report (which spelled his name Christiansen) said he was recovering and expected home the next week."
+   ],
+   "posted": "2027-01-15",
+   "image": "vtc-19-1927-hans-christensen.jpg",
+   "facebook": "",
+   "links": [
+    {
+     "label": "Jan. 14, 1927 story",
+     "url": "https://newspapers.lib.utah.edu/details?id=6521554"
+    },
+    {
+     "label": "Jan. 9, 1927 report",
+     "url": "https://newspapers.lib.utah.edu/details?id=6517533"
+    }
+   ],
+   "hideUntilPosted": true
+  },
+  {
+   "id": "1952-01-january-storm",
+   "num": 20,
+   "town": "Liberty and Huntsville",
+   "decade": "1950s",
+   "paper_date": "1952-01-14",
+   "when": "Liberty and Huntsville, January 1952",
+   "ago": "75 years ago this month",
+   "title": "The big storm of January 1952",
+   "question": "What’s the biggest storm you’ve seen in the Valley?",
+   "source": "Ogden Standard-Examiner, Jan. 14, 1952, page 1",
+   "body": [
+    "On Jan. 14, 1952, the Ogden Standard-Examiner called it the season’s severest snowstorm. Plow crews worked from 1 p.m. until midnight in North Ogden, the lower valley, and Liberty and Huntsville in Ogden Valley, where about 12 inches of snow fell.",
+    "The same paper reported the storm had stopped Southern Pacific trains over the Sierra and left Reno nearly cut off."
+   ],
+   "posted": "2027-01-22",
+   "image": "vtc-20-1952-january-storm.jpg",
+   "facebook": "",
+   "links": [
+    {
+     "label": "Jan. 14, 1952 page",
+     "url": "https://newspapers.lib.utah.edu/details?id=30913674"
+    }
+   ],
+   "hideUntilPosted": true
+  },
+  {
+   "id": "1936-10-ccc-camp-br-12",
+   "num": 21,
+   "town": "Huntsville",
+   "decade": "1930s",
+   "paper_date": "1936-10-01",
+   "when": "Huntsville, October 1936",
+   "ago": "90 years ago",
+   "title": "The CCC camp at Huntsville",
+   "question": "Did anyone in your family work at the CCC camp?",
+   "source": "C.C.C. Camp BR-12, Co. No. 4792, Huntsville, Oct. 1936. Special Collections Dept., Stewart Library, Weber State University",
+   "body": [
+    "This panorama shows C.C.C. Camp BR-12 in Huntsville in October 1936, home to Civilian Conservation Corps Company No. 4792, with Lt. H.E. Smith commanding.",
+    "When Pineview Reservoir was later enlarged, what was left of the camp ended up under the water and was removed as a boating hazard.",
+    "Photo courtesy of Special Collections Department, Stewart Library, Weber State University."
+   ],
+   "posted": "2027-01-29",
+   "image": "vtc-21-1936-ccc-camp-br-12.jpg",
+   "facebook": "",
+   "links": [
+    {
+     "label": "Weber State photo record",
+     "url": "https://digital.weber.edu/details?id=38047"
+    }
+   ],
+   "hideUntilPosted": true
   }
  ],
  "featured_schedule": [
@@ -568,6 +705,26 @@
   {
    "from": "2026-12-23",
    "id": "1922-12-huntsville-holiday-week"
+  },
+  {
+   "from": "2027-01-01",
+   "id": "1927-01-new-years-cold"
+  },
+  {
+   "from": "2027-01-08",
+   "id": "1927-01-johansen-guernseys"
+  },
+  {
+   "from": "2027-01-15",
+   "id": "1927-01-hans-christensen"
+  },
+  {
+   "from": "2027-01-22",
+   "id": "1952-01-january-storm"
+  },
+  {
+   "from": "2027-01-29",
+   "id": "1936-10-ccc-camp-br-12"
   }
  ]
 }
