@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:17:23.467Z",
+ "updated": "2026-12-18T03:17:24.842Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -828,16 +828,6 @@
      "src": "Ogden Area Events (Visit Ogden)"
     },
     {
-     "s": 1797471000000,
-     "e": 1797474600000,
-     "t": "Yoga",
-     "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Our certified instructor will provide an invigorating workout and help improve mental wellness. This low-impact activity promotes relaxation and helps reduce stress. Don’t forget your yoga mat!",
-     "url": "https://weberpl.events.mylibrary.digital/",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
      "s": 1797472800000,
      "e": 1797480000000,
      "t": "Open Riding",
@@ -845,16 +835,6 @@
      "allDay": false,
      "desc": "Open Riding is FREE to the public, courtesy of the Golden Spike Event Center and Weber County. Riding with take place in the Riding Arena for all dates.\n\nOpen Riding is for exercising horses ONLY! No barrels, poles, lunge lining, cattle, lessons, or roping will be permitted during Open Riding.\n\nSchedule:\nDecember 2\nDecember 16\nDecember 30\nJanuary 13\nJanuary 20\nFebruary 17\n\nThis schedule is subject to change, due to event booking. Please call the GSEC Business Office to verify dates and times at (801) 399-8798 or check out our Facebook page!",
      "url": "",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1797472800000,
-     "e": 1797476400000,
-     "t": "Imagine Ballet Theatre Presents: Jazzy Nutcracker",
-     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Join us for a jazzy take on a timeless holiday tradition! This show is set to music from Duke Ellington’s interpretation of Tchaikovsky’s score. The collection of dances are performed by PALS and the Imagine Ballet Theatre dancers. PALS stands for “Performing Artists Lengthening Strides,” which is a dance group featuring dancers with special needs. PALS provides dancers with an opportunity to grow as individuals, build transformative friendships, and have fun with their peers.\n\nThese performers will warm your heart and the show is sure to get you in the holiday spirit!",
-     "url": "https://ogdenpet.com/event/jazzy-nutcracker-2026/peerys-egyptian-theater/",
      "src": "Ogden Area Events (Visit Ogden)"
     },
     {
@@ -2871,16 +2851,6 @@
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
-    "s": 1797471000000,
-    "e": 1797474600000,
-    "t": "Yoga",
-    "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Our certified instructor will provide an invigorating workout and help improve mental wellness. This low-impact activity promotes relaxation and helps reduce stress. Don’t forget your yoga mat!",
-    "url": "https://weberpl.events.mylibrary.digital/",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
     "s": 1797472800000,
     "e": 1797480000000,
     "t": "Open Riding",
@@ -2888,16 +2858,6 @@
     "allDay": false,
     "desc": "Open Riding is FREE to the public, courtesy of the Golden Spike Event Center and Weber County. Riding with take place in the Riding Arena for all dates.\n\nOpen Riding is for exercising horses ONLY! No barrels, poles, lunge lining, cattle, lessons, or roping will be permitted during Open Riding.\n\nSchedule:\nDecember 2\nDecember 16\nDecember 30\nJanuary 13\nJanuary 20\nFebruary 17\n\nThis schedule is subject to change, due to event booking. Please call the GSEC Business Office to verify dates and times at (801) 399-8798 or check out our Facebook page!",
     "url": "",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1797472800000,
-    "e": 1797476400000,
-    "t": "Imagine Ballet Theatre Presents: Jazzy Nutcracker",
-    "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Join us for a jazzy take on a timeless holiday tradition! This show is set to music from Duke Ellington’s interpretation of Tchaikovsky’s score. The collection of dances are performed by PALS and the Imagine Ballet Theatre dancers. PALS stands for “Performing Artists Lengthening Strides,” which is a dance group featuring dancers with special needs. PALS provides dancers with an opportunity to grow as individuals, build transformative friendships, and have fun with their peers.\n\nThese performers will warm your heart and the show is sure to get you in the holiday spirit!",
-    "url": "https://ogdenpet.com/event/jazzy-nutcracker-2026/peerys-egyptian-theater/",
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
