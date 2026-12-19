@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:09:17.023Z",
+ "updated": "2026-12-19T02:10:29.232Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -277,7 +277,7 @@
    "elev": 5315,
    "surface": 34,
    "status": "Dry",
-   "air": 32,
+   "air": 33,
    "closures": [],
    "seasonal": ""
   },
