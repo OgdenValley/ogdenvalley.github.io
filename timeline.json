@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:45:26.738Z",
+ "updated": "2026-12-19T21:40:25.034Z",
  "items": [
   {
    "t": 1797697060384,
@@ -34,13 +34,6 @@
    "src": "UDOT",
    "text": "Cleared: SR 193. Crash, EB SR-193 at US 89 (Layton). Left Lane (of 2 Lanes) Blocked, Right Shoulder Blocked.",
    "kind": "clear",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797629726209,
-   "src": "UDOT",
-   "text": "Crash or incident: SR 193. Crash, WB Hwy 193 at US 89. No Lanes Blocked.",
-   "kind": "crash",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
