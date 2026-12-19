@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-19T15:55:25.865Z",
+ "updated": "2026-12-19T16:17:40.384Z",
  "items": [
+  {
+   "t": 1797697060384,
+   "src": "Utah Air Quality",
+   "text": "Weber County forecast: Saturday moderate, voluntary action · Sunday moderate, voluntary action · Monday good",
+   "kind": "air",
+   "link": "https://air.utah.gov/forecast.php?id=hv"
+  },
   {
    "t": 1797689724988,
    "src": "UDOT road sensor",
@@ -42,20 +49,6 @@
    "text": "SR-39 @ MP 14 Pineview Dam: pavement 26°F, damp. Watch for ice.",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797610658367,
-   "src": "Utah Air Quality",
-   "text": "Weber County forecast: Friday moderate, voluntary action · Saturday moderate, voluntary action · Sunday moderate, voluntary action",
-   "kind": "air",
-   "link": "https://air.utah.gov/forecast.php?id=hv"
-  },
-  {
-   "t": 1797610528708,
-   "src": "UDOT",
-   "text": "Cleared: I-84. Crash, EB I-84, W of Weber Canyon Rest Area. No Lanes Blocked.",
-   "kind": "clear",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
@@ -92,6 +85,6 @@
    "US-89 @ MP 406 Weber River": 0
   },
   "nws": {},
-  "air": "December 18, 2026 3:32 PM|Moderate/Voluntary,Moderate/Voluntary,Moderate/Voluntary"
+  "air": "December 19, 2026 8:28 AM|Moderate/Voluntary,Moderate/Voluntary,Good/Unrestricted"
  }
 }
