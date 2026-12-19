@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:15:24.339Z",
+ "updated": "2026-12-19T18:17:33.286Z",
  "items": [
   {
    "t": 1797697060384,
@@ -41,13 +41,6 @@
    "src": "UDOT",
    "text": "Crash or incident: SR 193. Crash, WB Hwy 193 at US 89. No Lanes Blocked.",
    "kind": "crash",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797617733316,
-   "src": "UDOT road sensor",
-   "text": "SR-39 @ MP 14 Pineview Dam: pavement 26°F, damp. Watch for ice.",
-   "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
