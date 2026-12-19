@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:17:40.386Z",
+ "updated": "2026-12-19T13:17:41.644Z",
  "note": "Numbers from each resort's own snow report. Check the resort before you go.",
  "resorts": [
   {
@@ -17,9 +17,9 @@
    "liftsTotal": 13,
    "trailsOpen": 93,
    "trailsTotal": 115,
-   "resortUpdated": "Dec 18 5:03 AM MT",
+   "resortUpdated": "Dec 19 5:29 AM MT",
    "open": true,
-   "checked": "2026-12-19T12:17:40.608Z",
+   "checked": "2026-12-19T13:17:42.207Z",
    "status": "ok"
   },
   {
@@ -59,10 +59,10 @@
    "source": "Nordic Valley",
    "new24": 0,
    "new48": 0,
-   "new7d": 5.5,
+   "new7d": 3,
    "base": 4.9,
    "season": 19.95,
-   "checked": "2026-12-19T12:17:41.429Z",
+   "checked": "2026-12-19T13:17:43.236Z",
    "status": "ok"
   }
  ]
