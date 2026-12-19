@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T03:17:19.956Z",
+ "updated": "2026-12-19T05:17:24.262Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -806,36 +806,6 @@
      "desc": "Free. Lighted cottages and displays around the Municipal Building, Nov. 28 through Jan. 1.",
      "url": "https://visitogden.com/events/signature/christmas-village",
      "src": "Visit Ogden Christmas Village page and Ogden City Christmas Village page, checked Nov. 27, 2026"
-    },
-    {
-     "s": 1797555600000,
-     "e": 1797570000000,
-     "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
-     "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
-     "url": "www.TheCarriageEstablishment.com",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1797561000000,
-     "e": 1797568200000,
-     "t": "Holiday Pops Concert",
-     "loc": "Browning Center at Weber State, 3848 Harrison Blvd, Ogden, UT 84403",
-     "allDay": false,
-     "desc": "Utah Symphony’s Holiday Pops Extravaganza returns to Ogden for a night of full-chorus carols, a Broadway voice, and a sonic “Sleigh Ride.” It is the kind of December evening you tell friends about all season, the one where everyone ended up singing along, where you leaned forward when the sleigh bells started, where a carol kept humming in your head on the walk to the car.",
-     "url": "https://www.onstageogden.org/show-item/holiday-pops-2026/",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1797561000000,
-     "e": 1797567600000,
-     "t": "Utah Symphony: Holiday Pops Extravaganza - Austad",
-     "loc": "",
-     "allDay": false,
-     "desc": "",
-     "url": "",
-     "src": "Treehouse Children's Museum"
     },
     {
      "s": 1797564600000,
@@ -2781,26 +2751,6 @@
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
-    "s": 1797555600000,
-    "e": 1797570000000,
-    "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
-    "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
-    "url": "www.TheCarriageEstablishment.com",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1797561000000,
-    "e": 1797568200000,
-    "t": "Holiday Pops Concert",
-    "loc": "Browning Center at Weber State, 3848 Harrison Blvd, Ogden, UT 84403",
-    "allDay": false,
-    "desc": "Utah Symphony’s Holiday Pops Extravaganza returns to Ogden for a night of full-chorus carols, a Broadway voice, and a sonic “Sleigh Ride.” It is the kind of December evening you tell friends about all season, the one where everyone ended up singing along, where you leaned forward when the sleigh bells started, where a carol kept humming in your head on the walk to the car.",
-    "url": "https://www.onstageogden.org/show-item/holiday-pops-2026/",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
     "s": 1797595200000,
     "e": 1797606000000,
     "t": "Dinos in the Snow",
@@ -3562,16 +3512,6 @@
    }
   ],
   "treehouse": [
-   {
-    "s": 1797561000000,
-    "e": 1797567600000,
-    "t": "Utah Symphony: Holiday Pops Extravaganza - Austad",
-    "loc": "",
-    "allDay": false,
-    "desc": "",
-    "url": "",
-    "src": "Treehouse Children's Museum"
-   },
    {
     "s": 1797645600000,
     "e": 1797652800000,
