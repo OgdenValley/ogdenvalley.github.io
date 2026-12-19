@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:15:25.437Z",
+ "updated": "2026-12-19T13:30:34.860Z",
  "items": [
   {
    "t": 1797662123470,
@@ -62,13 +62,6 @@
    "src": "UDOT",
    "text": "Crash or incident: I-84. Crash, EB I-84, W of Weber Canyon Rest Area. No Lanes Blocked.",
    "kind": "crash",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797600330076,
-   "src": "UDOT road sensor",
-   "text": "SR-158 @ MP 11.5 Powder Mountain: pavement 20°F, damp. Watch for ice.",
-   "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
