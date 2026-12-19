@@ -1,8 +1,17 @@
 {
- "updated": "2026-12-19T09:45:21.115Z",
+ "updated": "2026-12-19T16:10:21.801Z",
  "weather": [],
  "fires": [],
- "city": [],
+ "city": [
+  {
+   "title": "5th St. from 652 to 784, and 5th and Madison Ave to 550 S.",
+   "link": "https://www.ogdencity.gov/AlertCenter.aspx?AID=2114",
+   "date": 1797696337000,
+   "text": "Emergency Water Shutdown",
+   "source": "Ogden City Alerts",
+   "sourceLink": "https://www.ogdencity.gov/AlertCenter.aspx"
+  }
+ ],
  "status": {
   "weather": "ok",
   "fires": "ok",
