@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:40:25.034Z",
+ "updated": "2026-12-19T22:20:22.967Z",
  "items": [
   {
    "t": 1797697060384,
@@ -28,13 +28,6 @@
    "text": "Weber County forecast: Friday moderate, voluntary action · Saturday moderate, voluntary action · Sunday moderate, voluntary action",
    "kind": "air",
    "link": "https://air.utah.gov/forecast.php?id=hv"
-  },
-  {
-   "t": 1797632275055,
-   "src": "UDOT",
-   "text": "Cleared: SR 193. Crash, EB SR-193 at US 89 (Layton). Left Lane (of 2 Lanes) Blocked, Right Shoulder Blocked.",
-   "kind": "clear",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
