@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:17:25.218Z",
+ "updated": "2026-12-19T01:17:25.924Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -806,26 +806,6 @@
      "desc": "Free. Lighted cottages and displays around the Municipal Building, Nov. 28 through Jan. 1.",
      "url": "https://visitogden.com/events/signature/christmas-village",
      "src": "Visit Ogden Christmas Village page and Ogden City Christmas Village page, checked Nov. 27, 2026"
-    },
-    {
-     "s": 1797548400000,
-     "e": 1797555600000,
-     "t": "OCA Workshop: Fabric Soft Sculpture with Alix Twiggs Wright",
-     "loc": "Monarch Studio 32, 455 25th St, Ogden UT 84401",
-     "allDay": false,
-     "desc": "Sew, stuff, and sculpt something soft! Join artist Alix Twiggs Wright for a hands-on after-school workshop where you’ll turn flat fabric into playful, three-dimensional art.\n\nDesign your own organic shape, cut it from fabric, sew it together on a sewing machine, and stuff it to bring your form to life. Whether your creation ends up curvy, lumpy, abstract, or surprisingly lifelike, it will be a one-of-a-kind soft sculpture that’s entirely your own.\n\nYou’ll learn how to plan and cut organic shapes, use a sewing machine to assemble your piece, and stuff and finish it to create a three-dimensional",
-     "url": "https://ogdencontemporaryarts-bloom.kindful.com/e/fabric-soft-sculpture-with-alix-twiggs-wright",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1797550200000,
-     "e": 1797553800000,
-     "t": "Ogden Trails Network Committee Meeting",
-     "loc": "2549 Washington Blvd., Room 710, Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Ogden Trails Network Committee Meeting",
-     "url": "",
-     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1797555600000,
@@ -2808,26 +2788,6 @@
     "allDay": true,
     "desc": "Ogden City’s Christmas Village illuminates downtown Ogden with its magnificent festive lights every year from the Saturday after Thanksgiving through January 1st.\n\nLights are turned on daily at 5 p.m. They are turned off at 10 p.m. Sunday through Thursday and at midnight on Friday and Saturday. Lights are on Christmas Eve, Christmas Day, and New Years.Enjoy the stage entertainment Monday- Saturday 6-8 pm\nSanta visits the Christmas Village Monday through Friday from 6pm to 9pm, and on Saturday from 5pm to 9pm. Starting November 28th through December 23rd.\n*Opening Day, Santa will be in his cast",
     "url": "https://www.ogdencity.com/452/Christmas-Village",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1797548400000,
-    "e": 1797555600000,
-    "t": "OCA Workshop: Fabric Soft Sculpture with Alix Twiggs Wright",
-    "loc": "Monarch Studio 32, 455 25th St, Ogden UT 84401",
-    "allDay": false,
-    "desc": "Sew, stuff, and sculpt something soft! Join artist Alix Twiggs Wright for a hands-on after-school workshop where you’ll turn flat fabric into playful, three-dimensional art.\n\nDesign your own organic shape, cut it from fabric, sew it together on a sewing machine, and stuff it to bring your form to life. Whether your creation ends up curvy, lumpy, abstract, or surprisingly lifelike, it will be a one-of-a-kind soft sculpture that’s entirely your own.\n\nYou’ll learn how to plan and cut organic shapes, use a sewing machine to assemble your piece, and stuff and finish it to create a three-dimensional",
-    "url": "https://ogdencontemporaryarts-bloom.kindful.com/e/fabric-soft-sculpture-with-alix-twiggs-wright",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1797550200000,
-    "e": 1797553800000,
-    "t": "Ogden Trails Network Committee Meeting",
-    "loc": "2549 Washington Blvd., Room 710, Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Ogden Trails Network Committee Meeting",
-    "url": "",
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
