@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:40:19.394Z",
+ "updated": "2026-12-20T20:05:22.815Z",
  "weather": [
   {
    "event": "Winter Weather Advisory",
@@ -27,7 +27,16 @@
   }
  ],
  "fires": [],
- "city": [],
+ "city": [
+  {
+   "title": "Adams Ave from 21st St and 22nd St",
+   "link": "https://www.ogdencity.gov/AlertCenter.aspx?AID=2115",
+   "date": 1797797020000,
+   "text": "Emergency Water Shutdown",
+   "source": "Ogden City Alerts",
+   "sourceLink": "https://www.ogdencity.gov/AlertCenter.aspx"
+  }
+ ],
  "status": {
   "weather": "ok",
   "fires": "ok",
