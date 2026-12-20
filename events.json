@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:17:20.953Z",
+ "updated": "2026-12-20T07:17:21.698Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -788,46 +788,6 @@
      "src": "Visit Ogden Christmas Village page and Ogden City Christmas Village page, checked Nov. 27, 2026"
     },
     {
-     "s": 1797681600000,
-     "e": 1797692400000,
-     "t": "Dinos in the Snow",
-     "loc": "Ogden Dinosaur Park, 1544 Park Blvd., Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Join us for our annual Christmas event at the Ogden Dinosaur Park! Settle in with some hot cocoa, explore our arts and crafts, enjoy twinkling lights, and get your holiday photos.",
-     "url": "https://dinosaurpark.org/dinos-in-the-snow/",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1797696000000,
-     "e": 1797728400000,
-     "t": "Radiate Vendor Markets - Christmas Market",
-     "loc": "Golden Spike Event Center, 1000 N 1200 W, Ogden, UT 84404",
-     "allDay": false,
-     "desc": "Get into the holiday spirit at the Radiate Vendor Markets Christmas Market! Shop from 70+ amazing small businesses offering handmade goods, unique gifts, holiday treats, home décor, boutique items, and so much more—all in one place!\n\n✨ FREE ENTRY for the whole family!\nBring your friends, kids, and even grandparents for a fun weekend of Christmas shopping and supporting local businesses.\n\n🎁 The first 15 guests each day will receive a FREE swag bag filled with goodies from our amazing vendors! (While supplies last.)\n\n🛍️ Come get some Christmas shopping done, discover one-of-a-kind gifts, and e",
-     "url": "",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1797703200000,
-     "e": 1797721200000,
-     "t": "Winterfest",
-     "loc": "Ogden Union Station, 2501 Wall Ave, Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Join us for some FREE family fun!\n\nWinterFest is here! Come celebrate Ogden's holiday season with games, activities, and crafts. Rumor has it, Santa's coming to town.\n\nHanukkah\nWinter Solstice\nLas Posadas\nKwanzaa\nLunar New Year\nChristmas",
-     "url": "https://www.facebook.com/events/2205779760317384",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1797710400000,
-     "e": 1797718500000,
-     "t": "Imagine Ballet Theatre Presents: The Nutcracker",
-     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Join us for the holiday tradition of Clara dancing through her meeting of the Rat King, the Snow Queen, and finally into land of the Sugarplum Fairy. Raymond Van Mason choreographed Imagine Ballet Theatre's Production of The Nutcracker in 2007, which has been in Ogden for 19 years now. The show features local community dancers, guest artists spanning the Wasatch Front, and live music from the New American Philharmonic Orchestra.\n\nAct quick, this is the last year to see the current version of the set before the new design arrives for next year's 20th anniversary!\n\nAges 3+ are welcome.",
-     "url": "https://ogdenpet.com/events/category/series/imagine-ballet-theatres-the-nutcracker-2026/peerys-egyptian-theater/",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
      "s": 1797714000000,
      "e": 1797721200000,
      "t": "Craft n Cry",
@@ -849,26 +809,6 @@
     },
     {
      "s": 1797728400000,
-     "e": 1797742800000,
-     "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
-     "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
-     "url": "www.TheCarriageEstablishment.com",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1797728400000,
-     "e": 1797736500000,
-     "t": "Imagine Ballet Theatre Presents: The Nutcracker",
-     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Join us for the holiday tradition of Clara dancing through her meeting of the Rat King, the Snow Queen, and finally into land of the Sugarplum Fairy. Raymond Van Mason choreographed Imagine Ballet Theatre's Production of The Nutcracker in 2007, which has been in Ogden for 19 years now. The show features local community dancers, guest artists spanning the Wasatch Front, and live music from the New American Philharmonic Orchestra.\n\nAct quick, this is the last year to see the current version of the set before the new design arrives for next year's 20th anniversary!\n\nAges 3+ are welcome.",
-     "url": "https://ogdenpet.com/events/category/series/imagine-ballet-theatres-the-nutcracker-2026/peerys-egyptian-theater/",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1797728400000,
      "e": 1797735600000,
      "t": "Free live music & ice cream at Z's Sweets",
      "loc": "Z's Sweets, 3920 Washington Blvd., Ogden",
@@ -876,16 +816,6 @@
      "desc": "Free shows, all ages. Every Thursday, Friday and Saturday.",
      "url": "",
      "src": "Weekly regular"
-    },
-    {
-     "s": 1797732000000,
-     "e": 1797735600000,
-     "t": "He is Born | Family Nativity Concert",
-     "loc": "Austad Auditorium, Weber State University, 3750 Harrison Blvd, Ogden, UT 84408",
-     "allDay": false,
-     "desc": "\"He is Born\" is a family-focused, Christ-centered concert experience that tells the nativity story with epic, cinematic music. Soloists play the different roles of the nativity, including: Mary, Joseph, Gabriel, Simeon, Shepherds, King Herod, and more. \"He is Born\" brings the community together to tell the nativity story in a brand new way for our kids to experience.",
-     "url": "https://www.brendanchildmusic.com/he-is-born",
-     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1797732000000,
@@ -906,16 +836,6 @@
      "desc": "Free. Every Saturday.",
      "url": "",
      "src": "Weekly regular"
-    },
-    {
-     "s": 1797733800000,
-     "e": 1797742800000,
-     "t": "A Christmas Story: The Musical",
-     "loc": "The Ziegfeld Theater, 3934 Washington Blvd., Ogden, UT 84403",
-     "allDay": false,
-     "desc": "Ralphie Parker wants just one thing for Christmas: an Official Red Ryder Carbine-Action 200-Shot Range Model Air Rifle. Based on the beloved holiday film, A Christmas Story: The Musical brings the leg lamp, the pink bunny suit, the triple-dog-dare and Ralphie's larger-than-life daydreams to the stage at The Ziegfeld Theater in a big, bright and hilarious holiday celebration. Music and lyrics by Benj Pasek and Justin Paul (Dear Evan Hansen, La La Land), book by Joseph Robinette, directed by Morgan Parry. Rated G and perfect for the whole family.\n\nPerformances: Dec. 4, 5, 7, 11, 12, 14, 17, 18, ",
-     "url": "https://www.zigarts.com/shows/christmas-story",
-     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1797786000000,
@@ -2136,6 +2056,16 @@
      "src": "Ogden Area Events (Visit Ogden)"
     },
     {
+     "s": 1800734400000,
+     "e": 1800741600000,
+     "t": "ACR Chariot Races",
+     "loc": "Golden Spike Event Center",
+     "allDay": false,
+     "desc": "Entrance is $10/person CASH ONLY\nTickets can be purchased at the Gate at the XC-Track Gates open at 12:00 PM\nFor more information, visit\nhttps://www.facebook.com/americanchariotracing",
+     "url": "https://www.facebook.com/americanchariotracing?__cft__[0]=AZgyYfaU25lyrWSt-B90vLG9MhO0qSPhEfhRdb5VbQ72C8b4LvNQgIxEPtcyIV-Ql_MnIxP2iXMAYbHXXv1J6vDF315TS4dZfBBy95E8LOfxj9hprj9dtydSAGxwRxgkWSTa&amp;__tn__=q",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
      "s": 1800738000000,
      "e": 1800745200000,
      "t": "Craft n Cry",
@@ -2144,6 +2074,16 @@
      "desc": "Bring a craft project and chat with other creatives. Free, every Saturday.",
      "url": "",
      "src": "Weekly regular"
+    },
+    {
+     "s": 1800748800000,
+     "e": 1800763200000,
+     "t": "Dayshift - The 30+ Daytime Party",
+     "loc": "The Monarch, 455 25th St, Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Dayshift is the daytime party built for the 30+ crowd, and it lands at The Monarch on Saturday, January 23. Doors at 5pm, done by 9pm, so you get a full night out and still make it home at a reasonable hour. Expect throwbacks, an open floor, and a room full of people who stopped pretending they enjoy 2am. Advance tickets are $25.",
+     "url": "https://www.locomotivelive.com/shop/dayshift-january-23rd-the-monarch-ogden",
+     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1800752400000,
@@ -2166,6 +2106,16 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1800757800000,
+     "e": 1800763200000,
+     "t": "Chamber Orchestra Ogden's Red Dress Concert",
+     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Join us for Chamber Orchestra Ogden's Red Dress Concert! Veteran/Military & students are free. Centro Hispanic voucher deals available. Please visit the Box Office with your applicable ID/voucher to claim.\n\nAges 8+ are welcome.",
+     "url": "https://ogdenpet.com/events/category/series/chamber-orchestra-ogden-2026-2027-season/peerys-egyptian-theater/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
      "s": 1800925200000,
      "e": 1800932400000,
      "t": "Mystic Mondays: tarot readings",
@@ -2178,12 +2128,12 @@
     {
      "s": 1800930600000,
      "e": 1800937800000,
-     "t": "ONOG: BYU Ballroom Dance Company - Austad",
-     "loc": "",
+     "t": "BYU Ballroom Dance Co",
+     "loc": "Browning Center at Weber State, 3848 Harrison Blvd, Ogden, UT 84403",
      "allDay": false,
-     "desc": "",
-     "url": "",
-     "src": "Treehouse Children's Museum"
+     "desc": "BYU brings its ballroom dance program to Ogden for a Monday night of spectacle, color, and motion that shines all the way to the back row. Thirty-two dancers move as one across the stage, and the whole show runs at the pace and scale of an international tour.",
+     "url": "https://www.onstageogden.org/show-item/byu-ballroom-dance-2027/",
+     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1800934200000,
@@ -2196,6 +2146,16 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1800995400000,
+     "e": 1800999000000,
+     "t": "Gentle Movements",
+     "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "This vibrant low-impact class combines gentle yoga, strength and stretch, guided dance, and meditation. Presented as a combined approach, selected activities help the body with balance, dexterity, strength, and circulation.",
+     "url": "https://weberpl.events.mylibrary.digital/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
      "s": 1801006200000,
      "e": 1801009800000,
      "t": "Honor Band - Austad",
@@ -2206,6 +2166,16 @@
      "src": "Treehouse Children's Museum"
     },
     {
+     "s": 1801099800000,
+     "e": 1801103400000,
+     "t": "Yoga",
+     "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Our certified instructor will provide an invigorating workout and help improve mental wellness. This low-impact activity promotes relaxation and helps reduce stress. Don’t forget your yoga mat!",
+     "url": "https://weberpl.events.mylibrary.digital/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
      "s": 1801107000000,
      "e": 1801119600000,
      "t": "Country Dancing",
@@ -2214,6 +2184,16 @@
      "desc": "Swing and line dancing, lessons 8:30-9 p.m., $6, all ages. Every Monday, Wednesday and Thursday.",
      "url": "",
      "src": "Weekly regular"
+    },
+    {
+     "s": 1801179000000,
+     "e": 1801182600000,
+     "t": "Ogden City Landmarks Commission",
+     "loc": "2549 Washington Blvd., City Council Chambers, Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Ogden City Landmarks Commission",
+     "url": "http://www.ogdencity.com/index.php?module=ibcms&fxn=plan.main",
+     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1801184400000,
@@ -2266,6 +2246,36 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1801276200000,
+     "e": 1801283400000,
+     "t": "Carlos Y Charlos",
+     "loc": "The Monarch, 455 25th Street, Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Carlos y Charlos brings border music to Ogden the way it was meant to be played: a small ensemble, bajo sexto and diatonic acordeón up front, polkas and rancheras built for moving feet on Friday nights. This is a Los Angeles trio with a direct line to the giants of Norteño. Los Alegres de Terán, Carlos y José, Santiago Jiménez Sr., Narciso Martínez. They don’t treat the songbook como un museo. They treat it como casa.",
+     "url": "https://www.onstageogden.org/show-item/carlos-y-charlos/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1801328400000,
+     "e": 1801364400000,
+     "t": "Crystal Festival - Ogden",
+     "loc": "The Monarch, 455 25th Street, Ogden, UT 84401",
+     "allDay": false,
+     "desc": "The Crystal Festival is a rock, mineral, gem, fossil and crystal show featuring a diverse group of vendors with the highest quality rocks, minerals, gems, crystals, fossils and more. Fun for the whole family, with a kids corner, Geology Walk and Scavenger Hunt, microscope lab and coloring tables. Come shop thousands of new minerals, gems, and crystals straight from Brazil. Free admission, free parking, family friendly.",
+     "url": "https://www.CrystalFestival.org",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1801339200000,
+     "e": 1801346400000,
+     "t": "ACR Chariot Races",
+     "loc": "Golden Spike Event Center",
+     "allDay": false,
+     "desc": "Entrance is $10/person CASH ONLY\nTickets can be purchased at the Gate at the XC-Track Gates open at 12:00 PM\nFor more information, visit\nhttps://www.facebook.com/americanchariotracing",
+     "url": "https://www.facebook.com/americanchariotracing?__cft__[0]=AZgyYfaU25lyrWSt-B90vLG9MhO0qSPhEfhRdb5VbQ72C8b4LvNQgIxEPtcyIV-Ql_MnIxP2iXMAYbHXXv1J6vDF315TS4dZfBBy95E8LOfxj9hprj9dtydSAGxwRxgkWSTa&amp;__tn__=q",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
      "s": 1801342800000,
      "e": 1801350000000,
      "t": "Craft n Cry",
@@ -2294,6 +2304,16 @@
      "desc": "Free. Every Saturday.",
      "url": "",
      "src": "Weekly regular"
+    },
+    {
+     "s": 1801414800000,
+     "e": 1801450800000,
+     "t": "Crystal Festival - Ogden",
+     "loc": "The Monarch, 455 25th Street, Ogden, UT 84401",
+     "allDay": false,
+     "desc": "The Crystal Festival is a rock, mineral, gem, fossil and crystal show featuring a diverse group of vendors with the highest quality rocks, minerals, gems, crystals, fossils and more. Fun for the whole family, with a kids corner, Geology Walk and Scavenger Hunt, microscope lab and coloring tables. Come shop thousands of new minerals, gems, and crystals straight from Brazil. Free admission, free parking, family friendly.",
+     "url": "https://www.CrystalFestival.org",
+     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1801530000000,
@@ -2608,86 +2628,6 @@
     "allDay": true,
     "desc": "Ogden City’s Christmas Village illuminates downtown Ogden with its magnificent festive lights every year from the Saturday after Thanksgiving through January 1st.\n\nLights are turned on daily at 5 p.m. They are turned off at 10 p.m. Sunday through Thursday and at midnight on Friday and Saturday. Lights are on Christmas Eve, Christmas Day, and New Years.Enjoy the stage entertainment Monday- Saturday 6-8 pm\nSanta visits the Christmas Village Monday through Friday from 6pm to 9pm, and on Saturday from 5pm to 9pm. Starting November 28th through December 23rd.\n*Opening Day, Santa will be in his cast",
     "url": "https://www.ogdencity.com/452/Christmas-Village",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1797681600000,
-    "e": 1797692400000,
-    "t": "Dinos in the Snow",
-    "loc": "Ogden Dinosaur Park, 1544 Park Blvd., Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Join us for our annual Christmas event at the Ogden Dinosaur Park! Settle in with some hot cocoa, explore our arts and crafts, enjoy twinkling lights, and get your holiday photos.",
-    "url": "https://dinosaurpark.org/dinos-in-the-snow/",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1797696000000,
-    "e": 1797728400000,
-    "t": "Radiate Vendor Markets - Christmas Market",
-    "loc": "Golden Spike Event Center, 1000 N 1200 W, Ogden, UT 84404",
-    "allDay": false,
-    "desc": "Get into the holiday spirit at the Radiate Vendor Markets Christmas Market! Shop from 70+ amazing small businesses offering handmade goods, unique gifts, holiday treats, home décor, boutique items, and so much more—all in one place!\n\n✨ FREE ENTRY for the whole family!\nBring your friends, kids, and even grandparents for a fun weekend of Christmas shopping and supporting local businesses.\n\n🎁 The first 15 guests each day will receive a FREE swag bag filled with goodies from our amazing vendors! (While supplies last.)\n\n🛍️ Come get some Christmas shopping done, discover one-of-a-kind gifts, and e",
-    "url": "",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1797703200000,
-    "e": 1797721200000,
-    "t": "Winterfest",
-    "loc": "Ogden Union Station, 2501 Wall Ave, Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Join us for some FREE family fun!\n\nWinterFest is here! Come celebrate Ogden's holiday season with games, activities, and crafts. Rumor has it, Santa's coming to town.\n\nHanukkah\nWinter Solstice\nLas Posadas\nKwanzaa\nLunar New Year\nChristmas",
-    "url": "https://www.facebook.com/events/2205779760317384",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1797710400000,
-    "e": 1797718500000,
-    "t": "Imagine Ballet Theatre Presents: The Nutcracker",
-    "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Join us for the holiday tradition of Clara dancing through her meeting of the Rat King, the Snow Queen, and finally into land of the Sugarplum Fairy. Raymond Van Mason choreographed Imagine Ballet Theatre's Production of The Nutcracker in 2007, which has been in Ogden for 19 years now. The show features local community dancers, guest artists spanning the Wasatch Front, and live music from the New American Philharmonic Orchestra.\n\nAct quick, this is the last year to see the current version of the set before the new design arrives for next year's 20th anniversary!\n\nAges 3+ are welcome.",
-    "url": "https://ogdenpet.com/events/category/series/imagine-ballet-theatres-the-nutcracker-2026/peerys-egyptian-theater/",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1797728400000,
-    "e": 1797742800000,
-    "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
-    "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
-    "url": "www.TheCarriageEstablishment.com",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1797728400000,
-    "e": 1797736500000,
-    "t": "Imagine Ballet Theatre Presents: The Nutcracker",
-    "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Join us for the holiday tradition of Clara dancing through her meeting of the Rat King, the Snow Queen, and finally into land of the Sugarplum Fairy. Raymond Van Mason choreographed Imagine Ballet Theatre's Production of The Nutcracker in 2007, which has been in Ogden for 19 years now. The show features local community dancers, guest artists spanning the Wasatch Front, and live music from the New American Philharmonic Orchestra.\n\nAct quick, this is the last year to see the current version of the set before the new design arrives for next year's 20th anniversary!\n\nAges 3+ are welcome.",
-    "url": "https://ogdenpet.com/events/category/series/imagine-ballet-theatres-the-nutcracker-2026/peerys-egyptian-theater/",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1797732000000,
-    "e": 1797735600000,
-    "t": "He is Born | Family Nativity Concert",
-    "loc": "Austad Auditorium, Weber State University, 3750 Harrison Blvd, Ogden, UT 84408",
-    "allDay": false,
-    "desc": "\"He is Born\" is a family-focused, Christ-centered concert experience that tells the nativity story with epic, cinematic music. Soloists play the different roles of the nativity, including: Mary, Joseph, Gabriel, Simeon, Shepherds, King Herod, and more. \"He is Born\" brings the community together to tell the nativity story in a brand new way for our kids to experience.",
-    "url": "https://www.brendanchildmusic.com/he-is-born",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1797733800000,
-    "e": 1797742800000,
-    "t": "A Christmas Story: The Musical",
-    "loc": "The Ziegfeld Theater, 3934 Washington Blvd., Ogden, UT 84403",
-    "allDay": false,
-    "desc": "Ralphie Parker wants just one thing for Christmas: an Official Red Ryder Carbine-Action 200-Shot Range Model Air Rifle. Based on the beloved holiday film, A Christmas Story: The Musical brings the leg lamp, the pink bunny suit, the triple-dog-dare and Ralphie's larger-than-life daydreams to the stage at The Ziegfeld Theater in a big, bright and hilarious holiday celebration. Music and lyrics by Benj Pasek and Justin Paul (Dear Evan Hansen, La La Land), book by Joseph Robinette, directed by Morgan Parry. Rated G and perfect for the whole family.\n\nPerformances: Dec. 4, 5, 7, 11, 12, 14, 17, 18, ",
-    "url": "https://www.zigarts.com/shows/christmas-story",
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
@@ -3298,6 +3238,136 @@
     "allDay": false,
     "desc": "Largest selection of America's premium brands\n\nSpecial interest rates for show buyers\n\nMaximum value for your trade\n\nExclusive show offers\n\nShow is free",
     "url": "https://www.bluecompassrv.com/locations/utah/ogden",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1800734400000,
+    "e": 1800741600000,
+    "t": "ACR Chariot Races",
+    "loc": "Golden Spike Event Center",
+    "allDay": false,
+    "desc": "Entrance is $10/person CASH ONLY\nTickets can be purchased at the Gate at the XC-Track Gates open at 12:00 PM\nFor more information, visit\nhttps://www.facebook.com/americanchariotracing",
+    "url": "https://www.facebook.com/americanchariotracing?__cft__[0]=AZgyYfaU25lyrWSt-B90vLG9MhO0qSPhEfhRdb5VbQ72C8b4LvNQgIxEPtcyIV-Ql_MnIxP2iXMAYbHXXv1J6vDF315TS4dZfBBy95E8LOfxj9hprj9dtydSAGxwRxgkWSTa&amp;__tn__=q",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1800748800000,
+    "e": 1800763200000,
+    "t": "Dayshift - The 30+ Daytime Party",
+    "loc": "The Monarch, 455 25th St, Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Dayshift is the daytime party built for the 30+ crowd, and it lands at The Monarch on Saturday, January 23. Doors at 5pm, done by 9pm, so you get a full night out and still make it home at a reasonable hour. Expect throwbacks, an open floor, and a room full of people who stopped pretending they enjoy 2am. Advance tickets are $25.",
+    "url": "https://www.locomotivelive.com/shop/dayshift-january-23rd-the-monarch-ogden",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1800757800000,
+    "e": 1800763200000,
+    "t": "Chamber Orchestra Ogden's Red Dress Concert",
+    "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Join us for Chamber Orchestra Ogden's Red Dress Concert! Veteran/Military & students are free. Centro Hispanic voucher deals available. Please visit the Box Office with your applicable ID/voucher to claim.\n\nAges 8+ are welcome.",
+    "url": "https://ogdenpet.com/events/category/series/chamber-orchestra-ogden-2026-2027-season/peerys-egyptian-theater/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1800930600000,
+    "e": 1800937800000,
+    "t": "BYU Ballroom Dance Co",
+    "loc": "Browning Center at Weber State, 3848 Harrison Blvd, Ogden, UT 84403",
+    "allDay": false,
+    "desc": "BYU brings its ballroom dance program to Ogden for a Monday night of spectacle, color, and motion that shines all the way to the back row. Thirty-two dancers move as one across the stage, and the whole show runs at the pace and scale of an international tour.",
+    "url": "https://www.onstageogden.org/show-item/byu-ballroom-dance-2027/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1800995400000,
+    "e": 1800999000000,
+    "t": "Gentle Movements",
+    "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "This vibrant low-impact class combines gentle yoga, strength and stretch, guided dance, and meditation. Presented as a combined approach, selected activities help the body with balance, dexterity, strength, and circulation.",
+    "url": "https://weberpl.events.mylibrary.digital/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1801099800000,
+    "e": 1801103400000,
+    "t": "Yoga",
+    "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Our certified instructor will provide an invigorating workout and help improve mental wellness. This low-impact activity promotes relaxation and helps reduce stress. Don’t forget your yoga mat!",
+    "url": "https://weberpl.events.mylibrary.digital/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1801179000000,
+    "e": 1801182600000,
+    "t": "Ogden City Landmarks Commission",
+    "loc": "2549 Washington Blvd., City Council Chambers, Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Ogden City Landmarks Commission",
+    "url": "http://www.ogdencity.com/index.php?module=ibcms&fxn=plan.main",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1801276200000,
+    "e": 1801283400000,
+    "t": "Carlos Y Charlos",
+    "loc": "The Monarch, 455 25th Street, Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Carlos y Charlos brings border music to Ogden the way it was meant to be played: a small ensemble, bajo sexto and diatonic acordeón up front, polkas and rancheras built for moving feet on Friday nights. This is a Los Angeles trio with a direct line to the giants of Norteño. Los Alegres de Terán, Carlos y José, Santiago Jiménez Sr., Narciso Martínez. They don’t treat the songbook como un museo. They treat it como casa.",
+    "url": "https://www.onstageogden.org/show-item/carlos-y-charlos/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1801328400000,
+    "e": 1801364400000,
+    "t": "Crystal Festival - Ogden",
+    "loc": "The Monarch, 455 25th Street, Ogden, UT 84401",
+    "allDay": false,
+    "desc": "The Crystal Festival is a rock, mineral, gem, fossil and crystal show featuring a diverse group of vendors with the highest quality rocks, minerals, gems, crystals, fossils and more. Fun for the whole family, with a kids corner, Geology Walk and Scavenger Hunt, microscope lab and coloring tables. Come shop thousands of new minerals, gems, and crystals straight from Brazil. Free admission, free parking, family friendly.",
+    "url": "https://www.CrystalFestival.org",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1801328400000,
+    "e": 1801364400000,
+    "t": "Crystal Festival - Ogden",
+    "loc": "The Monarch, 455 25th Street, Ogden, UT 84401",
+    "allDay": false,
+    "desc": "The Crystal Festival is a rock, mineral, gem, fossil and crystal show featuring a diverse group of vendors with the highest quality rocks, minerals, gems, crystals, fossils and more. Fun for the whole family, with a kids corner, Geology Walk and Scavenger Hunt, microscope lab and coloring tables. Come shop thousands of new minerals, gems, and crystals straight from Brazil. Free admission, free parking, family friendly.",
+    "url": "https://www.CrystalFestival.org",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1801339200000,
+    "e": 1801346400000,
+    "t": "ACR Chariot Races",
+    "loc": "Golden Spike Event Center",
+    "allDay": false,
+    "desc": "Entrance is $10/person CASH ONLY\nTickets can be purchased at the Gate at the XC-Track Gates open at 12:00 PM\nFor more information, visit\nhttps://www.facebook.com/americanchariotracing",
+    "url": "https://www.facebook.com/americanchariotracing?__cft__[0]=AZgyYfaU25lyrWSt-B90vLG9MhO0qSPhEfhRdb5VbQ72C8b4LvNQgIxEPtcyIV-Ql_MnIxP2iXMAYbHXXv1J6vDF315TS4dZfBBy95E8LOfxj9hprj9dtydSAGxwRxgkWSTa&amp;__tn__=q",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1801414800000,
+    "e": 1801450800000,
+    "t": "Crystal Festival - Ogden",
+    "loc": "The Monarch, 455 25th Street, Ogden, UT 84401",
+    "allDay": false,
+    "desc": "The Crystal Festival is a rock, mineral, gem, fossil and crystal show featuring a diverse group of vendors with the highest quality rocks, minerals, gems, crystals, fossils and more. Fun for the whole family, with a kids corner, Geology Walk and Scavenger Hunt, microscope lab and coloring tables. Come shop thousands of new minerals, gems, and crystals straight from Brazil. Free admission, free parking, family friendly.",
+    "url": "https://www.CrystalFestival.org",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1801414800000,
+    "e": 1801450800000,
+    "t": "Crystal Festival - Ogden",
+    "loc": "The Monarch, 455 25th Street, Ogden, UT 84401",
+    "allDay": false,
+    "desc": "The Crystal Festival is a rock, mineral, gem, fossil and crystal show featuring a diverse group of vendors with the highest quality rocks, minerals, gems, crystals, fossils and more. Fun for the whole family, with a kids corner, Geology Walk and Scavenger Hunt, microscope lab and coloring tables. Come shop thousands of new minerals, gems, and crystals straight from Brazil. Free admission, free parking, family friendly.",
+    "url": "https://www.CrystalFestival.org",
     "src": "Ogden Area Events (Visit Ogden)"
    }
   ],

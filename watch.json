@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-20T06:17:34.899Z",
+ "updated": "2026-12-20T07:17:34.084Z",
  "needed": true,
  "since": "2026-11-10T23:20:28.151Z",
  "reasons": [
   {
    "kind": "snow",
-   "key": "snow:2026-12-20,2026-12-21,2026-12-22,2026-12-24,2026-12-25",
-   "text": "Snow is in the Valley forecast for Sunday, Monday, Tuesday, Thursday, Friday."
+   "key": "snow:2026-12-20,2026-12-21,2026-12-22,2026-12-24,2026-12-25,2026-12-26",
+   "text": "Snow is in the Valley forecast for Sunday, Monday, Tuesday, Thursday, Friday, Saturday."
   },
   {
    "kind": "freeze",
    "key": "freeze:2026-12-21,2026-12-22,2026-12-23,2026-12-24,2026-12-25",
-   "text": "Hard freeze: lows of 25° or colder on 5 nights, as cold as 5° Wednesday night."
+   "text": "Hard freeze: lows of 25° or colder on 5 nights, as cold as 7° Tuesday night."
   },
   {
    "kind": "wet",
    "key": "wet:2026-12-20",
-   "text": "Two wet days in a row: Sunday 99% and Monday 99%."
+   "text": "Two wet days in a row: Sunday 95% and Monday 96%."
   }
  ],
- "forecastIssued": "2026-12-20T05:56:40+00:00",
+ "forecastIssued": "2026-12-20T06:31:04+00:00",
  "draft": {
-  "made": "2026-12-19T19:17:34.076Z",
-  "why": "New reason for a briefing: Snow is in the Valley forecast for Sunday, Monday, Tuesday, Thursday, Friday.",
+  "made": "2026-12-20T07:17:34.084Z",
+  "why": "New reason for a briefing: Snow is in the Valley forecast for Sunday, Monday, Tuesday, Thursday, Friday, Saturday.",
   "image": "weather-draft.png",
-  "forecastIssued": "2026-12-19T18:31:24+00:00"
+  "forecastIssued": "2026-12-20T06:31:04+00:00"
  }
 }
