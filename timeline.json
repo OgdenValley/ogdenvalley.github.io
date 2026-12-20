@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:17:33.740Z",
+ "updated": "2026-12-20T16:20:36.637Z",
  "items": [
   {
    "t": 1797783453740,
@@ -38,13 +38,6 @@
   },
   {
    "t": 1797722264009,
-   "src": "Utah Air Quality",
-   "text": "Weber County forecast: Saturday moderate, voluntary action · Sunday moderate, voluntary action · Monday good",
-   "kind": "air",
-   "link": "https://air.utah.gov/forecast.php?id=hv"
-  },
-  {
-   "t": 1797697060384,
    "src": "Utah Air Quality",
    "text": "Weber County forecast: Saturday moderate, voluntary action · Sunday moderate, voluntary action · Monday good",
    "kind": "air",
