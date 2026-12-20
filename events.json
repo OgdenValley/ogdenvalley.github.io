@@ -1,19 +1,9 @@
 {
- "updated": "2026-12-20T04:17:23.294Z",
+ "updated": "2026-12-20T05:17:20.953Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
    "events": [
-    {
-     "s": 1797710400000,
-     "e": 1797724800000,
-     "t": "Charity Event",
-     "loc": "Huntsville Town, UT",
-     "allDay": false,
-     "desc": "",
-     "url": "https://huntsvilleutah.gov/upcoming-events",
-     "src": "Huntsville Town"
-    },
     {
      "s": 1797710400000,
      "e": 1797717600000,
@@ -796,26 +786,6 @@
      "desc": "Free. Lighted cottages and displays around the Municipal Building, Nov. 28 through Jan. 1.",
      "url": "https://visitogden.com/events/signature/christmas-village",
      "src": "Visit Ogden Christmas Village page and Ogden City Christmas Village page, checked Nov. 27, 2026"
-    },
-    {
-     "s": 1797642000000,
-     "e": 1797656400000,
-     "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
-     "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
-     "url": "www.TheCarriageEstablishment.com",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1797647400000,
-     "e": 1797656400000,
-     "t": "A Christmas Story: The Musical",
-     "loc": "The Ziegfeld Theater, 3934 Washington Blvd., Ogden, UT 84403",
-     "allDay": false,
-     "desc": "Ralphie Parker wants just one thing for Christmas: an Official Red Ryder Carbine-Action 200-Shot Range Model Air Rifle. Based on the beloved holiday film, A Christmas Story: The Musical brings the leg lamp, the pink bunny suit, the triple-dog-dare and Ralphie's larger-than-life daydreams to the stage at The Ziegfeld Theater in a big, bright and hilarious holiday celebration. Music and lyrics by Benj Pasek and Justin Paul (Dear Evan Hansen, La La Land), book by Joseph Robinette, directed by Morgan Parry. Rated G and perfect for the whole family.\n\nPerformances: Dec. 4, 5, 7, 11, 12, 14, 17, 18, ",
-     "url": "https://www.zigarts.com/shows/christmas-story",
-     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1797681600000,
@@ -2641,26 +2611,6 @@
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
-    "s": 1797642000000,
-    "e": 1797656400000,
-    "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
-    "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
-    "url": "www.TheCarriageEstablishment.com",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1797647400000,
-    "e": 1797656400000,
-    "t": "A Christmas Story: The Musical",
-    "loc": "The Ziegfeld Theater, 3934 Washington Blvd., Ogden, UT 84403",
-    "allDay": false,
-    "desc": "Ralphie Parker wants just one thing for Christmas: an Official Red Ryder Carbine-Action 200-Shot Range Model Air Rifle. Based on the beloved holiday film, A Christmas Story: The Musical brings the leg lamp, the pink bunny suit, the triple-dog-dare and Ralphie's larger-than-life daydreams to the stage at The Ziegfeld Theater in a big, bright and hilarious holiday celebration. Music and lyrics by Benj Pasek and Justin Paul (Dear Evan Hansen, La La Land), book by Joseph Robinette, directed by Morgan Parry. Rated G and perfect for the whole family.\n\nPerformances: Dec. 4, 5, 7, 11, 12, 14, 17, 18, ",
-    "url": "https://www.zigarts.com/shows/christmas-story",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
     "s": 1797681600000,
     "e": 1797692400000,
     "t": "Dinos in the Snow",
@@ -3454,16 +3404,6 @@
    }
   ],
   "huntsville": [
-   {
-    "s": 1797710400000,
-    "e": 1797724800000,
-    "t": "Charity Event",
-    "loc": "Huntsville Town, UT",
-    "allDay": false,
-    "desc": "",
-    "url": "https://huntsvilleutah.gov/upcoming-events",
-    "src": "Huntsville Town"
-   },
    {
     "s": 1809151200000,
     "e": 1809324000000,
