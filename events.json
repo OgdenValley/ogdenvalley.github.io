@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:17:20.138Z",
+ "updated": "2026-12-20T23:17:20.731Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -776,16 +776,6 @@
      "desc": "Free. Lighted cottages and displays around the Municipal Building, Nov. 28 through Jan. 1.",
      "url": "https://visitogden.com/events/signature/christmas-village",
      "src": "Visit Ogden Christmas Village page and Ogden City Christmas Village page, checked Nov. 27, 2026"
-    },
-    {
-     "s": 1797714000000,
-     "e": 1797721200000,
-     "t": "Craft n Cry",
-     "loc": "Kaffe Mercantile, 1221 26th St., Ogden",
-     "allDay": false,
-     "desc": "Bring a craft project and chat with other creatives. Free, every Saturday.",
-     "url": "",
-     "src": "Weekly regular"
     },
     {
      "s": 1797717600000,
