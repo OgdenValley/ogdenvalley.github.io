@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:45:20.744Z",
+ "updated": "2026-12-20T16:50:19.276Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797785015000,
+   "updated": 1797785315000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797785015000,
+   "updated": 1797785315000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797785015000,
+   "updated": 1797785315000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -132,14 +132,6 @@
    "updated": 1797755110000
   },
   {
-   "id": "337",
-   "road": "I-84 SR-167 at Mountain Green to Morgan",
-   "cond": "Dry",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1797755109000
-  },
-  {
    "id": "338",
    "road": "I-84 Uintah Jct to Jct SR-167 at Mountain Green",
    "cond": "Dry",
@@ -150,6 +142,14 @@
   {
    "id": "426",
    "road": "I-84 I-15 Jct at Riverdale to SR-89",
+   "cond": "Dry",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1797755109000
+  },
+  {
+   "id": "337",
+   "road": "I-84 SR-167 at Mountain Green to Morgan",
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
@@ -285,7 +285,7 @@
    "name": "I-84 Whites Valley",
    "road": "I-84 Blue Creek Summit to Tremonton",
    "elev": 5295,
-   "surface": 35,
+   "surface": 36,
    "status": "Dry",
    "air": 34,
    "closures": [],
@@ -297,7 +297,7 @@
    "elev": 9000,
    "surface": null,
    "status": "",
-   "air": 34,
+   "air": 35,
    "closures": [],
    "seasonal": ""
   },
