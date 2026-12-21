@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:45:26.563Z",
+ "updated": "2026-12-21T21:50:36.436Z",
  "items": [
   {
    "t": 1797888030596,
@@ -465,7 +465,25 @@
    "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (NB)#444": "Unknown · Unknown",
    "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB)#457": "Unknown · Unknown",
    "US-89 (I-84 Uintah Junction to WB/BE County Line) (NB)#459": "Unknown · Unknown",
-   "US-89 (SR-193 Layton to I-84 Uintah Junction) (SB)#464": "Unknown · Unknown"
+   "US-89 (SR-193 Layton to I-84 Uintah Junction) (SB)#464": "Unknown · Unknown",
+   "I-84 (I-15 Riverdale to US-89 Uintah Junction) (EB)#492": "Dry · None",
+   "US-89 (I-84 Uintah Junction to WB/BE County Line) (SB)#499": "Unknown · Unknown",
+   "US-89 (I-15 Farmington to SR-193 Layton) (SB)#502": "Unknown · Unknown",
+   "SR-39 (SR-203 Harrison Blvd to SR-167 Trappers Loop) (EB)#543": "Unknown · Unknown",
+   "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (SB)#555": "Unknown · Unknown",
+   "I-84 (SR-167 Mountain Green to SR-66 Morgan) (WB)#556": "Unknown · Unknown",
+   "I-84 (I-15 Riverdale to US-89 Uintah Junction) (WB)#560": "Dry · None",
+   "US-89 (I-15 Farmington to SR-193 Layton) (NB)#579": "Unknown · Unknown",
+   "US-89 (SR-193 Layton to I-84 Uintah Junction) (NB)#593": "Unknown · Unknown",
+   "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (NB)#624": "Unknown · Unknown",
+   "I-84 (US-89 Uintah Junction to SR-167 Mountain Green) (EB)#626": "Unknown · Unknown",
+   "SR-158 (SR-39 Pineview Dam to Powder Mountain) (NB)#656": "Unknown · Unknown",
+   "I-84 (US-89 Uintah Junction to SR-167 Mountain Green) (WB)#663": "Unknown · Unknown",
+   "I-84 (SR-167 Mountain Green to SR-66 Morgan) (EB)#669": "Unknown · Unknown",
+   "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (SB)#677": "Unknown · Unknown",
+   "SR-226 (SR-167 Trappers Loop to Snowbasin) (EB)#687": "Unknown · Unknown",
+   "SR-39 (SR-203 Harrison Blvd to SR-167 Trappers Loop) (WB)#691": "Unknown · Unknown",
+   "SR-226 (SR-167 Trappers Loop to Snowbasin) (WB)#696": "Unknown · Unknown"
   },
   "pass": {},
   "ice": {
