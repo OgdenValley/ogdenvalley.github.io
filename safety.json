@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-21T00:10:23.310Z",
+ "updated": "2026-12-21T05:05:42.899Z",
  "weather": [
   {
    "event": "Winter Weather Advisory",
    "severity": "Moderate",
-   "headline": "Winter Weather Advisory issued December 20 at 12:37PM MST until December 21 at 2:00PM MST by NWS Salt Lake City UT",
+   "headline": "Winter Weather Advisory issued December 20 at 10:02PM MST until December 21 at 2:00PM MST by NWS Salt Lake City UT",
    "area": "Tooele and Rush Valleys; Northern Wasatch Front; Salt Lake Valley; Utah Valley",
    "starts": "2026-12-21T05:00:00-07:00",
    "ends": "2026-12-21T14:00:00-07:00",
-   "text": "* WHAT...Snow expected. Total snow accumulations of one to two inches\nfor valley floors and up to four inches on the benches through\nMonday afternoon.\n\n* WHERE...Northern Wasatch Front, Salt Lake Valley, Tooele and Rush\nValleys, and Utah Valley.\n\n* WHEN...From 5 AM to 2 PM MST Monday.\n\n* IMPACTS...Moderate to heavy snow and blowing snow may reduce\nvisibilities to or below 1/4 miles, resulting in travel\ndifficulties for the Monday morning commute.\n\n* ADDITIONAL DETAILS...A band of moderate to heavy snow with a strong\ncold front will strengthen as it moves into the Wasatch Front and\nTooele Valley, most likely during the Monday morning commute. Given\nmild temperatures ahead of the front, snow may not immediately\nstick to valley roadways but the combination of snow and wind will\nsignificantly reduce visibility, causing travel impacts. After a\nlull in precipitation Monday evening and overnigh",
+   "text": "* WHAT...Snow expected. Total snow accumulations of one to two inches\nfor valley floors and up to five inches on the benches through\nMonday afternoon.\n\n* WHERE...Northern Wasatch Front, Salt Lake Valley, Tooele and Rush\nValleys, and Utah Valley.\n\n* WHEN...From 5 AM to 2 PM MST Monday.\n\n* IMPACTS...Moderate to heavy snow and blowing snow may reduce\nvisibilities to or below 1/4 miles, resulting in travel\ndifficulties for the Monday morning commute.\n\n* ADDITIONAL DETAILS...A band of moderate to heavy snow with a strong\ncold front will strengthen as it moves into the Wasatch Front and\nTooele Valley during the Monday morning commute. Given mild\ntemperatures ahead of the front, snow may not immediately stick to\nvalley roadways but the combination of snow and wind will\nsignificantly reduce visibility, causing travel impacts. After a\nlull in precipitation Monday evening and overnight, additional",
    "instruction": "Slow down and use caution while traveling. For winter road conditions\nfrom the Utah Department of Transportation, visit\nhttp://www.udottraffic.utah.gov.\n\nBe prepared for slippery roads. Slow down and use caution while\ndriving. If you are going outside, watch your first few steps taken\non stairs, sidewalks, and driveways. These surfaces could be icy and\nslippery, increasing your risk of a fall and injury.\n\nFor graphical depictions of the snowfall forecast, including Official\nNWS Forecast, High En",
    "link": "https://forecast.weather.gov/MapClick.php?lat=41.3013&lon=-111.8219",
    "source": "National Weather Service"
@@ -16,11 +16,11 @@
   {
    "event": "Winter Weather Advisory",
    "severity": "Moderate",
-   "headline": "Winter Weather Advisory issued December 20 at 12:37PM MST until December 21 at 5:00PM MST by NWS Salt Lake City UT",
+   "headline": "Winter Weather Advisory issued December 20 at 10:02PM MST until December 21 at 5:00PM MST by NWS Salt Lake City UT",
    "area": "Wasatch Back; Wasatch Mountains I-80 North; Wasatch Mountains South of I-80; Western Uinta Mountains",
    "starts": "2026-12-21T05:00:00-07:00",
    "ends": "2026-12-21T17:00:00-07:00",
-   "text": "* WHAT...Snow expected. Snow accumulations of 4 to 8 inches for the\nmountains through Monday afternoon with locally higher amounts in\nthe Upper Cottonwoods. Snow accumulations of 2 to 5 inches for the\nWasatch Back through Monday afternoon.\n\n* WHERE...The Wasatch Mountains, Wasatch Back, and Western Uinta\nMountains.\n\n* WHEN...From 5 AM to 5 PM MST Monday.\n\n* IMPACTS...Moderate to heavy snow and blowing snow may reduce\nvisibilities to or below 1/4 miles, resulting in travel\ndifficulties for the Monday morning commute.\n\n* ADDITIONAL DETAILS...A band of moderate to heavy snow with a strong\ncold front will strengthen as it moves across northern Utah, most\nlikely during the Monday morning commute. The combination of heavy\nsnow and blowing snow will reduce visibilities to 1/4 mile or less,\nwith snow on the roads making travel hazardous. After a lull in\nprecipitation Monday evening into Monday n",
+   "text": "* WHAT...Snow expected. Snow accumulations of 5 to 10 inches for the\nmountains through Monday afternoon with locally higher amounts in\nthe Upper Cottonwoods. Snow accumulations of 3 to 6 inches for the\nWasatch Back through Monday afternoon.\n\n* WHERE...The Wasatch Mountains, Wasatch Back, and Western Uinta\nMountains.\n\n* WHEN...From 5 AM to 5 PM MST Monday.\n\n* IMPACTS...Moderate to heavy snow and blowing snow may reduce\nvisibilities to or below 1/4 miles, resulting in travel\ndifficulties for the Monday morning commute.\n\n* ADDITIONAL DETAILS...A band of moderate to heavy snow with a strong\ncold front will strengthen as it moves across northern Utah during\nthe Monday morning commute. The combination of heavy snow and\nblowing snow will reduce visibilities to 1/4 mile or less, with\nsnow on the roads making travel hazardous. After a lull in\nprecipitation Monday evening into Monday night, additi",
    "instruction": "Slow down and use caution while traveling. For winter road conditions\nfrom the Utah Department of Transportation, visit\nhttp://www.udottraffic.utah.gov.\n\nBe prepared for slippery roads. Slow down and use caution while\ndriving. If you are going outside, watch your first few steps taken\non stairs, sidewalks, and driveways. These surfaces could be icy and\nslippery, increasing your risk of a fall and injury.\n\nFor graphical depictions of the snowfall forecast, including Official\nNWS Forecast, High En",
    "link": "https://forecast.weather.gov/MapClick.php?lat=41.3013&lon=-111.8219",
    "source": "National Weather Service"
