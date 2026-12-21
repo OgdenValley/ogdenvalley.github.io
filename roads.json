@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:05:38.184Z",
+ "updated": "2026-12-21T17:10:23.231Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -12,6 +12,24 @@
  },
  "events": [
   {
+   "id": "41279",
+   "type": "accidentsAndIncidents",
+   "sub": "traffic incident",
+   "road": "SR 158",
+   "dir": "Unknown",
+   "desc": "Crash, NB 3543 N Creekside Way MP 5.7. No Lanes Blocked.",
+   "loc": "",
+   "county": "Weber",
+   "full": false,
+   "severity": "Minor",
+   "reported": 1797872885000,
+   "updated": 1797872885000,
+   "ends": null,
+   "lat": 41.323070526123,
+   "lng": -111.829879760742,
+   "detour": ""
+  },
+  {
    "id": "39014",
    "type": "roadwork",
    "sub": "traffic construction",
@@ -23,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797872675000,
+   "updated": 1797872915000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797872675000,
+   "updated": 1797872915000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +77,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797872675000,
+   "updated": 1797872915000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -159,28 +177,34 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "250",
-   "lat": 41.138355,
-   "lng": -111.875395,
-   "updated": 1797872688000
+   "bearing": "74",
+   "lat": 41.137168,
+   "lng": -111.914809,
+   "updated": 1797872958000
   },
   {
-   "bearing": "250",
-   "lat": 41.138301,
-   "lng": -111.875399,
-   "updated": 1797872686000
+   "bearing": "77",
+   "lat": 41.137213,
+   "lng": -111.914693,
+   "updated": 1797872956000
   },
   {
-   "bearing": "277",
-   "lat": 41.407634,
-   "lng": -111.590733,
-   "updated": 1797871101000
+   "bearing": "210",
+   "lat": 41.108497,
+   "lng": -111.910039,
+   "updated": 1797872971000
   },
   {
-   "bearing": "164",
-   "lat": 41.331654,
-   "lng": -111.825735,
-   "updated": 1797872685000
+   "bearing": "178",
+   "lat": 41.303402,
+   "lng": -111.826983,
+   "updated": 1797872943000
+  },
+  {
+   "bearing": "73",
+   "lat": 41.25631,
+   "lng": -111.831098,
+   "updated": 1797872921000
   }
  ],
  "stations": [
@@ -208,13 +232,13 @@
   },
   {
    "name": "I-84 @ Weber Canyon",
-   "air": 26.57,
-   "surface": 29.8,
+   "air": 26.92,
+   "surface": 29.7,
    "status": "Ice",
-   "gust": 17.32,
+   "gust": 15.56,
    "lat": 41.1379,
    "lng": -111.8868,
-   "updated": 1797871800000,
+   "updated": 1797872400000,
    "ice": true
   },
   {
@@ -241,13 +265,13 @@
   },
   {
    "name": "SR-167 @ Trappers Loop",
-   "air": 26.18,
-   "surface": 28,
-   "status": "Snow",
-   "gust": 16.44,
+   "air": 26.07,
+   "surface": 28.4,
+   "status": "Ice",
+   "gust": 10.3,
    "lat": 41.2058,
    "lng": -111.8166,
-   "updated": 1797871800000,
+   "updated": 1797872400000,
    "ice": true
   },
   {
@@ -302,7 +326,7 @@
    "elev": 5315,
    "surface": 31,
    "status": "Wet",
-   "air": 31,
+   "air": 32,
    "closures": [],
    "seasonal": ""
   },
@@ -310,8 +334,8 @@
    "name": "I-84 Whites Valley",
    "road": "I-84 Blue Creek Summit to Tremonton",
    "elev": 5295,
-   "surface": 30,
-   "status": "Slush",
+   "surface": 28,
+   "status": "Wet",
    "air": 28,
    "closures": [],
    "seasonal": ""
@@ -322,7 +346,7 @@
    "elev": 9000,
    "surface": null,
    "status": "",
-   "air": 36,
+   "air": null,
    "closures": [],
    "seasonal": ""
   },
@@ -351,7 +375,7 @@
    "road": "SR-226 to Snowbasin",
    "elev": 6600,
    "surface": 28,
-   "status": "Snow",
+   "status": "Ice",
    "air": 26,
    "closures": [],
    "seasonal": ""
@@ -361,7 +385,7 @@
    "road": "SR-167 Trappers Loop I-84 to Huntsville",
    "elev": 6050,
    "surface": 28,
-   "status": "Snow",
+   "status": "Ice",
    "air": 26,
    "closures": [],
    "seasonal": ""
