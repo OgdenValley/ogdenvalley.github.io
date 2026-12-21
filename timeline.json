@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-21T17:10:25.837Z",
+ "updated": "2026-12-21T17:15:28.001Z",
  "items": [
+  {
+   "t": 1797873328000,
+   "src": "UDOT",
+   "text": "Cleared: SR 158. Crash, NB 3543 N Creekside Way MP 5.7. No Lanes Blocked.",
+   "kind": "clear",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1797873025836,
    "src": "UDOT",
@@ -210,21 +217,13 @@
    "text": "Winter Weather Advisory until Mon 5:00 PM · Wasatch Back; Wasatch Mountains I-80 North; Wasatch Mountains South of I-80; Western Uinta Mountains",
    "kind": "weather",
    "link": "https://www.weather.gov/slc/"
-  },
-  {
-   "t": 1797786926469,
-   "src": "UDOT road sensor",
-   "text": "SR-39 @ MP 14 Pineview Dam: pavement 32°F, damp. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
   "ev": {
    "39014": "SR 39|Day- and nighttime single lane closure with one-way alternating traffic for water pipeline replacement work.",
    "39113": "I 84|Construction resumes Spring 2027: Eastbound traffic will use the new bridge, with two lanes open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
-   "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
-   "41279": "SR 158|Crash, NB 3543 N Creekside Way MP 5.7. No Lanes Blocked."
+   "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge"
   },
   "al": {},
   "cond": {
