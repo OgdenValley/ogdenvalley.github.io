@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-21T15:17:32.943Z",
+ "updated": "2026-12-21T15:25:24.252Z",
  "items": [
+  {
+   "t": 1797866724251,
+   "src": "UDOT road sensor",
+   "text": "SR-39 @ MP 17.5 Huntsville: pavement 31°F, wet. Watch for ice.",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1797866252942,
    "src": "UDOT",
@@ -192,7 +199,7 @@
    "SR-158 @ MP 11.5 Powder Mountain": 1,
    "SR-167 @ Trappers Loop": 1,
    "SR-39 @ MP 14 Pineview Dam": 1,
-   "SR-39 @ MP 17.5 Huntsville": 0,
+   "SR-39 @ MP 17.5 Huntsville": 1,
    "SR-39 @ MP 46 Monte Cristo": 0,
    "US-89 @ MP 406 Weber River": 0
   },
