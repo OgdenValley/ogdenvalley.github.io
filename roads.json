@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T11:40:19.857Z",
+ "updated": "2026-12-21T11:45:20.998Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797853115000,
+   "updated": 1797853475000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797853115000,
+   "updated": 1797853475000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797853115000,
+   "updated": 1797853475000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -67,46 +67,6 @@
   }
  ],
  "conditions": [
-  {
-   "id": "330",
-   "road": "US-89 From Lagoon to Jct. SR-193",
-   "cond": "Dry",
-   "weather": "gusty winds",
-   "restriction": "none",
-   "updated": 1797811959000
-  },
-  {
-   "id": "332",
-   "road": "US-89 From Jct. SR-193 to I-84",
-   "cond": "Dry",
-   "weather": "gusty winds",
-   "restriction": "none",
-   "updated": 1797811959000
-  },
-  {
-   "id": "333",
-   "road": "SR-39 Ogden to Jct. SR-167 Trappers Loop",
-   "cond": "Dry",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1797811959000
-  },
-  {
-   "id": "336",
-   "road": "SR-226 to Snowbasin",
-   "cond": "Dry",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1797811959000
-  },
-  {
-   "id": "338",
-   "road": "I-84 Uintah Jct to Jct SR-167 at Mountain Green",
-   "cond": "Dry",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1797811959000
-  },
   {
    "id": "426",
    "road": "I-84 I-15 Jct at Riverdale to SR-89",
@@ -119,9 +79,17 @@
    "id": "327",
    "road": "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln",
    "cond": "Dry",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1797827259000
+  },
+  {
+   "id": "330",
+   "road": "US-89 From Lagoon to Jct. SR-193",
+   "cond": "Dry",
    "weather": "gusty winds",
    "restriction": "none",
-   "updated": 1797811959000
+   "updated": 1797827259000
   },
   {
    "id": "331",
@@ -129,7 +97,23 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1797811959000
+   "updated": 1797827259000
+  },
+  {
+   "id": "332",
+   "road": "US-89 From Jct. SR-193 to I-84",
+   "cond": "Dry",
+   "weather": "gusty winds",
+   "restriction": "none",
+   "updated": 1797827259000
+  },
+  {
+   "id": "333",
+   "road": "SR-39 Ogden to Jct. SR-167 Trappers Loop",
+   "cond": "Dry",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1797827259000
   },
   {
    "id": "334",
@@ -137,7 +121,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1797811959000
+   "updated": 1797827259000
   },
   {
    "id": "335",
@@ -145,15 +129,31 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1797811959000
+   "updated": 1797827259000
+  },
+  {
+   "id": "336",
+   "road": "SR-226 to Snowbasin",
+   "cond": "Dry",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1797827259000
   },
   {
    "id": "337",
    "road": "I-84 SR-167 at Mountain Green to Morgan",
    "cond": "Dry",
-   "weather": "Fair",
+   "weather": "gusty winds",
    "restriction": "none",
-   "updated": 1797811959000
+   "updated": 1797827259000
+  },
+  {
+   "id": "338",
+   "road": "I-84 Uintah Jct to Jct SR-167 at Mountain Green",
+   "cond": "Dry",
+   "weather": "gusty winds",
+   "restriction": "none",
+   "updated": 1797827259000
   }
  ],
  "alerts": [
@@ -170,34 +170,34 @@
   {
    "name": "I-84 @ MP 91 Devils Gate",
    "air": null,
-   "surface": 47.1,
+   "surface": 47.3,
    "status": "Dry",
    "gust": null,
    "lat": 41.1397,
    "lng": -111.8539,
-   "updated": 1797851400000,
+   "updated": 1797852000000,
    "ice": false
   },
   {
    "name": "I-84 @ MP 97 Peterson",
-   "air": 52.68,
-   "surface": 46.2,
+   "air": 52.17,
+   "surface": 46,
    "status": "Dry",
-   "gust": 31.35,
+   "gust": 31.78,
    "lat": 41.114,
    "lng": -111.7631,
-   "updated": 1797852000000,
+   "updated": 1797852600000,
    "ice": false
   },
   {
    "name": "I-84 @ Weber Canyon",
-   "air": 48.28,
+   "air": 48.34,
    "surface": 49.3,
    "status": "Damp",
-   "gust": 36.17,
+   "gust": 32.44,
    "lat": 41.1379,
    "lng": -111.8868,
-   "updated": 1797852000000,
+   "updated": 1797852600000,
    "ice": false
   },
   {
@@ -213,46 +213,46 @@
   },
   {
    "name": "SR-158 @ MP 11.5 Powder Mountain",
-   "air": 36.58,
+   "air": 36.23,
    "surface": 32,
    "status": "Dry",
-   "gust": 32.04,
+   "gust": 30.55,
    "lat": 41.37884,
    "lng": -111.7841,
-   "updated": 1797852000000,
+   "updated": 1797852600000,
    "ice": false
   },
   {
    "name": "SR-167 @ Trappers Loop",
-   "air": 45.05,
+   "air": 44.85,
    "surface": 40.8,
    "status": "Dry",
-   "gust": 36.17,
+   "gust": 41.21,
    "lat": 41.2058,
    "lng": -111.8166,
-   "updated": 1797852000000,
+   "updated": 1797852600000,
    "ice": false
   },
   {
    "name": "SR-39 @ MP 14 Pineview Dam",
-   "air": 51.45,
-   "surface": 40.1,
+   "air": 51.73,
+   "surface": 40.3,
    "status": "Dry",
-   "gust": 25.87,
+   "gust": 20.17,
    "lat": 41.2537,
    "lng": -111.8413,
-   "updated": 1797852000000,
+   "updated": 1797852600000,
    "ice": false
   },
   {
    "name": "SR-39 @ MP 17.5 Huntsville",
-   "air": 50.5,
-   "surface": 42.1,
+   "air": 51.62,
+   "surface": 43.3,
    "status": "Dry",
-   "gust": 23.67,
+   "gust": 42.52,
    "lat": 41.24793,
    "lng": -111.77576,
-   "updated": 1797852000000,
+   "updated": 1797852600000,
    "ice": false
   },
   {
@@ -268,13 +268,13 @@
   },
   {
    "name": "US-89 @ MP 406 Weber River",
-   "air": 52.37,
-   "surface": 47.3,
+   "air": 51.63,
+   "surface": 46.9,
    "status": "Dry",
-   "gust": 19.95,
+   "gust": 25.65,
    "lat": 41.1351,
    "lng": -111.91205,
-   "updated": 1797852000000,
+   "updated": 1797852600000,
    "ice": false
   }
  ],
@@ -285,7 +285,7 @@
    "elev": 5315,
    "surface": 35,
    "status": "Dry",
-   "air": 38,
+   "air": 37,
    "closures": [],
    "seasonal": ""
   },
@@ -295,7 +295,7 @@
    "elev": 5295,
    "surface": 39,
    "status": "Dry",
-   "air": 42,
+   "air": 41,
    "closures": [],
    "seasonal": ""
   },
