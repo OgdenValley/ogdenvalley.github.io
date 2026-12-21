@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:35:22.279Z",
+ "updated": "2026-12-21T15:40:24.635Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797867215000,
+   "updated": 1797867515000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797867215000,
+   "updated": 1797867515000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797867215000,
+   "updated": 1797867515000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -159,34 +159,10 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "70",
-   "lat": 41.205477,
-   "lng": -111.825699,
-   "updated": 1797866961000
-  },
-  {
-   "bearing": "86",
-   "lat": 41.20573,
-   "lng": -111.824399,
-   "updated": 1797866967000
-  },
-  {
-   "bearing": "31",
-   "lat": 41.37816,
-   "lng": -111.786301,
-   "updated": 1797866974000
-  },
-  {
-   "bearing": "153",
-   "lat": 41.135889,
-   "lng": -111.913103,
-   "updated": 1797866979000
-  },
-  {
-   "bearing": "153",
-   "lat": 41.138322,
-   "lng": -111.914749,
-   "updated": 1797866956000
+   "bearing": "192",
+   "lat": 41.144053,
+   "lng": -111.800174,
+   "updated": 1797867575000
   },
   {
    "bearing": "264",
@@ -195,10 +171,16 @@
    "updated": 1797866621000
   },
   {
-   "bearing": "90",
-   "lat": 41.253866,
-   "lng": -111.8512,
-   "updated": 1797866968000
+   "bearing": "294",
+   "lat": 41.246636,
+   "lng": -111.772541,
+   "updated": 1797867582000
+  },
+  {
+   "bearing": "66",
+   "lat": 41.255563,
+   "lng": -111.835815,
+   "updated": 1797867584000
   }
  ],
  "stations": [
@@ -320,7 +302,7 @@
    "elev": 5315,
    "surface": 30,
    "status": "Wet",
-   "air": 31,
+   "air": 30,
    "closures": [],
    "seasonal": ""
   },
@@ -328,7 +310,7 @@
    "name": "I-84 Whites Valley",
    "road": "I-84 Blue Creek Summit to Tremonton",
    "elev": 5295,
-   "surface": 32,
+   "surface": 31,
    "status": "Wet",
    "air": 30,
    "closures": [],
