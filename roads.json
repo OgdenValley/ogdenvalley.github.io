@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:20:21.066Z",
+ "updated": "2026-12-21T14:25:24.437Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797862775000,
+   "updated": 1797863016000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797862775000,
+   "updated": 1797863016000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797862775000,
+   "updated": 1797863016000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -159,50 +159,44 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "243",
-   "lat": 41.352044,
-   "lng": -111.804669,
-   "updated": 1797862755000
-  },
-  {
-   "bearing": "271",
-   "lat": 41.262272,
-   "lng": -111.753265,
-   "updated": 1797862756000
+   "bearing": "309",
+   "lat": 41.253684,
+   "lng": -111.807796,
+   "updated": 1797863086000
   }
  ],
  "stations": [
   {
    "name": "I-84 @ MP 91 Devils Gate",
    "air": null,
-   "surface": 39.6,
+   "surface": 39.4,
    "status": "Dry",
    "gust": null,
    "lat": 41.1397,
    "lng": -111.8539,
-   "updated": 1797861600000,
+   "updated": 1797862200000,
    "ice": false
   },
   {
    "name": "I-84 @ MP 97 Peterson",
-   "air": 37.28,
-   "surface": 37.2,
+   "air": 35.47,
+   "surface": 36,
    "status": "Damp",
-   "gust": 31.13,
+   "gust": 36.39,
    "lat": 41.114,
    "lng": -111.7631,
-   "updated": 1797861600000,
+   "updated": 1797862200000,
    "ice": false
   },
   {
    "name": "I-84 @ Weber Canyon",
-   "air": 35.55,
-   "surface": 42.3,
+   "air": 35.5,
+   "surface": 42.1,
    "status": "Damp",
-   "gust": 19.95,
+   "gust": 20.17,
    "lat": 41.1379,
    "lng": -111.8868,
-   "updated": 1797861600000,
+   "updated": 1797862200000,
    "ice": false
   },
   {
@@ -218,46 +212,46 @@
   },
   {
    "name": "SR-158 @ MP 11.5 Powder Mountain",
-   "air": 22.49,
-   "surface": 23.2,
+   "air": 22.03,
+   "surface": 22.3,
    "status": "Snow",
-   "gust": 19,
+   "gust": 17.51,
    "lat": 41.37884,
    "lng": -111.7841,
-   "updated": 1797861600000,
+   "updated": 1797862200000,
    "ice": true
   },
   {
    "name": "SR-167 @ Trappers Loop",
-   "air": 29.02,
-   "surface": 31.1,
+   "air": 28.62,
+   "surface": 29.1,
    "status": "Wet",
-   "gust": 39.02,
+   "gust": 36.83,
    "lat": 41.2058,
    "lng": -111.8166,
-   "updated": 1797861600000,
+   "updated": 1797862200000,
    "ice": true
   },
   {
    "name": "SR-39 @ MP 14 Pineview Dam",
-   "air": 38.08,
-   "surface": 34.5,
+   "air": 37.02,
+   "surface": 34.2,
    "status": "Damp",
-   "gust": 8.33,
+   "gust": 13.15,
    "lat": 41.2537,
    "lng": -111.8413,
-   "updated": 1797861600000,
+   "updated": 1797862200000,
    "ice": false
   },
   {
    "name": "SR-39 @ MP 17.5 Huntsville",
-   "air": 35.91,
+   "air": 35.97,
    "surface": 35.2,
    "status": "Damp",
-   "gust": 26.74,
+   "gust": 21.26,
    "lat": 41.24793,
    "lng": -111.77576,
-   "updated": 1797861600000,
+   "updated": 1797862200000,
    "ice": false
   },
   {
@@ -273,13 +267,13 @@
   },
   {
    "name": "US-89 @ MP 406 Weber River",
-   "air": 39.51,
-   "surface": 41,
+   "air": 39.16,
+   "surface": 40.8,
    "status": "Dry",
-   "gust": 11.18,
+   "gust": 12.93,
    "lat": 41.1351,
    "lng": -111.91205,
-   "updated": 1797861600000,
+   "updated": 1797862200000,
    "ice": false
   }
  ],
