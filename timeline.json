@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:35:23.577Z",
+ "updated": "2026-12-21T19:40:26.368Z",
  "items": [
   {
    "t": 1797881723576,
@@ -301,20 +301,6 @@
    "text": "Weber County forecast: Sunday moderate, voluntary action · Monday good · Tuesday good",
    "kind": "air",
    "link": "https://air.utah.gov/forecast.php?id=hv"
-  },
-  {
-   "t": 1797795623015,
-   "src": "National Weather Service",
-   "text": "Winter Weather Advisory until Mon 2:00 PM · Tooele and Rush Valleys; Northern Wasatch Front; Salt Lake Valley; Utah Valley",
-   "kind": "weather",
-   "link": "https://www.weather.gov/slc/"
-  },
-  {
-   "t": 1797795623015,
-   "src": "National Weather Service",
-   "text": "Winter Weather Advisory until Mon 5:00 PM · Wasatch Back; Wasatch Mountains I-80 North; Wasatch Mountains South of I-80; Western Uinta Mountains",
-   "kind": "weather",
-   "link": "https://www.weather.gov/slc/"
   }
  ],
  "seen": {
