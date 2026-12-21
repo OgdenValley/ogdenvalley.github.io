@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:35:22.898Z",
+ "updated": "2026-12-21T16:05:41.524Z",
  "weather": [
   {
    "event": "Winter Weather Advisory",
@@ -27,7 +27,16 @@
   }
  ],
  "fires": [],
- "city": [],
+ "city": [
+  {
+   "title": "Jefferson Ave. from 27th St. to 28th St.",
+   "link": "https://www.ogdencity.gov/AlertCenter.aspx?AID=2116",
+   "date": 1797862250000,
+   "text": "Emergency Water Shutdown",
+   "source": "Ogden City Alerts",
+   "sourceLink": "https://www.ogdencity.gov/AlertCenter.aspx"
+  }
+ ],
  "status": {
   "weather": "ok",
   "fires": "ok",
