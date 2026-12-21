@@ -276,7 +276,8 @@ window.OVE = {
     { image: "valley-pineview-cottonwoods-tall-shauna-miller.jpg", by: "Shauna Miller", place: "Pineview", date: "2026-10", caption: "Cottonwoods hang on to their gold along the low water" },
     { image: "valley-pineview-low-water-cottonwoods-shauna-miller.jpg", by: "Shauna Miller", place: "Pineview", date: "2026-10", caption: "Two cottonwoods frame the empty lakebed from the trail" },
     { image: "valley-snowbasin-sun-halo-steve-yagla.jpg", by: "Steve Yagla", place: "Snowbasin", date: "2026-12", caption: "A sun halo rings the sky over an empty chairlift" },
-    { image: "valley-green-hills-huntsville-snow-steve-yagla.jpg", by: "Steve Yagla", place: "Huntsville", date: "2026-12", caption: "Fresh snow and winter sun in the Green Hills area" }
+    { image: "valley-green-hills-huntsville-snow-steve-yagla.jpg", by: "Steve Yagla", place: "Huntsville", date: "2026-12", caption: "Fresh snow and winter sun in the Green Hills area" },
+    { image: "valley-green-hills-trail-orange-sky-steve-yagla.jpg", by: "Steve Yagla", place: "Huntsville", date: "2026-12", caption: "An orange sky glows behind the snowy peaks, seen from the Green Hills HOA hiking trail near The Sanctuary" }
   ],
 
   /* --- Then & Now ------------------------------------------------------
