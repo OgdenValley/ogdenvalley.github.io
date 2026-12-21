@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:17:20.731Z",
+ "updated": "2026-12-21T00:17:20.367Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -776,16 +776,6 @@
      "desc": "Free. Lighted cottages and displays around the Municipal Building, Nov. 28 through Jan. 1.",
      "url": "https://visitogden.com/events/signature/christmas-village",
      "src": "Visit Ogden Christmas Village page and Ogden City Christmas Village page, checked Nov. 27, 2026"
-    },
-    {
-     "s": 1797717600000,
-     "e": 1797724800000,
-     "t": "Brendan Child Concert - Austad",
-     "loc": "",
-     "allDay": false,
-     "desc": "",
-     "url": "",
-     "src": "Treehouse Children's Museum"
     },
     {
      "s": 1797728400000,
@@ -3352,16 +3342,6 @@
    }
   ],
   "treehouse": [
-   {
-    "s": 1797717600000,
-    "e": 1797724800000,
-    "t": "Brendan Child Concert - Austad",
-    "loc": "",
-    "allDay": false,
-    "desc": "",
-    "url": "",
-    "src": "Treehouse Children's Museum"
-   },
    {
     "s": 1797732000000,
     "e": 1797739200000,
