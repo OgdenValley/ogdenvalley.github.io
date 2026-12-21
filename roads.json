@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:50:26.881Z",
+ "updated": "2026-12-21T15:55:26.647Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797868115000,
+   "updated": 1797868475000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797868115000,
+   "updated": 1797868475000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797868115000,
+   "updated": 1797868475000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -159,56 +159,62 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "264",
-   "lat": 41.407625,
-   "lng": -111.589589,
-   "updated": 1797866621000
+   "bearing": "218",
+   "lat": 41.348688,
+   "lng": -111.819851,
+   "updated": 1797868458000
   },
   {
-   "bearing": "91",
-   "lat": 41.249569,
-   "lng": -111.78359,
-   "updated": 1797867854000
+   "bearing": "271",
+   "lat": 41.25382,
+   "lng": -111.851674,
+   "updated": 1797868480000
   },
   {
-   "bearing": "206",
-   "lat": 41.364706,
-   "lng": -111.78392,
-   "updated": 1797867858000
+   "bearing": "347",
+   "lat": 41.152295,
+   "lng": -111.796166,
+   "updated": 1797868464000
+  },
+  {
+   "bearing": "347",
+   "lat": 41.152235,
+   "lng": -111.796191,
+   "updated": 1797868462000
   }
  ],
  "stations": [
   {
    "name": "I-84 @ MP 91 Devils Gate",
    "air": null,
-   "surface": 32,
-   "status": "Dry",
+   "surface": 31.1,
+   "status": "Snow",
    "gust": null,
    "lat": 41.1397,
    "lng": -111.8539,
-   "updated": 1797867000000,
-   "ice": false
+   "updated": 1797867600000,
+   "ice": true
   },
   {
    "name": "I-84 @ MP 97 Peterson",
-   "air": 30.92,
-   "surface": 31.8,
+   "air": 30.71,
+   "surface": 32,
    "status": "Wet",
-   "gust": 23.67,
+   "gust": 8.33,
    "lat": 41.114,
    "lng": -111.7631,
-   "updated": 1797867000000,
+   "updated": 1797867600000,
    "ice": true
   },
   {
    "name": "I-84 @ Weber Canyon",
-   "air": 28.85,
-   "surface": 34,
+   "air": 28.44,
+   "surface": 32.5,
    "status": "Damp",
-   "gust": 19.95,
+   "gust": 25.21,
    "lat": 41.1379,
    "lng": -111.8868,
-   "updated": 1797867000000,
+   "updated": 1797867600000,
    "ice": false
   },
   {
@@ -224,46 +230,46 @@
   },
   {
    "name": "SR-158 @ MP 11.5 Powder Mountain",
-   "air": 20.36,
-   "surface": 20.1,
+   "air": 19.77,
+   "surface": 20.3,
    "status": "Snow",
-   "gust": 17.51,
+   "gust": 23.1,
    "lat": 41.37884,
    "lng": -111.7841,
-   "updated": 1797867000000,
+   "updated": 1797867600000,
    "ice": true
   },
   {
    "name": "SR-167 @ Trappers Loop",
-   "air": 27.01,
+   "air": 27,
    "surface": 28.2,
    "status": "Snow",
-   "gust": 6.14,
+   "gust": 7.23,
    "lat": 41.2058,
    "lng": -111.8166,
-   "updated": 1797867000000,
+   "updated": 1797867600000,
    "ice": true
   },
   {
    "name": "SR-39 @ MP 14 Pineview Dam",
-   "air": 32.1,
+   "air": 31.99,
    "surface": 29.3,
    "status": "Snow",
-   "gust": 15.12,
+   "gust": 13.15,
    "lat": 41.2537,
    "lng": -111.8413,
-   "updated": 1797867000000,
+   "updated": 1797867600000,
    "ice": true
   },
   {
    "name": "SR-39 @ MP 17.5 Huntsville",
-   "air": 32.19,
-   "surface": 29.1,
-   "status": "Slushy",
-   "gust": 3.51,
+   "air": 32.04,
+   "surface": 29.5,
+   "status": "Ice",
+   "gust": 2.41,
    "lat": 41.24793,
    "lng": -111.77576,
-   "updated": 1797867000000,
+   "updated": 1797867600000,
    "ice": true
   },
   {
@@ -279,13 +285,13 @@
   },
   {
    "name": "US-89 @ MP 406 Weber River",
-   "air": 33.1,
-   "surface": 34.2,
+   "air": 32.39,
+   "surface": 32.5,
    "status": "Damp",
-   "gust": 10.52,
+   "gust": 12.71,
    "lat": 41.1351,
    "lng": -111.91205,
-   "updated": 1797867000000,
+   "updated": 1797867600000,
    "ice": false
   }
  ],
@@ -294,7 +300,7 @@
    "name": "I-84 Rattlesnake Pass",
    "road": "I-84 Idaho Stateline to Blue Creek Summit",
    "elev": 5315,
-   "surface": 31,
+   "surface": 30,
    "status": "Wet",
    "air": 32,
    "closures": [],
