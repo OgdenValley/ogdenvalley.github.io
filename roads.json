@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:55:22.917Z",
+ "updated": "2026-12-21T18:00:36.947Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797875615000,
+   "updated": 1797875915000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797875615000,
+   "updated": 1797875915000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797875615000,
+   "updated": 1797875915000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -159,46 +159,58 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "342",
-   "lat": 41.331399,
-   "lng": -111.825615,
-   "updated": 1797875669000
+   "bearing": "261",
+   "lat": 41.128032,
+   "lng": -111.908846,
+   "updated": 1797875954000
   },
   {
-   "bearing": "275",
-   "lat": 41.138679,
-   "lng": -111.809089,
-   "updated": 1797875673000
+   "bearing": "70",
+   "lat": 41.35118,
+   "lng": -111.807438,
+   "updated": 1797875962000
   },
   {
-   "bearing": "277",
-   "lat": 41.13817,
-   "lng": -111.803436,
-   "updated": 1797875640000
+   "bearing": "269",
+   "lat": 41.137984,
+   "lng": -111.862273,
+   "updated": 1797875973000
   },
   {
-   "bearing": "277",
-   "lat": 41.138947,
-   "lng": -111.812924,
-   "updated": 1797875688000
+   "bearing": "271",
+   "lat": 41.137966,
+   "lng": -111.862549,
+   "updated": 1797875970000
   },
   {
-   "bearing": "39",
-   "lat": 41.261896,
-   "lng": -111.826957,
-   "updated": 1797875661000
+   "bearing": "263",
+   "lat": 41.138064,
+   "lng": -111.86041,
+   "updated": 1797875958000
   },
   {
-   "bearing": "147",
-   "lat": 41.167631,
-   "lng": -111.801688,
-   "updated": 1797875692000
+   "bearing": "344",
+   "lat": 41.299135,
+   "lng": -111.825287,
+   "updated": 1797875961000
   },
   {
-   "bearing": "123",
-   "lat": 41.169886,
-   "lng": -111.804033,
-   "updated": 1797875664000
+   "bearing": "247",
+   "lat": 41.141935,
+   "lng": -111.81564,
+   "updated": 1797875932000
+  },
+  {
+   "bearing": "258",
+   "lat": 41.139243,
+   "lng": -111.823785,
+   "updated": 1797875976000
+  },
+  {
+   "bearing": "177",
+   "lat": 41.375967,
+   "lng": -111.783352,
+   "updated": 1797875934000
   }
  ],
  "stations": [
@@ -226,14 +238,14 @@
   },
   {
    "name": "I-84 @ Weber Canyon",
-   "air": 27.04,
-   "surface": 31.6,
+   "air": 26.58,
+   "surface": 32.2,
    "status": "Wet",
-   "gust": 22.8,
+   "gust": 19.51,
    "lat": 41.1379,
    "lng": -111.8868,
-   "updated": 1797874800000,
-   "ice": true
+   "updated": 1797875400000,
+   "ice": false
   },
   {
    "name": "North Ogden Divide",
@@ -259,13 +271,13 @@
   },
   {
    "name": "SR-167 @ Trappers Loop",
-   "air": 26.3,
-   "surface": 28.2,
-   "status": "Wet",
-   "gust": 8.55,
+   "air": 26.35,
+   "surface": 28.4,
+   "status": "Slushy",
+   "gust": 6.58,
    "lat": 41.2058,
    "lng": -111.8166,
-   "updated": 1797874800000,
+   "updated": 1797875400000,
    "ice": true
   },
   {
@@ -292,13 +304,13 @@
   },
   {
    "name": "SR-39 @ MP 46 Monte Cristo",
-   "air": 14.61,
+   "air": 14.43,
    "surface": null,
    "status": "",
-   "gust": 26.83,
+   "gust": 23.1,
    "lat": 41.4446,
    "lng": -111.5056,
-   "updated": 1797874200000,
+   "updated": 1797874800000,
    "ice": false
   },
   {
