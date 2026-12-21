@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T20:50:22.472Z",
+ "updated": "2026-12-21T21:15:44.932Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
-  "event": "ok",
-  "roadconditions": "ok",
-  "alerts": "ok",
+  "event": "failed",
+  "roadconditions": "failed",
+  "alerts": "failed",
   "servicevehicles": "ok",
   "weatherstations": "ok",
   "mountainpasses": "ok"
@@ -159,81 +159,87 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "194",
-   "lat": 41.366825,
-   "lng": -111.782748,
-   "updated": 1797886155000
+   "bearing": "24",
+   "lat": 41.247497,
+   "lng": -111.77665,
+   "updated": 1797887665000
   },
   {
-   "bearing": "154",
-   "lat": 41.130008,
-   "lng": -111.909244,
-   "updated": 1797886145000
+   "bearing": "153",
+   "lat": 41.165771,
+   "lng": -111.80028,
+   "updated": 1797887633000
   },
   {
-   "bearing": "167",
-   "lat": 41.13004,
-   "lng": -111.909417,
-   "updated": 1797886149000
+   "bearing": "177",
+   "lat": 41.157804,
+   "lng": -111.797325,
+   "updated": 1797887658000
   },
   {
-   "bearing": "80",
-   "lat": 41.205012,
-   "lng": -111.82767,
-   "updated": 1797886147000
+   "bearing": "53",
+   "lat": 41.27456,
+   "lng": -111.660972,
+   "updated": 1797887079000
   },
   {
-   "bearing": "80",
-   "lat": 41.255281,
-   "lng": -111.869365,
-   "updated": 1797886153000
+   "bearing": "306",
+   "lat": 41.126893,
+   "lng": -111.769012,
+   "updated": 1797887673000
   },
   {
-   "bearing": "215",
-   "lat": 41.137781,
-   "lng": -111.916998,
-   "updated": 1797886154000
+   "bearing": "319",
+   "lat": 41.125587,
+   "lng": -111.767203,
+   "updated": 1797887659000
   },
   {
-   "bearing": "264",
-   "lat": 41.136787,
-   "lng": -111.921384,
-   "updated": 1797886162000
+   "bearing": "251",
+   "lat": 41.253718,
+   "lng": -111.842114,
+   "updated": 1797887643000
+  },
+  {
+   "bearing": "325",
+   "lat": 41.292148,
+   "lng": -111.827939,
+   "updated": 1797887668000
   }
  ],
  "stations": [
   {
    "name": "I-84 @ MP 91 Devils Gate",
    "air": null,
-   "surface": 29.8,
+   "surface": 30.9,
    "status": "Wet",
    "gust": null,
    "lat": 41.1397,
    "lng": -111.8539,
-   "updated": 1797884400000,
+   "updated": 1797886200000,
    "ice": true
   },
   {
    "name": "I-84 @ MP 97 Peterson",
    "air": 27.89,
-   "surface": 28.9,
-   "status": "Slushy",
-   "gust": 9.64,
+   "surface": 31.8,
+   "status": "Wet",
+   "gust": 6.14,
    "lat": 41.114,
    "lng": -111.7631,
-   "updated": 1797885000000,
+   "updated": 1797886800000,
    "ice": true
   },
   {
    "name": "I-84 @ Weber Canyon",
-   "air": 25.78,
-   "surface": 31.3,
+   "air": 26.21,
+   "surface": 32.9,
    "status": "Slushy",
-   "gust": 10.74,
+   "gust": 4.38,
    "lat": 41.1379,
    "lng": -111.8868,
-   "updated": 1797885600000,
-   "ice": true
+   "updated": 1797887400000,
+   "ice": false
   },
   {
    "name": "North Ogden Divide",
@@ -248,69 +254,69 @@
   },
   {
    "name": "SR-158 @ MP 11.5 Powder Mountain",
-   "air": 17.1,
-   "surface": 22.5,
+   "air": 16.31,
+   "surface": 24.8,
    "status": "Wet",
-   "gust": 17.51,
+   "gust": 7.08,
    "lat": 41.37884,
    "lng": -111.7841,
-   "updated": 1797885000000,
+   "updated": 1797886800000,
    "ice": true
   },
   {
    "name": "SR-167 @ Trappers Loop",
-   "air": 25,
-   "surface": 27.1,
-   "status": "Slushy",
-   "gust": 9.86,
+   "air": 25.48,
+   "surface": 27.7,
+   "status": "Wet",
+   "gust": 3.29,
    "lat": 41.2058,
    "lng": -111.8166,
-   "updated": 1797885600000,
+   "updated": 1797887400000,
    "ice": true
   },
   {
    "name": "SR-39 @ MP 14 Pineview Dam",
-   "air": 30.85,
-   "surface": 27.5,
+   "air": 31.7,
+   "surface": 30.4,
    "status": "Wet",
-   "gust": 1.53,
+   "gust": 5.48,
    "lat": 41.2537,
    "lng": -111.8413,
-   "updated": 1797885000000,
+   "updated": 1797886800000,
    "ice": true
   },
   {
    "name": "SR-39 @ MP 17.5 Huntsville",
-   "air": 29.78,
-   "surface": 28.8,
+   "air": 29.77,
+   "surface": 31.6,
    "status": "Wet",
-   "gust": 8.99,
+   "gust": 12.71,
    "lat": 41.24793,
    "lng": -111.77576,
-   "updated": 1797885000000,
+   "updated": 1797886800000,
    "ice": true
   },
   {
    "name": "SR-39 @ MP 46 Monte Cristo",
-   "air": 11.57,
+   "air": 11.24,
    "surface": null,
    "status": "",
-   "gust": 29.06,
+   "gust": 26.45,
    "lat": 41.4446,
    "lng": -111.5056,
-   "updated": 1797885000000,
+   "updated": 1797886800000,
    "ice": false
   },
   {
    "name": "US-89 @ MP 406 Weber River",
-   "air": 28.77,
-   "surface": 31.6,
+   "air": 29.67,
+   "surface": 34,
    "status": "Wet",
-   "gust": 6.14,
+   "gust": 6.36,
    "lat": 41.1351,
    "lng": -111.91205,
-   "updated": 1797885000000,
-   "ice": true
+   "updated": 1797886800000,
+   "ice": false
   }
  ],
  "passes": [
@@ -318,9 +324,9 @@
    "name": "I-84 Rattlesnake Pass",
    "road": "I-84 Idaho Stateline to Blue Creek Summit",
    "elev": 5315,
-   "surface": 33.8,
+   "surface": 34,
    "status": "Dry",
-   "air": 29.19,
+   "air": 28.84,
    "closures": [],
    "seasonal": ""
   },
@@ -328,9 +334,9 @@
    "name": "I-84 Whites Valley",
    "road": "I-84 Blue Creek Summit to Tremonton",
    "elev": 5295,
-   "surface": 36,
+   "surface": 36.3,
    "status": "Dry",
-   "air": 28.95,
+   "air": 28.35,
    "closures": [],
    "seasonal": ""
   },
@@ -340,7 +346,7 @@
    "elev": 9000,
    "surface": null,
    "status": "",
-   "air": 11.57,
+   "air": 11.24,
    "closures": [],
    "seasonal": ""
   },
@@ -358,9 +364,9 @@
    "name": "SR-158 Powder Mountain",
    "road": "SR-158 to Powder Mountain",
    "elev": 8252,
-   "surface": 22.5,
+   "surface": 24.8,
    "status": "Wet",
-   "air": 17.1,
+   "air": 16.31,
    "closures": [],
    "seasonal": ""
   },
@@ -368,9 +374,9 @@
    "name": "SR-226 Snowbasin",
    "road": "SR-226 to Snowbasin",
    "elev": 6600,
-   "surface": 27.1,
-   "status": "Slushy",
-   "air": 25,
+   "surface": 27.7,
+   "status": "Wet",
+   "air": 25.48,
    "closures": [],
    "seasonal": ""
   },
@@ -378,9 +384,9 @@
    "name": "SR-167 Trappers Loop Summit",
    "road": "SR-167 Trappers Loop I-84 to Huntsville",
    "elev": 6050,
-   "surface": 27.1,
-   "status": "Slushy",
-   "air": 25,
+   "surface": 27.7,
+   "status": "Wet",
+   "air": 25.48,
    "closures": [],
    "seasonal": ""
   }
