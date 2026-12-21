@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:35:22.751Z",
+ "updated": "2026-12-21T20:40:21.338Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797885215000,
+   "updated": 1797885515000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797885215000,
+   "updated": 1797885515000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797885215000,
+   "updated": 1797885515000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -159,46 +159,46 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "185",
-   "lat": 41.112719,
-   "lng": -111.909307,
-   "updated": 1797885258000
+   "bearing": "352",
+   "lat": 41.375796,
+   "lng": -111.783313,
+   "updated": 1797885568000
   },
   {
-   "bearing": "64",
-   "lat": 41.355598,
-   "lng": -111.792099,
-   "updated": 1797885268000
+   "bearing": "201",
+   "lat": 41.177238,
+   "lng": -111.809955,
+   "updated": 1797885556000
   },
   {
-   "bearing": "237",
-   "lat": 41.211677,
-   "lng": -111.810156,
-   "updated": 1797885256000
+   "bearing": "197",
+   "lat": 41.174224,
+   "lng": -111.811178,
+   "updated": 1797885572000
   },
   {
-   "bearing": "217",
-   "lat": 41.210208,
-   "lng": -111.812248,
-   "updated": 1797885272000
+   "bearing": "2",
+   "lat": 41.104094,
+   "lng": -111.910136,
+   "updated": 1797885570000
   },
   {
-   "bearing": "183",
-   "lat": 41.111145,
-   "lng": -111.909444,
-   "updated": 1797885270000
+   "bearing": "63",
+   "lat": 41.106284,
+   "lng": -111.920393,
+   "updated": 1797885583000
   },
   {
-   "bearing": "186",
-   "lat": 41.112183,
-   "lng": -111.909258,
-   "updated": 1797885253000
+   "bearing": "2",
+   "lat": 41.103729,
+   "lng": -111.910123,
+   "updated": 1797885569000
   },
   {
-   "bearing": "215",
-   "lat": 41.209546,
-   "lng": -111.812861,
-   "updated": 1797885275000
+   "bearing": "248",
+   "lat": 41.210571,
+   "lng": -111.846646,
+   "updated": 1797885575000
   }
  ],
  "stations": [
@@ -226,13 +226,13 @@
   },
   {
    "name": "I-84 @ Weber Canyon",
-   "air": 25.62,
+   "air": 25.61,
    "surface": 29.7,
    "status": "Slushy",
-   "gust": 10.52,
+   "gust": 11.4,
    "lat": 41.1379,
    "lng": -111.8868,
-   "updated": 1797884400000,
+   "updated": 1797885000000,
    "ice": true
   },
   {
@@ -259,13 +259,13 @@
   },
   {
    "name": "SR-167 @ Trappers Loop",
-   "air": 24.29,
+   "air": 24.65,
    "surface": 27,
    "status": "Slushy",
-   "gust": 12.93,
+   "gust": 11.18,
    "lat": 41.2058,
    "lng": -111.8166,
-   "updated": 1797884400000,
+   "updated": 1797885000000,
    "ice": true
   },
   {
@@ -340,7 +340,7 @@
    "elev": 9000,
    "surface": null,
    "status": "",
-   "air": 12,
+   "air": 11,
    "closures": [],
    "seasonal": ""
   },
@@ -360,7 +360,7 @@
    "elev": 8252,
    "surface": 20,
    "status": "Wet",
-   "air": 17,
+   "air": null,
    "closures": [],
    "seasonal": ""
   },
@@ -370,7 +370,7 @@
    "elev": 6600,
    "surface": 27,
    "status": "Slush",
-   "air": 24,
+   "air": 25,
    "closures": [],
    "seasonal": ""
   },
@@ -380,7 +380,7 @@
    "elev": 6050,
    "surface": 27,
    "status": "Slush",
-   "air": 24,
+   "air": 25,
    "closures": [],
    "seasonal": ""
   }
