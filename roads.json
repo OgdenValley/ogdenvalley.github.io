@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:25:22.059Z",
+ "updated": "2026-12-21T20:30:22.517Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797884615000,
+   "updated": 1797884915000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797884615000,
+   "updated": 1797884915000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797884615000,
+   "updated": 1797884915000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -159,22 +159,16 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "131",
-   "lat": 41.254499,
-   "lng": -111.809148,
-   "updated": 1797884351000
+   "bearing": "2",
+   "lat": 41.102939,
+   "lng": -111.910091,
+   "updated": 1797884676000
   },
   {
-   "bearing": "184",
-   "lat": 41.119306,
-   "lng": -111.90873,
-   "updated": 1797884346000
-  },
-  {
-   "bearing": "64",
-   "lat": 41.138441,
-   "lng": -111.856088,
-   "updated": 1797884359000
+   "bearing": "118",
+   "lat": 41.136148,
+   "lng": -111.786848,
+   "updated": 1797884689000
   },
   {
    "bearing": "277",
@@ -183,34 +177,46 @@
    "updated": 1797883652000
   },
   {
-   "bearing": "255",
-   "lat": 41.248732,
-   "lng": -111.886829,
-   "updated": 1797884342000
-  },
-  {
-   "bearing": "208",
-   "lat": 41.356717,
-   "lng": -111.789676,
-   "updated": 1797884362000
-  },
-  {
-   "bearing": "67",
-   "lat": 41.138374,
-   "lng": -111.856294,
-   "updated": 1797884360000
-  },
-  {
-   "bearing": "278",
-   "lat": 41.26126,
-   "lng": -111.723007,
-   "updated": 1797884356000
+   "bearing": "268",
+   "lat": 41.236045,
+   "lng": -111.925841,
+   "updated": 1797884672000
   },
   {
    "bearing": "279",
-   "lat": 41.261671,
-   "lng": -111.72712,
-   "updated": 1797884372000
+   "lat": 41.34913,
+   "lng": -111.816006,
+   "updated": 1797884662000
+  },
+  {
+   "bearing": "96",
+   "lat": 41.137049,
+   "lng": -111.793862,
+   "updated": 1797884660000
+  },
+  {
+   "bearing": "235",
+   "lat": 41.246484,
+   "lng": -111.764219,
+   "updated": 1797884686000
+  },
+  {
+   "bearing": "214",
+   "lat": 41.247954,
+   "lng": -111.762224,
+   "updated": 1797884672000
+  },
+  {
+   "bearing": "1",
+   "lat": 41.102432,
+   "lng": -111.910159,
+   "updated": 1797884670000
+  },
+  {
+   "bearing": "2",
+   "lat": 41.104096,
+   "lng": -111.910124,
+   "updated": 1797884678000
   }
  ],
  "stations": [
@@ -370,8 +376,8 @@
    "name": "SR-158 Powder Mountain",
    "road": "SR-158 to Powder Mountain",
    "elev": 8252,
-   "surface": 21,
-   "status": "Snow",
+   "surface": 20,
+   "status": "Slush",
    "air": 18,
    "closures": [],
    "seasonal": ""
