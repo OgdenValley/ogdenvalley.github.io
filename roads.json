@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:45:24.799Z",
+ "updated": "2026-12-21T14:50:22.140Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797864275000,
+   "updated": 1797864515000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797864275000,
+   "updated": 1797864515000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797864275000,
+   "updated": 1797864515000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -73,7 +73,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1797832903000
+   "updated": 1797838724000
   },
   {
    "id": "330",
@@ -81,7 +81,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1797832903000
+   "updated": 1797838724000
   },
   {
    "id": "331",
@@ -89,7 +89,7 @@
    "cond": "wet",
    "weather": "snow",
    "restriction": "none",
-   "updated": 1797832903000
+   "updated": 1797838724000
   },
   {
    "id": "332",
@@ -97,7 +97,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1797832903000
+   "updated": 1797838724000
   },
   {
    "id": "333",
@@ -105,7 +105,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1797832903000
+   "updated": 1797838724000
   },
   {
    "id": "334",
@@ -113,7 +113,7 @@
    "cond": "slushy",
    "weather": "snow",
    "restriction": "none",
-   "updated": 1797832903000
+   "updated": 1797838724000
   },
   {
    "id": "335",
@@ -121,7 +121,7 @@
    "cond": "wet",
    "weather": "snow",
    "restriction": "none",
-   "updated": 1797832903000
+   "updated": 1797838724000
   },
   {
    "id": "336",
@@ -129,15 +129,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1797832903000
-  },
-  {
-   "id": "338",
-   "road": "I-84 Uintah Jct to Jct SR-167 at Mountain Green",
-   "cond": "Dry",
-   "weather": "Fair",
-   "restriction": "none",
-   "updated": 1797832903000
+   "updated": 1797838724000
   },
   {
    "id": "337",
@@ -145,7 +137,15 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1797832903000
+   "updated": 1797838724000
+  },
+  {
+   "id": "338",
+   "road": "I-84 Uintah Jct to Jct SR-167 at Mountain Green",
+   "cond": "Dry",
+   "weather": "Fair",
+   "restriction": "none",
+   "updated": 1797838724000
   },
   {
    "id": "426",
@@ -153,16 +153,22 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1797832903000
+   "updated": 1797838724000
   }
  ],
  "alerts": [],
  "plows": [
   {
-   "bearing": "144",
-   "lat": 41.237172,
-   "lng": -111.928994,
-   "updated": 1797864257000
+   "bearing": "77",
+   "lat": 41.24874,
+   "lng": -111.885185,
+   "updated": 1797864557000
+  },
+  {
+   "bearing": "178",
+   "lat": 41.25208,
+   "lng": -111.761203,
+   "updated": 1797864558000
   }
  ],
  "stations": [
@@ -322,8 +328,8 @@
    "name": "SR-158 Powder Mountain",
    "road": "SR-158 to Powder Mountain",
    "elev": 8252,
-   "surface": null,
-   "status": "",
+   "surface": 23,
+   "status": "Snow",
    "air": 22,
    "closures": [],
    "seasonal": ""
