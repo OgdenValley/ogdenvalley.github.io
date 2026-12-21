@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:45:19.225Z",
+ "updated": "2026-12-21T16:50:22.086Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797871415000,
+   "updated": 1797871715000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797871415000,
+   "updated": 1797871715000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797871415000,
+   "updated": 1797871715000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -73,7 +73,7 @@
    "cond": "wet",
    "weather": "snow",
    "restriction": "none",
-   "updated": 1797839173000
+   "updated": 1797870257000
   },
   {
    "id": "330",
@@ -81,7 +81,7 @@
    "cond": "wet",
    "weather": "snow",
    "restriction": "none",
-   "updated": 1797839173000
+   "updated": 1797870257000
   },
   {
    "id": "331",
@@ -89,7 +89,7 @@
    "cond": "wet",
    "weather": "snow",
    "restriction": "none",
-   "updated": 1797839173000
+   "updated": 1797870257000
   },
   {
    "id": "332",
@@ -97,7 +97,7 @@
    "cond": "wet",
    "weather": "snow",
    "restriction": "none",
-   "updated": 1797839173000
+   "updated": 1797870257000
   },
   {
    "id": "333",
@@ -105,7 +105,7 @@
    "cond": "wet",
    "weather": "snow",
    "restriction": "none",
-   "updated": 1797839173000
+   "updated": 1797870257000
   },
   {
    "id": "334",
@@ -113,7 +113,7 @@
    "cond": "slushy",
    "weather": "snow",
    "restriction": "none",
-   "updated": 1797839173000
+   "updated": 1797870257000
   },
   {
    "id": "335",
@@ -121,7 +121,7 @@
    "cond": "wet",
    "weather": "snow",
    "restriction": "none",
-   "updated": 1797839173000
+   "updated": 1797870257000
   },
   {
    "id": "336",
@@ -129,15 +129,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "none",
-   "updated": 1797839173000
-  },
-  {
-   "id": "338",
-   "road": "I-84 Uintah Jct to Jct SR-167 at Mountain Green",
-   "cond": "wet",
-   "weather": "snow",
-   "restriction": "none",
-   "updated": 1797839173000
+   "updated": 1797870257000
   },
   {
    "id": "337",
@@ -145,7 +137,15 @@
    "cond": "wet",
    "weather": "snow",
    "restriction": "none",
-   "updated": 1797839173000
+   "updated": 1797870257000
+  },
+  {
+   "id": "338",
+   "road": "I-84 Uintah Jct to Jct SR-167 at Mountain Green",
+   "cond": "slushy",
+   "weather": "snow",
+   "restriction": "none",
+   "updated": 1797870257000
   },
   {
    "id": "426",
@@ -153,28 +153,34 @@
    "cond": "wet",
    "weather": "snow",
    "restriction": "none",
-   "updated": 1797839173000
+   "updated": 1797870257000
   }
  ],
  "alerts": [],
  "plows": [
   {
-   "bearing": "356",
-   "lat": 41.158544,
-   "lng": -111.797387,
-   "updated": 1797871149000
+   "bearing": "358",
+   "lat": 41.110308,
+   "lng": -111.909193,
+   "updated": 1797871477000
   },
   {
-   "bearing": "258",
-   "lat": 41.138856,
-   "lng": -111.824968,
-   "updated": 1797871187000
+   "bearing": "293",
+   "lat": 41.193092,
+   "lng": -111.814877,
+   "updated": 1797871449000
   },
   {
-   "bearing": "272",
-   "lat": 41.139426,
-   "lng": -111.819271,
-   "updated": 1797871156000
+   "bearing": "275",
+   "lat": 41.137798,
+   "lng": -111.879308,
+   "updated": 1797871457000
+  },
+  {
+   "bearing": "279",
+   "lat": 41.137896,
+   "lng": -111.885727,
+   "updated": 1797871486000
   },
   {
    "bearing": "277",
@@ -183,22 +189,16 @@
    "updated": 1797871101000
   },
   {
-   "bearing": "4",
-   "lat": 41.37117,
-   "lng": -111.780998,
-   "updated": 1797871185000
-  },
-  {
    "bearing": "168",
-   "lat": 41.204877,
-   "lng": -111.834668,
-   "updated": 1797871180000
+   "lat": 41.321429,
+   "lng": -111.830016,
+   "updated": 1797871460000
   },
   {
-   "bearing": "192",
-   "lat": 41.345607,
-   "lng": -111.821308,
-   "updated": 1797871174000
+   "bearing": "215",
+   "lat": 41.13858,
+   "lng": -111.916289,
+   "updated": 1797871466000
   }
  ],
  "stations": [
@@ -226,13 +226,13 @@
   },
   {
    "name": "I-84 @ Weber Canyon",
-   "air": 26.99,
-   "surface": 30,
+   "air": 27.03,
+   "surface": 29.7,
    "status": "Ice",
-   "gust": 16.44,
+   "gust": 17.54,
    "lat": 41.1379,
    "lng": -111.8868,
-   "updated": 1797870600000,
+   "updated": 1797871200000,
    "ice": true
   },
   {
@@ -259,13 +259,13 @@
   },
   {
    "name": "SR-167 @ Trappers Loop",
-   "air": 26.42,
-   "surface": 28.4,
+   "air": 26.43,
+   "surface": 27.5,
    "status": "Snow",
-   "gust": 11.62,
+   "gust": 3.73,
    "lat": 41.2058,
    "lng": -111.8166,
-   "updated": 1797870600000,
+   "updated": 1797871200000,
    "ice": true
   },
   {
