@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T04:17:19.508Z",
+ "updated": "2026-12-21T05:17:19.980Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -70,6 +70,16 @@
      "allDay": false,
      "desc": "Weekly hiking events that vary slightly with the seasons. Please check https://www.meetup.com/webercountyoutdoors/ for details",
      "url": "https://www.meetup.com/webercountyoutdoors/"
+    },
+    {
+     "s": 1798768800000,
+     "e": 1798786800000,
+     "t": "Snowflake Ball 2026",
+     "loc": "Huntsville Town, UT",
+     "allDay": false,
+     "desc": "",
+     "url": "https://huntsvilleutah.gov/upcoming-events",
+     "src": "Huntsville Town"
     },
     {
      "s": 1798833600000,
@@ -3405,6 +3415,16 @@
    }
   ],
   "huntsville": [
+   {
+    "s": 1798768800000,
+    "e": 1798786800000,
+    "t": "Snowflake Ball 2026",
+    "loc": "Huntsville Town, UT",
+    "allDay": false,
+    "desc": "",
+    "url": "https://huntsvilleutah.gov/upcoming-events",
+    "src": "Huntsville Town"
+   },
    {
     "s": 1809151200000,
     "e": 1809324000000,
