@@ -1,4 +1,4 @@
-// Weather watch (runs inside the hourly update, see update-data.mjs).
+// Weather watch (runs in the hourly update and every 5 minutes in snow mode, see update-data.mjs).
 // 1) Checks the Valley forecast (forecast.json) and NWS alerts (safety.json) for things worth a briefing:
 //    Valley snow, a hard freeze (25 degrees or colder), two wet days in a row (70%+), or an NWS warning.
 //    The result goes in watch.json and shows on the private page weather-watch.html.
@@ -30,7 +30,9 @@ export function checkTriggers(fc, sf) {
   if (snowDays.length) reasons.push({kind: "snow", key: "snow:" + snowDays.map(d => d.date).join(","), short: "VALLEY SNOW " + (snowDays.length > 2 ? snowDays[0].label.toUpperCase() + "–" + snowDays[snowDays.length - 1].label.toUpperCase() : snowDays.map(d => d.label.toUpperCase()).join(" & ")),
     text: "Snow is in the Valley forecast for " + snowDays.map(d => DAYNAME[d.label] || d.label).join(", ") + "."});
   else if (fc && fc.snowInches48 > 0) reasons.push({kind: "snow", key: "snow48", short: "VALLEY SNOW POSSIBLE", text: "The forecast shows about " + fc.snowInches48 + " inches of Valley snow in the next 48 hours."});
-  const hard = days.filter(d => d.low != null && d.low <= 25);
+  const mo = +String((days[0] && days[0].date) || "").slice(5, 7);
+  const freezeSeason = [3, 4, 5, 9, 10, 11].includes(mo);
+  const hard = freezeSeason ? days.filter(d => d.low != null && d.low <= 25) : [];
   if (hard.length) { const cold = hard.reduce((a, d) => d.low < a.low ? d : a);
     reasons.push({kind: "freeze", key: "freeze:" + hard.map(d => d.date).join(","), short: "HARD FREEZE · LOW " + cold.low + "° " + cold.label.toUpperCase() + " NIGHT",
       text: "Hard freeze: lows of 25° or colder on " + hard.length + (hard.length === 1 ? " night" : " nights") + ", as cold as " + cold.low + "° " + (DAYNAME[cold.label] || cold.label) + " night."}); }
@@ -39,8 +41,9 @@ export function checkTriggers(fc, sf) {
       text: "Two wet days in a row: " + (DAYNAME[days[i].label] || days[i].label) + " " + days[i].pop + "% and " + (DAYNAME[days[i + 1].label] || days[i + 1].label) + " " + days[i + 1].pop + "%."});
     break;
   }
-  const warn = ((sf && sf.weather) || []).filter(a => /warning/i.test(a.event || ""));
-  for (const a of warn.reverse()) reasons.unshift({kind: "nws", key: "nws:" + a.event + ":" + (a.starts || ""), short: String(a.event).toUpperCase(), text: "National Weather Service " + a.event + " for Weber County" + (a.ends ? ", until " + apTime(a.ends) : "") + "."});
+  const warn = ((sf && sf.weather) || []).filter(a => /warning|watch|advisory/i.test(a.event || ""));
+  const seenNws = new Set();
+  for (const a of warn.reverse()) if (!seenNws.has(a.event + (a.starts || "")) && seenNws.add(a.event + (a.starts || ""))) reasons.unshift({kind: "nws", key: "nws:" + a.event + ":" + (a.starts || ""), short: String(a.event).toUpperCase(), text: "National Weather Service " + a.event + " for Weber County" + (a.ends ? ", until " + apTime(a.ends) : "") + "."});
   return reasons;
 }
 
@@ -178,8 +181,23 @@ export async function weatherWatch(nowMs = Date.now(), force = process.env.WEATH
   const isNew = keys.some(k => !oldKeys.includes(k));
   const L = local(nowMs);
   const mondayDue = L.wd === "Mon" && L.h >= 6 && (!old.draft || local(Date.parse(old.draft.made)).ymd !== L.ymd);
-  const out = {updated: new Date(nowMs).toISOString(), needed: reasons.length > 0, since: reasons.length ? (old.needed && old.since ? old.since : new Date(nowMs).toISOString()) : null,
-    reasons: reasons.map(({kind, key, text}) => ({kind, key, text})), forecastIssued: fc.forecastIssued || null, draft: old.draft || null};
+  // When each reason was first seen, so a briefing posted after it counts as covering it.
+  const firstSeen = {};
+  for (const r of reasons) {
+    const o = (old.reasons || []).find(x => x.kind === r.kind && (r.kind !== "nws" || x.key === r.key));
+    const starts = r.kind === "nws" ? Date.parse(r.key.split(":").slice(2).join(":")) : NaN;
+    firstSeen[r.key] = o && o.firstSeen ? o.firstSeen          // already being watched
+      : starts && starts <= nowMs ? new Date(starts).toISOString() // an NWS alert counts from when it started
+      : o && old.since ? old.since                                // older watch.json without firstSeen
+      : new Date(nowMs).toISOString();
+  }
+  const wj = readJSON("weather.json"), items = (wj && wj.items) || [];
+  const lastPosted = items.map(i => Date.parse(i.date)).filter(t => t && t <= nowMs).sort((a, b) => b - a)[0] || 0;
+  const uncovered = reasons.filter(r => Date.parse(firstSeen[r.key]) > lastPosted);
+  const needed = uncovered.length > 0;
+  const out = {updated: new Date(nowMs).toISOString(), needed, since: needed ? (old.needed && old.since ? old.since : new Date(nowMs).toISOString()) : null,
+    lastPosted: lastPosted ? new Date(lastPosted).toISOString() : null,
+    reasons: reasons.map(({kind, key, text}) => ({kind, key, text, firstSeen: firstSeen[key], covered: Date.parse(firstSeen[key]) <= lastPosted})), forecastIssued: fc.forecastIssued || null, draft: old.draft || null};
   if (force || mondayDue || (isNew && reasons.length)) {
     try {
       const html = draftHTML(fc, sf, reasons, nowMs);

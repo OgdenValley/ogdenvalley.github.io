@@ -1224,8 +1224,9 @@ if (process.env.SNOW_JOB === "1") {
   // Resort snow reports refresh every 5 minutes only during a winter alert; otherwise they stay hourly.
   const winter = await winterNow();
   await safety(); await forecast(); await roads(); if (winter) await resorts();
+  try { await weatherWatch(); } catch (e) { console.log("weather watch failed:", e.message); }
   try { timeline(); } catch (e) { console.log("timeline failed:", e.message); }
-  try { execSync('git add -- safety.json forecast.json roads.json resorts.json timeline.json', {stdio: "inherit"}); } catch (e) { console.log("git add skipped:", e.message); }
+  try { execSync('git add -- safety.json forecast.json roads.json resorts.json timeline.json watch.json', {stdio: "inherit"}); } catch (e) { console.log("git add skipped:", e.message); }
   process.exit(0);
 }
 

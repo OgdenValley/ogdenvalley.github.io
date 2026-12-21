@@ -3,6 +3,16 @@
   "items": [
     {
       "type": "update",
+      "date": "2026-12-21T09:43:00-07:00",
+      "ends": "2026-12-22T17:00:00-07:00",
+      "title": "Ben's Weather Update: Winter Weather Advisory until 5 PM today",
+      "summary": "Snow is falling in the Valley, and a Winter Weather Advisory is in effect until 5 p.m. today. Today: snow, mainly before 2 p.m., with 1 to 3 more inches possible; the high is near 31°, falling to about 25° this afternoon. Tonight: clouds increase and the low drops to about 9°. Tuesday: a 50% chance of snow, about another inch, high near 23°. Wednesday: mostly sunny and cold, high near 21°, low near 3°. Christmas Day: snow likely, high near 35°. Slow down, give the plows room, and check on your neighbors. Forecasts change; we'll update.",
+      "image": "ove-ben-weather-desk-2026-12-21.png",
+      "alt": "Ben's Weather Desk, Dec. 21: Winter Weather Advisory until 5 PM. Today snow mostly before 2 PM, 1 to 3 inches more, high 31 then 25, tonight low 9. Tuesday 50% snow about 1 inch, high 23. Wednesday mostly sunny, high 21, low 3. Christmas snow likely, high 35.",
+      "source": "National Weather Service Salt Lake City forecast for Huntsville, updated 8:02 a.m. MST Dec. 21, 2026; Winter Weather Advisory for the Wasatch Back until 5 p.m. MST Dec. 21"
+    },
+    {
+      "type": "update",
       "date": "2026-12-10T20:00:00-07:00",
       "ends": "2026-12-13T12:00:00-07:00",
       "title": "Ben's Weather Update: 3 to 6 inches of snow Friday into Saturday",
