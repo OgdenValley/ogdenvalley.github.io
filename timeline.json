@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-21T17:35:32.742Z",
+ "updated": "2026-12-21T17:40:38.107Z",
  "items": [
+  {
+   "t": 1797874838106,
+   "src": "National Weather Service",
+   "text": "Winter Weather Advisory until Mon 2:00 PM · Tooele and Rush Valleys; Northern Wasatch Front; Salt Lake Valley; Utah Valley",
+   "kind": "weather",
+   "link": "https://www.weather.gov/slc/"
+  },
+  {
+   "t": 1797874838106,
+   "src": "National Weather Service",
+   "text": "Winter Weather Advisory until Mon 5:00 PM · Wasatch Back; Wasatch Mountains I-80 North; Wasatch Mountains South of I-80; Western Uinta Mountains",
+   "kind": "weather",
+   "link": "https://www.weather.gov/slc/"
+  },
   {
    "t": 1797873457513,
    "src": "UDOT",
@@ -288,8 +302,8 @@
    "US-89 @ MP 406 Weber River": 0
   },
   "nws": {
-   "Winter Weather Advisory|2026-12-21T05:00:00-07:00|2026-12-21T14:00:00-07:00": 1,
-   "Winter Weather Advisory|2026-12-21T05:00:00-07:00|2026-12-21T17:00:00-07:00": 1
+   "Winter Weather Advisory|2026-12-21T10:38:00-07:00|2026-12-21T14:00:00-07:00": 1,
+   "Winter Weather Advisory|2026-12-21T10:38:00-07:00|2026-12-21T17:00:00-07:00": 1
   },
   "air": "December 21, 2026 8:28 AM|Good/Unrestricted,Good/Unrestricted,Good/Unrestricted"
  }
