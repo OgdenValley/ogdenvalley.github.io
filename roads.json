@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T21:15:44.932Z",
+ "updated": "2026-12-21T21:17:27.343Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
   "event": "failed",
   "roadconditions": "failed",
-  "alerts": "failed",
+  "alerts": "ok",
   "servicevehicles": "ok",
   "weatherstations": "ok",
   "mountainpasses": "ok"
@@ -159,22 +159,22 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "24",
-   "lat": 41.247497,
-   "lng": -111.77665,
-   "updated": 1797887665000
+   "bearing": "91",
+   "lat": 41.261894,
+   "lng": -111.731136,
+   "updated": 1797887979000
   },
   {
-   "bearing": "153",
-   "lat": 41.165771,
-   "lng": -111.80028,
-   "updated": 1797887633000
+   "bearing": "340",
+   "lat": 41.163441,
+   "lng": -111.798834,
+   "updated": 1797887993000
   },
   {
-   "bearing": "177",
-   "lat": 41.157804,
-   "lng": -111.797325,
-   "updated": 1797887658000
+   "bearing": "174",
+   "lat": 41.158713,
+   "lng": -111.797502,
+   "updated": 1797887977000
   },
   {
    "bearing": "53",
@@ -183,28 +183,40 @@
    "updated": 1797887079000
   },
   {
-   "bearing": "306",
-   "lat": 41.126893,
-   "lng": -111.769012,
-   "updated": 1797887673000
+   "bearing": "270",
+   "lat": 41.138441,
+   "lng": -111.82926,
+   "updated": 1797887973000
   },
   {
-   "bearing": "319",
-   "lat": 41.125587,
-   "lng": -111.767203,
-   "updated": 1797887659000
+   "bearing": "92",
+   "lat": 41.13624,
+   "lng": -111.929662,
+   "updated": 1797887966000
   },
   {
-   "bearing": "251",
-   "lat": 41.253718,
-   "lng": -111.842114,
-   "updated": 1797887643000
+   "bearing": "90",
+   "lat": 41.136233,
+   "lng": -111.928365,
+   "updated": 1797887967000
   },
   {
-   "bearing": "325",
-   "lat": 41.292148,
-   "lng": -111.827939,
-   "updated": 1797887668000
+   "bearing": "262",
+   "lat": 41.138465,
+   "lng": -111.827112,
+   "updated": 1797887959000
+  },
+  {
+   "bearing": "289",
+   "lat": 41.255278,
+   "lng": -111.868878,
+   "updated": 1797887958000
+  },
+  {
+   "bearing": "212",
+   "lat": 41.295791,
+   "lng": -111.828388,
+   "updated": 1797887965000
   }
  ],
  "stations": [
