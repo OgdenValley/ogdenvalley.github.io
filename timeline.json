@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-22T07:15:23.787Z",
+ "updated": "2026-12-22T07:35:33.391Z",
  "items": [
+  {
+   "t": 1797924933390,
+   "src": "UDOT road sensor",
+   "text": "SR-39 @ MP 14 Pineview Dam: pavement 17°F, damp. Watch for ice.",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1797920144402,
    "src": "UDOT road sensor",
@@ -553,13 +560,6 @@
    "text": "US-89 From Lagoon to Jct. SR-193: slushy · none (snow)",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797874838106,
-   "src": "National Weather Service",
-   "text": "Winter Weather Advisory until Mon 2:00 PM · Tooele and Rush Valleys; Northern Wasatch Front; Salt Lake Valley; Utah Valley",
-   "kind": "weather",
-   "link": "https://www.weather.gov/slc/"
   }
  ],
  "seen": {
@@ -601,7 +601,7 @@
    "North Ogden Divide": 0,
    "SR-158 @ MP 11.5 Powder Mountain": 0,
    "SR-167 @ Trappers Loop": 1,
-   "SR-39 @ MP 14 Pineview Dam": 0,
+   "SR-39 @ MP 14 Pineview Dam": 1,
    "SR-39 @ MP 17.5 Huntsville": 1,
    "SR-39 @ MP 46 Monte Cristo": 0,
    "US-89 @ MP 406 Weber River": 1
