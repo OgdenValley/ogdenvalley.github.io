@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:20:24.292Z",
+ "updated": "2026-12-22T12:25:26.739Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797941975000,
+   "updated": 1797942275000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797941975000,
+   "updated": 1797942275000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797941975000,
+   "updated": 1797942275000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -247,81 +247,69 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "71",
-   "lat": 41.24867,
-   "lng": -111.886967,
-   "updated": 1797941663000
+   "bearing": "298",
+   "lat": 41.142802,
+   "lng": -111.800014,
+   "updated": 1797942276000
   },
   {
-   "bearing": "179",
-   "lat": 41.143244,
-   "lng": -111.800254,
-   "updated": 1797941658000
+   "bearing": "263",
+   "lat": 41.137449,
+   "lng": -111.914074,
+   "updated": 1797942250000
   },
   {
-   "bearing": "109",
-   "lat": 41.139652,
-   "lng": -111.840531,
-   "updated": 1797941653000
+   "bearing": "1",
+   "lat": 41.143327,
+   "lng": -111.800185,
+   "updated": 1797942260000
   },
   {
-   "bearing": "245",
-   "lat": 41.140327,
-   "lng": -111.81989,
-   "updated": 1797941644000
+   "bearing": "186",
+   "lat": 41.350923,
+   "lng": -111.595381,
+   "updated": 1797941284000
   },
   {
-   "bearing": "277",
-   "lat": 41.407646,
-   "lng": -111.590796,
-   "updated": 1797940833000
+   "bearing": "263",
+   "lat": 41.137488,
+   "lng": -111.913617,
+   "updated": 1797942244000
   },
   {
-   "bearing": "243",
-   "lat": 41.103597,
-   "lng": -111.927711,
-   "updated": 1797941647000
+   "bearing": "211",
+   "lat": 41.338287,
+   "lng": -111.82605,
+   "updated": 1797942264000
   },
   {
-   "bearing": "108",
-   "lat": 41.139674,
-   "lng": -111.84041,
-   "updated": 1797941650000
-  },
-  {
-   "bearing": "243",
-   "lat": 41.106226,
-   "lng": -111.920949,
-   "updated": 1797941552000
-  },
-  {
-   "bearing": "182",
-   "lat": 41.362385,
-   "lng": -111.78516,
-   "updated": 1797941666000
+   "bearing": "68",
+   "lat": 41.259268,
+   "lng": -111.823636,
+   "updated": 1797942278000
   }
  ],
  "stations": [
   {
    "name": "I-84 @ MP 91 Devils Gate",
    "air": null,
-   "surface": 15.8,
+   "surface": 15.6,
    "status": "Snow",
    "gust": null,
    "lat": 41.1397,
    "lng": -111.8539,
-   "updated": 1797940800000,
+   "updated": 1797941400000,
    "ice": true
   },
   {
    "name": "I-84 @ MP 97 Peterson",
-   "air": 8.27,
-   "surface": 15.8,
+   "air": 8.63,
+   "surface": 15.6,
    "status": "Snow",
-   "gust": 2.63,
+   "gust": 2.85,
    "lat": 41.114,
    "lng": -111.7631,
-   "updated": 1797940800000,
+   "updated": 1797941400000,
    "ice": true
   },
   {
@@ -348,13 +336,13 @@
   },
   {
    "name": "SR-158 @ MP 11.5 Powder Mountain",
-   "air": 10.25,
+   "air": 10.51,
    "surface": 13.8,
    "status": "Wet",
-   "gust": 10.06,
+   "gust": 9.69,
    "lat": 41.37884,
    "lng": -111.7841,
-   "updated": 1797940800000,
+   "updated": 1797941400000,
    "ice": true
   },
   {
@@ -370,24 +358,24 @@
   },
   {
    "name": "SR-39 @ MP 14 Pineview Dam",
-   "air": 8.55,
-   "surface": 13.6,
+   "air": 9.49,
+   "surface": 13.8,
    "status": "Snow",
-   "gust": 10.08,
+   "gust": 11.18,
    "lat": 41.2537,
    "lng": -111.8413,
-   "updated": 1797940800000,
+   "updated": 1797941400000,
    "ice": true
   },
   {
    "name": "SR-39 @ MP 17.5 Huntsville",
    "air": 9.24,
-   "surface": 15.8,
+   "surface": 16.2,
    "status": "Slushy",
-   "gust": 4.38,
+   "gust": 4.16,
    "lat": 41.24793,
    "lng": -111.77576,
-   "updated": 1797940800000,
+   "updated": 1797941400000,
    "ice": true
   },
   {
@@ -403,13 +391,13 @@
   },
   {
    "name": "US-89 @ MP 406 Weber River",
-   "air": 15.87,
-   "surface": 18,
+   "air": 16.66,
+   "surface": 18.3,
    "status": "Wet",
-   "gust": 35.95,
+   "gust": 36.39,
    "lat": 41.1351,
    "lng": -111.91205,
-   "updated": 1797940800000,
+   "updated": 1797941400000,
    "ice": true
   }
  ],
@@ -460,7 +448,7 @@
    "elev": 8252,
    "surface": 13.8,
    "status": "Wet",
-   "air": 10.25,
+   "air": 10.51,
    "closures": [],
    "seasonal": ""
   },
