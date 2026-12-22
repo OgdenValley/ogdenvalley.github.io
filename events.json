@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:17:34.737Z",
+ "updated": "2026-12-22T05:17:25.730Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -796,26 +796,6 @@
      "desc": "Free. Lighted cottages and displays around the Municipal Building, Nov. 28 through Jan. 1.",
      "url": "https://visitogden.com/events/signature/christmas-village",
      "src": "Visit Ogden Christmas Village page and Ogden City Christmas Village page, checked Nov. 27, 2026"
-    },
-    {
-     "s": 1797814800000,
-     "e": 1797829200000,
-     "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
-     "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
-     "url": "www.TheCarriageEstablishment.com",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1797823800000,
-     "e": 1797828300000,
-     "t": "Candlelight: Christmas Carols on Strings",
-     "loc": "The Monarch, 455 25th Street, Ogden, Utah 84401",
-     "allDay": false,
-     "desc": "Experience Christmas Carols on Strings's most iconic music in a new light at The Monarch. Surrounded by the warm glow of thousands of candles, a string quartet brings unforgettable music from 12 Days of Christmas, Angels from the Realms of Glory, Angels We Have Heard On High to life in a 60-minute concert.\nThis concert experience is a tribute. It is not linked, endorsed or sponsored by the artist, his heirs or his official representatives.",
-     "url": "https://feverup.com/m/402749",
-     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1797897600000,
@@ -2628,26 +2608,6 @@
     "allDay": true,
     "desc": "Ogden City’s Christmas Village illuminates downtown Ogden with its magnificent festive lights every year from the Saturday after Thanksgiving through January 1st.\n\nLights are turned on daily at 5 p.m. They are turned off at 10 p.m. Sunday through Thursday and at midnight on Friday and Saturday. Lights are on Christmas Eve, Christmas Day, and New Years.Enjoy the stage entertainment Monday- Saturday 6-8 pm\nSanta visits the Christmas Village Monday through Friday from 6pm to 9pm, and on Saturday from 5pm to 9pm. Starting November 28th through December 23rd.\n*Opening Day, Santa will be in his cast",
     "url": "https://www.ogdencity.com/452/Christmas-Village",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1797814800000,
-    "e": 1797829200000,
-    "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
-    "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue, Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
-    "url": "www.TheCarriageEstablishment.com",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1797823800000,
-    "e": 1797828300000,
-    "t": "Candlelight: Christmas Carols on Strings",
-    "loc": "The Monarch, 455 25th Street, Ogden, Utah 84401",
-    "allDay": false,
-    "desc": "Experience Christmas Carols on Strings's most iconic music in a new light at The Monarch. Surrounded by the warm glow of thousands of candles, a string quartet brings unforgettable music from 12 Days of Christmas, Angels from the Realms of Glory, Angels We Have Heard On High to life in a 60-minute concert.\nThis concert experience is a tribute. It is not linked, endorsed or sponsored by the artist, his heirs or his official representatives.",
-    "url": "https://feverup.com/m/402749",
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
