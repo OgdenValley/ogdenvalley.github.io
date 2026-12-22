@@ -75,13 +75,16 @@ window.OVE_PLACES = {
        "Brunch"
      ],
      "good": [
-       "Live music"
+       "Live music",
+       "Kids welcome",
+       "Takeout"
      ],
-     "note": "Closed Dec. 24 and 25. Every week: Monday FryDay special, Tuesday cheeseburger and fries $10, Wednesday Taco Night, Thursday karaoke 7-10 PM, Friday dinner special and live music, Sunday brunch.",
+     "note": "Closed Dec. 24 and 25. New Year's Eve and New Year's Day: 4-10 PM. Steak Night is Friday, Jan. 1, and usually the first Friday of the month. Everything is made to order, so phone orders take a little longer when it's busy. Every week: Monday FryDay special, Tuesday cheeseburger and fries $10, Wednesday Taco Night, Thursday karaoke 7-10 PM, Friday dinner special and live music (usually 7 PM), Sunday brunch.",
      "town": "Huntsville Town",
      "type": "Burgers, tacos & comfort food",
-     "blurb": "Burgers, tacos and homemade comfort food from owner Brittani Coates, inside American Legion Post 129. Everyone is welcome. You don't have to be a veteran or a member.",
+     "blurb": "Burgers, tacos and homemade comfort food from owner Brittani Coates, inside American Legion Post 129. Everyone is welcome. Families and kids too. You don't have to be a veteran or a member.",
      "hours": "Mon-Thu 4 PM-9 PM, Fri-Sat 4 PM-10 PM, Sun 11 AM-4 PM",
+     "phone": "801-745-3802",
      "link": "https://www.facebook.com/profile.php?id=61577821921072",
      "links": [{"label": "Instagram", "href": "https://www.instagram.com/brittsgrillutah/"}],
      "address": "604 S 7800 E, Huntsville, UT 84317",
