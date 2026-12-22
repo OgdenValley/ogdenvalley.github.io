@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:17:50.883Z",
+ "updated": "2026-12-22T00:17:37.929Z",
  "source": "Utah Public Notice Website (utah.gov/pmn)",
  "bodies": [
   {
@@ -46,34 +46,6 @@
   }
  ],
  "meetings": [
-  {
-   "title": "Public Hearing On Ordinance 2026-9-23",
-   "start": 1792713600000,
-   "end": 1792720800000,
-   "place": "7474 East 200 South, Huntsville, UT 84317",
-   "canceled": false,
-   "files": [],
-   "read": 1797884265723,
-   "id": "1114309",
-   "bodyId": 314,
-   "body": "Huntsville Planning Commission",
-   "short": "Huntsville Planning",
-   "link": "https://www.utah.gov/pmn/sitemap/notice/1114309.html"
-  },
-  {
-   "title": "Planning Meeting 10.22.26",
-   "start": 1792713600000,
-   "end": 1792720800000,
-   "place": "7474 East 200 South, Huntsville, UT 84317",
-   "canceled": false,
-   "files": [],
-   "read": 1797884265723,
-   "id": "1117253",
-   "bodyId": 314,
-   "body": "Huntsville Planning Commission",
-   "short": "Huntsville Planning",
-   "link": "https://www.utah.gov/pmn/sitemap/notice/1117253.html"
-  },
   {
    "title": "NOTICE FOR OGDEN VALLEY PLANNING COMMISSION MEETING - October 27, 2026, 6pm",
    "start": 1793145600000,
@@ -852,7 +824,7 @@
    ],
    "canceled": false,
    "files": [],
-   "read": 1797895070883,
+   "read": 1797898657929,
    "id": "1132235",
    "bodyId": 2167,
    "body": "Weber County Commission",
@@ -871,7 +843,7 @@
    ],
    "canceled": false,
    "files": [],
-   "read": 1797895070883,
+   "read": 1797898657929,
    "id": "1132123",
    "bodyId": 2167,
    "body": "Weber County Commission",
@@ -899,7 +871,7 @@
    ],
    "canceled": false,
    "files": [],
-   "read": 1797895070883,
+   "read": 1797898657929,
    "id": "1132155",
    "bodyId": 2167,
    "body": "Weber County Commission",
@@ -913,7 +885,7 @@
    "place": "7474 East 200 South, Huntsville, UT 84317",
    "canceled": false,
    "files": [],
-   "read": 1797895070883,
+   "read": 1797898657929,
    "id": "1130571",
    "bodyId": 313,
    "body": "Huntsville Town Council",
@@ -927,7 +899,7 @@
    "place": "7474 East 200 South, Huntsville, UT 84317",
    "canceled": false,
    "files": [],
-   "read": 1797895070883,
+   "read": 1797898657929,
    "id": "1130569",
    "bodyId": 314,
    "body": "Huntsville Planning Commission",
