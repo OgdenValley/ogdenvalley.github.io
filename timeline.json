@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-22T08:50:34.242Z",
+ "updated": "2026-12-22T10:55:26.186Z",
  "items": [
+  {
+   "t": 1797936926185,
+   "src": "UDOT road sensor",
+   "text": "SR-158 @ MP 11.5 Powder Mountain: pavement 14°F, damp. Watch for ice.",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1797929434241,
    "src": "UDOT",
@@ -553,13 +560,6 @@
    "text": "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate: Snow Covered · None (Snow)",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797886225989,
-   "src": "UDOT",
-   "text": "US-89 From Jct. SR-193 to I-84: Slushy · None (Snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
@@ -599,7 +599,7 @@
    "I-84 @ MP 97 Peterson": 0,
    "I-84 @ Weber Canyon": 1,
    "North Ogden Divide": 0,
-   "SR-158 @ MP 11.5 Powder Mountain": 0,
+   "SR-158 @ MP 11.5 Powder Mountain": 1,
    "SR-167 @ Trappers Loop": 1,
    "SR-39 @ MP 14 Pineview Dam": 0,
    "SR-39 @ MP 17.5 Huntsville": 1,
