@@ -671,6 +671,37 @@
     }
    ],
    "hideUntilPosted": true
+  },
+  {
+   "id": "1864-01-county-petition",
+   "num": 22,
+   "town": "All of the Valley",
+   "decade": "1860s",
+   "paper_date": "1864-01-16",
+   "when": "Ogden Valley, January 1864",
+   "ago": "Nearly 163 years ago",
+   "title": "The petition to make Ogden Valley its own county",
+   "question": "Would you have signed that petition?",
+   "source": "Union Vedette, Jan. 16, 1864, page 2",
+   "body": [
+    "In January 1864, the Utah Legislature took up a petition for “a new county in Ogden Valley.” The committee said no. Then Mr. Hunt, who appears to be Huntsville founder Jefferson Hunt, got the question reopened. The House voted again, and the answer was still no.",
+    "160 years later, Valley voters said yes to their own city."
+   ],
+   "posted": "2026-12-29",
+   "image": "vtc-22-1864-county-petition.jpg",
+   "facebook": "",
+   "links": [
+    {
+     "label": "Union Vedette, Jan. 16, 1864",
+     "url": "https://newspapers.lib.utah.edu/details?id=21198355"
+    },
+    {
+     "label": "How the Valley got its name: the timeline",
+     "url": "valley-name.html",
+     "plain": true
+    }
+   ],
+   "hideUntilPosted": true
   }
  ],
  "featured_schedule": [
@@ -705,6 +736,10 @@
   {
    "from": "2026-12-23",
    "id": "1922-12-huntsville-holiday-week"
+  },
+  {
+   "from": "2026-12-29",
+   "id": "1864-01-county-petition"
   },
   {
    "from": "2027-01-01",
