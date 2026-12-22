@@ -82,6 +82,7 @@ window.OVE_PLACES = {
      "note": "Closed Dec. 24 and 25. New Year's Eve and New Year's Day: 4-10 PM. Steak Night is Friday, Jan. 1, and usually the first Friday of the month. Everything is made to order, so phone orders take a little longer when it's busy. Every week: Monday FryDay special, Tuesday cheeseburger and fries $10, Wednesday Taco Night, Thursday karaoke 7-10 PM, Friday dinner special and live music (usually 7 PM), Sunday brunch.",
      "town": "Huntsville Town",
      "badges": ["Woman owned"],
+     "photos": ["britts-grill-cheeseburger.jpg", "britts-grill-tacos.jpg", "britts-grill-bbq-burger-onion-rings.jpg", "britts-grill-burger-fries.jpg", "britts-grill-egg-rolls.jpg"],
      "type": "Burgers, tacos & comfort food",
      "blurb": "Burgers, tacos and homemade comfort food from owner Brittani Coates, inside American Legion Post 129. Everyone is welcome. Families and kids too. You don't have to be a veteran or a member.",
      "hours": "Mon-Thu 4 PM-9 PM, Fri-Sat 4 PM-10 PM, Sun 11 AM-4 PM",
@@ -3244,6 +3245,7 @@ window.OVE_PLACES = {
    },
    {
      "name": "Mountain Town Social Club",
+     "photos": ["mountain-town-social-club-bingo-night.jpg", "mountain-town-social-club-jan-5-flyer.jpg"],
      "town": "Huntsville Town",
      "kind": "Community & veterans",
      "type": "Community events & meetups",
