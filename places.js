@@ -68,6 +68,30 @@ window.OVE_PLACES = {
      "checked": "2026-10-07"
    },
    {
+     "name": "Britt's Grill",
+     "food": [
+       "Burgers & casual",
+       "Mexican",
+       "Brunch"
+     ],
+     "good": [
+       "Live music"
+     ],
+     "note": "Closed Dec. 24 and 25. Every week: Monday FryDay special, Tuesday cheeseburger and fries $10, Wednesday Taco Night, Thursday karaoke 7-10 PM, Friday dinner special and live music, Sunday brunch.",
+     "town": "Huntsville Town",
+     "type": "Burgers, tacos & comfort food",
+     "blurb": "Burgers, tacos and homemade comfort food from owner Brittani Coates, inside American Legion Post 129. Everyone is welcome. You don't have to be a veteran or a member.",
+     "hours": "Mon-Thu 4 PM-9 PM, Fri-Sat 4 PM-10 PM, Sun 11 AM-4 PM",
+     "link": "https://www.facebook.com/profile.php?id=61577821921072",
+     "links": [{"label": "Instagram", "href": "https://www.instagram.com/brittsgrillutah/"}],
+     "address": "604 S 7800 E, Huntsville, UT 84317",
+     "now": "short",
+     "nowNote": "Closed Dec. 24 and 25",
+     "status": "Closed Dec. 24 and 25",
+     "checked": "2026-12-21",
+     "added": "2026-12-21"
+   },
+   {
      "name": "Carlos & Harley's Fresh Mex Cantina",
      "food": [
        "Mexican"
