@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-22T19:05:24.335Z",
+ "updated": "2026-12-22T19:15:44.249Z",
  "items": [
+  {
+   "t": 1797966944249,
+   "src": "UDOT road sensor",
+   "text": "I-84 @ MP 91 Devils Gate: pavement 22°F, snow. Watch for ice.",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1797966324335,
    "src": "UDOT",
@@ -553,13 +560,6 @@
    "text": "I-84 (I-15 Riverdale to US-89 Uintah Junction) (EB): Unknown · Unknown (Unknown)",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797912027287,
-   "src": "UDOT",
-   "text": "US-89 (I-84 Uintah Junction to WB/BE County Line) (SB): Unknown · Unknown (Unknown)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
@@ -595,7 +595,7 @@
   },
   "pass": {},
   "ice": {
-   "I-84 @ MP 91 Devils Gate": 0,
+   "I-84 @ MP 91 Devils Gate": 1,
    "I-84 @ MP 97 Peterson": 1,
    "I-84 @ Weber Canyon": 1,
    "North Ogden Divide": 0,
