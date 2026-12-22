@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:52:39.364Z",
+ "updated": "2026-12-22T14:17:26.341Z",
  "meetings": [
   {
    "body": "Weber County Commission",
@@ -68,9 +68,9 @@
   }
  ],
  "pineview": {
-  "acreFeet": 2743.5,
-  "percent": 2,
-  "date": "2026-12-17T07:00:00+00:00",
+  "acreFeet": 3333.05,
+  "percent": 3,
+  "date": "2026-12-21T07:00:00+00:00",
   "source": "U.S. Bureau of Reclamation",
   "link": "https://data.usbr.gov/location/437"
  },
