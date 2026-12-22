@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-22T00:05:28.993Z",
+ "updated": "2026-12-22T00:15:25.308Z",
  "items": [
+  {
+   "t": 1797898525307,
+   "src": "UDOT road sensor",
+   "text": "US-89 @ MP 406 Weber River: pavement 32°F, wet. Watch for ice.",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1797895851713,
    "src": "UDOT road sensor",
@@ -553,13 +560,6 @@
    "text": "I-84 I-15 Jct at Riverdale to SR-89: wet · none (snow)",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797865528546,
-   "src": "UDOT road sensor",
-   "text": "SR-39 @ MP 17.5 Huntsville: pavement 32°F, wet. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
@@ -604,7 +604,7 @@
    "SR-39 @ MP 14 Pineview Dam": 1,
    "SR-39 @ MP 17.5 Huntsville": 1,
    "SR-39 @ MP 46 Monte Cristo": 0,
-   "US-89 @ MP 406 Weber River": 0
+   "US-89 @ MP 406 Weber River": 1
   },
   "nws": {},
   "air": "December 21, 2026 3:31 PM|Good/Unrestricted,Good/Unrestricted,Good/Unrestricted"
