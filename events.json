@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:17:38.208Z",
+ "updated": "2026-12-22T21:17:23.865Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -1687,6 +1687,16 @@
     },
     {
      "s": 1800064800000,
+     "e": 1800070200000,
+     "t": "Rocky Mountain Choreography Festival",
+     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "The Rocky Mountain Choreography Festival invites choreographers from across the country to showcase their works in a dynamic and inspiring event. With a panel of esteemed judges and an exciting People’s Choice category, the festival celebrates diverse dance styles and creativity. The Judge's Choice winner will be awarded a sponsored show in October, providing a platform to further elevate their choreography. It’s an opportunity to connect, create, and share innovative dance with a wider audience.\n\nPlease join us January 15th - 16th at Peery's Egyptian Theater. The first night is Judge's Choice",
+     "url": "https://ogdenpet.com/events/category/series/rocky-mountain-choreography-festival-2027/peerys-egyptian-theater/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1800064800000,
      "e": 1800072000000,
      "t": "Friday Night Jazz",
      "loc": "Two Bit Bistro, 2510 Washington Blvd., Ogden",
@@ -1764,6 +1774,16 @@
      "desc": "Free shows, all ages. Every Thursday, Friday and Saturday.",
      "url": "",
      "src": "Weekly regular"
+    },
+    {
+     "s": 1800151200000,
+     "e": 1800156600000,
+     "t": "Rocky Mountain Choreography Festival",
+     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "The Rocky Mountain Choreography Festival invites choreographers from across the country to showcase their works in a dynamic and inspiring event. With a panel of esteemed judges and an exciting People’s Choice category, the festival celebrates diverse dance styles and creativity. The Judge's Choice winner will be awarded a sponsored show in October, providing a platform to further elevate their choreography. It’s an opportunity to connect, create, and share innovative dance with a wider audience.\n\nPlease join us January 15th - 16th at Peery's Egyptian Theater. The first night is Judge's Choice",
+     "url": "https://ogdenpet.com/events/category/series/rocky-mountain-choreography-festival-2027/peerys-egyptian-theater/",
+     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1800151200000,
@@ -2566,6 +2586,16 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1803157200000,
+     "e": 1803164400000,
+     "t": "Craft n Cry",
+     "loc": "Kaffe Mercantile, 1221 26th St., Ogden",
+     "allDay": false,
+     "desc": "Bring a craft project and chat with other creatives. Free, every Saturday.",
+     "url": "",
+     "src": "Weekly regular"
+    },
+    {
      "s": 1806712200000,
      "e": 1806719400000,
      "t": "Music @ the Collective with Alli Brown",
@@ -3061,6 +3091,16 @@
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
+    "s": 1800064800000,
+    "e": 1800070200000,
+    "t": "Rocky Mountain Choreography Festival",
+    "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "The Rocky Mountain Choreography Festival invites choreographers from across the country to showcase their works in a dynamic and inspiring event. With a panel of esteemed judges and an exciting People’s Choice category, the festival celebrates diverse dance styles and creativity. The Judge's Choice winner will be awarded a sponsored show in October, providing a platform to further elevate their choreography. It’s an opportunity to connect, create, and share innovative dance with a wider audience.\n\nPlease join us January 15th - 16th at Peery's Egyptian Theater. The first night is Judge's Choice",
+    "url": "https://ogdenpet.com/events/category/series/rocky-mountain-choreography-festival-2027/peerys-egyptian-theater/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
     "s": 1800122400000,
     "e": 1800158400000,
     "t": "Sneddon Hof Germanfest",
@@ -3098,6 +3138,16 @@
     "allDay": false,
     "desc": "Entrance is $10/person CASH ONLY\nTickets can be purchased at the Gate at the XC-Track Gates open at 12:00 PM\nFor more information, visit\nhttps://www.facebook.com/americanchariotracing",
     "url": "https://www.facebook.com/americanchariotracing?__cft__[0]=AZgyYfaU25lyrWSt-B90vLG9MhO0qSPhEfhRdb5VbQ72C8b4LvNQgIxEPtcyIV-Ql_MnIxP2iXMAYbHXXv1J6vDF315TS4dZfBBy95E8LOfxj9hprj9dtydSAGxwRxgkWSTa&amp;__tn__=q",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1800151200000,
+    "e": 1800156600000,
+    "t": "Rocky Mountain Choreography Festival",
+    "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "The Rocky Mountain Choreography Festival invites choreographers from across the country to showcase their works in a dynamic and inspiring event. With a panel of esteemed judges and an exciting People’s Choice category, the festival celebrates diverse dance styles and creativity. The Judge's Choice winner will be awarded a sponsored show in October, providing a platform to further elevate their choreography. It’s an opportunity to connect, create, and share innovative dance with a wider audience.\n\nPlease join us January 15th - 16th at Peery's Egyptian Theater. The first night is Judge's Choice",
+    "url": "https://ogdenpet.com/events/category/series/rocky-mountain-choreography-festival-2027/peerys-egyptian-theater/",
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
