@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-22T12:35:23.379Z",
- "weather": [],
+ "updated": "2026-12-22T16:25:21.230Z",
+ "weather": [
+  {
+   "event": "Special Weather Statement",
+   "severity": "Moderate",
+   "headline": "Special Weather Statement issued December 22 at 9:21AM MST by NWS Salt Lake City UT",
+   "area": "Wasatch Back; Wasatch Mountains I-80 North; Wasatch Mountains South of I-80; Western Uinta Mountains; Wasatch Plateau/Book Cliffs",
+   "starts": "2026-12-22T09:21:00-07:00",
+   "ends": "2026-12-22T09:45:00-07:00",
+   "text": "At 921 AM MST, Doppler radar was tracking a snow squall along a line\nfrom over East Canyon State Park to 13 miles east of Timber Lakes,\nmoving northeast at 25 mph. This squall is producing half to quarter\nmile visibility.\n\nLocations impacted include...\nPark City, Coalville, Heber City, Heber, Summit Park, Kamas,\nOakley, Francis, Daniel, South Snyderville Basin, Wanship, North\nSnyderville Basin, Samak, Wasatch Mountain State Park, Big\nCottonwood Canyon, Timber Lakes, East Canyon State Park and Midway.\n\nThis includes the following highways...\nMirror Lake Highway between mile markers 0 and 7. Utah Route 35\nbetween mile markers 0 and 6. Interstate 80 in Utah between mile\nmarkers 139 and 164. US Route 40 between mile markers 0 and 26.",
+   "instruction": "Monitor the weather situation closely and be alert for threatening\nweather conditions.\n\nUse extra caution if you must travel into or through this snow\nsquall. Rapid changes in visibility and potentially slick roads are\nlikely to lead to accidents. Consider delaying travel until the\nsquall passes your location.",
+   "link": "https://forecast.weather.gov/MapClick.php?lat=41.3013&lon=-111.8219",
+   "source": "National Weather Service"
+  }
+ ],
  "fires": [],
  "city": [],
  "status": {
