@@ -81,6 +81,7 @@ window.OVE_PLACES = {
      ],
      "note": "Closed Dec. 24 and 25. New Year's Eve and New Year's Day: 4-10 PM. Steak Night is Friday, Jan. 1, and usually the first Friday of the month. Everything is made to order, so phone orders take a little longer when it's busy. Every week: Monday FryDay special, Tuesday cheeseburger and fries $10, Wednesday Taco Night, Thursday karaoke 7-10 PM, Friday dinner special and live music (usually 7 PM), Sunday brunch.",
      "town": "Huntsville Town",
+     "badges": ["Woman owned"],
      "type": "Burgers, tacos & comfort food",
      "blurb": "Burgers, tacos and homemade comfort food from owner Brittani Coates, inside American Legion Post 129. Everyone is welcome. Families and kids too. You don't have to be a veteran or a member.",
      "hours": "Mon-Thu 4 PM-9 PM, Fri-Sat 4 PM-10 PM, Sun 11 AM-4 PM",
@@ -3240,6 +3241,25 @@ window.OVE_PLACES = {
      "address": "604 S 7800 E, Huntsville, UT 84317",
      "checked": "2026-10-22",
      "added": "2026-10-22"
+   },
+   {
+     "name": "Mountain Town Social Club",
+     "town": "Huntsville Town",
+     "kind": "Community & veterans",
+     "type": "Community events & meetups",
+     "blurb": "Monthly community get-togethers at American Legion Post 129 in Huntsville, for all of us. Next up: Bingo Night, Tuesday, Jan. 5 at 6 PM. Britt's Grill serves its full menu, so come for dinner too.",
+     "keywords": [
+       "social club",
+       "bingo",
+       "community",
+       "events",
+       "meetup"
+     ],
+     "hours": "Events held monthly",
+     "link": "https://www.facebook.com/people/Mountain-Town-Social-Club/61597390970473/",
+     "address": "604 S 7800 E, Huntsville, UT 84317",
+     "checked": "2026-12-22",
+     "added": "2026-12-22"
    }
  ],
  "services": [
