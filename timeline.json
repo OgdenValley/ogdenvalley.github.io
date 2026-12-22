@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-22T16:05:42.051Z",
+ "updated": "2026-12-22T16:17:40.839Z",
  "items": [
+  {
+   "t": 1797956260838,
+   "src": "Utah Air Quality",
+   "text": "Weber County forecast: Tuesday good · Wednesday good · Thursday good",
+   "kind": "air",
+   "link": "https://air.utah.gov/forecast.php?id=hv"
+  },
   {
    "t": 1797952527001,
    "src": "UDOT",
@@ -553,13 +560,6 @@
    "text": "SR-39 (SR-203 Harrison Blvd to SR-167 Trappers Loop) (WB): Unknown · Unknown (Unknown)",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797912027287,
-   "src": "UDOT",
-   "text": "SR-226 (SR-167 Trappers Loop to Snowbasin) (WB): Unknown · Unknown (Unknown)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
@@ -607,6 +607,6 @@
    "US-89 @ MP 406 Weber River": 1
   },
   "nws": {},
-  "air": "December 21, 2026 3:31 PM|Good/Unrestricted,Good/Unrestricted,Good/Unrestricted"
+  "air": "December 22, 2026 8:33 AM|Good/Unrestricted,Good/Unrestricted,Good/Unrestricted"
  }
 }
