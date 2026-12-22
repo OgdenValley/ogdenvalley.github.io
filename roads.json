@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-22T12:25:26.739Z",
+ "updated": "2026-12-22T12:30:54.962Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
-  "event": "ok",
-  "roadconditions": "ok",
-  "alerts": "ok",
-  "servicevehicles": "ok",
-  "weatherstations": "ok",
-  "mountainpasses": "ok"
+  "event": "failed",
+  "roadconditions": "failed",
+  "alerts": "failed",
+  "servicevehicles": "failed",
+  "weatherstations": "failed",
+  "mountainpasses": "failed"
  },
  "events": [
   {
@@ -245,50 +245,7 @@
   }
  ],
  "alerts": [],
- "plows": [
-  {
-   "bearing": "298",
-   "lat": 41.142802,
-   "lng": -111.800014,
-   "updated": 1797942276000
-  },
-  {
-   "bearing": "263",
-   "lat": 41.137449,
-   "lng": -111.914074,
-   "updated": 1797942250000
-  },
-  {
-   "bearing": "1",
-   "lat": 41.143327,
-   "lng": -111.800185,
-   "updated": 1797942260000
-  },
-  {
-   "bearing": "186",
-   "lat": 41.350923,
-   "lng": -111.595381,
-   "updated": 1797941284000
-  },
-  {
-   "bearing": "263",
-   "lat": 41.137488,
-   "lng": -111.913617,
-   "updated": 1797942244000
-  },
-  {
-   "bearing": "211",
-   "lat": 41.338287,
-   "lng": -111.82605,
-   "updated": 1797942264000
-  },
-  {
-   "bearing": "68",
-   "lat": 41.259268,
-   "lng": -111.823636,
-   "updated": 1797942278000
-  }
- ],
+ "plows": [],
  "stations": [
   {
    "name": "I-84 @ MP 91 Devils Gate",
