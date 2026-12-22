@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-22T19:15:44.249Z",
+ "updated": "2026-12-22T19:17:34.253Z",
  "items": [
+  {
+   "t": 1797967054252,
+   "src": "UDOT",
+   "text": "I-84 (I-15 Riverdale to US-89 Uintah Junction) (EB): Wet · None (Snow)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1797967054252,
+   "src": "UDOT",
+   "text": "I-84 (I-15 Riverdale to US-89 Uintah Junction) (WB): Wet · None (Snow)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1797966944249,
    "src": "UDOT road sensor",
@@ -546,20 +560,6 @@
    "text": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB): Unknown · Unknown (Unknown)",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797912027287,
-   "src": "UDOT",
-   "text": "US-89 (I-84 Uintah Junction to WB/BE County Line) (NB): Unknown · Unknown (Unknown)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797912027287,
-   "src": "UDOT",
-   "text": "I-84 (I-15 Riverdale to US-89 Uintah Junction) (EB): Unknown · Unknown (Unknown)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
@@ -571,9 +571,7 @@
   "al": {},
   "cond": {
    "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (NB)#444": "Patchy Snow · None",
-   "US-89 (SR-193 Layton to I-84 Uintah Junction) (SB)#464": "Wet · None",
    "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (SB)#555": "Patchy Snow · None",
-   "US-89 (SR-193 Layton to I-84 Uintah Junction) (NB)#593": "Wet · None",
    "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (NB)#624": "Patchy Snow · None",
    "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (SB)#677": "Patchy Snow · None",
    "SR-226 (SR-167 Trappers Loop to Snowbasin) (EB)#687": "Patchy Snow · None",
@@ -586,12 +584,14 @@
    "I-84 (US-89 Uintah Junction to SR-167 Mountain Green) (EB)#626": "Wet · None",
    "I-84 (US-89 Uintah Junction to SR-167 Mountain Green) (WB)#663": "Wet · None",
    "I-84 (SR-167 Mountain Green to SR-66 Morgan) (EB)#669": "Wet · None",
-   "I-84 (I-15 Riverdale to US-89 Uintah Junction) (EB)#492": "Dry · None",
-   "I-84 (I-15 Riverdale to US-89 Uintah Junction) (WB)#560": "Dry · None",
    "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB)#457": "Slushy · None",
    "SR-39 (SR-203 Harrison Blvd to SR-167 Trappers Loop) (EB)#543": "Wet · None",
    "SR-158 (SR-39 Pineview Dam to Powder Mountain) (NB)#656": "Slushy · None",
-   "SR-39 (SR-203 Harrison Blvd to SR-167 Trappers Loop) (WB)#691": "Wet · None"
+   "SR-39 (SR-203 Harrison Blvd to SR-167 Trappers Loop) (WB)#691": "Wet · None",
+   "US-89 (SR-193 Layton to I-84 Uintah Junction) (SB)#464": "Wet · None",
+   "I-84 (I-15 Riverdale to US-89 Uintah Junction) (EB)#492": "Wet · None",
+   "I-84 (I-15 Riverdale to US-89 Uintah Junction) (WB)#560": "Wet · None",
+   "US-89 (SR-193 Layton to I-84 Uintah Junction) (NB)#593": "Wet · None"
   },
   "pass": {},
   "ice": {

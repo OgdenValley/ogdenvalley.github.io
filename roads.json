@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:15:42.818Z",
+ "updated": "2026-12-22T19:17:30.340Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797966815000,
+   "updated": 1797966935000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797966815000,
+   "updated": 1797966935000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797966815000,
+   "updated": 1797966935000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -76,28 +76,12 @@
    "updated": 1797951765000
   },
   {
-   "id": "464",
-   "road": "US-89 (SR-193 Layton to I-84 Uintah Junction) (SB)",
-   "cond": "Wet",
-   "weather": "Fair",
-   "restriction": "None",
-   "updated": 1797951723000
-  },
-  {
    "id": "555",
    "road": "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (SB)",
    "cond": "Patchy Snow",
    "weather": "Snow",
    "restriction": "None",
    "updated": 1797951765000
-  },
-  {
-   "id": "593",
-   "road": "US-89 (SR-193 Layton to I-84 Uintah Junction) (NB)",
-   "cond": "Wet",
-   "weather": "Fair",
-   "restriction": "None",
-   "updated": 1797951723000
   },
   {
    "id": "624",
@@ -196,22 +180,6 @@
    "updated": 1797961668000
   },
   {
-   "id": "492",
-   "road": "I-84 (I-15 Riverdale to US-89 Uintah Junction) (EB)",
-   "cond": "Dry",
-   "weather": "Snow",
-   "restriction": "None",
-   "updated": 1797964550000
-  },
-  {
-   "id": "560",
-   "road": "I-84 (I-15 Riverdale to US-89 Uintah Junction) (WB)",
-   "cond": "Dry",
-   "weather": "Snow",
-   "restriction": "None",
-   "updated": 1797964550000
-  },
-  {
    "id": "457",
    "road": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB)",
    "cond": "Slushy",
@@ -242,6 +210,38 @@
    "weather": "Snow",
    "restriction": "None",
    "updated": 1797965154000
+  },
+  {
+   "id": "464",
+   "road": "US-89 (SR-193 Layton to I-84 Uintah Junction) (SB)",
+   "cond": "Wet",
+   "weather": "Snow",
+   "restriction": "None",
+   "updated": 1797966883000
+  },
+  {
+   "id": "492",
+   "road": "I-84 (I-15 Riverdale to US-89 Uintah Junction) (EB)",
+   "cond": "Wet",
+   "weather": "Snow",
+   "restriction": "None",
+   "updated": 1797966867000
+  },
+  {
+   "id": "560",
+   "road": "I-84 (I-15 Riverdale to US-89 Uintah Junction) (WB)",
+   "cond": "Wet",
+   "weather": "Snow",
+   "restriction": "None",
+   "updated": 1797966867000
+  },
+  {
+   "id": "593",
+   "road": "US-89 (SR-193 Layton to I-84 Uintah Junction) (NB)",
+   "cond": "Wet",
+   "weather": "Snow",
+   "restriction": "None",
+   "updated": 1797966883000
   }
  ],
  "alerts": [],
@@ -278,13 +278,13 @@
   },
   {
    "name": "I-84 @ Weber Canyon",
-   "air": 16.77,
-   "surface": 21.6,
+   "air": 17.57,
+   "surface": 21.7,
    "status": "Wet",
-   "gust": 5.92,
+   "gust": 7.89,
    "lat": 41.1379,
    "lng": -111.8868,
-   "updated": 1797966000000,
+   "updated": 1797966600000,
    "ice": true
   },
   {
@@ -314,10 +314,10 @@
    "air": 19.44,
    "surface": 23.9,
    "status": "Wet",
-   "gust": 4.16,
+   "gust": 6.36,
    "lat": 41.2058,
    "lng": -111.8166,
-   "updated": 1797966000000,
+   "updated": 1797966600000,
    "ice": true
   },
   {
