@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-22T10:55:26.186Z",
+ "updated": "2026-12-22T11:15:25.310Z",
  "items": [
+  {
+   "t": 1797938125309,
+   "src": "UDOT road sensor",
+   "text": "SR-39 @ MP 14 Pineview Dam: pavement 15°F, snow. Watch for ice.",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1797936926185,
    "src": "UDOT road sensor",
@@ -553,13 +560,6 @@
    "text": "US-89 From Lagoon to Jct. SR-193: Patchy Snow · None (Snow)",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797886225989,
-   "src": "UDOT",
-   "text": "SR-39 Jct. SR-167 Trappers Loop to Monte Cristo Gate: Snow Covered · None (Snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
@@ -601,8 +601,8 @@
    "North Ogden Divide": 0,
    "SR-158 @ MP 11.5 Powder Mountain": 1,
    "SR-167 @ Trappers Loop": 1,
-   "SR-39 @ MP 14 Pineview Dam": 0,
-   "SR-39 @ MP 17.5 Huntsville": 1,
+   "SR-39 @ MP 14 Pineview Dam": 1,
+   "SR-39 @ MP 17.5 Huntsville": 0,
    "SR-39 @ MP 46 Monte Cristo": 0,
    "US-89 @ MP 406 Weber River": 1
   },
