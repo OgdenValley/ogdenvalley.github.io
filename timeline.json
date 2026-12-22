@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-22T14:45:31.712Z",
+ "updated": "2026-12-22T14:55:26.532Z",
  "items": [
+  {
+   "t": 1797951326532,
+   "src": "UDOT road sensor",
+   "text": "I-84 @ MP 91 Devils Gate: pavement 16°F, snow. Watch for ice.",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1797950731711,
    "src": "UDOT",
@@ -553,13 +560,6 @@
    "text": "I-84 (SR-167 Mountain Green to SR-66 Morgan) (WB): Wet · None (Fair)",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797890436859,
-   "src": "UDOT",
-   "text": "I-84 (I-15 Riverdale to US-89 Uintah Junction) (WB): Wet · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
@@ -595,7 +595,7 @@
   },
   "pass": {},
   "ice": {
-   "I-84 @ MP 91 Devils Gate": 0,
+   "I-84 @ MP 91 Devils Gate": 1,
    "I-84 @ MP 97 Peterson": 1,
    "I-84 @ Weber Canyon": 1,
    "North Ogden Divide": 0,
