@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-22T11:15:25.310Z",
+ "updated": "2026-12-22T11:25:27.559Z",
  "items": [
+  {
+   "t": 1797938727558,
+   "src": "UDOT road sensor",
+   "text": "SR-39 @ MP 17.5 Huntsville: pavement 15°F, snow. Watch for ice.",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1797938125309,
    "src": "UDOT road sensor",
@@ -553,13 +560,6 @@
    "text": "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln: Slushy · None (Snow)",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797886225989,
-   "src": "UDOT",
-   "text": "US-89 From Lagoon to Jct. SR-193: Patchy Snow · None (Snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
@@ -602,7 +602,7 @@
    "SR-158 @ MP 11.5 Powder Mountain": 1,
    "SR-167 @ Trappers Loop": 1,
    "SR-39 @ MP 14 Pineview Dam": 1,
-   "SR-39 @ MP 17.5 Huntsville": 0,
+   "SR-39 @ MP 17.5 Huntsville": 1,
    "SR-39 @ MP 46 Monte Cristo": 0,
    "US-89 @ MP 406 Weber River": 1
   },
