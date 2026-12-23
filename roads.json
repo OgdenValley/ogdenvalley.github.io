@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:50:37.622Z",
+ "updated": "2026-12-23T06:55:28.252Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1798008515000,
+   "updated": 1798008816000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1798008515000,
+   "updated": 1798008816000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1798008515000,
+   "updated": 1798008816000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -247,40 +247,46 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "70",
-   "lat": 41.25931,
-   "lng": -111.831185,
-   "updated": 1798008280000
+   "bearing": "97",
+   "lat": 41.137136,
+   "lng": -111.906025,
+   "updated": 1798008564000
   },
   {
-   "bearing": "16",
-   "lat": 41.173501,
-   "lng": -111.811399,
-   "updated": 1798008286000
+   "bearing": "50",
+   "lat": 41.296632,
+   "lng": -111.827412,
+   "updated": 1798008580000
   },
   {
-   "bearing": "57",
-   "lat": 41.258494,
-   "lng": -111.836419,
-   "updated": 1798008272000
+   "bearing": "21",
+   "lat": 41.200358,
+   "lng": -111.8185,
+   "updated": 1798008586000
   },
   {
-   "bearing": "13",
-   "lat": 41.181712,
-   "lng": -111.807628,
-   "updated": 1798008259000
+   "bearing": "10",
+   "lat": 41.294798,
+   "lng": -111.828849,
+   "updated": 1798008572000
   },
   {
-   "bearing": "84",
-   "lat": 41.138071,
-   "lng": -111.874043,
-   "updated": 1798008252000
+   "bearing": "26",
+   "lat": 41.206642,
+   "lng": -111.815317,
+   "updated": 1798008589000
   },
   {
-   "bearing": "71",
-   "lat": 41.137794,
-   "lng": -111.875464,
-   "updated": 1798008255000
+   "bearing": "79",
+   "lat": 41.139045,
+   "lng": -111.822221,
+   "updated": 1798008582000
+  },
+  {
+   "bearing": "96",
+   "lat": 41.139101,
+   "lng": -111.836765,
+   "updated": 1798008525000
   }
  ],
  "stations": [
@@ -298,12 +304,12 @@
   {
    "name": "I-84 @ MP 97 Peterson",
    "air": 10.11,
-   "surface": 15.6,
+   "surface": 15.1,
    "status": "Damp",
-   "gust": 2.85,
+   "gust": 4.6,
    "lat": 41.114,
    "lng": -111.7631,
-   "updated": 1798007400000,
+   "updated": 1798008000000,
    "ice": true
   },
   {
@@ -330,13 +336,13 @@
   },
   {
    "name": "SR-158 @ MP 11.5 Powder Mountain",
-   "air": 4.56,
+   "air": 4.6,
    "surface": 8.6,
    "status": "Wet",
-   "gust": 13.79,
+   "gust": 11.55,
    "lat": 41.37884,
    "lng": -111.7841,
-   "updated": 1798007400000,
+   "updated": 1798008000000,
    "ice": true
   },
   {
@@ -352,24 +358,24 @@
   },
   {
    "name": "SR-39 @ MP 14 Pineview Dam",
-   "air": 7.28,
-   "surface": 16.7,
+   "air": 8.9,
+   "surface": 16,
    "status": "Wet",
-   "gust": 6.8,
+   "gust": 5.26,
    "lat": 41.2537,
    "lng": -111.8413,
-   "updated": 1798007400000,
+   "updated": 1798008000000,
    "ice": true
   },
   {
    "name": "SR-39 @ MP 17.5 Huntsville",
-   "air": 8.04,
-   "surface": 14,
+   "air": 7.91,
+   "surface": 13.5,
    "status": "Wet",
-   "gust": 8.55,
+   "gust": 8.11,
    "lat": 41.24793,
    "lng": -111.77576,
-   "updated": 1798007400000,
+   "updated": 1798008000000,
    "ice": true
   },
   {
@@ -385,13 +391,13 @@
   },
   {
    "name": "US-89 @ MP 406 Weber River",
-   "air": 17.39,
-   "surface": 20.1,
+   "air": 16.96,
+   "surface": 19.8,
    "status": "Wet",
-   "gust": 14.47,
+   "gust": 12.71,
    "lat": 41.1351,
    "lng": -111.91205,
-   "updated": 1798007400000,
+   "updated": 1798008000000,
    "ice": true
   }
  ],
@@ -442,7 +448,7 @@
    "elev": 8252,
    "surface": 8.6,
    "status": "Wet",
-   "air": 4.56,
+   "air": 4.6,
    "closures": [],
    "seasonal": ""
   },
