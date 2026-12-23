@@ -1,22 +1,29 @@
 {
- "updated": "2026-12-23T06:55:29.199Z",
- "needed": false,
- "since": null,
+ "updated": "2026-12-23T07:00:51.409Z",
+ "needed": true,
+ "since": "2026-12-23T07:00:51.409Z",
  "lastPosted": "2026-12-21T16:43:00.000Z",
  "reasons": [
   {
    "kind": "snow",
-   "key": "snow:2026-12-24,2026-12-25,2026-12-26,2026-12-27",
-   "text": "Snow is in the Valley forecast for Thursday, Friday, Saturday, Sunday.",
+   "key": "snow:2026-12-24,2026-12-25,2026-12-26,2026-12-27,2026-12-29",
+   "text": "Snow is in the Valley forecast for Thursday, Friday, Saturday, Sunday, Tuesday.",
    "firstSeen": "2026-11-10T23:20:28.151Z",
    "covered": true
+  },
+  {
+   "kind": "wet",
+   "key": "wet:2026-12-25",
+   "text": "Two wet days in a row: Friday 73% and Saturday 75%.",
+   "firstSeen": "2026-12-23T07:00:51.409Z",
+   "covered": false
   }
  ],
- "forecastIssued": "2026-12-22T18:31:29+00:00",
+ "forecastIssued": "2026-12-23T06:31:27+00:00",
  "draft": {
-  "made": "2026-12-23T06:55:29.199Z",
-  "why": "New reason for a briefing: Snow is in the Valley forecast for Thursday, Friday, Saturday, Sunday.",
+  "made": "2026-12-23T07:00:51.409Z",
+  "why": "New reason for a briefing: Snow is in the Valley forecast for Thursday, Friday, Saturday, Sunday, Tuesday. Two wet days in a row: Friday 73% and Saturday 75%.",
   "image": "weather-draft.png",
-  "forecastIssued": "2026-12-22T18:31:29+00:00"
+  "forecastIssued": "2026-12-23T06:31:27+00:00"
  }
 }
