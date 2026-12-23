@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:30:24.394Z",
+ "updated": "2026-12-23T00:35:24.473Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797985716000,
+   "updated": 1797986015000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797985716000,
+   "updated": 1797986015000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797985716000,
+   "updated": 1797986015000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -247,51 +247,75 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "188",
-   "lat": 41.271635,
-   "lng": -111.820661,
-   "updated": 1797985769000
+   "bearing": "77",
+   "lat": 41.254214,
+   "lng": -111.839289,
+   "updated": 1797986009000
   },
   {
-   "bearing": "163",
-   "lat": 41.162111,
-   "lng": -111.798344,
-   "updated": 1797985762000
+   "bearing": "5",
+   "lat": 41.125043,
+   "lng": -111.907957,
+   "updated": 1797986082000
   },
   {
-   "bearing": "164",
-   "lat": 41.162331,
-   "lng": -111.798494,
-   "updated": 1797985764000
+   "bearing": "4",
+   "lat": 41.118651,
+   "lng": -111.908515,
+   "updated": 1797986048000
   },
   {
-   "bearing": "27",
-   "lat": 41.364766,
-   "lng": -111.783781,
-   "updated": 1797985761000
+   "bearing": "267",
+   "lat": 41.142382,
+   "lng": -111.810359,
+   "updated": 1797986054000
+  },
+  {
+   "bearing": "265",
+   "lat": 41.142223,
+   "lng": -111.814058,
+   "updated": 1797986087000
+  },
+  {
+   "bearing": "71",
+   "lat": 41.379453,
+   "lng": -111.782541,
+   "updated": 1797986061000
+  },
+  {
+   "bearing": "4",
+   "lat": 41.119855,
+   "lng": -111.908361,
+   "updated": 1797986065000
+  },
+  {
+   "bearing": "5",
+   "lat": 41.111759,
+   "lng": -111.909059,
+   "updated": 1797986057000
   }
  ],
  "stations": [
   {
    "name": "I-84 @ MP 91 Devils Gate",
    "air": null,
-   "surface": 23.4,
+   "surface": 23,
    "status": "Dry",
    "gust": null,
    "lat": 41.1397,
    "lng": -111.8539,
-   "updated": 1797984600000,
+   "updated": 1797985200000,
    "ice": false
   },
   {
    "name": "I-84 @ MP 97 Peterson",
-   "air": 20.3,
-   "surface": 23.5,
+   "air": 20.02,
+   "surface": 23.2,
    "status": "Damp",
-   "gust": 10.74,
+   "gust": 4.82,
    "lat": 41.114,
    "lng": -111.7631,
-   "updated": 1797984600000,
+   "updated": 1797985200000,
    "ice": true
   },
   {
@@ -318,13 +342,13 @@
   },
   {
    "name": "SR-158 @ MP 11.5 Powder Mountain",
-   "air": 5.88,
-   "surface": 14,
+   "air": 5.77,
+   "surface": 13.8,
    "status": "Wet",
-   "gust": 17.51,
+   "gust": 17.14,
    "lat": 41.37884,
    "lng": -111.7841,
-   "updated": 1797984600000,
+   "updated": 1797985200000,
    "ice": true
   },
   {
@@ -340,24 +364,24 @@
   },
   {
    "name": "SR-39 @ MP 14 Pineview Dam",
-   "air": 20.49,
-   "surface": 22.5,
+   "air": 19.82,
+   "surface": 22.1,
    "status": "Wet",
-   "gust": 2.63,
+   "gust": 1.97,
    "lat": 41.2537,
    "lng": -111.8413,
-   "updated": 1797984600000,
+   "updated": 1797985200000,
    "ice": true
   },
   {
    "name": "SR-39 @ MP 17.5 Huntsville",
-   "air": 17.08,
-   "surface": 21.2,
+   "air": 16.52,
+   "surface": 20.1,
    "status": "Slushy",
-   "gust": 5.04,
+   "gust": 5.92,
    "lat": 41.24793,
    "lng": -111.77576,
-   "updated": 1797984600000,
+   "updated": 1797985200000,
    "ice": true
   },
   {
@@ -373,13 +397,13 @@
   },
   {
    "name": "US-89 @ MP 406 Weber River",
-   "air": 22.81,
-   "surface": 25.3,
+   "air": 22.49,
+   "surface": 25.2,
    "status": "Damp",
-   "gust": 7.45,
+   "gust": 5.04,
    "lat": 41.1351,
    "lng": -111.91205,
-   "updated": 1797984600000,
+   "updated": 1797985200000,
    "ice": true
   }
  ],
@@ -428,9 +452,9 @@
    "name": "SR-158 Powder Mountain",
    "road": "SR-158 to Powder Mountain",
    "elev": 8252,
-   "surface": 14,
+   "surface": 13.8,
    "status": "Wet",
-   "air": 5.88,
+   "air": 5.77,
    "closures": [],
    "seasonal": ""
   },
