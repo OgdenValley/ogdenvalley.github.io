@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:25:27.337Z",
+ "updated": "2026-12-23T19:30:51.234Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1798053875000,
+   "updated": 1798054175000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1798053875000,
+   "updated": 1798054175000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1798053875000,
+   "updated": 1798054175000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -67,70 +67,6 @@
   }
  ],
  "conditions": [
-  {
-   "id": "444",
-   "road": "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (NB)",
-   "cond": "Icy Spots",
-   "weather": "Fair",
-   "restriction": "None",
-   "updated": 1798032348000
-  },
-  {
-   "id": "459",
-   "road": "US-89 (I-84 Uintah Junction to WB/BE County Line) (NB)",
-   "cond": "Icy Spots",
-   "weather": "Fair",
-   "restriction": "None",
-   "updated": 1798032348000
-  },
-  {
-   "id": "499",
-   "road": "US-89 (I-84 Uintah Junction to WB/BE County Line) (SB)",
-   "cond": "Icy Spots",
-   "weather": "Fair",
-   "restriction": "None",
-   "updated": 1798032348000
-  },
-  {
-   "id": "502",
-   "road": "US-89 (I-15 Farmington to SR-193 Layton) (SB)",
-   "cond": "Icy Spots",
-   "weather": "Fair",
-   "restriction": "None",
-   "updated": 1798032348000
-  },
-  {
-   "id": "555",
-   "road": "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (SB)",
-   "cond": "Icy Spots",
-   "weather": "Fair",
-   "restriction": "None",
-   "updated": 1798032348000
-  },
-  {
-   "id": "579",
-   "road": "US-89 (I-15 Farmington to SR-193 Layton) (NB)",
-   "cond": "Icy Spots",
-   "weather": "Fair",
-   "restriction": "None",
-   "updated": 1798032348000
-  },
-  {
-   "id": "624",
-   "road": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (NB)",
-   "cond": "Icy Spots",
-   "weather": "Fair",
-   "restriction": "None",
-   "updated": 1798032348000
-  },
-  {
-   "id": "677",
-   "road": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (SB)",
-   "cond": "Icy Spots",
-   "weather": "Fair",
-   "restriction": "None",
-   "updated": 1798032348000
-  },
   {
    "id": "492",
    "road": "I-84 (I-15 Riverdale to US-89 Uintah Junction) (EB)",
@@ -242,6 +178,70 @@
    "weather": "Fair",
    "restriction": "None",
    "updated": 1798039379000
+  },
+  {
+   "id": "444",
+   "road": "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (NB)",
+   "cond": "Unknown",
+   "weather": "Unknown",
+   "restriction": "Unknown",
+   "updated": 1798032348000
+  },
+  {
+   "id": "459",
+   "road": "US-89 (I-84 Uintah Junction to WB/BE County Line) (NB)",
+   "cond": "Unknown",
+   "weather": "Unknown",
+   "restriction": "Unknown",
+   "updated": 1798032348000
+  },
+  {
+   "id": "499",
+   "road": "US-89 (I-84 Uintah Junction to WB/BE County Line) (SB)",
+   "cond": "Unknown",
+   "weather": "Unknown",
+   "restriction": "Unknown",
+   "updated": 1798032348000
+  },
+  {
+   "id": "502",
+   "road": "US-89 (I-15 Farmington to SR-193 Layton) (SB)",
+   "cond": "Unknown",
+   "weather": "Unknown",
+   "restriction": "Unknown",
+   "updated": 1798032348000
+  },
+  {
+   "id": "555",
+   "road": "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (SB)",
+   "cond": "Unknown",
+   "weather": "Unknown",
+   "restriction": "Unknown",
+   "updated": 1798032348000
+  },
+  {
+   "id": "579",
+   "road": "US-89 (I-15 Farmington to SR-193 Layton) (NB)",
+   "cond": "Unknown",
+   "weather": "Unknown",
+   "restriction": "Unknown",
+   "updated": 1798032348000
+  },
+  {
+   "id": "624",
+   "road": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (NB)",
+   "cond": "Unknown",
+   "weather": "Unknown",
+   "restriction": "Unknown",
+   "updated": 1798032348000
+  },
+  {
+   "id": "677",
+   "road": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (SB)",
+   "cond": "Unknown",
+   "weather": "Unknown",
+   "restriction": "Unknown",
+   "updated": 1798032348000
   }
  ],
  "alerts": [],
@@ -271,13 +271,13 @@
   },
   {
    "name": "I-84 @ Weber Canyon",
-   "air": 11.69,
-   "surface": 16.3,
+   "air": 11.84,
+   "surface": 16.2,
    "status": "Wet",
-   "gust": 8.33,
+   "gust": 5.26,
    "lat": 41.1379,
    "lng": -111.8868,
-   "updated": 1798053000000,
+   "updated": 1798053600000,
    "ice": true
   },
   {
@@ -304,13 +304,13 @@
   },
   {
    "name": "SR-167 @ Trappers Loop",
-   "air": 15.66,
-   "surface": 23.2,
+   "air": 15.54,
+   "surface": 23.4,
    "status": "Wet",
-   "gust": 4.82,
+   "gust": 4.16,
    "lat": 41.2058,
    "lng": -111.8166,
-   "updated": 1798053000000,
+   "updated": 1798053600000,
    "ice": true
   },
   {
@@ -365,7 +365,7 @@
    "elev": 5315,
    "surface": 24.1,
    "status": "Damp",
-   "air": 18.04,
+   "air": 18.98,
    "closures": [],
    "seasonal": ""
   },
@@ -373,9 +373,9 @@
    "name": "I-84 Whites Valley",
    "road": "I-84 Blue Creek Summit to Tremonton",
    "elev": 5295,
-   "surface": 26.4,
+   "surface": 27.1,
    "status": "Dry",
-   "air": 17.47,
+   "air": 17.52,
    "closures": [],
    "seasonal": ""
   },
@@ -413,9 +413,9 @@
    "name": "SR-226 Snowbasin",
    "road": "SR-226 to Snowbasin",
    "elev": 6600,
-   "surface": 23.2,
+   "surface": 23.4,
    "status": "Wet",
-   "air": 15.66,
+   "air": 15.54,
    "closures": [],
    "seasonal": ""
   },
@@ -423,9 +423,9 @@
    "name": "SR-167 Trappers Loop Summit",
    "road": "SR-167 Trappers Loop I-84 to Huntsville",
    "elev": 6050,
-   "surface": 23.2,
+   "surface": 23.4,
    "status": "Wet",
-   "air": 15.66,
+   "air": 15.54,
    "closures": [],
    "seasonal": ""
   }
