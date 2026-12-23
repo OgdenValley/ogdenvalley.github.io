@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:17:22.038Z",
+ "updated": "2026-12-23T15:17:19.015Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -1428,13 +1428,13 @@
     },
     {
      "s": 1799514000000,
-     "e": 1799521200000,
-     "t": "Cardboard Exchange MEGA Expo",
+     "e": 1799539200000,
+     "t": "Cardboard Exchange Mega Expo",
      "loc": "Golden Spike Event Center, 1000 N 1200 W, Ogden, UT 84404",
      "allDay": false,
-     "desc": "Trading card expo, Jan. 9-10. Check the event page for hours.",
-     "url": "https://www.facebook.com/ogdenvalleyevents/upcoming_hosted_events",
-     "src": "OVE events sweep, Nov. 4, 2026"
+     "desc": "Join us for an epic Trading Card Show packed with Pokémon, Yu-Gi-Oh!, Lorcana, Magic: The Gathering, One Piece, sports cards, memorabilia, plushies, Funko Pops, games, and giveaways! Hobby vendors will offer cards, comics, action figures, and all kinds of collectibles.\n\nAdmission to the public is free!\n10 am - 5 pm both days!",
+     "url": "https://www.facebook.com/events/2648774468900676",
+     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1799528400000,
@@ -1483,7 +1483,7 @@
      "loc": "Golden Spike Event Center, 1000 N 1200 W, Ogden, UT 84404",
      "allDay": false,
      "desc": "Join us for an epic Trading Card Show packed with Pokémon, Yu-Gi-Oh!, Lorcana, Magic: The Gathering, One Piece, sports cards, memorabilia, plushies, Funko Pops, games, and giveaways! Hobby vendors will offer cards, comics, action figures, and all kinds of collectibles.\n\nAdmission to the public is free!\n10 am - 5 pm both days!",
-     "url": "https://static.xx.fbcdn.net/images/emoji.php/v9/t50/1/16/1f525.png",
+     "url": "https://www.facebook.com/events/2648774468900676",
      "src": "Ogden Area Events (Visit Ogden)"
     },
     {
@@ -2952,13 +2952,23 @@
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
+    "s": 1799514000000,
+    "e": 1799539200000,
+    "t": "Cardboard Exchange Mega Expo",
+    "loc": "Golden Spike Event Center, 1000 N 1200 W, Ogden, UT 84404",
+    "allDay": false,
+    "desc": "Join us for an epic Trading Card Show packed with Pokémon, Yu-Gi-Oh!, Lorcana, Magic: The Gathering, One Piece, sports cards, memorabilia, plushies, Funko Pops, games, and giveaways! Hobby vendors will offer cards, comics, action figures, and all kinds of collectibles.\n\nAdmission to the public is free!\n10 am - 5 pm both days!",
+    "url": "https://www.facebook.com/events/2648774468900676",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
     "s": 1799600400000,
     "e": 1799625600000,
     "t": "Cardboard Exchange Mega Expo",
     "loc": "Golden Spike Event Center, 1000 N 1200 W, Ogden, UT 84404",
     "allDay": false,
     "desc": "Join us for an epic Trading Card Show packed with Pokémon, Yu-Gi-Oh!, Lorcana, Magic: The Gathering, One Piece, sports cards, memorabilia, plushies, Funko Pops, games, and giveaways! Hobby vendors will offer cards, comics, action figures, and all kinds of collectibles.\n\nAdmission to the public is free!\n10 am - 5 pm both days!",
-    "url": "https://static.xx.fbcdn.net/images/emoji.php/v9/t50/1/16/1f525.png",
+    "url": "https://www.facebook.com/events/2648774468900676",
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
