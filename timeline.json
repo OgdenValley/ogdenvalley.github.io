@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-23T09:05:40.504Z",
+ "updated": "2026-12-23T11:17:49.438Z",
  "items": [
+  {
+   "t": 1798024669438,
+   "src": "UDOT",
+   "text": "Crash or incident: US 89. Crash, NB Highway 89 at I-84 Jct (MP 406.2, South Weber). Right Shoulder Blocked.",
+   "kind": "crash",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1798016740503,
    "src": "UDOT",
@@ -553,20 +560,14 @@
    "text": "I-84 (SR-167 Mountain Green to SR-66 Morgan) (WB): Patchy Snow · None (Snow)",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797970677492,
-   "src": "UDOT",
-   "text": "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (NB): Slushy · None (Snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
   "ev": {
    "39014": "SR 39|Day- and nighttime single lane closure with one-way alternating traffic for water pipeline replacement work.",
    "39113": "I 84|Construction resumes Spring 2027: Eastbound traffic will use the new bridge, with two lanes open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
-   "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge"
+   "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
+   "41481": "US 89|Crash, NB Highway 89 at I-84 Jct (MP 406.2, South Weber). Right Shoulder Blocked."
   },
   "al": {},
   "cond": {
