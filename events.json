@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:17:23.865Z",
+ "updated": "2026-12-23T01:17:20.366Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -2592,6 +2592,16 @@
      "loc": "Kaffe Mercantile, 1221 26th St., Ogden",
      "allDay": false,
      "desc": "Bring a craft project and chat with other creatives. Free, every Saturday.",
+     "url": "",
+     "src": "Weekly regular"
+    },
+    {
+     "s": 1803171600000,
+     "e": 1803178800000,
+     "t": "Free live music & ice cream at Z's Sweets",
+     "loc": "Z's Sweets, 3920 Washington Blvd., Ogden",
+     "allDay": false,
+     "desc": "Free shows, all ages. Every Thursday, Friday and Saturday.",
      "url": "",
      "src": "Weekly regular"
     },
