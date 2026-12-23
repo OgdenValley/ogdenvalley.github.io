@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:17:37.126Z",
+ "updated": "2026-12-23T22:18:56.592Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -365,7 +365,7 @@
    "elev": 5315,
    "surface": 27.9,
    "status": "Dry",
-   "air": 21.91,
+   "air": 21.56,
    "closures": [],
    "seasonal": ""
   },
@@ -373,9 +373,9 @@
    "name": "I-84 Whites Valley",
    "road": "I-84 Blue Creek Summit to Tremonton",
    "elev": 5295,
-   "surface": 28.9,
+   "surface": 29.1,
    "status": "Dry",
-   "air": 19.9,
+   "air": 19.65,
    "closures": [],
    "seasonal": ""
   },
@@ -413,9 +413,9 @@
    "name": "SR-226 Snowbasin",
    "road": "SR-226 to Snowbasin",
    "elev": 6600,
-   "surface": 23.7,
+   "surface": 23.5,
    "status": "Damp",
-   "air": 14.95,
+   "air": 15.18,
    "closures": [],
    "seasonal": ""
   },
@@ -423,9 +423,9 @@
    "name": "SR-167 Trappers Loop Summit",
    "road": "SR-167 Trappers Loop I-84 to Huntsville",
    "elev": 6050,
-   "surface": 23.7,
+   "surface": 23.5,
    "status": "Damp",
-   "air": 14.95,
+   "air": 15.18,
    "closures": [],
    "seasonal": ""
   }
