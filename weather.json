@@ -3,6 +3,16 @@
   "items": [
     {
       "type": "update",
+      "date": "2026-12-23T15:10:00-07:00",
+      "ends": "2026-12-26T06:00:00-07:00",
+      "title": "Ben's Weather Update: snow likely on Christmas Day",
+      "summary": "Ben is ready for a white Christmas. Tonight: mostly clear and cold, low around 3°. Christmas Eve: mostly sunny, high near 30°, with a wind chill as low as 5°; low around 17° that night. Christmas Day: snow likely (70%), mainly after 11 a.m., about an inch possible, high near 33°. Christmas night: snow likely (60%) before 11 p.m., less than an inch, low around 19°. Saturday: mostly sunny, high near 36°. No watches, warnings or advisories were listed for Huntsville when we checked. Forecasts change; we'll update.",
+      "image": "ogden-valley-christmas-snow-ben-snow-angel-2026.png",
+      "alt": "Ben the moose in a red winter sweater and blue bandana making a snow angel. Snow for Christmas? Ben is ready. Christmas Day in Huntsville: 70% chance of snow, about an inch possible. National Weather Service forecast, Dec. 23. Forecasts change.",
+      "source": "National Weather Service forecast for Huntsville, updated 11:31 a.m. MST Dec. 23, 2026"
+    },
+    {
+      "type": "update",
       "date": "2026-12-21T09:43:00-07:00",
       "ends": "2026-12-22T17:00:00-07:00",
       "title": "Ben's Weather Update: Winter Weather Advisory until 5 PM today",
