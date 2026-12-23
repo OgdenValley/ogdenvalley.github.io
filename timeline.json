@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-23T08:50:22.829Z",
+ "updated": "2026-12-23T09:05:40.504Z",
  "items": [
+  {
+   "t": 1798016740503,
+   "src": "UDOT",
+   "text": "US-89 (I-15 Farmington to SR-193 Layton) (SB): Icy Spots · None (Fair)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1798016740503,
+   "src": "UDOT",
+   "text": "US-89 (I-15 Farmington to SR-193 Layton) (NB): Icy Spots · None (Fair)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1798015822829,
    "src": "UDOT",
@@ -546,20 +560,6 @@
    "text": "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (NB): Slushy · None (Snow)",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797970677492,
-   "src": "UDOT",
-   "text": "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (SB): Slushy · None (Snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797970677492,
-   "src": "UDOT",
-   "text": "I-84 (SR-167 Mountain Green to SR-66 Morgan) (WB): Slushy · None (Snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
@@ -589,9 +589,9 @@
    "SR-39 (SR-203 Harrison Blvd to SR-167 Trappers Loop) (WB)#691": "Icy Spots · None",
    "SR-226 (SR-167 Trappers Loop to Snowbasin) (WB)#696": "Patchy Snow · None",
    "US-89 (SR-193 Layton to I-84 Uintah Junction) (SB)#464": "Unknown · Unknown",
-   "US-89 (I-15 Farmington to SR-193 Layton) (SB)#502": "Unknown · Unknown",
-   "US-89 (I-15 Farmington to SR-193 Layton) (NB)#579": "Unknown · Unknown",
-   "US-89 (SR-193 Layton to I-84 Uintah Junction) (NB)#593": "Unknown · Unknown"
+   "US-89 (SR-193 Layton to I-84 Uintah Junction) (NB)#593": "Unknown · Unknown",
+   "US-89 (I-15 Farmington to SR-193 Layton) (SB)#502": "Icy Spots · None",
+   "US-89 (I-15 Farmington to SR-193 Layton) (NB)#579": "Icy Spots · None"
   },
   "pass": {},
   "ice": {
