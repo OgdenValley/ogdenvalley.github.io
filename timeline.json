@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:15:27.903Z",
+ "updated": "2026-12-23T12:25:25.361Z",
  "items": [
   {
    "t": 1798028127902,
@@ -596,7 +596,7 @@
   },
   "pass": {},
   "ice": {
-   "I-84 @ MP 91 Devils Gate": 1,
+   "I-84 @ MP 91 Devils Gate": 0,
    "I-84 @ MP 97 Peterson": 1,
    "I-84 @ Weber Canyon": 1,
    "North Ogden Divide": 0,
