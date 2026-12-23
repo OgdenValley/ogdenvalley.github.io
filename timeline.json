@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-23T01:05:34.172Z",
+ "updated": "2026-12-23T01:15:44.118Z",
  "items": [
+  {
+   "t": 1797988544117,
+   "src": "UDOT",
+   "text": "US-89 (SR-193 Layton to I-84 Uintah Junction) (SB): Unknown · Unknown (Unknown)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1797988544117,
+   "src": "UDOT",
+   "text": "I-84 (I-15 Riverdale to US-89 Uintah Junction) (EB): Unknown · Unknown (Unknown)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1797988544117,
+   "src": "UDOT",
+   "text": "I-84 (I-15 Riverdale to US-89 Uintah Junction) (WB): Unknown · Unknown (Unknown)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1797988544117,
+   "src": "UDOT",
+   "text": "US-89 (SR-193 Layton to I-84 Uintah Junction) (NB): Unknown · Unknown (Unknown)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1797987323959,
    "src": "UDOT road sensor",
@@ -532,34 +560,6 @@
    "text": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (SB): Patchy Snow · None (Snow)",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797952527001,
-   "src": "UDOT",
-   "text": "SR-226 (SR-167 Trappers Loop to Snowbasin) (EB): Patchy Snow · None (Snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797952527001,
-   "src": "UDOT",
-   "text": "SR-39 (SR-203 Harrison Blvd to SR-167 Trappers Loop) (WB): Slushy · None (Snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797952527001,
-   "src": "UDOT",
-   "text": "SR-226 (SR-167 Trappers Loop to Snowbasin) (WB): Patchy Snow · None (Snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797951326532,
-   "src": "UDOT road sensor",
-   "text": "I-84 @ MP 91 Devils Gate: pavement 16°F, snow. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
@@ -570,10 +570,6 @@
   },
   "al": {},
   "cond": {
-   "US-89 (SR-193 Layton to I-84 Uintah Junction) (SB)#464": "Wet · None",
-   "I-84 (I-15 Riverdale to US-89 Uintah Junction) (EB)#492": "Wet · None",
-   "I-84 (I-15 Riverdale to US-89 Uintah Junction) (WB)#560": "Wet · None",
-   "US-89 (SR-193 Layton to I-84 Uintah Junction) (NB)#593": "Wet · None",
    "US-89 (I-15 Farmington to SR-193 Layton) (SB)#502": "Wet · None",
    "US-89 (I-15 Farmington to SR-193 Layton) (NB)#579": "Wet · None",
    "US-89 (I-84 Uintah Junction to WB/BE County Line) (NB)#459": "Wet · None",
@@ -591,7 +587,11 @@
    "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (NB)#624": "Snow Covered · None",
    "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (SB)#677": "Snow Covered · None",
    "SR-226 (SR-167 Trappers Loop to Snowbasin) (EB)#687": "Patchy Snow · None",
-   "SR-226 (SR-167 Trappers Loop to Snowbasin) (WB)#696": "Patchy Snow · None"
+   "SR-226 (SR-167 Trappers Loop to Snowbasin) (WB)#696": "Patchy Snow · None",
+   "US-89 (SR-193 Layton to I-84 Uintah Junction) (SB)#464": "Unknown · Unknown",
+   "I-84 (I-15 Riverdale to US-89 Uintah Junction) (EB)#492": "Unknown · Unknown",
+   "I-84 (I-15 Riverdale to US-89 Uintah Junction) (WB)#560": "Unknown · Unknown",
+   "US-89 (SR-193 Layton to I-84 Uintah Junction) (NB)#593": "Unknown · Unknown"
   },
   "pass": {},
   "ice": {
