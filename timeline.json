@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-23T21:15:28.636Z",
+ "updated": "2026-12-23T23:17:37.373Z",
  "items": [
+  {
+   "t": 1798067857373,
+   "src": "Utah Air Quality",
+   "text": "Weber County forecast: Wednesday good · Thursday good · Friday good",
+   "kind": "air",
+   "link": "https://air.utah.gov/forecast.php?id=hv"
+  },
   {
    "t": 1798060528635,
    "src": "UDOT",
@@ -553,13 +560,6 @@
    "text": "I-84 (US-89 Uintah Junction to SR-167 Mountain Green) (EB): Icy Spots · None (Fair)",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798011324607,
-   "src": "UDOT",
-   "text": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (NB): Icy Spots · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
@@ -607,6 +607,6 @@
    "US-89 @ MP 406 Weber River": 0
   },
   "nws": {},
-  "air": "December 23, 2026 8:31 AM|Good/Unrestricted,Good/Unrestricted,Good/Unrestricted"
+  "air": "December 23, 2026 3:32 PM|Good/Unrestricted,Good/Unrestricted,Good/Unrestricted"
  }
 }
