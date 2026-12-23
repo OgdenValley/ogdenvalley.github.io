@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-23T02:50:23.135Z",
+ "updated": "2026-12-23T03:50:27.984Z",
  "items": [
+  {
+   "t": 1797997827983,
+   "src": "UDOT",
+   "text": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB): Unknown · Unknown (Unknown)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1797997827983,
+   "src": "UDOT",
+   "text": "SR-39 (SR-203 Harrison Blvd to SR-167 Trappers Loop) (EB): Unknown · Unknown (Unknown)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1797997827983,
+   "src": "UDOT",
+   "text": "I-84 (SR-167 Mountain Green to SR-66 Morgan) (WB): Unknown · Unknown (Unknown)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1797997827983,
+   "src": "UDOT",
+   "text": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (NB): Unknown · Unknown (Unknown)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1797997827983,
+   "src": "UDOT",
+   "text": "I-84 (SR-167 Mountain Green to SR-66 Morgan) (EB): Unknown · Unknown (Unknown)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1797997827983,
+   "src": "UDOT",
+   "text": "SR-39 (SR-203 Harrison Blvd to SR-167 Trappers Loop) (WB): Unknown · Unknown (Unknown)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1797994223135,
    "src": "UDOT",
@@ -518,48 +560,6 @@
    "text": "Special Weather Statement until Tue 9:45 AM · Wasatch Back; Wasatch Mountains I-80 North; Wasatch Mountains South of I-80; Western Uinta Mountains; Wasatch Plateau/Bo",
    "kind": "weather",
    "link": "https://www.weather.gov/slc/"
-  },
-  {
-   "t": 1797956260838,
-   "src": "Utah Air Quality",
-   "text": "Weber County forecast: Tuesday good · Wednesday good · Thursday good",
-   "kind": "air",
-   "link": "https://air.utah.gov/forecast.php?id=hv"
-  },
-  {
-   "t": 1797952527001,
-   "src": "UDOT",
-   "text": "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (NB): Patchy Snow · None (Snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797952527001,
-   "src": "UDOT",
-   "text": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB): Patchy Snow · None (Snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797952527001,
-   "src": "UDOT",
-   "text": "US-89 (SR-193 Layton to I-84 Uintah Junction) (SB): Wet · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797952527001,
-   "src": "UDOT",
-   "text": "US-89 (I-15 Farmington to SR-193 Layton) (SB): Wet · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797952527001,
-   "src": "UDOT",
-   "text": "SR-39 (SR-203 Harrison Blvd to SR-167 Trappers Loop) (EB): Slushy · None (Snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
@@ -570,12 +570,6 @@
   },
   "al": {},
   "cond": {
-   "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB)#457": "Slushy · None",
-   "SR-39 (SR-203 Harrison Blvd to SR-167 Trappers Loop) (EB)#543": "Slushy · None",
-   "I-84 (SR-167 Mountain Green to SR-66 Morgan) (WB)#556": "Slushy · None",
-   "SR-158 (SR-39 Pineview Dam to Powder Mountain) (NB)#656": "Slushy · None",
-   "I-84 (SR-167 Mountain Green to SR-66 Morgan) (EB)#669": "Slushy · None",
-   "SR-39 (SR-203 Harrison Blvd to SR-167 Trappers Loop) (WB)#691": "Slushy · None",
    "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (NB)#444": "Patchy Snow · None",
    "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (SB)#555": "Patchy Snow · None",
    "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (NB)#624": "Snow Covered · None",
@@ -591,7 +585,13 @@
    "US-89 (I-15 Farmington to SR-193 Layton) (NB)#579": "Wet · None",
    "US-89 (SR-193 Layton to I-84 Uintah Junction) (NB)#593": "Wet · None",
    "I-84 (US-89 Uintah Junction to SR-167 Mountain Green) (EB)#626": "Unknown · Unknown",
-   "I-84 (US-89 Uintah Junction to SR-167 Mountain Green) (WB)#663": "Unknown · Unknown"
+   "I-84 (US-89 Uintah Junction to SR-167 Mountain Green) (WB)#663": "Unknown · Unknown",
+   "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB)#457": "Unknown · Unknown",
+   "SR-39 (SR-203 Harrison Blvd to SR-167 Trappers Loop) (EB)#543": "Unknown · Unknown",
+   "I-84 (SR-167 Mountain Green to SR-66 Morgan) (WB)#556": "Unknown · Unknown",
+   "SR-158 (SR-39 Pineview Dam to Powder Mountain) (NB)#656": "Unknown · Unknown",
+   "I-84 (SR-167 Mountain Green to SR-66 Morgan) (EB)#669": "Unknown · Unknown",
+   "SR-39 (SR-203 Harrison Blvd to SR-167 Trappers Loop) (WB)#691": "Unknown · Unknown"
   },
   "pass": {},
   "ice": {
