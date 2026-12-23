@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-23T15:35:33.040Z",
+ "updated": "2026-12-23T16:18:09.409Z",
  "items": [
+  {
+   "t": 1798042689409,
+   "src": "Utah Air Quality",
+   "text": "Weber County forecast: Wednesday good · Thursday good · Friday good",
+   "kind": "air",
+   "link": "https://air.utah.gov/forecast.php?id=hv"
+  },
   {
    "t": 1798040133039,
    "src": "UDOT",
@@ -553,13 +560,6 @@
    "text": "I-84 (US-89 Uintah Junction to SR-167 Mountain Green) (EB): Unknown · Unknown (Unknown)",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797994223135,
-   "src": "UDOT",
-   "text": "I-84 (US-89 Uintah Junction to SR-167 Mountain Green) (WB): Unknown · Unknown (Unknown)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
@@ -607,6 +607,6 @@
    "US-89 @ MP 406 Weber River": 1
   },
   "nws": {},
-  "air": "December 22, 2026 3:33 PM|Good/Unrestricted,Good/Unrestricted,Good/Unrestricted"
+  "air": "December 23, 2026 8:31 AM|Good/Unrestricted,Good/Unrestricted,Good/Unrestricted"
  }
 }
