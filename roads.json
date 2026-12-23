@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:55:21.353Z",
+ "updated": "2026-12-23T05:00:37.742Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1798001675000,
+   "updated": 1798001975000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1798001675000,
+   "updated": 1798001975000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1798001675000,
+   "updated": 1798001975000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -67,54 +67,6 @@
   }
  ],
  "conditions": [
-  {
-   "id": "444",
-   "road": "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (NB)",
-   "cond": "Patchy Snow",
-   "weather": "Snow",
-   "restriction": "None",
-   "updated": 1797980224000
-  },
-  {
-   "id": "555",
-   "road": "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (SB)",
-   "cond": "Patchy Snow",
-   "weather": "Snow",
-   "restriction": "None",
-   "updated": 1797980224000
-  },
-  {
-   "id": "624",
-   "road": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (NB)",
-   "cond": "Snow Covered",
-   "weather": "Snow",
-   "restriction": "None",
-   "updated": 1797980211000
-  },
-  {
-   "id": "677",
-   "road": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (SB)",
-   "cond": "Snow Covered",
-   "weather": "Snow",
-   "restriction": "None",
-   "updated": 1797980211000
-  },
-  {
-   "id": "687",
-   "road": "SR-226 (SR-167 Trappers Loop to Snowbasin) (EB)",
-   "cond": "Patchy Snow",
-   "weather": "Snow",
-   "restriction": "None",
-   "updated": 1797979995000
-  },
-  {
-   "id": "696",
-   "road": "SR-226 (SR-167 Trappers Loop to Snowbasin) (WB)",
-   "cond": "Patchy Snow",
-   "weather": "Snow",
-   "restriction": "None",
-   "updated": 1797979995000
-  },
   {
    "id": "459",
    "road": "US-89 (I-84 Uintah Junction to WB/BE County Line) (NB)",
@@ -242,33 +194,81 @@
    "weather": "Unknown",
    "restriction": "Unknown",
    "updated": 1797975498000
+  },
+  {
+   "id": "444",
+   "road": "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (NB)",
+   "cond": "Unknown",
+   "weather": "Unknown",
+   "restriction": "Unknown",
+   "updated": 1797980224000
+  },
+  {
+   "id": "555",
+   "road": "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (SB)",
+   "cond": "Unknown",
+   "weather": "Unknown",
+   "restriction": "Unknown",
+   "updated": 1797980224000
+  },
+  {
+   "id": "624",
+   "road": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (NB)",
+   "cond": "Unknown",
+   "weather": "Unknown",
+   "restriction": "Unknown",
+   "updated": 1797980211000
+  },
+  {
+   "id": "677",
+   "road": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (SB)",
+   "cond": "Unknown",
+   "weather": "Unknown",
+   "restriction": "Unknown",
+   "updated": 1797980211000
+  },
+  {
+   "id": "687",
+   "road": "SR-226 (SR-167 Trappers Loop to Snowbasin) (EB)",
+   "cond": "Unknown",
+   "weather": "Unknown",
+   "restriction": "Unknown",
+   "updated": 1797979995000
+  },
+  {
+   "id": "696",
+   "road": "SR-226 (SR-167 Trappers Loop to Snowbasin) (WB)",
+   "cond": "Unknown",
+   "weather": "Unknown",
+   "restriction": "Unknown",
+   "updated": 1797979995000
   }
  ],
  "alerts": [],
  "plows": [
   {
-   "bearing": "351",
-   "lat": 41.121636,
-   "lng": -111.764687,
-   "updated": 1798001375000
+   "bearing": "280",
+   "lat": 41.137162,
+   "lng": -111.905406,
+   "updated": 1798001975000
   },
   {
-   "bearing": "201",
-   "lat": 41.180848,
-   "lng": -111.808098,
-   "updated": 1798001352000
+   "bearing": "2",
+   "lat": 41.110936,
+   "lng": -111.909135,
+   "updated": 1798001967000
   },
   {
-   "bearing": "35",
-   "lat": 41.247904,
-   "lng": -111.762281,
-   "updated": 1798001353000
+   "bearing": "325",
+   "lat": 41.168918,
+   "lng": -111.802766,
+   "updated": 1798001962000
   },
   {
-   "bearing": "67",
-   "lat": 41.254126,
-   "lng": -111.875636,
-   "updated": 1798001344000
+   "bearing": "80",
+   "lat": 41.256033,
+   "lng": -111.832211,
+   "updated": 1798001977000
   }
  ],
  "stations": [
@@ -296,13 +296,13 @@
   },
   {
    "name": "I-84 @ Weber Canyon",
-   "air": 16.08,
-   "surface": 20.1,
+   "air": 16.67,
+   "surface": 19.9,
    "status": "Slushy",
-   "gust": 9.21,
+   "gust": 9.64,
    "lat": 41.1379,
    "lng": -111.8868,
-   "updated": 1798000800000,
+   "updated": 1798001400000,
    "ice": true
   },
   {
@@ -329,13 +329,13 @@
   },
   {
    "name": "SR-167 @ Trappers Loop",
-   "air": 10.58,
+   "air": 9.23,
    "surface": 15.6,
    "status": "Wet",
-   "gust": 8.11,
+   "gust": 6.36,
    "lat": 41.2058,
    "lng": -111.8166,
-   "updated": 1798000800000,
+   "updated": 1798001400000,
    "ice": true
   },
   {
@@ -390,7 +390,7 @@
    "elev": 5315,
    "surface": 17.6,
    "status": "Damp",
-   "air": 17.34,
+   "air": 17.45,
    "closures": [],
    "seasonal": ""
   },
@@ -398,9 +398,9 @@
    "name": "I-84 Whites Valley",
    "road": "I-84 Blue Creek Summit to Tremonton",
    "elev": 5295,
-   "surface": 19,
+   "surface": 19.4,
    "status": "Damp",
-   "air": 17.06,
+   "air": 17.21,
    "closures": [],
    "seasonal": ""
   },
@@ -440,7 +440,7 @@
    "elev": 6600,
    "surface": 15.6,
    "status": "Wet",
-   "air": 10.58,
+   "air": 9.23,
    "closures": [],
    "seasonal": ""
   },
@@ -450,7 +450,7 @@
    "elev": 6050,
    "surface": 15.6,
    "status": "Wet",
-   "air": 10.58,
+   "air": 9.23,
    "closures": [],
    "seasonal": ""
   }
