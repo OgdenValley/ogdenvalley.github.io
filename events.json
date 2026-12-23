@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:17:20.366Z",
+ "updated": "2026-12-23T02:17:30.586Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -806,15 +806,6 @@
      "desc": "Free. Lighted cottages and displays around the Municipal Building, Nov. 28 through Jan. 1.",
      "url": "https://visitogden.com/events/signature/christmas-village",
      "src": "Visit Ogden Christmas Village page and Ogden City Christmas Village page, checked Nov. 27, 2026"
-    },
-    {
-     "s": 1797897600000,
-     "e": 1797904800000,
-     "t": "Busy",
-     "loc": "",
-     "allDay": false,
-     "desc": "",
-     "url": ""
     },
     {
      "s": 1797901200000,
@@ -2602,6 +2593,16 @@
      "loc": "Z's Sweets, 3920 Washington Blvd., Ogden",
      "allDay": false,
      "desc": "Free shows, all ages. Every Thursday, Friday and Saturday.",
+     "url": "",
+     "src": "Weekly regular"
+    },
+    {
+     "s": 1803175200000,
+     "e": 1803182400000,
+     "t": "Singles Mingle",
+     "loc": "Grounds for Coffee, 111 25th Street, Ogden",
+     "allDay": false,
+     "desc": "Free. Every Saturday.",
      "url": "",
      "src": "Weekly regular"
     },
