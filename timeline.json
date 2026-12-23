@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-23T03:50:27.984Z",
+ "updated": "2026-12-23T03:55:28.637Z",
  "items": [
+  {
+   "t": 1797998128637,
+   "src": "UDOT road sensor",
+   "text": "I-84 @ MP 97 Peterson: pavement 19°F, damp. Watch for ice.",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1797997827983,
    "src": "UDOT",
@@ -553,13 +560,6 @@
    "text": "US-89 (I-84 Uintah Junction to WB/BE County Line) (SB): Wet · None (Snow)",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797956724565,
-   "src": "National Weather Service",
-   "text": "Special Weather Statement until Tue 9:45 AM · Wasatch Back; Wasatch Mountains I-80 North; Wasatch Mountains South of I-80; Western Uinta Mountains; Wasatch Plateau/Bo",
-   "kind": "weather",
-   "link": "https://www.weather.gov/slc/"
   }
  ],
  "seen": {
@@ -596,7 +596,7 @@
   "pass": {},
   "ice": {
    "I-84 @ MP 91 Devils Gate": 0,
-   "I-84 @ MP 97 Peterson": 0,
+   "I-84 @ MP 97 Peterson": 1,
    "I-84 @ Weber Canyon": 1,
    "North Ogden Divide": 0,
    "SR-158 @ MP 11.5 Powder Mountain": 1,
