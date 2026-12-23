@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:17:29.459Z",
+ "updated": "2026-12-23T04:20:23.057Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1797999335000,
+   "updated": 1797999515000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797999335000,
+   "updated": 1797999515000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1797999335000,
+   "updated": 1797999515000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -290,13 +290,13 @@
   },
   {
    "name": "I-84 @ Weber Canyon",
-   "air": 17.26,
-   "surface": 20.7,
+   "air": 16.2,
+   "surface": 19.8,
    "status": "Damp",
-   "gust": 15.78,
+   "gust": 12.93,
    "lat": 41.1379,
    "lng": -111.8868,
-   "updated": 1797998400000,
+   "updated": 1797999000000,
    "ice": true
   },
   {
@@ -323,13 +323,13 @@
   },
   {
    "name": "SR-167 @ Trappers Loop",
-   "air": 12.23,
-   "surface": 17.2,
+   "air": 11.52,
+   "surface": 16.5,
    "status": "Snow",
-   "gust": 7.89,
+   "gust": 8.11,
    "lat": 41.2058,
    "lng": -111.8166,
-   "updated": 1797998400000,
+   "updated": 1797999000000,
    "ice": true
   },
   {
