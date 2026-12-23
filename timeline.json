@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-23T01:15:44.118Z",
+ "updated": "2026-12-23T01:45:28.903Z",
  "items": [
+  {
+   "t": 1797990328903,
+   "src": "UDOT",
+   "text": "US-89 (I-15 Farmington to SR-193 Layton) (SB): Unknown · Unknown (Unknown)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1797990328903,
+   "src": "UDOT",
+   "text": "US-89 (I-15 Farmington to SR-193 Layton) (NB): Unknown · Unknown (Unknown)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1797988544117,
    "src": "UDOT",
@@ -546,20 +560,6 @@
    "text": "I-84 (US-89 Uintah Junction to SR-167 Mountain Green) (WB): Patchy Snow · None (Snow)",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797952527001,
-   "src": "UDOT",
-   "text": "I-84 (SR-167 Mountain Green to SR-66 Morgan) (EB): Patchy Snow · None (Snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797952527001,
-   "src": "UDOT",
-   "text": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (SB): Patchy Snow · None (Snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
@@ -570,8 +570,6 @@
   },
   "al": {},
   "cond": {
-   "US-89 (I-15 Farmington to SR-193 Layton) (SB)#502": "Wet · None",
-   "US-89 (I-15 Farmington to SR-193 Layton) (NB)#579": "Wet · None",
    "US-89 (I-84 Uintah Junction to WB/BE County Line) (NB)#459": "Wet · None",
    "US-89 (I-84 Uintah Junction to WB/BE County Line) (SB)#499": "Wet · None",
    "I-84 (US-89 Uintah Junction to SR-167 Mountain Green) (EB)#626": "Wet · None",
@@ -591,7 +589,9 @@
    "US-89 (SR-193 Layton to I-84 Uintah Junction) (SB)#464": "Unknown · Unknown",
    "I-84 (I-15 Riverdale to US-89 Uintah Junction) (EB)#492": "Unknown · Unknown",
    "I-84 (I-15 Riverdale to US-89 Uintah Junction) (WB)#560": "Unknown · Unknown",
-   "US-89 (SR-193 Layton to I-84 Uintah Junction) (NB)#593": "Unknown · Unknown"
+   "US-89 (SR-193 Layton to I-84 Uintah Junction) (NB)#593": "Unknown · Unknown",
+   "US-89 (I-15 Farmington to SR-193 Layton) (SB)#502": "Unknown · Unknown",
+   "US-89 (I-15 Farmington to SR-193 Layton) (NB)#579": "Unknown · Unknown"
   },
   "pass": {},
   "ice": {
