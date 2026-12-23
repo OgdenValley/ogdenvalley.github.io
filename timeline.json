@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-23T12:25:25.361Z",
+ "updated": "2026-12-23T13:15:23.792Z",
  "items": [
+  {
+   "t": 1798031723792,
+   "src": "UDOT",
+   "text": "Cleared: US 89. Crash, NB Highway 89 at I-84 Jct (MP 406.2, South Weber). Right Shoulder Blocked.",
+   "kind": "clear",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1798028127902,
    "src": "UDOT road sensor",
@@ -553,21 +560,13 @@
    "text": "US-89 (I-84 Uintah Junction to WB/BE County Line) (NB): Wet · None (Snow)",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1797972329088,
-   "src": "UDOT",
-   "text": "US-89 (I-84 Uintah Junction to WB/BE County Line) (SB): Wet · None (Snow)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
   "ev": {
    "39014": "SR 39|Day- and nighttime single lane closure with one-way alternating traffic for water pipeline replacement work.",
    "39113": "I 84|Construction resumes Spring 2027: Eastbound traffic will use the new bridge, with two lanes open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
-   "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
-   "41481": "US 89|Crash, NB Highway 89 at I-84 Jct (MP 406.2, South Weber). Right Shoulder Blocked."
+   "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge"
   },
   "al": {},
   "cond": {
