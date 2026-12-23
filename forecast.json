@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:40:22.393Z",
+ "updated": "2026-12-23T18:45:28.722Z",
  "place": "Eden, Liberty and Huntsville area",
  "days": [
   {
@@ -44,9 +44,9 @@
    "md": "Dec 26",
    "high": 37,
    "low": 24,
-   "pop": 69,
+   "pop": 75,
    "short": "Partly Sunny",
-   "both": "Partly Sunny / Light Snow Likely",
+   "both": "Partly Sunny / Light Snow",
    "snow": true,
    "wind": "0 to 3 mph"
   },
@@ -54,37 +54,37 @@
    "date": "2026-12-27",
    "label": "Sun",
    "md": "Dec 27",
-   "high": 36,
+   "high": 35,
    "low": 13,
-   "pop": 69,
-   "short": "Light Snow Likely",
-   "both": "Light Snow Likely / Partly Cloudy",
+   "pop": 75,
+   "short": "Light Snow",
+   "both": "Light Snow / Partly Cloudy",
    "snow": true,
-   "wind": "1 mph"
+   "wind": "2 mph"
   },
   {
    "date": "2026-12-28",
    "label": "Mon",
    "md": "Dec 28",
-   "high": 36,
-   "low": 16,
-   "pop": 10,
+   "high": 35,
+   "low": 15,
+   "pop": 7,
    "short": "Mostly Sunny",
    "both": "Mostly Sunny / Mostly Cloudy",
    "snow": false,
-   "wind": "0 to 5 mph"
+   "wind": "1 to 5 mph"
   },
   {
    "date": "2026-12-29",
    "label": "Tue",
    "md": "Dec 29",
-   "high": 38,
-   "low": 20,
-   "pop": 27,
-   "short": "Partly Sunny",
-   "both": "Partly Sunny / Mostly Cloudy then Chance Light Snow",
+   "high": 37,
+   "low": 22,
+   "pop": 35,
+   "short": "Chance Light Snow",
+   "both": "Chance Light Snow / Chance Light Snow",
    "snow": true,
-   "wind": "1 to 5 mph"
+   "wind": "2 to 7 mph"
   }
  ],
  "today": "Today: Sunny. High near 21, with temperatures falling to around 17 in the afternoon. West northwest wind around 3 mph.",
@@ -97,7 +97,7 @@
  ],
  "snowLevelFt": 0,
  "snowInches48": 0.2,
- "forecastIssued": "2026-12-23T18:31:23+00:00",
+ "forecastIssued": "2026-12-23T16:51:41+00:00",
  "link": "https://forecast.weather.gov/MapClick.php?lat=41.3013&lon=-111.8219",
  "source": "National Weather Service Salt Lake City",
  "status": {
