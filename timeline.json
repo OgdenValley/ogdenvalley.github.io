@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:15:28.237Z",
+ "updated": "2026-12-24T23:17:32.666Z",
  "items": [
   {
    "t": 1798152830812,
@@ -206,15 +206,6 @@
   },
   "al": {},
   "cond": {
-   "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (NB)#624": "Dry · None",
-   "I-84 (US-89 Uintah Junction to SR-167 Mountain Green) (EB)#626": "Dry · None",
-   "SR-158 (SR-39 Pineview Dam to Powder Mountain) (NB)#656": "Dry · None",
-   "I-84 (US-89 Uintah Junction to SR-167 Mountain Green) (WB)#663": "Dry · None",
-   "I-84 (SR-167 Mountain Green to SR-66 Morgan) (EB)#669": "Dry · None",
-   "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (SB)#677": "Dry · None",
-   "SR-226 (SR-167 Trappers Loop to Snowbasin) (EB)#687": "Dry · None",
-   "SR-39 (SR-203 Harrison Blvd to SR-167 Trappers Loop) (WB)#691": "Dry · None",
-   "SR-226 (SR-167 Trappers Loop to Snowbasin) (WB)#696": "Dry · None",
    "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (NB)#444": "Dry · None",
    "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB)#457": "Dry · None",
    "US-89 (I-84 Uintah Junction to WB/BE County Line) (NB)#459": "Dry · None",
@@ -227,7 +218,16 @@
    "I-84 (SR-167 Mountain Green to SR-66 Morgan) (WB)#556": "Dry · None",
    "I-84 (I-15 Riverdale to US-89 Uintah Junction) (WB)#560": "Dry · None",
    "US-89 (I-15 Farmington to SR-193 Layton) (NB)#579": "Dry · None",
-   "US-89 (SR-193 Layton to I-84 Uintah Junction) (NB)#593": "Dry · None"
+   "US-89 (SR-193 Layton to I-84 Uintah Junction) (NB)#593": "Dry · None",
+   "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (NB)#624": "Dry · None",
+   "I-84 (US-89 Uintah Junction to SR-167 Mountain Green) (EB)#626": "Dry · None",
+   "SR-158 (SR-39 Pineview Dam to Powder Mountain) (NB)#656": "Dry · None",
+   "I-84 (US-89 Uintah Junction to SR-167 Mountain Green) (WB)#663": "Dry · None",
+   "I-84 (SR-167 Mountain Green to SR-66 Morgan) (EB)#669": "Dry · None",
+   "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (SB)#677": "Dry · None",
+   "SR-226 (SR-167 Trappers Loop to Snowbasin) (EB)#687": "Dry · None",
+   "SR-39 (SR-203 Harrison Blvd to SR-167 Trappers Loop) (WB)#691": "Dry · None",
+   "SR-226 (SR-167 Trappers Loop to Snowbasin) (WB)#696": "Dry · None"
   },
   "pass": {},
   "ice": {
