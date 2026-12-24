@@ -575,7 +575,15 @@ function pruneChips(all, pred, state, groups){
 
 /* weather helpers for the Valley forecast (forecast.json, from the National Weather Service) */
 function wxIcon(t){t=String(t||"").toLowerCase();return /thunder/.test(t)?"⛈️":/snow|flurr|sleet|wintry/.test(t)?"🌨️":/rain|shower|drizzle/.test(t)?"🌧️":/fog|haze|smoke/.test(t)?"🌫️":/partly|mostly sunny|mostly clear/.test(t)?"⛅":/cloud|overcast/.test(t)?"☁️":/wind|breez|blustery/.test(t)?"💨":"☀️"}
-function renderForecastStrip(box,F,n){if(!box)return;if(!F||!F.days||!F.days.length){box.replaceChildren(el("div",{class:"alert quiet",text:"The Valley forecast will appear here after the next hourly update."}));return}
+/* "This may be out of date" note above the Valley forecast (added Dec. 24, 2026). It shows only when the forecast on the page
+   is more than 6 hours old, which means both the live National Weather Service request and our hourly update are behind.
+   Test it any time by adding ?stale=1 to the page address. */
+const STALE_HOURS=6;
+function staleForecastNote(box,F){if(!box||!box.parentNode)return;const id=(box.id||"fc")+"-stale",old=document.getElementById(id);if(old)old.remove();
+  const at=F&&F.updated?Date.parse(F.updated):NaN,test=/[?&]stale=1/.test(location.search),late=!F||!(at>0)||Date.now()-at>STALE_HOURS*36e5;if(!late&&!test)return;
+  const when=at>0?new Intl.DateTimeFormat("en-US",{timeZone:"America/Denver",weekday:"short",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"}).format(new Date(at)):"";
+  box.parentNode.insertBefore(el("div",{id,class:"alert warn",role:"status",style:"font-size:18px;margin-bottom:12px"},[el("b",{text:"This forecast may be out of date. "}),document.createTextNode(when?"It was last updated "+when+". ":""),el("a",{href:"https://forecast.weather.gov/MapClick.php?lat=41.3013&lon=-111.8219",target:"_blank",rel:"noopener",text:"See the latest from the National Weather Service"})]),box)}
+function renderForecastStrip(box,F,n){if(!box)return;staleForecastNote(box,F);if(!F||!F.days||!F.days.length){box.replaceChildren(el("div",{class:"alert quiet",text:"The Valley forecast will appear here after the next hourly update."}));return}
   box.replaceChildren(...F.days.slice(0,n||7).map(d=>el("div",{class:"fc-day"+(d.snow?" snow":"")+(d.pop>=60?" wet":"")},[el("p",{class:"fc-name",text:d.label}),el("p",{class:"fc-md",text:d.md}),el("p",{class:"fc-ic","aria-hidden":"true",text:wxIcon(d.both||d.short)}),el("p",{class:"fc-t",text:(d.high!=null?d.high+"°":"–")+" / "+(d.low!=null?d.low+"°":"–")}),el("p",{class:"fc-p",text:(d.pop||0)+"%"+(d.snow?" snow":" rain")}),el("p",{class:"fc-s",text:d.short||""})])))}
 
 /* ---------- Up here / Down the canyon switch (shared by every page that shows both calendars) ---------- */
