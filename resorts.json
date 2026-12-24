@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:17:43.341Z",
+ "updated": "2026-12-24T13:17:39.401Z",
  "note": "Numbers from each resort's own snow report. Check the resort before you go.",
  "resorts": [
   {
@@ -8,8 +8,8 @@
    "link": "https://www.snowbasin.com/the-mountain/mountain-report/",
    "source": "Snowbasin",
    "since5am": null,
-   "overnight": 1,
-   "new24": 6,
+   "overnight": 0,
+   "new24": 0,
    "new7d": 17,
    "base": 42,
    "season": 91,
@@ -17,9 +17,9 @@
    "liftsTotal": 13,
    "trailsOpen": 96,
    "trailsTotal": 115,
-   "resortUpdated": "Dec 23 5:21 AM MT",
+   "resortUpdated": "Dec 24 5:41 AM MT",
    "open": true,
-   "checked": "2026-12-24T12:17:43.922Z",
+   "checked": "2026-12-24T13:17:39.890Z",
    "status": "ok"
   },
   {
@@ -57,12 +57,12 @@
    "name": "Nordic Valley",
    "link": "https://www.nordicvalley.ski/nordic-valley-weather-conditions-webcams/",
    "source": "Nordic Valley",
-   "new24": 0.5,
-   "new48": 6,
+   "new24": 0,
+   "new48": 0.5,
    "new7d": 6.5,
    "base": 8,
    "season": 26,
-   "checked": "2026-12-24T12:17:44.780Z",
+   "checked": "2026-12-24T13:17:41.063Z",
    "status": "ok"
   }
  ]
