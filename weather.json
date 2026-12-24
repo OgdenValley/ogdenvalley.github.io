@@ -3,6 +3,16 @@
   "items": [
     {
       "type": "update",
+      "date": "2026-12-24T11:30:00-07:00",
+      "ends": "2026-12-27T12:00:00-07:00",
+      "title": "Ben's Weather Update: Christmas snow is looking more likely",
+      "summary": "The National Weather Service now gives Huntsville an 80% chance of snow on Christmas Day, mainly after 11 a.m., with 1 to 2 inches possible and a high near 34°. More snow is likely late Saturday night, another 1 to 2 inches. Forecasts change, so check before you head out.",
+      "image": "ove-ben-santa-christmas-snow-2026-12-24.png",
+      "alt": "Ben the moose in a red Christmas sweater grins at Santa coming out of the chimney while snow falls outside. Santa packed snow. Christmas Day: 80% chance of snow, 1 to 2 inches possible after 11 AM. Snow likely again late Saturday night. Huntsville forecast, National Weather Service, Dec. 24.",
+      "source": "National Weather Service forecast for Huntsville, checked the morning of Dec. 24, 2026"
+    },
+    {
+      "type": "update",
       "date": "2026-12-23T15:10:00-07:00",
       "ends": "2026-12-26T06:00:00-07:00",
       "title": "Ben's Weather Update: snow likely on Christmas Day",
