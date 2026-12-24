@@ -1,0 +1,30 @@
+name: Weather check (emails you if the forecast stops updating)
+# Every 3 hours this looks at the forecast on the live site. If it is more than 6 hours old,
+# the check fails on purpose, and GitHub emails the account owner that it failed.
+# It reads one public file. It never changes, posts or sends anything itself.
+on:
+  schedule:
+    - cron: "41 */3 * * *"
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "Type yes to send yourself a test email"
+        required: false
+        default: ""
+permissions: {}
+jobs:
+  check:
+    name: Is the Valley forecast up to date?
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Look at the forecast time
+        env:
+          TEST: ${{ github.event.inputs.test }}
+        run: |
+          if [ "$TEST" = "yes" ]; then echo "::error::TEST ONLY. The forecast is fine; this is a test email."; exit 1; fi
+          for i in 1 2 3; do curl -fsS "https://ogdenvalleyevent.com/forecast.json?t=$(date +%s)" -o f.json && break; sleep 20; done
+          [ -s f.json ] || { echo "::error::The forecast file could not be opened on ogdenvalleyevent.com."; exit 1; }
+          at=$(date -d "$(jq -r .updated f.json)" +%s); hours=$(( ($(date +%s) - at) / 3600 ))
+          echo "Forecast is $hours hours old."
+          if [ "$hours" -ge 6 ]; then echo "::error::The Valley forecast on ogdenvalleyevent.com is $hours hours old. Open the Actions tab and run 'Update calendars and night sky'."; exit 1; fi
