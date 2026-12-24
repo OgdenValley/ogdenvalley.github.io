@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:17:31.384Z",
+ "updated": "2026-12-24T15:40:22.261Z",
  "items": [
   {
    "t": 1798085122809,
@@ -385,90 +385,6 @@
    "text": "Weber County forecast: Wednesday good · Thursday good · Friday good",
    "kind": "air",
    "link": "https://air.utah.gov/forecast.php?id=hv"
-  },
-  {
-   "t": 1798040133039,
-   "src": "UDOT",
-   "text": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB): Icy Spots · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798040133039,
-   "src": "UDOT",
-   "text": "US-89 (SR-193 Layton to I-84 Uintah Junction) (SB): Icy Spots · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798040133039,
-   "src": "UDOT",
-   "text": "SR-39 (SR-203 Harrison Blvd to SR-167 Trappers Loop) (EB): Icy Spots · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798040133039,
-   "src": "UDOT",
-   "text": "I-84 (SR-167 Mountain Green to SR-66 Morgan) (WB): Icy Spots · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798040133039,
-   "src": "UDOT",
-   "text": "US-89 (SR-193 Layton to I-84 Uintah Junction) (NB): Icy Spots · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798040133039,
-   "src": "UDOT",
-   "text": "I-84 (US-89 Uintah Junction to SR-167 Mountain Green) (EB): Icy Spots · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798040133039,
-   "src": "UDOT",
-   "text": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (NB): Icy Spots · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798040133039,
-   "src": "UDOT",
-   "text": "I-84 (US-89 Uintah Junction to SR-167 Mountain Green) (WB): Icy Spots · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798040133039,
-   "src": "UDOT",
-   "text": "I-84 (SR-167 Mountain Green to SR-66 Morgan) (EB): Icy Spots · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798040133039,
-   "src": "UDOT",
-   "text": "SR-226 (SR-167 Trappers Loop to Snowbasin) (EB): Icy Spots · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798040133039,
-   "src": "UDOT",
-   "text": "SR-39 (SR-203 Harrison Blvd to SR-167 Trappers Loop) (WB): Icy Spots · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798040133039,
-   "src": "UDOT",
-   "text": "SR-226 (SR-167 Trappers Loop to Snowbasin) (WB): Icy Spots · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
