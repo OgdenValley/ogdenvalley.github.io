@@ -702,6 +702,36 @@
     }
    ],
    "hideUntilPosted": true
+  },
+  {
+   "id": "1874-06-junction-city",
+   "num": 23,
+   "town": "Ogden",
+   "decade": "1870s",
+   "paper_date": "1874-06-06",
+   "when": "Ogden, June 6, 1874",
+   "ago": "152 years ago",
+   "title": "The day Ogden stayed “the Junction City”",
+   "question": "Did anyone in your family work for the railroad?",
+   "source": "Ogden Junction, June 6, 1874, page 4",
+   "body": [
+    "Did you know there was almost another Junction City? In 1869 the railroads planned one near today’s Harrisville. If it had been built, the trains would have met there instead of in Ogden.",
+    "On June 6, 1874, Ogden’s newspaper shared the news: “We are happy to say that the junction question is settled.” Ogden got to keep the railroads, and the name."
+   ],
+   "posted": "2027-01-05",
+   "image": "vtc-23-1874-junction-city.jpg",
+   "facebook": "",
+   "links": [
+    {
+     "label": "Ogden Junction, June 6, 1874",
+     "url": "https://newspapers.lib.utah.edu/details?id=23754727"
+    },
+    {
+     "label": "What Ogden gave to win the railroad",
+     "url": "https://webercountyhive.substack.com/p/what-ogden-gave-to-be-the-junction"
+    }
+   ],
+   "hideUntilPosted": true
   }
  ],
  "featured_schedule": [
@@ -744,6 +774,10 @@
   {
    "from": "2027-01-01",
    "id": "1927-01-new-years-cold"
+  },
+  {
+   "from": "2027-01-05",
+   "id": "1874-06-junction-city"
   },
   {
    "from": "2027-01-08",
