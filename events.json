@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:57:36.256Z",
+ "updated": "2026-12-24T01:32:17.886Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -12,6 +12,15 @@
      "allDay": false,
      "desc": "Weekly hiking events that vary slightly with the seasons. Please check https://www.meetup.com/webercountyoutdoors/ for details",
      "url": "https://www.meetup.com/webercountyoutdoors/"
+    },
+    {
+     "s": 1798153200000,
+     "e": 1798164000000,
+     "t": "Christmas Eve at Snowbasin: Santa, Torchlight Parade & Fireworks",
+     "loc": "Earl's Plaza, Snowbasin Resort, 3925 E Snowbasin Rd, Huntsville, UT 84317",
+     "allDay": false,
+     "desc": "Free event. Santa, hot cocoa, cookies and music from 4 to 5:55 PM. Torchlight parade and fireworks at 6 PM. The Christmas Eve buffet needs a reservation: 801-620-1000. No outside food or drink. Details: https://www.snowbasin.com/Events/Twas-Christmas-Eve-at-Snowbasin",
+     "url": "https://www.snowbasin.com/Events/Twas-Christmas-Eve-at-Snowbasin"
     },
     {
      "s": 1798228800000,
@@ -43,6 +52,24 @@
      "url": ""
     },
     {
+     "s": 1798322400000,
+     "e": 1798340400000,
+     "t": "Night Skiing at Nordic Valley",
+     "loc": "Nordic Valley, 3567 Nordic Valley Way, Eden, UT 84310",
+     "allDay": false,
+     "desc": "Night skiing is back on the Bridger lift, 3 to 8 PM nightly Dec. 26 through Jan. 2, then Fridays and Saturdays. Conditions permitting, so check before you go: https://www.nordicvalley.ski",
+     "url": "https://www.nordicvalley.ski"
+    },
+    {
+     "s": 1798333200000,
+     "e": 1798340400000,
+     "t": "Moonlight Glide at North Fork Park (Ogden Nordic)",
+     "loc": "North Fork Park South Entrance (by the yurt), 4150 E 5950 N, Liberty, UT 84310",
+     "allDay": false,
+     "desc": "Happens if the trails are open. Bring your own skis, snowshoes or fat bike and a headlamp. Hot chocolate, treats and a fire pit provided. Season pass or daily trail pass required. No walking, tours or rentals. Details: https://www.ogdennordic.com/event",
+     "url": "https://www.ogdennordic.com/event"
+    },
+    {
      "s": 1798401600000,
      "e": 1798408800000,
      "t": "New World Distillery tasting tour",
@@ -53,6 +80,42 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1798408800000,
+     "e": 1798426800000,
+     "t": "Night Skiing at Nordic Valley",
+     "loc": "Nordic Valley, 3567 Nordic Valley Way, Eden, UT 84310",
+     "allDay": false,
+     "desc": "Night skiing is back on the Bridger lift, 3 to 8 PM nightly Dec. 26 through Jan. 2, then Fridays and Saturdays. Conditions permitting, so check before you go: https://www.nordicvalley.ski",
+     "url": "https://www.nordicvalley.ski"
+    },
+    {
+     "s": 1798495200000,
+     "e": 1798513200000,
+     "t": "Night Skiing at Nordic Valley",
+     "loc": "Nordic Valley, 3567 Nordic Valley Way, Eden, UT 84310",
+     "allDay": false,
+     "desc": "Night skiing is back on the Bridger lift, 3 to 8 PM nightly Dec. 26 through Jan. 2, then Fridays and Saturdays. Conditions permitting, so check before you go: https://www.nordicvalley.ski",
+     "url": "https://www.nordicvalley.ski"
+    },
+    {
+     "s": 1798581600000,
+     "e": 1798599600000,
+     "t": "Night Skiing at Nordic Valley",
+     "loc": "Nordic Valley, 3567 Nordic Valley Way, Eden, UT 84310",
+     "allDay": false,
+     "desc": "Night skiing is back on the Bridger lift, 3 to 8 PM nightly Dec. 26 through Jan. 2, then Fridays and Saturdays. Conditions permitting, so check before you go: https://www.nordicvalley.ski",
+     "url": "https://www.nordicvalley.ski"
+    },
+    {
+     "s": 1798668000000,
+     "e": 1798686000000,
+     "t": "Night Skiing at Nordic Valley",
+     "loc": "Nordic Valley, 3567 Nordic Valley Way, Eden, UT 84310",
+     "allDay": false,
+     "desc": "Night skiing is back on the Bridger lift, 3 to 8 PM nightly Dec. 26 through Jan. 2, then Fridays and Saturdays. Conditions permitting, so check before you go: https://www.nordicvalley.ski",
+     "url": "https://www.nordicvalley.ski"
+    },
+    {
      "s": 1798678800000,
      "e": 1798687800000,
      "t": "Wednesday Night Hikers",
@@ -60,6 +123,24 @@
      "allDay": false,
      "desc": "Weekly hiking events that vary slightly with the seasons. Please check https://www.meetup.com/webercountyoutdoors/ for details",
      "url": "https://www.meetup.com/webercountyoutdoors/"
+    },
+    {
+     "s": 1798754400000,
+     "e": 1798772400000,
+     "t": "Night Skiing at Nordic Valley",
+     "loc": "Nordic Valley, 3567 Nordic Valley Way, Eden, UT 84310",
+     "allDay": false,
+     "desc": "Night skiing is back on the Bridger lift, 3 to 8 PM nightly Dec. 26 through Jan. 2, then Fridays and Saturdays. Conditions permitting, so check before you go: https://www.nordicvalley.ski",
+     "url": "https://www.nordicvalley.ski"
+    },
+    {
+     "s": 1798758000000,
+     "e": 1798768800000,
+     "t": "New Year's Eve Torchlight Parade at Powder Mountain",
+     "loc": "Sundown Base Area, Powder Mountain, Eden, UT 84310",
+     "allDay": false,
+     "desc": "Night skiing starts at 4 PM. A kid-friendly LED torchlight parade comes first, then the main torchlight parade. Powder Mountain has not posted the parade start time yet, so check before you go. Register to take part: https://powdermountain.com/events/new-years-eve-torchlight-parade",
+     "url": "https://powdermountain.com/events/new-years-eve-torchlight-parade"
     },
     {
      "s": 1798768800000,
@@ -82,6 +163,15 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1798840800000,
+     "e": 1798858800000,
+     "t": "Night Skiing at Nordic Valley",
+     "loc": "Nordic Valley, 3567 Nordic Valley Way, Eden, UT 84310",
+     "allDay": false,
+     "desc": "Night skiing is back on the Bridger lift, 3 to 8 PM nightly Dec. 26 through Jan. 2, then Fridays and Saturdays. Conditions permitting, so check before you go: https://www.nordicvalley.ski",
+     "url": "https://www.nordicvalley.ski"
+    },
+    {
      "s": 1798920000000,
      "e": 1798927200000,
      "t": "New World Distillery tasting tour",
@@ -99,6 +189,15 @@
      "allDay": false,
      "desc": "Kids, bring your parents Saturdays and come watch recent Cinema, family friendly, films.",
      "url": ""
+    },
+    {
+     "s": 1798927200000,
+     "e": 1798945200000,
+     "t": "Night Skiing at Nordic Valley",
+     "loc": "Nordic Valley, 3567 Nordic Valley Way, Eden, UT 84310",
+     "allDay": false,
+     "desc": "Night skiing is back on the Bridger lift, 3 to 8 PM nightly Dec. 26 through Jan. 2, then Fridays and Saturdays. Conditions permitting, so check before you go: https://www.nordicvalley.ski",
+     "url": "https://www.nordicvalley.ski"
     },
     {
      "s": 1799006400000,

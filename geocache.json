@@ -1234,5 +1234,13 @@
   "county": "Weber"
  },
  "The Jungle Room Plant + Candle Co., 2232 Washington Blvd., Ogden, UT 84401": null,
- "American Legion Post 129, 604 S 7800 E, Huntsville, UT 84317": null
+ "American Legion Post 129, 604 S 7800 E, Huntsville, UT 84317": null,
+ "Earl's Plaza, Snowbasin Resort, 3925 E Snowbasin Rd, Huntsville, UT 84317": null,
+ "Nordic Valley, 3567 Nordic Valley Way, Eden, UT 84310": {
+  "lat": 41.30993,
+  "lng": -111.86519,
+  "county": "Weber"
+ },
+ "North Fork Park South Entrance (by the yurt), 4150 E 5950 N, Liberty, UT 84310": null,
+ "Sundown Base Area, Powder Mountain, Eden, UT 84310": null
 }
