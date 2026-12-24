@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T17:43:42.203Z",
+ "updated": "2026-12-24T19:17:39.573Z",
  "meetings": [
   {
    "body": "Weber County Commission",
-   "title": "Public Notice of Vacancy for the Ogden Valley Park Service Area",
-   "start": 1798556400000,
-   "link": "https://www.utah.gov/pmn/sitemap/notice/1132939.html",
+   "title": "Weber County Commission Meeting",
+   "start": 1798563600000,
+   "link": "https://www.utah.gov/pmn/sitemap/notice/1132955.html",
    "source": "Utah Public Notice Website"
   },
   {
@@ -72,7 +72,7 @@
   "Ogden Valley Planning Commission": "ok",
   "Huntsville Town Council": "ok",
   "Weber County Commission": "ok",
-  "Huntsville Town website": "no meetings found",
+  "Huntsville Town website": "failed",
   "snow": "ok",
   "pineview": "ok"
  }

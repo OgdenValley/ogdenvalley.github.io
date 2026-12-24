@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:17:26.964Z",
+ "updated": "2026-12-24T19:17:36.328Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -915,16 +915,6 @@
      "desc": "Free. Lighted cottages and displays around the Municipal Building, Nov. 28 through Jan. 1.",
      "url": "https://visitogden.com/events/signature/christmas-village",
      "src": "Visit Ogden Christmas Village page and Ogden City Christmas Village page, checked Nov. 27, 2026"
-    },
-    {
-     "s": 1798045200000,
-     "e": 1798052400000,
-     "t": "Muppet Christmas Carol Sing-Along",
-     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Join us on December 23, 2026 for a ‘sing-along pajama party’ viewing of ‘The Muppet Christmas Carol’ on the big screen at the beautiful, historic Peery's Egyptian Theater in Ogden. We’ll have lyric sheets to help you sing along!\n\nWeber State Alumni, Weber Human Services – AmeriCorps Seniors, and Ogden City is sponsoring this event. The cost is only $10 a person (including all taxes & fees). All proceeds will go back to Christmas Village to help us add more exciting displays.",
-     "url": "https://ogdenpet.com/events/category/series/muppet-christmas-carol-sing-along-2026-1/peerys-egyptian-theater/",
-     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1798072200000,
@@ -2688,16 +2678,6 @@
     "allDay": true,
     "desc": "Ogden City’s Christmas Village illuminates downtown Ogden with its magnificent festive lights every year from the Saturday after Thanksgiving through January 1st.\n\nLights are turned on daily at 5 p.m. They are turned off at 10 p.m. Sunday through Thursday and at midnight on Friday and Saturday. Lights are on Christmas Eve, Christmas Day, and New Years.Enjoy the stage entertainment Monday- Saturday 6-8 pm\nSanta visits the Christmas Village Monday through Friday from 6pm to 9pm, and on Saturday from 5pm to 9pm. Starting November 28th through December 23rd.\n*Opening Day, Santa will be in his cast",
     "url": "https://www.ogdencity.com/452/Christmas-Village",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1798045200000,
-    "e": 1798052400000,
-    "t": "Muppet Christmas Carol Sing-Along",
-    "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Join us on December 23, 2026 for a ‘sing-along pajama party’ viewing of ‘The Muppet Christmas Carol’ on the big screen at the beautiful, historic Peery's Egyptian Theater in Ogden. We’ll have lyric sheets to help you sing along!\n\nWeber State Alumni, Weber Human Services – AmeriCorps Seniors, and Ogden City is sponsoring this event. The cost is only $10 a person (including all taxes & fees). All proceeds will go back to Christmas Village to help us add more exciting displays.",
-    "url": "https://ogdenpet.com/events/category/series/muppet-christmas-carol-sing-along-2026-1/peerys-egyptian-theater/",
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
