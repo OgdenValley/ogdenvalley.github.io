@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:17:34.143Z",
+ "updated": "2026-12-24T16:20:34.625Z",
  "items": [
   {
    "t": 1798129054142,
@@ -385,13 +385,6 @@
    "text": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (SB): Unknown · Unknown (Unknown)",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798042689409,
-   "src": "Utah Air Quality",
-   "text": "Weber County forecast: Wednesday good · Thursday good · Friday good",
-   "kind": "air",
-   "link": "https://air.utah.gov/forecast.php?id=hv"
   }
  ],
  "seen": {
