@@ -2,6 +2,12 @@
  "note": "Newest first. Each issue is the exact newsletter that went out on Substack. Issue files and their pictures sit in the main folder.",
  "issues": [
   {
+   "date": "2026-12-24",
+   "range": "Dec. 24–31, 2026",
+   "title": "Christmas week",
+   "file": "2026-12-24.html"
+  },
+  {
    "date": "2026-11-24",
    "range": "Nov. 24–Dec. 1, 2026",
    "title": "Thanksgiving week",
