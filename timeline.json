@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:30:55.895Z",
+ "updated": "2026-12-24T21:05:26.533Z",
  "items": [
   {
    "t": 1798131323400,
@@ -271,76 +271,6 @@
    "t": 1798060528635,
    "src": "UDOT",
    "text": "SR-226 (SR-167 Trappers Loop to Snowbasin) (WB): Wet · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798059629934,
-   "src": "UDOT",
-   "text": "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (NB): Wet · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798059629934,
-   "src": "UDOT",
-   "text": "US-89 (I-84 Uintah Junction to WB/BE County Line) (NB): Dry · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798059629934,
-   "src": "UDOT",
-   "text": "US-89 (SR-193 Layton to I-84 Uintah Junction) (SB): Dry · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798059629934,
-   "src": "UDOT",
-   "text": "I-84 (I-15 Riverdale to US-89 Uintah Junction) (EB): Dry · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798059629934,
-   "src": "UDOT",
-   "text": "US-89 (I-84 Uintah Junction to WB/BE County Line) (SB): Dry · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798059629934,
-   "src": "UDOT",
-   "text": "US-89 (I-15 Farmington to SR-193 Layton) (SB): Dry · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798059629934,
-   "src": "UDOT",
-   "text": "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (SB): Wet · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798059629934,
-   "src": "UDOT",
-   "text": "I-84 (I-15 Riverdale to US-89 Uintah Junction) (WB): Dry · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798059629934,
-   "src": "UDOT",
-   "text": "US-89 (I-15 Farmington to SR-193 Layton) (NB): Dry · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798059629934,
-   "src": "UDOT",
-   "text": "US-89 (SR-193 Layton to I-84 Uintah Junction) (NB): Dry · None (Fair)",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
   }
