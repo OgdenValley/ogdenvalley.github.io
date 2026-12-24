@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:25:27.423Z",
+ "updated": "2026-12-24T19:30:55.895Z",
  "items": [
   {
    "t": 1798131323400,
@@ -341,62 +341,6 @@
    "t": 1798059629934,
    "src": "UDOT",
    "text": "US-89 (SR-193 Layton to I-84 Uintah Junction) (NB): Dry · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798054252470,
-   "src": "UDOT",
-   "text": "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (NB): Unknown · Unknown (Unknown)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798054252470,
-   "src": "UDOT",
-   "text": "US-89 (I-84 Uintah Junction to WB/BE County Line) (NB): Unknown · Unknown (Unknown)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798054252470,
-   "src": "UDOT",
-   "text": "US-89 (I-84 Uintah Junction to WB/BE County Line) (SB): Unknown · Unknown (Unknown)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798054252470,
-   "src": "UDOT",
-   "text": "US-89 (I-15 Farmington to SR-193 Layton) (SB): Unknown · Unknown (Unknown)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798054252470,
-   "src": "UDOT",
-   "text": "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (SB): Unknown · Unknown (Unknown)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798054252470,
-   "src": "UDOT",
-   "text": "US-89 (I-15 Farmington to SR-193 Layton) (NB): Unknown · Unknown (Unknown)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798054252470,
-   "src": "UDOT",
-   "text": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (NB): Unknown · Unknown (Unknown)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798054252470,
-   "src": "UDOT",
-   "text": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (SB): Unknown · Unknown (Unknown)",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
   }
