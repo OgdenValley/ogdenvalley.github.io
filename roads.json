@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:30:21.705Z",
+ "updated": "2026-12-24T06:35:23.648Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1798093715000,
+   "updated": 1798094016000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1798093715000,
+   "updated": 1798094016000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1798093715000,
+   "updated": 1798094016000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -73,7 +73,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "None",
-   "updated": 1798084477000
+   "updated": 1798093680000
   },
   {
    "id": "457",
@@ -81,7 +81,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "None",
-   "updated": 1798084477000
+   "updated": 1798093680000
   },
   {
    "id": "459",
@@ -89,7 +89,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "None",
-   "updated": 1798084477000
+   "updated": 1798093680000
   },
   {
    "id": "464",
@@ -97,7 +97,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "None",
-   "updated": 1798084477000
+   "updated": 1798093680000
   },
   {
    "id": "492",
@@ -105,7 +105,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "None",
-   "updated": 1798084477000
+   "updated": 1798093680000
   },
   {
    "id": "499",
@@ -113,7 +113,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "None",
-   "updated": 1798084477000
+   "updated": 1798093680000
   },
   {
    "id": "502",
@@ -121,7 +121,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "None",
-   "updated": 1798084477000
+   "updated": 1798093680000
   },
   {
    "id": "543",
@@ -129,7 +129,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "None",
-   "updated": 1798084477000
+   "updated": 1798093680000
   },
   {
    "id": "555",
@@ -137,7 +137,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "None",
-   "updated": 1798084477000
+   "updated": 1798093680000
   },
   {
    "id": "556",
@@ -145,7 +145,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "None",
-   "updated": 1798084477000
+   "updated": 1798093680000
   },
   {
    "id": "560",
@@ -153,7 +153,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "None",
-   "updated": 1798084477000
+   "updated": 1798093680000
   },
   {
    "id": "579",
@@ -161,7 +161,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "None",
-   "updated": 1798084477000
+   "updated": 1798093680000
   },
   {
    "id": "593",
@@ -169,7 +169,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "None",
-   "updated": 1798084477000
+   "updated": 1798093680000
   },
   {
    "id": "624",
@@ -177,7 +177,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "None",
-   "updated": 1798084477000
+   "updated": 1798093680000
   },
   {
    "id": "626",
@@ -185,7 +185,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "None",
-   "updated": 1798084477000
+   "updated": 1798093680000
   },
   {
    "id": "656",
@@ -193,7 +193,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "None",
-   "updated": 1798084477000
+   "updated": 1798093680000
   },
   {
    "id": "663",
@@ -201,7 +201,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "None",
-   "updated": 1798084477000
+   "updated": 1798093680000
   },
   {
    "id": "669",
@@ -209,7 +209,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "None",
-   "updated": 1798084477000
+   "updated": 1798093680000
   },
   {
    "id": "677",
@@ -217,7 +217,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "None",
-   "updated": 1798084477000
+   "updated": 1798093680000
   },
   {
    "id": "687",
@@ -225,7 +225,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "None",
-   "updated": 1798084477000
+   "updated": 1798093680000
   },
   {
    "id": "691",
@@ -233,7 +233,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "None",
-   "updated": 1798084477000
+   "updated": 1798093680000
   },
   {
    "id": "696",
@@ -241,7 +241,7 @@
    "cond": "Dry",
    "weather": "Fair",
    "restriction": "None",
-   "updated": 1798084477000
+   "updated": 1798093680000
   }
  ],
  "alerts": [],
@@ -250,23 +250,23 @@
   {
    "name": "I-84 @ MP 91 Devils Gate",
    "air": null,
-   "surface": 10,
+   "surface": 9.7,
    "status": "Dry",
    "gust": null,
    "lat": 41.1397,
    "lng": -111.8539,
-   "updated": 1798092600000,
+   "updated": 1798093200000,
    "ice": false
   },
   {
    "name": "I-84 @ MP 97 Peterson",
-   "air": 3.38,
-   "surface": 10.9,
+   "air": 3.64,
+   "surface": 10.4,
    "status": "Dry",
-   "gust": 2.19,
+   "gust": 4.6,
    "lat": 41.114,
    "lng": -111.7631,
-   "updated": 1798092600000,
+   "updated": 1798093200000,
    "ice": false
   },
   {
@@ -293,13 +293,13 @@
   },
   {
    "name": "SR-158 @ MP 11.5 Powder Mountain",
-   "air": 7.73,
+   "air": 8.5,
    "surface": 9.5,
    "status": "Damp",
-   "gust": 13.79,
+   "gust": 12.3,
    "lat": 41.37884,
    "lng": -111.7841,
-   "updated": 1798092600000,
+   "updated": 1798093200000,
    "ice": true
   },
   {
@@ -315,24 +315,24 @@
   },
   {
    "name": "SR-39 @ MP 14 Pineview Dam",
-   "air": 3.93,
-   "surface": 11.1,
+   "air": 5.24,
+   "surface": 10.8,
    "status": "Dry",
-   "gust": 5.04,
+   "gust": 5.7,
    "lat": 41.2537,
    "lng": -111.8413,
-   "updated": 1798092600000,
+   "updated": 1798093200000,
    "ice": false
   },
   {
    "name": "SR-39 @ MP 17.5 Huntsville",
-   "air": 0.77,
-   "surface": 10.4,
+   "air": 0.62,
+   "surface": 10.2,
    "status": "Dry",
-   "gust": 4.16,
+   "gust": 3.29,
    "lat": 41.24793,
    "lng": -111.77576,
-   "updated": 1798092600000,
+   "updated": 1798093200000,
    "ice": false
   },
   {
@@ -348,13 +348,13 @@
   },
   {
    "name": "US-89 @ MP 406 Weber River",
-   "air": 13.24,
-   "surface": 15.4,
+   "air": 12.7,
+   "surface": 15.1,
    "status": "Dry",
-   "gust": 27.62,
+   "gust": 28.5,
    "lat": 41.1351,
    "lng": -111.91205,
-   "updated": 1798092600000,
+   "updated": 1798093200000,
    "ice": false
   }
  ],
@@ -405,7 +405,7 @@
    "elev": 8252,
    "surface": 9.5,
    "status": "Damp",
-   "air": 7.73,
+   "air": 8.5,
    "closures": [],
    "seasonal": ""
   },
