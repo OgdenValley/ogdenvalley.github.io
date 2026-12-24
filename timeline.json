@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:35:33.896Z",
+ "updated": "2026-12-24T15:17:31.384Z",
  "items": [
   {
    "t": 1798085122809,
@@ -467,34 +467,6 @@
    "t": 1798040133039,
    "src": "UDOT",
    "text": "SR-226 (SR-167 Trappers Loop to Snowbasin) (WB): Icy Spots · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798039051297,
-   "src": "UDOT",
-   "text": "US-89 (SR-193 Layton to I-84 Uintah Junction) (SB): Dry · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798039051297,
-   "src": "UDOT",
-   "text": "I-84 (I-15 Riverdale to US-89 Uintah Junction) (EB): Icy Spots · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798039051297,
-   "src": "UDOT",
-   "text": "I-84 (I-15 Riverdale to US-89 Uintah Junction) (WB): Icy Spots · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798039051297,
-   "src": "UDOT",
-   "text": "US-89 (SR-193 Layton to I-84 Uintah Junction) (NB): Dry · None (Fair)",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
   }
