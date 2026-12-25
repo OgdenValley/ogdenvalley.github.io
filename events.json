@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:17:36.328Z",
+ "updated": "2026-12-25T01:17:21.485Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -2622,6 +2622,16 @@
      "loc": "Grounds for Coffee, 111 25th Street, Ogden",
      "allDay": false,
      "desc": "Free. Every Saturday.",
+     "url": "",
+     "src": "Weekly regular"
+    },
+    {
+     "s": 1803344400000,
+     "e": 1803351600000,
+     "t": "Mystic Mondays: tarot readings",
+     "loc": "Two Bit Bistro, 2510 Washington Blvd., Ogden",
+     "allDay": false,
+     "desc": "$5 readings. Every Monday.",
      "url": "",
      "src": "Weekly regular"
     },
