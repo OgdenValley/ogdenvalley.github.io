@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:20:22.429Z",
+ "updated": "2026-12-25T16:35:26.175Z",
  "items": [
   {
    "t": 1798215453031,
@@ -19,13 +19,6 @@
    "t": 1798131323400,
    "src": "UDOT road sensor",
    "text": "SR-158 @ MP 11.5 Powder Mountain: pavement 13°F, damp. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798130124015,
-   "src": "UDOT road sensor",
-   "text": "SR-158 @ MP 11.5 Powder Mountain: pavement 10°F, damp. Watch for ice.",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
