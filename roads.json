@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:05:30.662Z",
+ "updated": "2026-12-25T22:10:26.732Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1798236215000,
+   "updated": 1798236515000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1798236215000,
+   "updated": 1798236515000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1798236215000,
+   "updated": 1798236515000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -271,13 +271,13 @@
   },
   {
    "name": "I-84 @ Weber Canyon",
-   "air": 30.74,
-   "surface": 31.8,
+   "air": 30.34,
+   "surface": 32,
    "status": "Damp",
    "gust": 9.86,
    "lat": 41.1379,
    "lng": -111.8868,
-   "updated": 1798235400000,
+   "updated": 1798236000000,
    "ice": true
   },
   {
@@ -304,13 +304,13 @@
   },
   {
    "name": "SR-167 @ Trappers Loop",
-   "air": 29.61,
+   "air": 29.73,
    "surface": 30.7,
    "status": "Dry",
-   "gust": 7.23,
+   "gust": 7.89,
    "lat": 41.2058,
    "lng": -111.8166,
-   "updated": 1798235400000,
+   "updated": 1798236000000,
    "ice": false
   },
   {
@@ -365,7 +365,7 @@
    "elev": 5315,
    "surface": 32.7,
    "status": "Dry",
-   "air": 28.37,
+   "air": 28.5,
    "closures": [],
    "seasonal": ""
   },
@@ -415,7 +415,7 @@
    "elev": 6600,
    "surface": 30.7,
    "status": "Dry",
-   "air": 29.61,
+   "air": 29.73,
    "closures": [],
    "seasonal": ""
   },
@@ -425,7 +425,7 @@
    "elev": 6050,
    "surface": 30.7,
    "status": "Dry",
-   "air": 29.61,
+   "air": 29.73,
    "closures": [],
    "seasonal": ""
   }
