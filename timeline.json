@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:20:31.636Z",
+ "updated": "2026-12-25T00:40:25.973Z",
  "items": [
   {
    "t": 1798152830812,
@@ -181,13 +181,6 @@
    "src": "UDOT",
    "text": "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (SB): Unknown · Unknown (Unknown)",
    "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798072535263,
-   "src": "UDOT road sensor",
-   "text": "SR-158 @ MP 11.5 Powder Mountain: pavement 15°F, damp. Watch for ice.",
-   "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
