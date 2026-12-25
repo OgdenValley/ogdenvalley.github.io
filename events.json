@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T07:17:21.913Z",
+ "updated": "2026-12-25T22:17:21.772Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -906,16 +906,6 @@
      "desc": "Free. Lighted cottages and displays around the Municipal Building, Nov. 28 through Jan. 1.",
      "url": "https://visitogden.com/events/signature/christmas-village",
      "src": "Visit Ogden Christmas Village page and Ogden City Christmas Village page, checked Nov. 27, 2026"
-    },
-    {
-     "s": 1798138800000,
-     "e": 1798149600000,
-     "t": "Winterfest",
-     "loc": "Weber County Library, 2464 Jefferson Ave, Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Join together for a festive winter celebration featuring music, refreshments, and fun for the entire family. Delight in the spirit of the season and share the Library’s tradition of uplifting the people who make Weber County a wonderful place to live. This program is free and open to the public.",
-     "url": "https://weberpl.events.mylibrary.digital/event?id=464993",
-     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1798155000000,
@@ -2649,16 +2639,6 @@
     "allDay": true,
     "desc": "Ogden City’s Christmas Village illuminates downtown Ogden with its magnificent festive lights every year from the Saturday after Thanksgiving through January 1st.\n\nLights are turned on daily at 5 p.m. They are turned off at 10 p.m. Sunday through Thursday and at midnight on Friday and Saturday. Lights are on Christmas Eve, Christmas Day, and New Years.Enjoy the stage entertainment Monday- Saturday 6-8 pm\nSanta visits the Christmas Village Monday through Friday from 6pm to 9pm, and on Saturday from 5pm to 9pm. Starting November 28th through December 23rd.\n*Opening Day, Santa will be in his cast",
     "url": "https://www.ogdencity.com/452/Christmas-Village",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1798138800000,
-    "e": 1798149600000,
-    "t": "Winterfest",
-    "loc": "Weber County Library, 2464 Jefferson Ave, Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Join together for a festive winter celebration featuring music, refreshments, and fun for the entire family. Delight in the spirit of the season and share the Library’s tradition of uplifting the people who make Weber County a wonderful place to live. This program is free and open to the public.",
-    "url": "https://weberpl.events.mylibrary.digital/event?id=464993",
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
