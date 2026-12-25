@@ -1,18 +1,9 @@
 {
- "updated": "2026-12-25T03:05:05.878Z",
+ "updated": "2026-12-25T04:17:22.942Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
    "events": [
-    {
-     "s": 1798074000000,
-     "e": 1798083000000,
-     "t": "Wednesday Night Hikers",
-     "loc": "Varies",
-     "allDay": false,
-     "desc": "Weekly hiking events that vary slightly with the seasons. Please check https://www.meetup.com/webercountyoutdoors/ for details",
-     "url": "https://www.meetup.com/webercountyoutdoors/"
-    },
     {
      "s": 1798153200000,
      "e": 1798164000000,
@@ -2612,6 +2603,16 @@
      "loc": "Two Bit Bistro, 2510 Washington Blvd., Ogden",
      "allDay": false,
      "desc": "$5 readings. Every Monday.",
+     "url": "",
+     "src": "Weekly regular"
+    },
+    {
+     "s": 1803353400000,
+     "e": 1803366000000,
+     "t": "Country Dancing",
+     "loc": "Neptune Skating Center, 2770 Washington Blvd., Ogden",
+     "allDay": false,
+     "desc": "Swing and line dancing, lessons 8:30-9 p.m., $6, all ages. Every Monday, Wednesday and Thursday.",
      "url": "",
      "src": "Weekly regular"
     },
