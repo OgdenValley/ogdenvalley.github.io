@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:17:21.485Z",
+ "updated": "2026-12-25T03:05:05.878Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -917,16 +917,6 @@
      "src": "Visit Ogden Christmas Village page and Ogden City Christmas Village page, checked Nov. 27, 2026"
     },
     {
-     "s": 1798072200000,
-     "e": 1798079400000,
-     "t": "Muppet Christmas Carol Sing-Along",
-     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Join us on December 23, 2026 for a ‘sing-along pajama party’ viewing of ‘The Muppet Christmas Carol’ on the big screen at the beautiful, historic Peery's Egyptian Theater in Ogden. We’ll have lyric sheets to help you sing along!\n\nWeber State Alumni, Weber Human Services – AmeriCorps Seniors, and Ogden City is sponsoring this event. The cost is only $10 a person (including all taxes & fees). All proceeds will go back to Christmas Village to help us add more exciting displays.",
-     "url": "https://ogdenpet.com/events/category/series/muppet-christmas-carol-sing-along-2026-1/peerys-egyptian-theater/",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
      "s": 1798074000000,
      "e": 1798088400000,
      "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
@@ -934,16 +924,6 @@
      "allDay": false,
      "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
      "url": "www.TheCarriageEstablishment.com",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1798075800000,
-     "e": 1798079400000,
-     "t": "Yoga",
-     "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
-     "allDay": false,
-     "desc": "Our certified instructor will provide an invigorating workout and help improve mental wellness. This low-impact activity promotes relaxation and helps reduce stress. Don’t forget your yoga mat!",
-     "url": "https://weberpl.events.mylibrary.digital/",
      "src": "Ogden Area Events (Visit Ogden)"
     },
     {
@@ -2691,16 +2671,6 @@
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
-    "s": 1798072200000,
-    "e": 1798079400000,
-    "t": "Muppet Christmas Carol Sing-Along",
-    "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Join us on December 23, 2026 for a ‘sing-along pajama party’ viewing of ‘The Muppet Christmas Carol’ on the big screen at the beautiful, historic Peery's Egyptian Theater in Ogden. We’ll have lyric sheets to help you sing along!\n\nWeber State Alumni, Weber Human Services – AmeriCorps Seniors, and Ogden City is sponsoring this event. The cost is only $10 a person (including all taxes & fees). All proceeds will go back to Christmas Village to help us add more exciting displays.",
-    "url": "https://ogdenpet.com/events/category/series/muppet-christmas-carol-sing-along-2026-1/peerys-egyptian-theater/",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
     "s": 1798074000000,
     "e": 1798088400000,
     "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
@@ -2708,16 +2678,6 @@
     "allDay": false,
     "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
     "url": "www.TheCarriageEstablishment.com",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1798075800000,
-    "e": 1798079400000,
-    "t": "Yoga",
-    "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
-    "allDay": false,
-    "desc": "Our certified instructor will provide an invigorating workout and help improve mental wellness. This low-impact activity promotes relaxation and helps reduce stress. Don’t forget your yoga mat!",
-    "url": "https://weberpl.events.mylibrary.digital/",
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
