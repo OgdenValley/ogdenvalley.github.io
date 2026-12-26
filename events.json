@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:17:21.772Z",
+ "updated": "2026-12-26T00:17:19.818Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -861,6 +861,15 @@
      "allDay": false,
      "desc": "Kids, bring your parents Saturdays and come watch recent Cinema, family friendly, films.",
      "url": ""
+    },
+    {
+     "s": 1813795200000,
+     "e": 1813804200000,
+     "t": "Wednesday Night Hikers",
+     "loc": "Varies",
+     "allDay": false,
+     "desc": "Weekly hiking events that vary slightly with the seasons. Please check https://www.meetup.com/webercountyoutdoors/ for details",
+     "url": "https://www.meetup.com/webercountyoutdoors/"
     }
    ]
   },
