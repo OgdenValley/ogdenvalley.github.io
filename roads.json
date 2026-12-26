@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:35:25.156Z",
+ "updated": "2026-12-26T08:40:20.643Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1798274075000,
+   "updated": 1798274315000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1798274075000,
+   "updated": 1798274315000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1798274075000,
+   "updated": 1798274315000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -271,13 +271,13 @@
   },
   {
    "name": "I-84 @ Weber Canyon",
-   "air": 27.58,
-   "surface": 29.5,
+   "air": 27.13,
+   "surface": 29.7,
    "status": "Damp",
-   "gust": 7.89,
+   "gust": 8.11,
    "lat": 41.1379,
    "lng": -111.8868,
-   "updated": 1798273200000,
+   "updated": 1798273800000,
    "ice": true
   },
   {
@@ -304,13 +304,13 @@
   },
   {
    "name": "SR-167 @ Trappers Loop",
-   "air": 22.6,
+   "air": 22.05,
    "surface": 23.9,
    "status": "Damp",
-   "gust": 2.63,
+   "gust": 3.73,
    "lat": 41.2058,
    "lng": -111.8166,
-   "updated": 1798273200000,
+   "updated": 1798273800000,
    "ice": true
   },
   {
@@ -365,7 +365,7 @@
    "elev": 5315,
    "surface": 25.2,
    "status": "Damp",
-   "air": 24.94,
+   "air": 24.38,
    "closures": [],
    "seasonal": ""
   },
@@ -373,9 +373,9 @@
    "name": "I-84 Whites Valley",
    "road": "I-84 Blue Creek Summit to Tremonton",
    "elev": 5295,
-   "surface": 27.3,
+   "surface": 27.1,
    "status": "Dry",
-   "air": 26.39,
+   "air": 26.06,
    "closures": [],
    "seasonal": ""
   },
@@ -415,7 +415,7 @@
    "elev": 6600,
    "surface": 23.9,
    "status": "Damp",
-   "air": 22.6,
+   "air": 22.05,
    "closures": [],
    "seasonal": ""
   },
@@ -425,7 +425,7 @@
    "elev": 6050,
    "surface": 23.9,
    "status": "Damp",
-   "air": 22.6,
+   "air": 22.05,
    "closures": [],
    "seasonal": ""
   }
