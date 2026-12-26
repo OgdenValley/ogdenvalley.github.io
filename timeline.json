@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-26T08:45:36.665Z",
+ "updated": "2026-12-26T10:05:24.848Z",
  "items": [
+  {
+   "t": 1798279524848,
+   "src": "UDOT",
+   "text": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB): Icy Spots · None (Fair)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1798279524848,
+   "src": "UDOT",
+   "text": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (NB): Icy Spots · None (Fair)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1798279524848,
+   "src": "UDOT",
+   "text": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (NB): Icy Spots · None (Fair)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1798279524848,
+   "src": "UDOT",
+   "text": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (SB): Icy Spots · None (Fair)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1798279524848,
+   "src": "UDOT",
+   "text": "SR-226 (SR-167 Trappers Loop to Snowbasin) (EB): Icy Spots · None (Fair)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1798279524848,
+   "src": "UDOT",
+   "text": "SR-226 (SR-167 Trappers Loop to Snowbasin) (WB): Icy Spots · None (Fair)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1798274736664,
    "src": "UDOT",
@@ -404,12 +446,12 @@
    "I-84 (US-89 Uintah Junction to SR-167 Mountain Green) (WB)#663": "Wet · None",
    "I-84 (SR-167 Mountain Green to SR-66 Morgan) (EB)#669": "Icy Spots · None",
    "SR-39 (SR-203 Harrison Blvd to SR-167 Trappers Loop) (WB)#691": "Wet · None",
-   "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB)#457": "Unknown · Unknown",
-   "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (NB)#624": "Unknown · Unknown",
-   "SR-158 (SR-39 Pineview Dam to Powder Mountain) (NB)#656": "Unknown · Unknown",
-   "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (SB)#677": "Unknown · Unknown",
-   "SR-226 (SR-167 Trappers Loop to Snowbasin) (EB)#687": "Unknown · Unknown",
-   "SR-226 (SR-167 Trappers Loop to Snowbasin) (WB)#696": "Unknown · Unknown"
+   "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB)#457": "Icy Spots · None",
+   "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (NB)#624": "Icy Spots · None",
+   "SR-158 (SR-39 Pineview Dam to Powder Mountain) (NB)#656": "Icy Spots · None",
+   "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (SB)#677": "Icy Spots · None",
+   "SR-226 (SR-167 Trappers Loop to Snowbasin) (EB)#687": "Icy Spots · None",
+   "SR-226 (SR-167 Trappers Loop to Snowbasin) (WB)#696": "Icy Spots · None"
   },
   "pass": {},
   "ice": {
