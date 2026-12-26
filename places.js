@@ -79,7 +79,7 @@ window.OVE_PLACES = {
        "Kids welcome",
        "Takeout"
      ],
-     "note": "Closed Dec. 24 and 25. New Year's Eve and New Year's Day: 4-10 PM. Steak Night is Friday, Jan. 1, and usually the first Friday of the month. Everything is made to order, so phone orders take a little longer when it's busy. Every week: Monday FryDay special, Tuesday cheeseburger and fries $10, Wednesday Taco Night, Thursday karaoke 7-10 PM, Friday dinner special and live music (usually 7 PM), Sunday brunch.",
+     "note": "New Year's Eve and New Year's Day: 4-10 PM. Steak Night is Friday, Jan. 1, and usually the first Friday of the month. Everything is made to order, so phone orders take a little longer when it's busy. Every week: Monday FryDay special, Tuesday cheeseburger and fries $10, Wednesday Taco Night, Thursday karaoke 7-10 PM, Friday dinner special and live music (usually 7 PM), Sunday brunch.",
      "town": "Huntsville Town",
      "badges": ["Woman owned"],
      "photos": ["britts-grill-cheeseburger.jpg", "britts-grill-tacos.jpg", "britts-grill-bbq-burger-onion-rings.jpg", "britts-grill-burger-fries.jpg", "britts-grill-egg-rolls.jpg"],
@@ -90,9 +90,6 @@ window.OVE_PLACES = {
      "link": "https://www.facebook.com/profile.php?id=61577821921072",
      "links": [{"label": "Instagram", "href": "https://www.instagram.com/brittsgrillutah/"}],
      "address": "604 S 7800 E, Huntsville, UT 84317",
-     "now": "short",
-     "nowNote": "Closed Dec. 24 and 25",
-     "status": "Closed Dec. 24 and 25",
      "checked": "2026-12-21",
      "added": "2026-12-21"
    },
