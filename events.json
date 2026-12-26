@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:17:22.288Z",
+ "updated": "2026-12-26T07:17:19.165Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -906,16 +906,6 @@
      "desc": "Free. Lighted cottages and displays around the Municipal Building, Nov. 28 through Jan. 1.",
      "url": "https://visitogden.com/events/signature/christmas-village",
      "src": "Visit Ogden Christmas Village page and Ogden City Christmas Village page, checked Nov. 27, 2026"
-    },
-    {
-     "s": 1798169400000,
-     "e": 1798182000000,
-     "t": "Country Dancing",
-     "loc": "Neptune Skating Center, 2770 Washington Blvd., Ogden",
-     "allDay": false,
-     "desc": "Swing and line dancing, lessons 8:30-9 p.m., $6, all ages. Every Monday, Wednesday and Thursday.",
-     "url": "",
-     "src": "Weekly regular"
     },
     {
      "s": 1798245000000,
