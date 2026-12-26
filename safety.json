@@ -1,8 +1,17 @@
 {
- "updated": "2026-12-26T21:35:20.876Z",
+ "updated": "2026-12-26T22:40:21.872Z",
  "weather": [],
  "fires": [],
- "city": [],
+ "city": [
+  {
+   "title": "Lincoln Ave from 29th St to 30th St",
+   "link": "https://www.ogdencity.gov/AlertCenter.aspx?AID=2120",
+   "date": 1798324606000,
+   "text": "Emergency Water Shutdown",
+   "source": "Ogden City Alerts",
+   "sourceLink": "https://www.ogdencity.gov/AlertCenter.aspx"
+  }
+ ],
  "status": {
   "weather": "ok",
   "fires": "ok",
