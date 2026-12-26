@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:45:24.286Z",
+ "updated": "2026-12-26T20:50:23.265Z",
  "items": [
   {
    "t": 1798317924286,
@@ -441,118 +441,6 @@
    "text": "I-84 @ Weber Canyon: pavement 32°F, damp. Watch for ice.",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798231821447,
-   "src": "UDOT",
-   "text": "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (NB): Slushy · None (Snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798231821447,
-   "src": "UDOT",
-   "text": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB): Slushy · None (Snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798231821447,
-   "src": "UDOT",
-   "text": "US-89 (I-84 Uintah Junction to WB/BE County Line) (NB): Wet · None (Snow)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798231821447,
-   "src": "UDOT",
-   "text": "US-89 (I-84 Uintah Junction to WB/BE County Line) (SB): Wet · None (Snow)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798231821447,
-   "src": "UDOT",
-   "text": "SR-39 (SR-203 Harrison Blvd to SR-167 Trappers Loop) (EB): Slushy · None (Snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798231821447,
-   "src": "UDOT",
-   "text": "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (SB): Slushy · None (Snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798231821447,
-   "src": "UDOT",
-   "text": "I-84 (SR-167 Mountain Green to SR-66 Morgan) (WB): Slushy · None (Snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798231821447,
-   "src": "UDOT",
-   "text": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (NB): Slushy · None (Snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798231821447,
-   "src": "UDOT",
-   "text": "I-84 (US-89 Uintah Junction to SR-167 Mountain Green) (EB): Slushy · None (Snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798231821447,
-   "src": "UDOT",
-   "text": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (NB): Slushy · None (Snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798231821447,
-   "src": "UDOT",
-   "text": "I-84 (US-89 Uintah Junction to SR-167 Mountain Green) (WB): Slushy · None (Snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798231821447,
-   "src": "UDOT",
-   "text": "I-84 (SR-167 Mountain Green to SR-66 Morgan) (EB): Slushy · None (Snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798231821447,
-   "src": "UDOT",
-   "text": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (SB): Slushy · None (Snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798231821447,
-   "src": "UDOT",
-   "text": "SR-226 (SR-167 Trappers Loop to Snowbasin) (EB): Slushy · None (Snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798231821447,
-   "src": "UDOT",
-   "text": "SR-39 (SR-203 Harrison Blvd to SR-167 Trappers Loop) (WB): Slushy · None (Snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798231821447,
-   "src": "UDOT",
-   "text": "SR-226 (SR-167 Trappers Loop to Snowbasin) (WB): Slushy · None (Snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
@@ -590,7 +478,7 @@
   "ice": {
    "I-84 @ MP 91 Devils Gate": 0,
    "I-84 @ MP 97 Peterson": 0,
-   "I-84 @ Weber Canyon": 1,
+   "I-84 @ Weber Canyon": 0,
    "North Ogden Divide": 0,
    "SR-158 @ MP 11.5 Powder Mountain": 0,
    "SR-167 @ Trappers Loop": 0,
