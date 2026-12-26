@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:35:19.723Z",
+ "updated": "2026-12-26T01:40:18.914Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1798248875000,
+   "updated": 1798249115000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1798248875000,
+   "updated": 1798249115000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1798248875000,
+   "updated": 1798249115000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -247,10 +247,10 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "70",
-   "lat": 41.351407,
-   "lng": -111.806527,
-   "updated": 1798248890000
+   "bearing": "24",
+   "lat": 41.361338,
+   "lng": -111.785014,
+   "updated": 1798249190000
   }
  ],
  "stations": [
@@ -278,13 +278,13 @@
   },
   {
    "name": "I-84 @ Weber Canyon",
-   "air": 27.91,
-   "surface": 29.8,
+   "air": 29.28,
+   "surface": 30,
    "status": "Damp",
-   "gust": 14.47,
+   "gust": 12.49,
    "lat": 41.1379,
    "lng": -111.8868,
-   "updated": 1798248000000,
+   "updated": 1798248600000,
    "ice": true
   },
   {
@@ -311,13 +311,13 @@
   },
   {
    "name": "SR-167 @ Trappers Loop",
-   "air": 28.32,
+   "air": 27.6,
    "surface": 27.9,
    "status": "Dry",
-   "gust": 8.55,
+   "gust": 5.92,
    "lat": 41.2058,
    "lng": -111.8166,
-   "updated": 1798248000000,
+   "updated": 1798248600000,
    "ice": false
   },
   {
@@ -372,7 +372,7 @@
    "elev": 5315,
    "surface": 28.6,
    "status": "Damp",
-   "air": 27.2,
+   "air": 26.97,
    "closures": [],
    "seasonal": ""
   },
@@ -380,9 +380,9 @@
    "name": "I-84 Whites Valley",
    "road": "I-84 Blue Creek Summit to Tremonton",
    "elev": 5295,
-   "surface": 29.7,
+   "surface": 29.3,
    "status": "Dry",
-   "air": 27.05,
+   "air": 26.97,
    "closures": [],
    "seasonal": ""
   },
@@ -422,7 +422,7 @@
    "elev": 6600,
    "surface": 27.9,
    "status": "Dry",
-   "air": 28.32,
+   "air": 27.6,
    "closures": [],
    "seasonal": ""
   },
@@ -432,7 +432,7 @@
    "elev": 6050,
    "surface": 27.9,
    "status": "Dry",
-   "air": 28.32,
+   "air": 27.6,
    "closures": [],
    "seasonal": ""
   }
