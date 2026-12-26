@@ -1,8 +1,17 @@
 {
- "updated": "2026-12-26T13:10:24.758Z",
+ "updated": "2026-12-26T16:55:21.889Z",
  "weather": [],
  "fires": [],
- "city": [],
+ "city": [
+  {
+   "title": "Hislop Dr from Fillmore Ave to 11th St",
+   "link": "https://www.ogdencity.gov/AlertCenter.aspx?AID=2119",
+   "date": 1798303955000,
+   "text": "Emergency Water Shutdown",
+   "source": "Ogden City Alerts",
+   "sourceLink": "https://www.ogdencity.gov/AlertCenter.aspx"
+  }
+ ],
  "status": {
   "weather": "ok",
   "fires": "ok",
