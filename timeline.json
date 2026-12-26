@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-26T01:45:25.127Z",
+ "updated": "2026-12-26T02:10:21.746Z",
  "items": [
+  {
+   "t": 1798251021745,
+   "src": "UDOT road sensor",
+   "text": "SR-167 @ Trappers Loop: pavement 27°F, damp. Watch for ice.",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1798249525126,
    "src": "UDOT road sensor",
@@ -201,7 +208,7 @@
    "I-84 @ Weber Canyon": 1,
    "North Ogden Divide": 0,
    "SR-158 @ MP 11.5 Powder Mountain": 1,
-   "SR-167 @ Trappers Loop": 0,
+   "SR-167 @ Trappers Loop": 1,
    "SR-39 @ MP 14 Pineview Dam": 1,
    "SR-39 @ MP 17.5 Huntsville": 0,
    "SR-39 @ MP 46 Monte Cristo": 0,
