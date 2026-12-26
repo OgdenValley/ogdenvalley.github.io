@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:40:20.643Z",
+ "updated": "2026-12-26T08:45:24.793Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1798274315000,
+   "updated": 1798274616000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1798274315000,
+   "updated": 1798274616000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1798274315000,
+   "updated": 1798274616000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -82,54 +82,6 @@
    "weather": "Fair",
    "restriction": "None",
    "updated": 1798201040000
-  },
-  {
-   "id": "457",
-   "road": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB)",
-   "cond": "Patchy Snow",
-   "weather": "Snow",
-   "restriction": "None",
-   "updated": 1798252723000
-  },
-  {
-   "id": "624",
-   "road": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (NB)",
-   "cond": "Patchy Snow",
-   "weather": "Snow",
-   "restriction": "None",
-   "updated": 1798252713000
-  },
-  {
-   "id": "656",
-   "road": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (NB)",
-   "cond": "Patchy Snow",
-   "weather": "Snow",
-   "restriction": "None",
-   "updated": 1798252723000
-  },
-  {
-   "id": "677",
-   "road": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (SB)",
-   "cond": "Patchy Snow",
-   "weather": "Snow",
-   "restriction": "None",
-   "updated": 1798252713000
-  },
-  {
-   "id": "687",
-   "road": "SR-226 (SR-167 Trappers Loop to Snowbasin) (EB)",
-   "cond": "Patchy Snow",
-   "weather": "Snow",
-   "restriction": "None",
-   "updated": 1798252855000
-  },
-  {
-   "id": "696",
-   "road": "SR-226 (SR-167 Trappers Loop to Snowbasin) (WB)",
-   "cond": "Patchy Snow",
-   "weather": "Snow",
-   "restriction": "None",
-   "updated": 1798252855000
   },
   {
    "id": "459",
@@ -242,6 +194,54 @@
    "weather": "Fair",
    "restriction": "None",
    "updated": 1798271133000
+  },
+  {
+   "id": "457",
+   "road": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB)",
+   "cond": "Unknown",
+   "weather": "Unknown",
+   "restriction": "Unknown",
+   "updated": 1798252723000
+  },
+  {
+   "id": "624",
+   "road": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (NB)",
+   "cond": "Unknown",
+   "weather": "Unknown",
+   "restriction": "Unknown",
+   "updated": 1798252713000
+  },
+  {
+   "id": "656",
+   "road": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (NB)",
+   "cond": "Unknown",
+   "weather": "Unknown",
+   "restriction": "Unknown",
+   "updated": 1798252723000
+  },
+  {
+   "id": "677",
+   "road": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (SB)",
+   "cond": "Unknown",
+   "weather": "Unknown",
+   "restriction": "Unknown",
+   "updated": 1798252713000
+  },
+  {
+   "id": "687",
+   "road": "SR-226 (SR-167 Trappers Loop to Snowbasin) (EB)",
+   "cond": "Unknown",
+   "weather": "Unknown",
+   "restriction": "Unknown",
+   "updated": 1798252855000
+  },
+  {
+   "id": "696",
+   "road": "SR-226 (SR-167 Trappers Loop to Snowbasin) (WB)",
+   "cond": "Unknown",
+   "weather": "Unknown",
+   "restriction": "Unknown",
+   "updated": 1798252855000
   }
  ],
  "alerts": [],
@@ -250,23 +250,23 @@
   {
    "name": "I-84 @ MP 91 Devils Gate",
    "air": null,
-   "surface": 29.3,
+   "surface": 29.5,
    "status": "Damp",
    "gust": null,
    "lat": 41.1397,
    "lng": -111.8539,
-   "updated": 1798273200000,
+   "updated": 1798273800000,
    "ice": true
   },
   {
    "name": "I-84 @ MP 97 Peterson",
-   "air": 26.5,
+   "air": 25.27,
    "surface": 25.2,
    "status": "Damp",
-   "gust": 5.7,
+   "gust": 3.73,
    "lat": 41.114,
    "lng": -111.7631,
-   "updated": 1798273200000,
+   "updated": 1798273800000,
    "ice": true
   },
   {
@@ -293,13 +293,13 @@
   },
   {
    "name": "SR-158 @ MP 11.5 Powder Mountain",
-   "air": 17.69,
-   "surface": 18.3,
+   "air": 17.48,
+   "surface": 18.1,
    "status": "Wet",
-   "gust": 13.41,
+   "gust": 12.67,
    "lat": 41.37884,
    "lng": -111.7841,
-   "updated": 1798273200000,
+   "updated": 1798273800000,
    "ice": true
   },
   {
@@ -315,24 +315,24 @@
   },
   {
    "name": "SR-39 @ MP 14 Pineview Dam",
-   "air": 29.95,
-   "surface": 25.7,
+   "air": 29.82,
+   "surface": 25.5,
    "status": "Wet",
-   "gust": 3.29,
+   "gust": 3.51,
    "lat": 41.2537,
    "lng": -111.8413,
-   "updated": 1798273200000,
+   "updated": 1798273800000,
    "ice": true
   },
   {
    "name": "SR-39 @ MP 17.5 Huntsville",
-   "air": 27.35,
-   "surface": 25.3,
+   "air": 26.55,
+   "surface": 25.2,
    "status": "Dry",
-   "gust": 3.07,
+   "gust": 3.51,
    "lat": 41.24793,
    "lng": -111.77576,
-   "updated": 1798273200000,
+   "updated": 1798273800000,
    "ice": false
   },
   {
@@ -348,13 +348,13 @@
   },
   {
    "name": "US-89 @ MP 406 Weber River",
-   "air": 30.69,
+   "air": 30.54,
    "surface": 30.2,
    "status": "Damp",
-   "gust": 0.88,
+   "gust": 2.85,
    "lat": 41.1351,
    "lng": -111.91205,
-   "updated": 1798273200000,
+   "updated": 1798273800000,
    "ice": true
   }
  ],
@@ -403,9 +403,9 @@
    "name": "SR-158 Powder Mountain",
    "road": "SR-158 to Powder Mountain",
    "elev": 8252,
-   "surface": 18.3,
+   "surface": 18.1,
    "status": "Wet",
-   "air": 17.69,
+   "air": 17.48,
    "closures": [],
    "seasonal": ""
   },

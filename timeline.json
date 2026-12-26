@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-26T07:50:26.159Z",
+ "updated": "2026-12-26T08:45:36.665Z",
  "items": [
+  {
+   "t": 1798274736664,
+   "src": "UDOT",
+   "text": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB): Unknown · Unknown (Unknown)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1798274736664,
+   "src": "UDOT",
+   "text": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (NB): Unknown · Unknown (Unknown)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1798274736664,
+   "src": "UDOT",
+   "text": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (NB): Unknown · Unknown (Unknown)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1798274736664,
+   "src": "UDOT",
+   "text": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (SB): Unknown · Unknown (Unknown)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1798274736664,
+   "src": "UDOT",
+   "text": "SR-226 (SR-167 Trappers Loop to Snowbasin) (EB): Unknown · Unknown (Unknown)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1798274736664,
+   "src": "UDOT",
+   "text": "SR-226 (SR-167 Trappers Loop to Snowbasin) (WB): Unknown · Unknown (Unknown)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1798271426158,
    "src": "UDOT",
@@ -348,12 +390,6 @@
   "cond": {
    "US-89 (SR-193 Layton to I-84 Uintah Junction) (SB)#464": "Dry · None",
    "US-89 (SR-193 Layton to I-84 Uintah Junction) (NB)#593": "Dry · None",
-   "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB)#457": "Patchy Snow · None",
-   "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (NB)#624": "Patchy Snow · None",
-   "SR-158 (SR-39 Pineview Dam to Powder Mountain) (NB)#656": "Patchy Snow · None",
-   "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (SB)#677": "Patchy Snow · None",
-   "SR-226 (SR-167 Trappers Loop to Snowbasin) (EB)#687": "Patchy Snow · None",
-   "SR-226 (SR-167 Trappers Loop to Snowbasin) (WB)#696": "Patchy Snow · None",
    "US-89 (I-84 Uintah Junction to WB/BE County Line) (NB)#459": "Wet · None",
    "I-84 (I-15 Riverdale to US-89 Uintah Junction) (EB)#492": "Dry · None",
    "US-89 (I-84 Uintah Junction to WB/BE County Line) (SB)#499": "Wet · None",
@@ -367,7 +403,13 @@
    "I-84 (US-89 Uintah Junction to SR-167 Mountain Green) (EB)#626": "Wet · None",
    "I-84 (US-89 Uintah Junction to SR-167 Mountain Green) (WB)#663": "Wet · None",
    "I-84 (SR-167 Mountain Green to SR-66 Morgan) (EB)#669": "Icy Spots · None",
-   "SR-39 (SR-203 Harrison Blvd to SR-167 Trappers Loop) (WB)#691": "Wet · None"
+   "SR-39 (SR-203 Harrison Blvd to SR-167 Trappers Loop) (WB)#691": "Wet · None",
+   "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB)#457": "Unknown · Unknown",
+   "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (NB)#624": "Unknown · Unknown",
+   "SR-158 (SR-39 Pineview Dam to Powder Mountain) (NB)#656": "Unknown · Unknown",
+   "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (SB)#677": "Unknown · Unknown",
+   "SR-226 (SR-167 Trappers Loop to Snowbasin) (EB)#687": "Unknown · Unknown",
+   "SR-226 (SR-167 Trappers Loop to Snowbasin) (WB)#696": "Unknown · Unknown"
   },
   "pass": {},
   "ice": {
