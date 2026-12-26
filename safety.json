@@ -1,8 +1,17 @@
 {
- "updated": "2026-12-25T16:45:21.203Z",
+ "updated": "2026-12-26T08:10:21.460Z",
  "weather": [],
  "fires": [],
- "city": [],
+ "city": [
+  {
+   "title": "N Orchard Ave from Canyon View Dr to 1200 N",
+   "link": "https://www.ogdencity.gov/AlertCenter.aspx?AID=2118",
+   "date": 1798272345000,
+   "text": "Emergency Water Shutdown",
+   "source": "Ogden City Alerts",
+   "sourceLink": "https://www.ogdencity.gov/AlertCenter.aspx"
+  }
+ ],
  "status": {
   "weather": "ok",
   "fires": "ok",
