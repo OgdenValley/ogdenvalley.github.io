@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:10:21.122Z",
+ "updated": "2026-12-26T00:15:22.770Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1798243715000,
+   "updated": 1798244015000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1798243715000,
+   "updated": 1798244015000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1798243715000,
+   "updated": 1798244015000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -255,18 +255,18 @@
    "gust": null,
    "lat": 41.1397,
    "lng": -111.8539,
-   "updated": 1798242600000,
+   "updated": 1798243200000,
    "ice": false
   },
   {
    "name": "I-84 @ MP 97 Peterson",
-   "air": 34.44,
+   "air": 34.73,
    "surface": 33.3,
    "status": "Dry",
-   "gust": 3.95,
+   "gust": 2.41,
    "lat": 41.114,
    "lng": -111.7631,
-   "updated": 1798242600000,
+   "updated": 1798243200000,
    "ice": false
   },
   {
@@ -293,13 +293,13 @@
   },
   {
    "name": "SR-158 @ MP 11.5 Powder Mountain",
-   "air": 20.83,
-   "surface": 21.6,
+   "air": 20.79,
+   "surface": 21.2,
    "status": "Wet",
-   "gust": 17.14,
+   "gust": 15.28,
    "lat": 41.37884,
    "lng": -111.7841,
-   "updated": 1798242600000,
+   "updated": 1798243200000,
    "ice": true
   },
   {
@@ -315,24 +315,24 @@
   },
   {
    "name": "SR-39 @ MP 14 Pineview Dam",
-   "air": 29.25,
-   "surface": 28,
+   "air": 29.18,
+   "surface": 27.5,
    "status": "Dry",
-   "gust": 2.85,
+   "gust": 3.73,
    "lat": 41.2537,
    "lng": -111.8413,
-   "updated": 1798242600000,
+   "updated": 1798243200000,
    "ice": false
   },
   {
    "name": "SR-39 @ MP 17.5 Huntsville",
-   "air": 30.9,
-   "surface": 28.9,
+   "air": 30.1,
+   "surface": 29.3,
    "status": "Dry",
-   "gust": 1.75,
+   "gust": 1.53,
    "lat": 41.24793,
    "lng": -111.77576,
-   "updated": 1798242600000,
+   "updated": 1798243200000,
    "ice": false
   },
   {
@@ -348,13 +348,13 @@
   },
   {
    "name": "US-89 @ MP 406 Weber River",
-   "air": 33.02,
-   "surface": 33.1,
+   "air": 33.33,
+   "surface": 32.7,
    "status": "Dry",
-   "gust": 2.41,
+   "gust": 3.07,
    "lat": 41.1351,
    "lng": -111.91205,
-   "updated": 1798242600000,
+   "updated": 1798243200000,
    "ice": false
   }
  ],
@@ -403,9 +403,9 @@
    "name": "SR-158 Powder Mountain",
    "road": "SR-158 to Powder Mountain",
    "elev": 8252,
-   "surface": 21.6,
+   "surface": 21.2,
    "status": "Wet",
-   "air": 20.83,
+   "air": 20.79,
    "closures": [],
    "seasonal": ""
   },
