@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T03:10:25.617Z",
+ "updated": "2026-12-27T03:17:44.477Z",
  "items": [
   {
    "t": 1798332407997,
@@ -293,13 +293,6 @@
    "src": "UDOT",
    "text": "US-89 (I-84 Uintah Junction to WB/BE County Line) (SB): Wet · None (Fair)",
    "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798254928232,
-   "src": "UDOT road sensor",
-   "text": "US-89 @ MP 406 Weber River: pavement 32°F, damp. Watch for ice.",
-   "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
