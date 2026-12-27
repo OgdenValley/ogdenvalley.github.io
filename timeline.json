@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:50:23.449Z",
+ "updated": "2026-12-27T02:10:25.506Z",
  "items": [
   {
    "t": 1798332407997,
@@ -419,13 +419,6 @@
    "src": "UDOT",
    "text": "SR-39 (SR-203 Harrison Blvd to SR-167 Trappers Loop) (WB): Wet · None (Snow)",
    "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798251021745,
-   "src": "UDOT road sensor",
-   "text": "SR-167 @ Trappers Loop: pavement 27°F, damp. Watch for ice.",
-   "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
