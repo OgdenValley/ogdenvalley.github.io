@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:25:23.163Z",
+ "updated": "2026-12-27T16:30:23.218Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1798388675000,
+   "updated": 1798388975000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1798388675000,
+   "updated": 1798388975000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1798388675000,
+   "updated": 1798388975000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -274,10 +274,10 @@
    "air": 32.71,
    "surface": 34.3,
    "status": "Damp",
-   "gust": 7.67,
+   "gust": 8.33,
    "lat": 41.1379,
    "lng": -111.8868,
-   "updated": 1798387800000,
+   "updated": 1798388400000,
    "ice": false
   },
   {
@@ -304,13 +304,13 @@
   },
   {
    "name": "SR-167 @ Trappers Loop",
-   "air": 31.62,
+   "air": 32.49,
    "surface": 30,
    "status": "Dry",
-   "gust": 7.45,
+   "gust": 10.52,
    "lat": 41.2058,
    "lng": -111.8166,
-   "updated": 1798387800000,
+   "updated": 1798388400000,
    "ice": false
   },
   {
@@ -365,7 +365,7 @@
    "elev": 5315,
    "surface": 28.8,
    "status": "Damp",
-   "air": 28.59,
+   "air": 31.68,
    "closures": [],
    "seasonal": ""
   },
@@ -375,7 +375,7 @@
    "elev": 5295,
    "surface": 26.4,
    "status": "Dry",
-   "air": 26.52,
+   "air": 29.41,
    "closures": [],
    "seasonal": ""
   },
@@ -415,7 +415,7 @@
    "elev": 6600,
    "surface": 30,
    "status": "Dry",
-   "air": 31.62,
+   "air": 32.49,
    "closures": [],
    "seasonal": ""
   },
@@ -425,7 +425,7 @@
    "elev": 6050,
    "surface": 30,
    "status": "Dry",
-   "air": 31.62,
+   "air": 32.49,
    "closures": [],
    "seasonal": ""
   }
