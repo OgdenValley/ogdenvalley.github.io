@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:40:33.975Z",
+ "updated": "2026-12-27T13:50:43.336Z",
  "items": [
   {
    "t": 1798378222376,
@@ -145,34 +145,6 @@
    "t": 1798301126915,
    "src": "UDOT",
    "text": "SR-226 (SR-167 Trappers Loop to Snowbasin) (WB): Dry · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798293037670,
-   "src": "UDOT",
-   "text": "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (NB): Unknown · Unknown (Unknown)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798293037670,
-   "src": "UDOT",
-   "text": "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (SB): Unknown · Unknown (Unknown)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798293037670,
-   "src": "UDOT",
-   "text": "I-84 (SR-167 Mountain Green to SR-66 Morgan) (WB): Unknown · Unknown (Unknown)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798293037670,
-   "src": "UDOT",
-   "text": "I-84 (SR-167 Mountain Green to SR-66 Morgan) (EB): Unknown · Unknown (Unknown)",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
   }
