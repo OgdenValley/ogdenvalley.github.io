@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:25:34.235Z",
+ "updated": "2026-12-27T20:50:22.307Z",
  "items": [
   {
    "t": 1798399222229,
@@ -111,20 +111,6 @@
    "src": "UDOT road sensor",
    "text": "I-84 @ Weber Canyon: pavement 32°F, damp. Watch for ice.",
    "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798317924286,
-   "src": "UDOT",
-   "text": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB): Dry · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798317924286,
-   "src": "UDOT",
-   "text": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (NB): Dry · None (Fair)",
-   "kind": "road",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
