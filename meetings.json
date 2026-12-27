@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:17:35.107Z",
+ "updated": "2026-12-27T00:17:27.145Z",
  "source": "Utah Public Notice Website (utah.gov/pmn)",
  "bodies": [
   {
@@ -46,36 +46,6 @@
   }
  ],
  "meetings": [
-  {
-   "title": "NOTICE FOR OGDEN VALLEY PLANNING COMMISSION MEETING - October 27, 2026, 6pm",
-   "start": 1793145600000,
-   "end": 1793152800000,
-   "place": "7474 E 200 S, Huntsville, UT 84317",
-   "online": "https://teams.microsoft.com/meet/269193992889697?p=so4bOUNB8Wje57LksQ",
-   "onlineKind": "Teams",
-   "items": [
-    "Training on Legislative Decisions - City Attorney Counsel will provide an explanation of the rules and procedu",
-    "Morgan Valley Foods, LLC. Zoning Map Amendment Request ZMA-26-001 The purpose of the public hearing is to rece",
-    "Lower Zoning Map Amendment Request ZMA-26-002 The purpose of the public hearing is to receive public comment r",
-    "Peterson Zoning Map Amendment Request ZMA-26-003 The purpose of the public hearing is to receive public commen",
-    "Public Comment - State name and address for the record - Keep comments under 2 minutes, unless otherwise allow",
-    "Minutes: August 25, 2026",
-    "Administrative Action Items",
-    "Legislative Action Items",
-    "General Plan Update - Staff",
-    "Future Planning Priorities: (Discussion only)",
-    "Other Business",
-    "Utah Public Notice Website: https://www.utah.gov/pmn/"
-   ],
-   "canceled": false,
-   "files": [],
-   "read": 1798309050174,
-   "id": "1116421",
-   "bodyId": 9467,
-   "body": "Ogden Valley Planning Commission",
-   "short": "OV Planning",
-   "link": "https://www.utah.gov/pmn/sitemap/notice/1116421.html"
-  },
   {
    "title": "NOTICE OF OGDEN VALLEY COUNCIL WORK SESSION MEETING - November 2, 2026, 12pm",
    "start": 1793646000000,
@@ -824,7 +794,7 @@
    ],
    "canceled": false,
    "files": [],
-   "read": 1798327055107,
+   "read": 1798330647145,
    "id": "1133031",
    "bodyId": 2167,
    "body": "Weber County Commission",
@@ -838,7 +808,7 @@
    "place": "2380 Washington Blvd., Suite 360, Ogden, UT 84401",
    "canceled": false,
    "files": [],
-   "read": 1798327055107,
+   "read": 1798330647145,
    "id": "1132939",
    "bodyId": 2167,
    "body": "Weber County Commission",
@@ -866,7 +836,7 @@
    ],
    "canceled": false,
    "files": [],
-   "read": 1798327055107,
+   "read": 1798330647145,
    "id": "1132955",
    "bodyId": 2167,
    "body": "Weber County Commission",
@@ -880,7 +850,7 @@
    "place": "7474 East 200 South, Huntsville, UT 84317",
    "canceled": false,
    "files": [],
-   "read": 1798327055107,
+   "read": 1798330647145,
    "id": "1130571",
    "bodyId": 313,
    "body": "Huntsville Town Council",
@@ -894,7 +864,7 @@
    "place": "7474 East 200 South, Huntsville, UT 84317",
    "canceled": false,
    "files": [],
-   "read": 1798327055107,
+   "read": 1798330647145,
    "id": "1130569",
    "bodyId": 314,
    "body": "Huntsville Planning Commission",
