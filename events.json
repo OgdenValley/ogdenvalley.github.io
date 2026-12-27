@@ -1,19 +1,9 @@
 {
- "updated": "2026-12-27T07:13:05.700Z",
+ "updated": "2026-12-27T22:17:21.147Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
    "events": [
-    {
-     "s": 1798315200000,
-     "e": 1798322400000,
-     "t": "New World Distillery tasting tour",
-     "loc": "New World Distillery, Eden",
-     "allDay": false,
-     "desc": "Tours at 1 and 3 p.m., $20. Every Friday, Saturday and Sunday.",
-     "url": "",
-     "src": "Weekly regular"
-    },
     {
      "s": 1798318800000,
      "e": 1798333200000,
