@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:10:25.506Z",
+ "updated": "2026-12-27T02:50:22.971Z",
  "items": [
   {
    "t": 1798332407997,
@@ -377,48 +377,6 @@
    "src": "UDOT",
    "text": "SR-226 (SR-167 Trappers Loop to Snowbasin) (WB): Patchy Snow · None (Snow)",
    "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798253124716,
-   "src": "UDOT",
-   "text": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB): Patchy Snow · None (Snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798253124716,
-   "src": "UDOT",
-   "text": "SR-39 (SR-203 Harrison Blvd to SR-167 Trappers Loop) (EB): Wet · None (Snow)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798253124716,
-   "src": "UDOT",
-   "text": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (NB): Patchy Snow · None (Snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798253124716,
-   "src": "UDOT",
-   "text": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (NB): Patchy Snow · None (Snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798253124716,
-   "src": "UDOT",
-   "text": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (SB): Patchy Snow · None (Snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798253124716,
-   "src": "UDOT",
-   "text": "SR-39 (SR-203 Harrison Blvd to SR-167 Trappers Loop) (WB): Wet · None (Snow)",
-   "kind": "road",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
