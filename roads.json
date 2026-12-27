@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T09:25:20.684Z",
+ "updated": "2026-12-27T09:30:20.229Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1798363475000,
+   "updated": 1798363715000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1798363475000,
+   "updated": 1798363715000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1798363475000,
+   "updated": 1798363715000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -271,14 +271,14 @@
   },
   {
    "name": "I-84 @ Weber Canyon",
-   "air": 35.67,
-   "surface": 30.7,
+   "air": 27.46,
+   "surface": 32.9,
    "status": "Damp",
-   "gust": 16.88,
+   "gust": 19.29,
    "lat": 41.1379,
    "lng": -111.8868,
-   "updated": 1798362600000,
-   "ice": true
+   "updated": 1798363200000,
+   "ice": false
   },
   {
    "name": "North Ogden Divide",
@@ -304,13 +304,13 @@
   },
   {
    "name": "SR-167 @ Trappers Loop",
-   "air": 34.93,
-   "surface": 30.2,
+   "air": 35.28,
+   "surface": 29.7,
    "status": "Dry",
-   "gust": 9.64,
+   "gust": 14.69,
    "lat": 41.2058,
    "lng": -111.8166,
-   "updated": 1798362600000,
+   "updated": 1798363200000,
    "ice": false
   },
   {
@@ -365,7 +365,7 @@
    "elev": 5315,
    "surface": 29.5,
    "status": "Damp",
-   "air": 31.65,
+   "air": 30.82,
    "closures": [],
    "seasonal": ""
   },
@@ -375,7 +375,7 @@
    "elev": 5295,
    "surface": 29.3,
    "status": "Dry",
-   "air": 30.68,
+   "air": 30.91,
    "closures": [],
    "seasonal": ""
   },
@@ -413,9 +413,9 @@
    "name": "SR-226 Snowbasin",
    "road": "SR-226 to Snowbasin",
    "elev": 6600,
-   "surface": 30.2,
+   "surface": 29.7,
    "status": "Dry",
-   "air": 34.93,
+   "air": 35.28,
    "closures": [],
    "seasonal": ""
   },
@@ -423,9 +423,9 @@
    "name": "SR-167 Trappers Loop Summit",
    "road": "SR-167 Trappers Loop I-84 to Huntsville",
    "elev": 6050,
-   "surface": 30.2,
+   "surface": 29.7,
    "status": "Dry",
-   "air": 34.93,
+   "air": 35.28,
    "closures": [],
    "seasonal": ""
   }
