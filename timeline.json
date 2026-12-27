@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:45:32.638Z",
+ "updated": "2026-12-27T19:10:24.330Z",
  "items": [
   {
    "t": 1798390223591,
@@ -111,13 +111,6 @@
    "src": "UDOT",
    "text": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (NB): Dry · None (Fair)",
    "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798312221490,
-   "src": "UDOT road sensor",
-   "text": "SR-167 @ Trappers Loop: pavement 32°F, damp. Watch for ice.",
-   "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
