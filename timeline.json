@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T09:40:31.990Z",
+ "updated": "2026-12-27T10:10:21.783Z",
  "items": [
   {
    "t": 1798364431989,
@@ -180,48 +180,6 @@
    "t": 1798279824430,
    "src": "UDOT",
    "text": "SR-39 (SR-203 Harrison Blvd to SR-167 Trappers Loop) (WB): Dry · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798279524848,
-   "src": "UDOT",
-   "text": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB): Icy Spots · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798279524848,
-   "src": "UDOT",
-   "text": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (NB): Icy Spots · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798279524848,
-   "src": "UDOT",
-   "text": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (NB): Icy Spots · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798279524848,
-   "src": "UDOT",
-   "text": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (SB): Icy Spots · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798279524848,
-   "src": "UDOT",
-   "text": "SR-226 (SR-167 Trappers Loop to Snowbasin) (EB): Icy Spots · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798279524848,
-   "src": "UDOT",
-   "text": "SR-226 (SR-167 Trappers Loop to Snowbasin) (WB): Icy Spots · None (Fair)",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
   }
