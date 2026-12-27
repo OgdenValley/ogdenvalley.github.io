@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:46:47.997Z",
+ "updated": "2026-12-27T01:50:23.449Z",
  "items": [
   {
    "t": 1798332407997,
@@ -425,13 +425,6 @@
    "t": 1798251021745,
    "src": "UDOT road sensor",
    "text": "SR-167 @ Trappers Loop: pavement 27°F, damp. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798249525126,
-   "src": "UDOT road sensor",
-   "text": "I-84 @ MP 97 Peterson: pavement 31°F, damp. Watch for ice.",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
