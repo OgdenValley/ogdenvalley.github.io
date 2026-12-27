@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-27T16:20:23.264Z",
+ "updated": "2026-12-27T16:50:23.592Z",
  "items": [
+  {
+   "t": 1798390223591,
+   "src": "UDOT",
+   "text": "US-89 (I-84 Uintah Junction to WB/BE County Line) (NB): Unknown · Unknown (Unknown)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1798390223591,
+   "src": "UDOT",
+   "text": "US-89 (I-84 Uintah Junction to WB/BE County Line) (SB): Unknown · Unknown (Unknown)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1798388251975,
    "src": "Utah Air Quality",
@@ -135,8 +149,8 @@
    "SR-226 (SR-167 Trappers Loop to Snowbasin) (EB)#687": "Dry · None",
    "SR-39 (SR-203 Harrison Blvd to SR-167 Trappers Loop) (WB)#691": "Dry · None",
    "SR-226 (SR-167 Trappers Loop to Snowbasin) (WB)#696": "Dry · None",
-   "US-89 (I-84 Uintah Junction to WB/BE County Line) (NB)#459": "Wet · None",
-   "US-89 (I-84 Uintah Junction to WB/BE County Line) (SB)#499": "Wet · None"
+   "US-89 (I-84 Uintah Junction to WB/BE County Line) (NB)#459": "Unknown · Unknown",
+   "US-89 (I-84 Uintah Junction to WB/BE County Line) (SB)#499": "Unknown · Unknown"
   },
   "pass": {},
   "ice": {
