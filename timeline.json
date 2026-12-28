@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:10:24.530Z",
+ "updated": "2026-12-28T00:50:23.790Z",
  "items": [
   {
    "t": 1798399222229,
@@ -98,13 +98,6 @@
    "text": "SR-39 @ MP 14 Pineview Dam: pavement 26°F, damp. Watch for ice.",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798332407997,
-   "src": "Utah Air Quality",
-   "text": "Weber County forecast: Saturday good · Sunday good · Monday good",
-   "kind": "air",
-   "link": "https://air.utah.gov/forecast.php?id=hv"
   }
  ],
  "seen": {
