@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-28T05:17:28.537Z",
+ "updated": "2026-12-28T05:20:52.373Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
-  "event": "ok",
-  "roadconditions": "ok",
-  "alerts": "ok",
-  "servicevehicles": "ok",
-  "weatherstations": "ok",
-  "mountainpasses": "ok"
+  "event": "failed",
+  "roadconditions": "failed",
+  "alerts": "failed",
+  "servicevehicles": "failed",
+  "weatherstations": "failed",
+  "mountainpasses": "failed"
  },
  "events": [
   {
