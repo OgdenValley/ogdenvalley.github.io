@@ -1,27 +1,9 @@
 {
- "updated": "2026-12-28T01:17:22.676Z",
+ "updated": "2026-12-28T03:17:32.985Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
    "events": [
-    {
-     "s": 1798322400000,
-     "e": 1798340400000,
-     "t": "Night Skiing at Nordic Valley",
-     "loc": "Nordic Valley, 3567 Nordic Valley Way, Eden, UT 84310",
-     "allDay": false,
-     "desc": "Night skiing is back on the Bridger lift, 3 to 8 PM nightly Dec. 26 through Jan. 2, then Fridays and Saturdays. Conditions permitting, so check before you go: https://www.nordicvalley.ski",
-     "url": "https://www.nordicvalley.ski"
-    },
-    {
-     "s": 1798333200000,
-     "e": 1798340400000,
-     "t": "Moonlight Glide at North Fork Park (Ogden Nordic)",
-     "loc": "North Fork Park South Entrance (by the yurt), 4150 E 5950 N, Liberty, UT 84310",
-     "allDay": false,
-     "desc": "Happens if the trails are open. Bring your own skis, snowshoes or fat bike and a headlamp. Hot chocolate, treats and a fire pit provided. Season pass or daily trail pass required. No walking, tours or rentals. Details: https://www.ogdennordic.com/event",
-     "url": "https://www.ogdennordic.com/event"
-    },
     {
      "s": 1798401600000,
      "e": 1798408800000,
@@ -877,16 +859,6 @@
      "desc": "Free. Lighted cottages and displays around the Municipal Building, Nov. 28 through Jan. 1.",
      "url": "https://visitogden.com/events/signature/christmas-village",
      "src": "Visit Ogden Christmas Village page and Ogden City Christmas Village page, checked Nov. 27, 2026"
-    },
-    {
-     "s": 1798333200000,
-     "e": 1798340400000,
-     "t": "Free live music & ice cream at Z's Sweets",
-     "loc": "Z's Sweets, 3920 Washington Blvd., Ogden",
-     "allDay": false,
-     "desc": "Free shows, all ages. Every Thursday, Friday and Saturday.",
-     "url": "",
-     "src": "Weekly regular"
     },
     {
      "s": 1798336800000,
