@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T04:15:24.650Z",
+ "updated": "2026-12-28T09:45:22.537Z",
  "items": [
   {
    "t": 1798430124956,
@@ -104,13 +104,6 @@
    "src": "UDOT",
    "text": "US-89 (I-84 Uintah Junction to WB/BE County Line) (SB): Wet · None (Fair)",
    "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798364431989,
-   "src": "UDOT road sensor",
-   "text": "I-84 @ Weber Canyon: pavement 30°F, damp. Watch for ice.",
-   "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
