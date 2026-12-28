@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:17:30.727Z",
+ "updated": "2026-12-28T16:20:40.942Z",
  "items": [
   {
    "t": 1798474650727,
@@ -56,13 +56,6 @@
    "text": "US-89 (I-84 Uintah Junction to WB/BE County Line) (SB): Unknown · Unknown (Unknown)",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798388251975,
-   "src": "Utah Air Quality",
-   "text": "Weber County forecast: Sunday good · Monday good · Tuesday good",
-   "kind": "air",
-   "link": "https://air.utah.gov/forecast.php?id=hv"
   }
  ],
  "seen": {
