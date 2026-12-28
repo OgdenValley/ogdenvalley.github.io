@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:17:24.102Z",
+ "updated": "2026-12-28T21:17:27.036Z",
  "meetings": [
   {
    "body": "Weber County Commission",
@@ -28,6 +28,90 @@
    "start": 1798786800000,
    "link": "https://www.utah.gov/pmn/sitemap/notice/1130571.html",
    "source": "Utah Public Notice Website"
+  },
+  {
+   "body": "Huntsville Town Planning Commission",
+   "title": "Planning Commission Meeting",
+   "start": 1801119600000,
+   "link": "https://huntsvilleutah.gov/upcoming-events",
+   "source": "Huntsville Town website (the official agenda is posted on the Utah Public Notice Website closer to the date)"
+  },
+  {
+   "body": "Huntsville Town Planning Commission",
+   "title": "Planning Commission Meeting",
+   "start": 1803538800000,
+   "link": "https://huntsvilleutah.gov/upcoming-events",
+   "source": "Huntsville Town website (the official agenda is posted on the Utah Public Notice Website closer to the date)"
+  },
+  {
+   "body": "Huntsville Town Planning Commission",
+   "title": "Planning Commission Meeting",
+   "start": 1805954400000,
+   "link": "https://huntsvilleutah.gov/upcoming-events",
+   "source": "Huntsville Town website (the official agenda is posted on the Utah Public Notice Website closer to the date)"
+  },
+  {
+   "body": "Huntsville Town Planning Commission",
+   "title": "Planning Commission Meeting",
+   "start": 1808373600000,
+   "link": "https://huntsvilleutah.gov/upcoming-events",
+   "source": "Huntsville Town website (the official agenda is posted on the Utah Public Notice Website closer to the date)"
+  },
+  {
+   "body": "Huntsville Town Planning Commission",
+   "title": "Planning Commission Meeting",
+   "start": 1811397600000,
+   "link": "https://huntsvilleutah.gov/upcoming-events",
+   "source": "Huntsville Town website (the official agenda is posted on the Utah Public Notice Website closer to the date)"
+  },
+  {
+   "body": "Huntsville Town Planning Commission",
+   "title": "Planning Commission Meeting",
+   "start": 1813816800000,
+   "link": "https://huntsvilleutah.gov/upcoming-events",
+   "source": "Huntsville Town website (the official agenda is posted on the Utah Public Notice Website closer to the date)"
+  },
+  {
+   "body": "Huntsville Town Planning Commission",
+   "title": "Planning Commission Meeting",
+   "start": 1816236000000,
+   "link": "https://huntsvilleutah.gov/upcoming-events",
+   "source": "Huntsville Town website (the official agenda is posted on the Utah Public Notice Website closer to the date)"
+  },
+  {
+   "body": "Huntsville Town Planning Commission",
+   "title": "Planning Commission Meeting",
+   "start": 1819260000000,
+   "link": "https://huntsvilleutah.gov/upcoming-events",
+   "source": "Huntsville Town website (the official agenda is posted on the Utah Public Notice Website closer to the date)"
+  },
+  {
+   "body": "Huntsville Town Planning Commission",
+   "title": "Planning Commission Meeting",
+   "start": 1821679200000,
+   "link": "https://huntsvilleutah.gov/upcoming-events",
+   "source": "Huntsville Town website (the official agenda is posted on the Utah Public Notice Website closer to the date)"
+  },
+  {
+   "body": "Huntsville Town Planning Commission",
+   "title": "Planning Commission Meeting",
+   "start": 1824703200000,
+   "link": "https://huntsvilleutah.gov/upcoming-events",
+   "source": "Huntsville Town website (the official agenda is posted on the Utah Public Notice Website closer to the date)"
+  },
+  {
+   "body": "Huntsville Town Planning Commission",
+   "title": "Planning Commission Meeting",
+   "start": 1825916400000,
+   "link": "https://huntsvilleutah.gov/upcoming-events",
+   "source": "Huntsville Town website (the official agenda is posted on the Utah Public Notice Website closer to the date)"
+  },
+  {
+   "body": "Huntsville Town Planning Commission",
+   "title": "Planning Commission Meeting",
+   "start": 1828335600000,
+   "link": "https://huntsvilleutah.gov/upcoming-events",
+   "source": "Huntsville Town website (the official agenda is posted on the Utah Public Notice Website closer to the date)"
   }
  ],
  "snow": [
@@ -86,7 +170,7 @@
   "Ogden Valley Planning Commission": "ok",
   "Huntsville Town Council": "ok",
   "Weber County Commission": "ok",
-  "Huntsville Town website": "no meetings found",
+  "Huntsville Town website": "ok",
   "snow": "ok",
   "pineview": "ok"
  }
