@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-28T00:50:23.790Z",
+ "updated": "2026-12-28T01:17:38.588Z",
  "items": [
+  {
+   "t": 1798420658587,
+   "src": "UDOT road sensor",
+   "text": "I-84 @ Weber Canyon: pavement 32°F, damp. Watch for ice.",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1798420658587,
+   "src": "Utah Air Quality",
+   "text": "Weber County forecast: Sunday good · Monday good · Tuesday good",
+   "kind": "air",
+   "link": "https://air.utah.gov/forecast.php?id=hv"
+  },
   {
    "t": 1798399222229,
    "src": "UDOT",
@@ -135,7 +149,7 @@
   "ice": {
    "I-84 @ MP 91 Devils Gate": 0,
    "I-84 @ MP 97 Peterson": 0,
-   "I-84 @ Weber Canyon": 0,
+   "I-84 @ Weber Canyon": 1,
    "North Ogden Divide": 0,
    "SR-158 @ MP 11.5 Powder Mountain": 0,
    "SR-167 @ Trappers Loop": 0,
@@ -145,6 +159,6 @@
    "US-89 @ MP 406 Weber River": 0
   },
   "nws": {},
-  "air": "December 27, 2026 8:34 AM|Good/Unrestricted,Good/Unrestricted,Good/Unrestricted"
+  "air": "December 27, 2026 6:01 PM|Good/Unrestricted,Good/Unrestricted,Good/Unrestricted"
  }
 }
