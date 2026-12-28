@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:20:40.942Z",
+ "updated": "2026-12-28T16:50:34.651Z",
  "items": [
   {
    "t": 1798474650727,
@@ -40,20 +40,6 @@
    "t": 1798399222229,
    "src": "UDOT",
    "text": "US-89 (I-84 Uintah Junction to WB/BE County Line) (SB): Dry · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798390223591,
-   "src": "UDOT",
-   "text": "US-89 (I-84 Uintah Junction to WB/BE County Line) (NB): Unknown · Unknown (Unknown)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798390223591,
-   "src": "UDOT",
-   "text": "US-89 (I-84 Uintah Junction to WB/BE County Line) (SB): Unknown · Unknown (Unknown)",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
   }
