@@ -78,6 +78,12 @@
   <div class="d-map"><svg id="d-svg" viewBox="0 0 500 500" role="img" aria-label="Map of Utah"></svg></div>
   <div class="d-stats"><div><small>Now at</small><b id="d-now">Ogden</b></div><div><small>Total miles</small><b id="d-total">0</b></div><div><small>Stops</small><b id="d-count">1</b></div></div>
   <p class="d-note">Miles are straight-line miles, the way a crow flies.</p>
+  <div id="d-route" hidden style="margin-top:26px">
+    <style>.d-route{display:grid;gap:12px;margin:0;padding:0;list-style:none}.d-route li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:center;border:2px solid var(--d-line);border-radius:6px;padding:14px;background:var(--d-panel)}.d-route .num{text-align:center;font-family:var(--d-sign);font-weight:700;font-size:30px;line-height:1.1;color:var(--d-green)}.d-route .num small{display:block;font-size:12px;letter-spacing:.14em}.d-route h3{margin:0;font-size:22px}.d-route b,.d-route .where{display:block;font-size:18px;line-height:1.4}.d-route .trk{color:var(--d-green);font-size:16px}</style>
+    <h3 class="d-h" id="d-route-title" style="font-size:26px"></h3>
+    <p class="d-note" style="margin:0 0 12px">One new stop each month. The dashed line follows real railroad routes.</p>
+    <ol class="d-route" id="d-route-list"></ol>
+  </div>
 </div></section>
 
 <section style="padding-top:0"><div class="d-wrap">

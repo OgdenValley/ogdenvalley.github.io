@@ -356,6 +356,20 @@ window.OVE = {
      top of the Coloring page automatically; earlier months move down to
      "Past months" (newest first) so kids can still color them. */
   coloringMonths: [
+    { month: "2027-01", label: "January 2027", pages: [
+      { file: "coloring-2027-01-ben-new-year-littles.png", title: "Happy New Year from Ben (littles)" },
+      { file: "coloring-2027-01-ben-new-year-big-kids.png", title: "New Year's party at the cabin (bigger kids)" },
+      { file: "coloring-2027-01-ben-snowman-littles.png", title: "Building a snowman (littles)" },
+      { file: "coloring-2027-01-ben-snowman-big-kids.png", title: "Snowman day in the Valley (bigger kids)" },
+      { file: "coloring-2027-01-ben-sledding-littles.png", title: "Sledding with Ben (littles)" },
+      { file: "coloring-2027-01-ben-sledding-big-kids.png", title: "Down the big sledding hill (bigger kids)" },
+      { file: "coloring-2027-01-ben-ice-fishing-littles.png", title: "Ben goes ice fishing (littles)" },
+      { file: "coloring-2027-01-ben-ice-fishing-big-kids.png", title: "Ice fishing on the lake (bigger kids)" },
+      { file: "coloring-2027-01-ben-ski-lesson-littles.png", title: "Ben's ski lesson (littles)" },
+      { file: "coloring-2027-01-ben-ski-lesson-big-kids.png", title: "Ski day with friends (bigger kids)" },
+      { file: "coloring-2027-01-ben-cocoa-puzzle-littles.png", title: "Cocoa and a puzzle (littles)" },
+      { file: "coloring-2027-01-ben-cocoa-puzzle-big-kids.png", title: "Cozy night by the fire (bigger kids)" }
+    ] },
     { month: "2026-12", label: "December 2026", pages: [
       { file: "coloring-2026-12-ben-tinsel-tree-littles.png", title: "Ben and friends trim the tree (littles)" },
       { file: "coloring-2026-12-ben-tinsel-tree-big-kids.png", title: "Tinsel time at the cabin (bigger kids)" },
@@ -572,6 +586,37 @@ window.OVE.monthly = [
         entries: []
       }
     }
+  },
+  { month: "2027-01", set: {
+      hunt: {
+        month: "January 2027",
+        title: "Snow detective hunt",
+        items: [
+          { find: "Animal tracks in the snow", hint: "Look, but don't follow them far. Whose do you think they are?" },
+          { find: "An icicle", hint: "Look from the side, never stand under it." },
+          { find: "A snowplow", hint: "Stay well back from the road and wave." },
+          { find: "A chickadee", hint: "A tiny bird with a black cap. It says its own name!" },
+          { find: "A snowman somebody built" },
+          { find: "Frost that looks like feathers" },
+          { find: "A tree wearing a coat of snow" },
+          { find: "Skis or a snowboard on top of a car" },
+          { find: "Your own breath in the cold air" },
+          { find: "A snowflake on your mitten", hint: "Look fast. How many points does it have?" }
+        ]
+      },
+      contest: {
+        month: "January 2027",
+        theme: "Snow Day in the Valley",
+        deadline: "January 28",
+        lastWinner: { name: "Danica Mickelson Zindel", title: "Wolf Creek", image: "photo-2026-11-danica-mickelson-zindel-wolf-creek.jpg", marked: "photo-2026-11-danica-mickelson-zindel-wolf-creek-winner.jpg", month: "November 2026" },
+        votePost: "",
+        entries: []
+      }
+    },
+    addWordSearches: [
+      { title: "Snow day", level: "easy", words: ["SNOW","SLED","COCOA","MITTEN","SCARF","ICE","BOOTS","MOOSE","SKI","HAT"] },
+      { title: "Winter in the Valley", level: "medium", words: ["SNOWPLOW","ICICLE","CHICKADEE","SNOWSHOE","BLIZZARD","TRACKS","FROST","SKILIFT","PINEVIEW","FIREPLACE","JANUARY","SLEDDING"] }
+    ]
   }
 ];
 (function(C){

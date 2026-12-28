@@ -8,6 +8,7 @@ const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},se
 const nice=d=>{const p=String(d||"").split("-");return p.length===3?new Date(+p[0],+p[1]-1,+p[2]).toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"}).replace(/^(\w{3}) /,"$1. ").replace("May. ","May "):""};
 let D;try{D=window.DEPOT_DATA||await (await fetch("depot.json",{cache:"no-cache"})).json()}catch(e){const m=$("d-main");if(m)m.prepend(mk("p",{class:"d-note",text:"The train is running late. Please check back soon."}));return}
 const dToday=new Date().toLocaleDateString("en-CA",{timeZone:"America/Denver"});const stops=(D.stops||[]).filter(s=>!s.posted||s.posted<=dToday),here=stops[stops.length-1];if(here&&here.next)D.nextStop=here.next,opts=(D.vote&&D.vote.options)||[],mapOpts=opts.length?opts:(D.nextStop&&D.nextStop.lat?[D.nextStop]:[]);
+const legs=(D.route&&here&&here.n>=(D.route.fromStop||0)?D.route.legs:[]).filter(l=>l.month>(here.posted||"").slice(0,7));
 const page=document.body.dataset.depot;
 
 /* ================= CONDUCTOR'S TICKET BOOK =================
@@ -54,9 +55,9 @@ function printCert(title){let c=$("d-cert");if(!c){c=mk("div",{id:"d-cert"});doc
 /* ================= MAP PAGE ================= */
 if(page==="map"){
   const X=lon=>(lon+114.05)*100,Y=lat=>(42-lat)*100,map=$("d-svg");
-  const pts=stops.map(s=>[X(s.lon),Y(s.lat)]).concat(mapOpts.map(o=>[X(o.lon),Y(o.lat)]));
+  const pts=stops.map(s=>[X(s.lon),Y(s.lat)]).concat(mapOpts.concat(legs).map(o=>[X(o.lon),Y(o.lat)]));
   const x0=Math.min(...pts.map(p=>p[0])),x1=Math.max(...pts.map(p=>p[0])),y0=Math.min(...pts.map(p=>p[1])),y1=Math.max(...pts.map(p=>p[1]));
-  const vw=Math.max(x1-x0+250,330),vh=Math.max(y1-y0+150,vw*.72),vx=(x0+x1)/2-vw/2,vy=(y0+y1)/2-vh/2+8,k=vw/560;
+  const vw=Math.max(x1-x0+(legs.length?210:250),330),vh=Math.max(y1-y0+150,vw*.72),vx=(x0+x1)/2-vw/2,vy=(y0+y1)/2-vh/2+8,k=vw/560;
   map.setAttribute("viewBox",[vx,vy,vw,vh].map(n=>n.toFixed(1)).join(" "));
   const F="Source Sans 3, Segoe UI, sans-serif";
   const txt=(x,y,s,o={})=>{const t=sv("text",Object.assign({x,y,"font-family":F,"font-weight":800,"font-size":(o.size||24)*k,fill:"var(--d-ink)",stroke:"#0E1A3D","stroke-width":6*k,"paint-order":"stroke","stroke-linejoin":"round","text-anchor":o.anchor||"start"},o.attrs||{}));t.textContent=s;map.append(t);return t};
@@ -66,14 +67,24 @@ if(page==="map"){
   txt(Math.min(Math.max(vx+vw*.32,40),260),vy+vh-22*k,"UTAH",{size:46,anchor:"middle",attrs:{fill:"var(--d-land-edge)",stroke:"none","font-family":"Cinzel, Georgia, serif","font-weight":900,"letter-spacing":10*k,opacity:.45}});
   txt(Math.max(vx+14*k,8),-12*k,"IDAHO",{size:16,attrs:{fill:"var(--d-muted)",stroke:"none","letter-spacing":5*k}});
   /* track already traveled: glowing gold line */
-  if(stops.length>1){const p=stops.map(s=>X(s.lon)+","+Y(s.lat)).join(" ");
+  if(stops.length>1){const p=stops.map(s=>(s.via||[]).map(v=>X(v[1])+","+Y(v[0])).concat(X(s.lon)+","+Y(s.lat)).join(" ")).join(" ");
     map.append(sv("polyline",{points:p,fill:"none",stroke:"#E6C26B","stroke-width":12*k,opacity:.18}));
     map.append(sv("polyline",{points:p,fill:"none",stroke:"#E6C26B","stroke-width":9*k,"stroke-dasharray":(2*k)+" "+(7*k)}));
     map.append(sv("polyline",{points:p,fill:"none",stroke:"#FFF3C4","stroke-width":3*k}))}
   const hx=X(here.lon),hy=Y(here.lat);
   /* trips on the ballot: dashed line, a mile badge halfway, the name on the far side of the dot */
   const later=[];
-  mapOpts.forEach(o=>{const x=X(o.lon),y=Y(o.lat),dx=x-hx,dy=y-hy,len=Math.hypot(dx,dy)||1,ux=dx/len,uy=dy/len;
+  /* the season's route: dashed line along the real track, a numbered dot for each month */
+  if(legs.length){
+    const rp=[hx+","+hy].concat(legs.flatMap(l=>(l.via||[]).map(v=>X(v[1])+","+Y(v[0])).concat(X(l.lon)+","+Y(l.lat)))).join(" ");
+    map.append(sv("polyline",{points:rp,fill:"none",stroke:"#0E1A3D","stroke-width":9*k,"stroke-linejoin":"round",opacity:.6}));
+    map.append(sv("polyline",{points:rp,fill:"none",stroke:"var(--d-green)","stroke-width":4*k,"stroke-linejoin":"round","stroke-dasharray":(8*k)+" "+(6*k)}));
+    legs.forEach((l,i)=>{const x=X(l.lon),y=Y(l.lat);
+      map.append(sv("circle",{cx:x,cy:y,r:14*k,fill:"#0E1A3D",stroke:"var(--d-green)","stroke-width":3.5*k}));
+      later.push(()=>{txt(x,y+7*k,String(here.n+i+1),{size:19,anchor:"middle",attrs:{stroke:"none",fill:"#FFE9A8"}});
+        txt(x+22*k,y-1*k,l.place,{size:24});txt(x+22*k,y+20*k,l.label,{size:19,attrs:{fill:"var(--d-green)"}})})});
+  }
+  if(!legs.length)mapOpts.forEach(o=>{const x=X(o.lon),y=Y(o.lat),dx=x-hx,dy=y-hy,len=Math.hypot(dx,dy)||1,ux=dx/len,uy=dy/len;
     map.append(sv("line",{x1:hx,y1:hy,x2:x,y2:y,stroke:"var(--d-green)","stroke-width":3*k,"stroke-dasharray":(8*k)+" "+(7*k)}));
     map.append(sv("circle",{cx:x,cy:y,r:9*k,fill:"#0E1A3D",stroke:"var(--d-green)","stroke-width":4*k}));
     const lx=x+ux*20*k,ly=y+uy*20*k+(uy>.35?18*k:uy<-.35?-4*k:7*k);
@@ -83,11 +94,11 @@ if(page==="map"){
     map.append(sv("circle",{cx:x,cy:y,r:(now?12:8)*k,fill:"var(--d-brass)",stroke:"#FFF3C4","stroke-width":3*k}));
     if(now)map.append(sv("circle",{cx:x,cy:y,r:20*k,fill:"none",stroke:"#E6C26B","stroke-width":2*k,opacity:.5}))});
   later.forEach(f=>f());
-  stops.forEach(s=>{const now=s===here;txt(X(s.lon)+20*k,Y(s.lat)+8*k,s.place,{size:now?26:20,attrs:{fill:now?"#FFE9A8":"var(--d-ink)"}})});
+  stops.forEach((s,i)=>{const now=s===here;if(stops.slice(i+1).some(t=>Math.hypot(X(t.lon)-X(s.lon),Y(t.lat)-Y(s.lat))<22*k))return;txt(X(s.lon)+20*k,Y(s.lat)+8*k,s.place,{size:now?26:20,attrs:{fill:now?"#FFE9A8":"var(--d-ink)"}})});
   const eng=sv("g",{id:"engine"});
-  eng.innerHTML=('<g transform="scale('+k+') translate(18,16) scale(.5)"><rect x="18" y="40" width="70" height="30" rx="10" fill="#1B2A5C" stroke="var(--eng)" stroke-width="3"/><rect x="30" y="16" width="14" height="28" fill="#1B2A5C" stroke="#E6C26B" stroke-width="3"/><rect x="26" y="12" width="22" height="7" rx="2" fill="#E6C26B"/><rect x="84" y="22" width="44" height="48" rx="4" fill="#1B2A5C" stroke="#E6C26B" stroke-width="3"/><rect x="80" y="16" width="52" height="9" rx="3" fill="#E6C26B"/><rect x="94" y="32" width="14" height="14" rx="2" fill="#FFE9A8"/><polygon points="2,80 18,58 18,80" fill="#E6C26B"/><g fill="#1B2A5C" stroke="#E6C26B" stroke-width="4"><circle cx="36" cy="80" r="11"/><circle cx="64" cy="80" r="11"/><circle cx="106" cy="78" r="14"/></g></g>').replace(/#E6C26B/g,'var(--eng)');
+  eng.innerHTML=('<g transform="scale('+k+') translate('+(legs.length?'-92,10':'18,16')+') scale(.5)"><rect x="18" y="40" width="70" height="30" rx="10" fill="#1B2A5C" stroke="var(--eng)" stroke-width="3"/><rect x="30" y="16" width="14" height="28" fill="#1B2A5C" stroke="#E6C26B" stroke-width="3"/><rect x="26" y="12" width="22" height="7" rx="2" fill="#E6C26B"/><rect x="84" y="22" width="44" height="48" rx="4" fill="#1B2A5C" stroke="#E6C26B" stroke-width="3"/><rect x="80" y="16" width="52" height="9" rx="3" fill="#E6C26B"/><rect x="94" y="32" width="14" height="14" rx="2" fill="#FFE9A8"/><polygon points="2,80 18,58 18,80" fill="#E6C26B"/><g fill="#1B2A5C" stroke="#E6C26B" stroke-width="4"><circle cx="36" cy="80" r="11"/><circle cx="64" cy="80" r="11"/><circle cx="106" cy="78" r="14"/></g></g>').replace(/#E6C26B/g,'var(--eng)');
   eng.style.transform="translate("+hx+"px,"+hy+"px)";map.append(eng);
-  map.setAttribute("aria-label","Map of northern Utah. The train is at "+here.place+(opts.length?". Trips to vote on: ":". Next stop: ")+mapOpts.map(o=>o.name+", "+o.miles+" miles").join("; ")+".");
+  map.setAttribute("aria-label","Map of northern Utah. The train is at "+here.place+(opts.length?". Trips to vote on: ":". Next stop: ")+mapOpts.map(o=>o.name+", "+o.miles+" miles").join("; ")+"."+(legs.length?" Then: "+legs.slice(1).map(l=>l.label+", "+l.place).join("; ")+".":""));
 
   /* activity cars: every kids activity on the site rides along */
   const CARS=[["coloring.html","Holiday Express","Valley coloring pages to print"],["color.html","Paint Car","Color online with 48 colors"],["puzzles.html","Puzzle Car","Word searches, crosswords and jigsaws"],["where-moose.html","Moose Car","Where's Ben Lomoose?"],["i-spy.html","I Spy Car","Find the hidden things"],["scavenger-hunt.html","Scavenger Car","Check off this month's hunt"],["guess-the-spot.html","Lookout Car","Guess where the photo was taken"],["wildlife.html#checklist","Wildlife Car","Spot Valley animals"],["night-sky.html","Stargazer Car","What's in tonight's sky"],["time-train.html","Time Train","Ride through Valley history"]];
@@ -102,6 +113,10 @@ if(page==="map"){
   /* next stop (we pick it; no vote) */
   const ns=$("d-nextstop");
   if(ns){if(D.nextStop){$("d-ns-name").textContent=D.nextStop.name;$("d-ns-line").textContent=D.nextStop.line||"";$("d-ns-miles").textContent=String(D.nextStop.miles||"");$("d-ns-when").textContent=D.nextStop.when||""}else ns.hidden=true}
+  /* the list under the map */
+  const rt=$("d-route");
+  if(rt&&legs.length){rt.hidden=false;$("d-route-title").textContent=D.route.title;
+    $("d-route-list").replaceChildren(...legs.map((l,i)=>mk("li",{},[mk("span",{class:"num"},[mk("small",{text:"STOP"}),String(here.n+i+1)]),mk("span",{},[mk("h3",{text:l.label+": "+l.place}),mk("b",{text:l.story}),mk("span",{class:"where",text:l.line}),mk("span",{class:"where trk",text:l.track+" · "+l.miles+" miles"})])])))}
   /* vote (only if options are set in depot.json) */
   const vote=$("d-vote");
   if(!opts.length){vote.hidden=true}else{

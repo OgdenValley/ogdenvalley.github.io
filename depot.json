@@ -1,336 +1,521 @@
 {
- "note": "The Utah Depot. Add each new stop to the END of stops. 'vote' is the trip kids are voting on now. lat/lon place the stop on the map. Miles are as the crow flies; road miles are checked on a map before they go in. 'learn' links are kid-safe official sites only (National Park Service, state of Utah, museums, libraries). 'coloring' is the stop's coloring page (black-line PNG, 1700x2200, named depot-stop-N-coloring.png). 'suggestForm' is the Google Form link for story ideas; the idea button shows once it is filled in. 'ticketBook' holds the unlockable extras (bonus coloring page, secret caboose fact). 'prizeForm' is the Google Form link for the monthly Master Conductor drawing; the button shows once it is filled in. Any stop can add 'sponsor': {name, url, line} to show 'This stop is brought to you by...' on its story page (for business stops like a farm visit). 'coloring' can be a list: one page for littles and one for bigger kids, each with file, title and level.",
- "vote": {
-  "id": "none",
-  "options": []
- },
- "stops": [
-  {
-   "n": 1,
-   "place": "Ogden",
-   "title": "Junction City",
-   "posted": "2026-10-20",
-   "lat": 41.2206,
-   "lon": -111.9806,
-   "milesThisTrip": 0,
-   "roadMiles": 0,
-   "story": [
-    "All aboard! Welcome to the Utah Depot. Every week, our train stops somewhere in Utah, and we learn a true story about what happened there. Our first stop is home: Union Station in Ogden.",
-    "The railroad first came to Ogden in 1869. The Union Pacific laid its tracks down through Weber Canyon and into town. Brigham Young set aside land in Ogden for railroad yards, the places where trains are parked, sorted and fixed. With trains coming and going, Ogden got a nickname that stuck: Junction City. A junction is a place where railroads meet.",
-    "That same year, something big happened just northwest of Ogden, at a place called Promontory Summit. Two railroad companies had been racing to build one railroad across the whole country. The Central Pacific built east from Sacramento, California. The Union Pacific built west from Omaha, Nebraska. On May 10, 1869, their tracks finally met.",
-    "The two engines, the Central Pacific's Jupiter and the Union Pacific's No. 119, pulled up face to face, with just one rail's width between them. A golden spike was part of the ceremony. Here's a funny part: Leland Stanford and Thomas Durant, two of the railroad leaders, each swung a hammer at the spike, and each one missed!",
-    "The spike and hammer were wired to the telegraph so the whole country could hear the news. Then a telegraph operator sent one word: \"done.\"",
-    "Ogden's train station has its own story. In 1923, a fire almost destroyed it. A new station was finished in 1924, built right on the old foundation. You can still visit it today on 25th Street. Inside are museums, including the Utah State Railroad Museum.",
-    "Now our engine is ready to roll. The tracks split three ways. Where should the Utah Depot go next?"
-   ],
-   "quiz": [
-    {
-     "q": "Ogden's nickname is Junction City.",
-     "a": true,
-     "why": "A junction is a place where railroads meet."
-    },
-    {
-     "q": "The two railroads met at Promontory Summit in 1969.",
-     "a": false,
-     "why": "It was 1869, 100 years earlier."
-    },
-    {
-     "q": "Union Station was rebuilt after a fire.",
-     "a": true,
-     "why": "It burned in 1923 and was rebuilt in 1924."
-    }
-   ],
-   "draw": "Draw the two engines, Jupiter and No. 119, nose to nose at Promontory Summit.",
-   "find": "Visit Union Station on 25th Street in Ogden and find the Utah State Railroad Museum. Or ask a grandparent: did you ever ride a train?",
-   "word": {
-    "w": "Junction",
-    "def": "A place where two or more roads or railroads meet. Can you find a junction near your house?"
-   },
-   "math": "If the train goes 40 miles an hour, how long would a trip to Golden Spike take? (Hint: it's 40 miles away.)",
-   "sources": [
-    {
-     "title": "The Ogden Union Station, Intermountain Histories",
-     "url": "https://www.intermountainhistories.org/items/show/239",
-     "used": "Junction City nickname, Brigham Young and the railroad yards, 1869 arrival through Weber Canyon, 1923 fire, 1924 rebuild, museums today"
-    },
-    {
-     "title": "Golden Spike National Historic Site, Utah History to Go",
-     "url": "https://historytogo.utah.gov/golden-spike/",
-     "used": "May 10, 1869 at Promontory Summit; Central Pacific from Sacramento and Union Pacific from Omaha; Jupiter and No. 119; Stanford and Durant both missed the spike; the telegraph message \"done\""
-    }
-   ],
-   "learn": [
-    {
-     "title": "Golden Spike for Kids",
-     "by": "National Park Service",
-     "url": "https://www.nps.gov/gosp/learn/kidsyouth/index.htm"
-    },
-    {
-     "title": "Be a Virtual Junior Ranger at Golden Spike",
-     "by": "National Park Service",
-     "url": "https://www.nps.gov/gosp/learn/kidsyouth/be-a-virtual-junior-ranger.htm"
-    },
-    {
-     "title": "Utah's State Railroad Museum",
-     "by": "Utah State Library",
-     "url": "https://onlinelibrary.utah.gov/state-symbol/railroad-museum"
-    }
-   ],
-   "coloring": [
-    {
-     "file": "depot-stop-1-coloring.png",
-     "title": "The Utah Depot at Ogden",
-     "level": "For littles (about ages 3 to 6)"
-    },
-    {
-     "file": "depot-stop-1-coloring-big.png",
-     "title": "Color an old steam engine: Jupiter",
-     "level": "For bigger kids (about 7 and up)"
-    }
-   ],
-   "wordSearch": [
-    "JUNCTION",
-    "OGDEN",
-    "RAILROAD",
-    "SPIKE",
-    "ENGINE",
-    "TELEGRAPH",
-    "DEPOT",
-    "TRACKS",
-    "STATION",
-    "MUSEUM"
-   ],
-   "next": {
-    "name": "Golden Spike",
-    "line": "See where the two railroads met in 1869",
-    "miles": 40,
-    "when": "The story comes next week.",
-    "id": "golden-spike",
-    "lat": 41.6185,
-    "lon": -112.5517
-   }
+  "note": "The Utah Depot. Add each new stop to the END of stops. 'vote' is the trip kids are voting on now. lat/lon place the stop on the map. Miles are as the crow flies; road miles are checked on a map before they go in. 'learn' links are kid-safe official sites only (National Park Service, state of Utah, museums, libraries). 'coloring' is the stop's coloring page (black-line PNG, 1700x2200, named depot-stop-N-coloring.png). 'suggestForm' is the Google Form link for story ideas; the idea button shows once it is filled in. 'ticketBook' holds the unlockable extras (bonus coloring page, secret caboose fact). 'prizeForm' is the Google Form link for the monthly Master Conductor drawing; the button shows once it is filled in. Any stop can add 'sponsor': {name, url, line} to show 'This stop is brought to you by...' on its story page (for business stops like a farm visit). 'coloring' can be a list: one page for littles and one for bigger kids, each with file, title and level.",
+  "vote": {
+    "id": "none",
+    "options": []
   },
-  {
-   "n": 2,
-   "place": "Promontory Summit",
-   "title": "Golden Spike",
-   "posted": "2026-11-01",
-   "lat": 41.6185,
-   "lon": -112.5517,
-   "milesThisTrip": 40,
-   "roadMiles": 0,
-   "story": [
-    "All aboard! Our train rolled about 40 miles northwest from Ogden, around the north side of the Great Salt Lake, to Promontory Summit. This is the spot where the two railroads met in 1869. Today it is Golden Spike National Historical Park.",
-    "Last stop, we learned that the Central Pacific built east from California and the Union Pacific built west from Nebraska. Building a railroad took thousands of workers. The Central Pacific started by hiring 50 Chinese workers. They were so strong and hardworking that the company hired many more. About 10,000 Chinese workers helped build the railroad.",
-    "The work was hard and dangerous. More than one thousand Chinese workers likely died building the Central Pacific. On June 24, 1867, Chinese workers in the mountains of California stopped work together. It was the largest organized workers' strike in the country at that time.",
-    "Near the end, the two railroads made a bet: who could lay the most track in one day? On April 28, 1869, the Central Pacific went for 10 miles. At sunrise, eight Irish track layers started moving the heavy rails into place. Behind them, at least 400 Chinese workers laid the wooden ties, spiked the rails down, bolted them together and packed the ground under the track.",
-    "When the sun went down, they had laid 10 miles and 56 feet of track in a single day. That beat the Union Pacific by almost 2 miles!",
-    "Twelve days later, on May 10, 1869, eight Chinese workers set the very last rail into place. The last tie was made of polished laurel wood, with holes drilled for the special spikes.",
-    "If you visit the park today, you can see working copies of the two engines, Jupiter and No. 119. They came to the park in 1979, 110 years after the tracks first met. Toot toot! Next week, Timmy the Tyrannosaurus is taking the train to Dinosaur Park. All aboard!"
-   ],
-   "quiz": [
+  "stops": [
     {
-     "q": "About 10,000 Chinese workers helped build the Central Pacific Railroad.",
-     "a": true,
-     "why": "They did much of the hardest work, from the mountains of California to Utah."
+      "n": 1,
+      "place": "Ogden",
+      "title": "Junction City",
+      "posted": "2026-10-20",
+      "lat": 41.2206,
+      "lon": -111.9806,
+      "milesThisTrip": 0,
+      "roadMiles": 0,
+      "story": [
+        "All aboard! Welcome to the Utah Depot. Every week, our train stops somewhere in Utah, and we learn a true story about what happened there. Our first stop is home: Union Station in Ogden.",
+        "The railroad first came to Ogden in 1869. The Union Pacific laid its tracks down through Weber Canyon and into town. Brigham Young set aside land in Ogden for railroad yards, the places where trains are parked, sorted and fixed. With trains coming and going, Ogden got a nickname that stuck: Junction City. A junction is a place where railroads meet.",
+        "That same year, something big happened just northwest of Ogden, at a place called Promontory Summit. Two railroad companies had been racing to build one railroad across the whole country. The Central Pacific built east from Sacramento, California. The Union Pacific built west from Omaha, Nebraska. On May 10, 1869, their tracks finally met.",
+        "The two engines, the Central Pacific's Jupiter and the Union Pacific's No. 119, pulled up face to face, with just one rail's width between them. A golden spike was part of the ceremony. Here's a funny part: Leland Stanford and Thomas Durant, two of the railroad leaders, each swung a hammer at the spike, and each one missed!",
+        "The spike and hammer were wired to the telegraph so the whole country could hear the news. Then a telegraph operator sent one word: \"done.\"",
+        "Ogden's train station has its own story. In 1923, a fire almost destroyed it. A new station was finished in 1924, built right on the old foundation. You can still visit it today on 25th Street. Inside are museums, including the Utah State Railroad Museum.",
+        "Now our engine is ready to roll. The tracks split three ways. Where should the Utah Depot go next?"
+      ],
+      "quiz": [
+        {
+          "q": "Ogden's nickname is Junction City.",
+          "a": true,
+          "why": "A junction is a place where railroads meet."
+        },
+        {
+          "q": "The two railroads met at Promontory Summit in 1969.",
+          "a": false,
+          "why": "It was 1869, 100 years earlier."
+        },
+        {
+          "q": "Union Station was rebuilt after a fire.",
+          "a": true,
+          "why": "It burned in 1923 and was rebuilt in 1924."
+        }
+      ],
+      "draw": "Draw the two engines, Jupiter and No. 119, nose to nose at Promontory Summit.",
+      "find": "Visit Union Station on 25th Street in Ogden and find the Utah State Railroad Museum. Or ask a grandparent: did you ever ride a train?",
+      "word": {
+        "w": "Junction",
+        "def": "A place where two or more roads or railroads meet. Can you find a junction near your house?"
+      },
+      "math": "If the train goes 40 miles an hour, how long would a trip to Golden Spike take? (Hint: it's 40 miles away.)",
+      "sources": [
+        {
+          "title": "The Ogden Union Station, Intermountain Histories",
+          "url": "https://www.intermountainhistories.org/items/show/239",
+          "used": "Junction City nickname, Brigham Young and the railroad yards, 1869 arrival through Weber Canyon, 1923 fire, 1924 rebuild, museums today"
+        },
+        {
+          "title": "Golden Spike National Historic Site, Utah History to Go",
+          "url": "https://historytogo.utah.gov/golden-spike/",
+          "used": "May 10, 1869 at Promontory Summit; Central Pacific from Sacramento and Union Pacific from Omaha; Jupiter and No. 119; Stanford and Durant both missed the spike; the telegraph message \"done\""
+        }
+      ],
+      "learn": [
+        {
+          "title": "Golden Spike for Kids",
+          "by": "National Park Service",
+          "url": "https://www.nps.gov/gosp/learn/kidsyouth/index.htm"
+        },
+        {
+          "title": "Be a Virtual Junior Ranger at Golden Spike",
+          "by": "National Park Service",
+          "url": "https://www.nps.gov/gosp/learn/kidsyouth/be-a-virtual-junior-ranger.htm"
+        },
+        {
+          "title": "Utah's State Railroad Museum",
+          "by": "Utah State Library",
+          "url": "https://onlinelibrary.utah.gov/state-symbol/railroad-museum"
+        }
+      ],
+      "coloring": [
+        {
+          "file": "depot-stop-1-coloring.png",
+          "title": "The Utah Depot at Ogden",
+          "level": "For littles (about ages 3 to 6)"
+        },
+        {
+          "file": "depot-stop-1-coloring-big.png",
+          "title": "Color an old steam engine: Jupiter",
+          "level": "For bigger kids (about 7 and up)"
+        }
+      ],
+      "wordSearch": [
+        "JUNCTION",
+        "OGDEN",
+        "RAILROAD",
+        "SPIKE",
+        "ENGINE",
+        "TELEGRAPH",
+        "DEPOT",
+        "TRACKS",
+        "STATION",
+        "MUSEUM"
+      ],
+      "next": {
+        "name": "Golden Spike",
+        "line": "See where the two railroads met in 1869",
+        "miles": 40,
+        "when": "The story comes next week.",
+        "id": "golden-spike",
+        "lat": 41.6185,
+        "lon": -112.5517
+      }
     },
     {
-     "q": "On the 10-mile day, the workers laid 10 miles of track in one week.",
-     "a": false,
-     "why": "It was one day: April 28, 1869. They laid 10 miles and 56 feet!"
+      "n": 2,
+      "place": "Promontory Summit",
+      "title": "Golden Spike",
+      "posted": "2026-11-01",
+      "lat": 41.6185,
+      "lon": -112.5517,
+      "milesThisTrip": 40,
+      "roadMiles": 0,
+      "story": [
+        "All aboard! Our train rolled about 40 miles northwest from Ogden, around the north side of the Great Salt Lake, to Promontory Summit. This is the spot where the two railroads met in 1869. Today it is Golden Spike National Historical Park.",
+        "Last stop, we learned that the Central Pacific built east from California and the Union Pacific built west from Nebraska. Building a railroad took thousands of workers. The Central Pacific started by hiring 50 Chinese workers. They were so strong and hardworking that the company hired many more. About 10,000 Chinese workers helped build the railroad.",
+        "The work was hard and dangerous. More than one thousand Chinese workers likely died building the Central Pacific. On June 24, 1867, Chinese workers in the mountains of California stopped work together. It was the largest organized workers' strike in the country at that time.",
+        "Near the end, the two railroads made a bet: who could lay the most track in one day? On April 28, 1869, the Central Pacific went for 10 miles. At sunrise, eight Irish track layers started moving the heavy rails into place. Behind them, at least 400 Chinese workers laid the wooden ties, spiked the rails down, bolted them together and packed the ground under the track.",
+        "When the sun went down, they had laid 10 miles and 56 feet of track in a single day. That beat the Union Pacific by almost 2 miles!",
+        "Twelve days later, on May 10, 1869, eight Chinese workers set the very last rail into place. The last tie was made of polished laurel wood, with holes drilled for the special spikes.",
+        "If you visit the park today, you can see working copies of the two engines, Jupiter and No. 119. They came to the park in 1979, 110 years after the tracks first met. Toot toot! Next week, Timmy the Tyrannosaurus is taking the train to Dinosaur Park. All aboard!"
+      ],
+      "quiz": [
+        {
+          "q": "About 10,000 Chinese workers helped build the Central Pacific Railroad.",
+          "a": true,
+          "why": "They did much of the hardest work, from the mountains of California to Utah."
+        },
+        {
+          "q": "On the 10-mile day, the workers laid 10 miles of track in one week.",
+          "a": false,
+          "why": "It was one day: April 28, 1869. They laid 10 miles and 56 feet!"
+        },
+        {
+          "q": "The last tie at Promontory was made of laurel wood.",
+          "a": true,
+          "why": "It was a polished laurel wood tie with holes drilled for the spikes."
+        }
+      ],
+      "draw": "Draw the workers on the 10-mile day: someone carrying a rail, someone hammering a spike, and the sun going down.",
+      "find": "Go outside and count your steps for one minute. The 10-mile day was about 21,000 steps for a grown-up! Or visit Golden Spike National Historical Park with a grown-up and see Jupiter and No. 119.",
+      "word": {
+        "w": "Tie",
+        "def": "A railroad tie is the wooden board that goes across the ground under the rails. The rails are spiked to the ties. Can you find something at home made of wood boards?"
+      },
+      "math": "The workers laid 10 miles in one day. How many miles would they lay in 3 days at that speed?",
+      "sources": [
+        {
+          "title": "Chinese Labor and the Iron Road, National Park Service",
+          "url": "https://www.nps.gov/gosp/learn/historyculture/chinese-labor-and-the-iron-road.htm",
+          "used": "50 Chinese workers hired first; about 10,000 Chinese laborers; over one thousand likely died; June 24, 1867 strike between Cisco and Truckee, California, the largest organized labor strike in the U.S. at the time; April 28, 1869: eight Irish track layers, at least 400 Chinese laborers, 10 miles and 56 feet, Central Pacific beat Union Pacific by almost 2 miles; May 10, 1869: eight Chinese men set the final rail, polished laurel wood tie"
+        },
+        {
+          "title": "Golden Spike National Historical Park",
+          "url": "https://en.wikipedia.org/wiki/Golden_Spike_National_Historical_Park",
+          "used": "Promontory Summit north of the Great Salt Lake; working copies of Jupiter and No. 119 arrived in 1979 for the 110th anniversary; national historical park since 2019"
+        }
+      ],
+      "learn": [
+        {
+          "title": "Golden Spike for Kids",
+          "by": "National Park Service",
+          "url": "https://www.nps.gov/gosp/learn/kidsyouth/index.htm"
+        },
+        {
+          "title": "Chinese Labor and the Iron Road",
+          "by": "National Park Service",
+          "url": "https://www.nps.gov/gosp/learn/historyculture/chinese-labor-and-the-iron-road.htm"
+        },
+        {
+          "title": "Be a Virtual Junior Ranger at Golden Spike",
+          "by": "National Park Service",
+          "url": "https://www.nps.gov/gosp/learn/kidsyouth/be-a-virtual-junior-ranger.htm"
+        }
+      ],
+      "coloring": [
+        {
+          "file": "depot-stop-2-coloring.png",
+          "title": "Stop 2: Golden Spike",
+          "level": "For littles (about ages 3 to 6)"
+        },
+        {
+          "file": "depot-stop-2-coloring-big.png",
+          "title": "The 10-Mile Day",
+          "level": "For bigger kids (about 7 and up)"
+        }
+      ],
+      "wordSearch": [
+        "PROMONTORY",
+        "SPIKE",
+        "JUPITER",
+        "LAUREL",
+        "RAILS",
+        "TIES",
+        "WORKERS",
+        "RECORD",
+        "TELEGRAPH",
+        "SUMMIT"
+      ],
+      "next": {
+        "name": "Dinosaur Park",
+        "line": "Timmy the Tyrannosaurus takes us to meet more than 100 dinosaurs",
+        "miles": 42,
+        "when": "The story comes next week.",
+        "id": "dinosaur-park",
+        "lat": 41.2298,
+        "lon": -111.9262
+      }
     },
     {
-     "q": "The last tie at Promontory was made of laurel wood.",
-     "a": true,
-     "why": "It was a polished laurel wood tie with holes drilled for the spikes."
+      "n": 3,
+      "place": "Ogden",
+      "title": "Dinos in the Snow",
+      "posted": "2026-12-01",
+      "lat": 41.2298,
+      "lon": -111.9262,
+      "milesThisTrip": 42,
+      "roadMiles": 0,
+      "story": [
+        "All aboard! Our train rolled about 42 miles back from Promontory Summit to Ogden, to Timmy the Tyrannosaurus's favorite place in the whole world: the George S. Eccles Dinosaur Park, along the Ogden River Parkway.",
+        "Timmy could hardly sit still. The park opened in April 1993, and today it has more than 100 exhibits on 8.5 acres. The dinosaur sculptures are full size, and they are based on real fossils and skeletons. Some of them even move and roar, thanks to robots and speakers hidden inside!",
+        "Inside the park's museum are real dinosaur fossils. There is also a paleontology lab, where you can watch people carefully clean fossils out of rock. One of the park's leaders says paleontology changes every day, because people keep finding new things.",
+        "Utah is a great place for dinosaurs. Long ago, dinosaurs lived all over Utah. In 1988, Utah picked the Allosaurus as its state fossil. In 2018, Utah picked the Utahraptor as its state dinosaur. Here's the best part: the Utahraptor idea came from a 10-year-old boy named Kenyon Roberts, who asked a state senator to help. Kids can make a difference!",
+        "In December, the park has a special event called Dinos in the Snow, on four evenings: December 11, 12, 18 and 19. Families can make ornaments and hear stories with hot chocolate.",
+        "Then our friend Ben La Moose had an idea. 'Want to see Santa?' Ben, Timmy and the whole train crew rode about 2 miles across town to Christmas Village on Washington Boulevard in Ogden. The lights come on at 5 o'clock every evening, and it's free to visit through New Year's Day.",
+        "Santa was there, too! Santa visits Christmas Village until December 23. Timmy told Santa he wished for a new dinosaur book. Ben wished for snow, lots of snow. Next month, our train heads back where we started: Union Station. This time, we're going inside to explore! All aboard!"
+      ],
+      "quiz": [
+        {
+          "q": "The dinosaur sculptures at Dinosaur Park are full size.",
+          "a": true,
+          "why": "They are full-sized, and they are based on real fossils and skeletons."
+        },
+        {
+          "q": "Utah's state dinosaur is the Tyrannosaurus.",
+          "a": false,
+          "why": "Utah's state dinosaur is the Utahraptor (2018). The state fossil is the Allosaurus (1988)."
+        },
+        {
+          "q": "A 10-year-old helped Utah pick its state dinosaur.",
+          "a": true,
+          "why": "Kenyon Roberts, age 10, asked a senator to sponsor the Utahraptor bill. It passed in 2018."
+        }
+      ],
+      "draw": "Draw your own dinosaur in the snow. Give it a scarf, a hat and a name! Is it a meat eater or a plant eater?",
+      "find": "Look for a rock with lines or tiny shapes in it. That's how fossils can hide! Or, with a grown-up, visit Dinosaur Park (1544 Park Blvd., Ogden) or Christmas Village (2549 Washington Blvd., Ogden). Dinos in the Snow needs an event ticket from dinosaurpark.org.",
+      "word": {
+        "w": "Paleontologist",
+        "def": "A paleontologist (PAY-lee-on-TOL-oh-jist) is a scientist who studies fossils to learn about plants and animals that lived long ago. Can you say it three times fast?"
+      },
+      "math": "Dinos in the Snow runs from 5 to 8 p.m. That's 3 hours a night. It happens on 4 nights. How many hours is that in all?",
+      "sources": [
+        {
+          "title": "George S. Eccles Dinosaur Park",
+          "url": "https://dinosaurpark.org/",
+          "used": "1544 Park Blvd, Ogden; 8.5-acre sculpture park; Stewart Museum of Paleontology and paleontology lab; Dinos in the Snow Dec 11, 12, 18 and 19, 2026, 5–8 PM, event ticket required"
+        },
+        {
+          "title": "Dinos in the Snow 2026 (Dinosaur Park sponsorship page)",
+          "url": "https://dinosaurpark.org/sponsorships",
+          "used": "ornament making, storytelling with hot chocolate; park closed Dec 20 – Jan 4, reopens Jan 5"
+        },
+        {
+          "title": "Ogden's George S. Eccles Dinosaur Park, Visit Utah",
+          "url": "https://www.visitutah.com/articles/ogden-eccles-dinosaur-park",
+          "used": "opened April 1993; more than 100 exhibits; full-sized replicas based on real fossils and skeletons; some move through robotics and sound; real fossils and fossil lab; park director quote that paleontology changes every day; Ogden River Parkway"
+        },
+        {
+          "title": "State Fossil: Allosaurus, Utah State Library",
+          "url": "https://onlinelibrary.utah.gov/state-symbol/fossil/",
+          "used": "Allosaurus designated state fossil in 1988"
+        },
+        {
+          "title": "State Dinosaur: Utahraptor, Utah State Library",
+          "url": "https://onlinelibrary.utah.gov/state-symbol/dinosaur/",
+          "used": "Utahraptor named state dinosaur in 2018 (S.B. 43); 10-year-old Kenyon Roberts convinced Sen. Curtis Bramble to sponsor it"
+        },
+        {
+          "title": "Christmas Village, Ogden City",
+          "url": "https://bids.ogdencity.com/452",
+          "used": "2549 Washington Blvd; free; open Nov 28, 2026 through Jan 1, 2027; lights on at 5 PM; Santa Nov 28 – Dec 23"
+        }
+      ],
+      "learn": [
+        {
+          "title": "Educator Resources",
+          "by": "George S. Eccles Dinosaur Park",
+          "url": "https://dinosaurpark.org/educator-resources/"
+        },
+        {
+          "title": "Utah's State Dinosaur: Utahraptor",
+          "by": "Utah State Library",
+          "url": "https://onlinelibrary.utah.gov/state-symbol/dinosaur/"
+        },
+        {
+          "title": "The State Fossil of Utah: Allosaurus",
+          "by": "Natural History Museum of Utah",
+          "url": "https://nhmu.utah.edu/allosaurus"
+        }
+      ],
+      "coloring": [
+        {
+          "file": "depot-stop-3-coloring.png",
+          "title": "Stop 3: Dinos in the Snow",
+          "level": "For littles (about ages 3 to 6)"
+        },
+        {
+          "file": "depot-stop-3-coloring-big.png",
+          "title": "Timmy's Favorite Place",
+          "level": "For bigger kids (about 7 and up)"
+        }
+      ],
+      "wordSearch": [
+        "DINOSAUR",
+        "FOSSIL",
+        "ALLOSAURUS",
+        "UTAHRAPTOR",
+        "SCULPTURE",
+        "MUSEUM",
+        "SNOW",
+        "SANTA",
+        "VILLAGE",
+        "LIGHTS"
+      ],
+      "next": {
+        "name": "Union Station",
+        "line": "Back home to Ogden's 1924 station, this time to explore the museums inside",
+        "miles": 3,
+        "when": "The story comes Jan. 1.",
+        "id": "union-station",
+        "lat": 41.2206,
+        "lon": -111.9806
+      }
+    },
+    {
+      "n": 4,
+      "place": "Union Station",
+      "title": "The Museums Inside the Station",
+      "posted": "2027-01-01",
+      "lat": 41.2206,
+      "lon": -111.9806,
+      "milesThisTrip": 3,
+      "roadMiles": 0,
+      "story": [
+        "All aboard! Our train rolled about 3 miles across Ogden, right back to where our trip began: Union Station. On our first stop we learned about the building. This time, Ben La Moose and his friends are going inside.",
+        "Long ago, people came here to catch a train. Today they come to explore. The museums started in 1978, and in 1988 Utah made this the official Utah State Railroad Museum. About 50,000 objects are kept here. If you looked at 100 of them every day, it would take you more than a year!",
+        "First stop: the model trains. Four little trains roll through tiny versions of real places, like Weber Canyon, Ogden's own 25th Street and a long bridge across the Great Salt Lake. Builders used 3,000 pounds of plaster to make the mountains.",
+        "That long bridge was real! It was called the Lucin Cutoff. Workers finished it in 1904. The wooden part, called a trestle, was 12 miles long and stood right in the lake. Before that, trains had to go all the way around. The shortcut saved 44 miles.",
+        "Next, the friends went outside to see the giants. One is a rotary snowplow. It has a huge wheel of blades on the front. The wheel spins, cuts into the snow and throws it off to the side of the track. But the plow can't roll by itself. Locomotives have to push it from behind!",
+        "Nearby is Centennial 6916, a diesel locomotive with 6,600 horsepower. Another locomotive, number 26, is even stronger. It was built in 1961 and has 8,500 horsepower.",
+        "In 1870, a new railroad connected Ogden to Salt Lake City. Next month, our train follows that same path south. All aboard!"
+      ],
+      "quiz": [
+        {
+          "q": "The rotary snowplow drives itself down the track.",
+          "a": false,
+          "why": "Its blades spin, but locomotives have to push it from behind."
+        },
+        {
+          "q": "A railroad once crossed the Great Salt Lake on a wooden trestle 12 miles long.",
+          "a": true,
+          "why": "It was part of the Lucin Cutoff, finished in 1904."
+        },
+        {
+          "q": "Union Station became the Utah State Railroad Museum in 1888.",
+          "a": false,
+          "why": "It was 1988, a hundred years later than that!"
+        }
+      ],
+      "draw": "Draw your own snow-clearing train. What does it use to move the snow: blades, a giant scoop, or something nobody has thought of yet?",
+      "find": "With a grown-up, visit Union Station (2501 Wall Ave., Ogden) and find the big spinning blades on the snowplow. Grown-ups: call 801-629-8680 before you go in January. Some visitor sites say the museums close for cleaning the first two weeks of the month. No trip this month? Find a snowplow on your own road and wave to the driver!",
+      "word": {
+        "w": "Trestle",
+        "def": "A trestle (TRES-ul) is a bridge held up by lots of crisscrossed legs. Trains use them to cross water and valleys."
+      },
+      "math": "The Lucin Cutoff saved 44 miles on each trip. If a train went across and then came back, how many miles did it save?",
+      "sources": [
+        {
+          "title": "State Railroad Museum, Utah State Library",
+          "url": "https://onlinelibrary.utah.gov/state-symbol/railroad-museum",
+          "used": "Union Station named the Utah State Railroad Museum in 1988 (H.B. 317); museums established in 1978; about 50,000 objects"
+        },
+        {
+          "title": "Wattis-Dumke Model Railroad, Ogden City",
+          "url": "https://bids.ogdencity.com/2718",
+          "used": "four model trains; Weber Canyon, 25th Street and Lucin Trestle scenes"
+        },
+        {
+          "title": "Union Station museums",
+          "url": "https://theunionstation.org",
+          "used": "3,000 pounds of plaster; Lucin Cutoff finished in 1904; trestle 12 miles long; 44 miles shorter"
+        },
+        {
+          "title": "Eccles Rail Center, Ogden City",
+          "url": "https://bids.ogdencity.com/1532",
+          "used": "steam-powered rotary snowplow on display"
+        },
+        {
+          "title": "Rotary Snowplow, Northwest Railway Museum",
+          "url": "https://trainmuseum.org/rotary-snowplow/",
+          "used": "how a rotary plow works; pushed by locomotives"
+        },
+        {
+          "title": "UtahRails.net",
+          "url": "https://utahrails.net/",
+          "used": "Centennial 6916 (6,600 horsepower); gas turbine 26 (8,500 horsepower, 1961)"
+        },
+        {
+          "title": "Mining and Railroads, Utah Division of State History",
+          "url": "https://historytogo.utah.gov/mining-rrs/",
+          "used": "Ogden to Salt Lake City railroad finished Jan. 10, 1870"
+        },
+        {
+          "title": "Union Station hours and prices, Ogden City",
+          "url": "https://bids.ogdencity.com/1337",
+          "used": "address and phone; call first in January"
+        }
+      ],
+      "learn": [
+        {
+          "title": "Utah's State Railroad Museum",
+          "by": "Utah State Library",
+          "url": "https://onlinelibrary.utah.gov/state-symbol/railroad-museum"
+        },
+        {
+          "title": "How a Rotary Snowplow Works",
+          "by": "Northwest Railway Museum",
+          "url": "https://trainmuseum.org/rotary-snowplow/"
+        },
+        {
+          "title": "Railroads in Utah",
+          "by": "Utah Division of State History",
+          "url": "https://historytogo.utah.gov/railroads-utah"
+        }
+      ],
+      "coloring": [
+        {
+          "file": "depot-stop-4-coloring.png",
+          "title": "Stop 4: The Model Train",
+          "level": "For littles (about ages 3 to 6)"
+        },
+        {
+          "file": "depot-stop-4-coloring-big.png",
+          "title": "The Giant Snowplow",
+          "level": "For bigger kids (about 7 and up)"
+        }
+      ],
+      "wordSearch": [
+        "TRESTLE",
+        "SNOWPLOW",
+        "MUSEUM",
+        "ENGINE",
+        "TRACKS",
+        "CABOOSE",
+        "DIESEL",
+        "OGDEN",
+        "STATION",
+        "MODEL"
+      ],
+      "next": {
+        "name": "Salt Lake City",
+        "line": "Down the 1870 track to meet Seraph Young, the teacher who made voting history",
+        "miles": 31,
+        "when": "The story comes Feb. 1.",
+        "id": "salt-lake-city",
+        "lat": 40.7774,
+        "lon": -111.8882
+      }
     }
-   ],
-   "draw": "Draw the workers on the 10-mile day: someone carrying a rail, someone hammering a spike, and the sun going down.",
-   "find": "Go outside and count your steps for one minute. The 10-mile day was about 21,000 steps for a grown-up! Or visit Golden Spike National Historical Park with a grown-up and see Jupiter and No. 119.",
-   "word": {
-    "w": "Tie",
-    "def": "A railroad tie is the wooden board that goes across the ground under the rails. The rails are spiked to the ties. Can you find something at home made of wood boards?"
-   },
-   "math": "The workers laid 10 miles in one day. How many miles would they lay in 3 days at that speed?",
-   "sources": [
-    {
-     "title": "Chinese Labor and the Iron Road, National Park Service",
-     "url": "https://www.nps.gov/gosp/learn/historyculture/chinese-labor-and-the-iron-road.htm",
-     "used": "50 Chinese workers hired first; about 10,000 Chinese laborers; over one thousand likely died; June 24, 1867 strike between Cisco and Truckee, California, the largest organized labor strike in the U.S. at the time; April 28, 1869: eight Irish track layers, at least 400 Chinese laborers, 10 miles and 56 feet, Central Pacific beat Union Pacific by almost 2 miles; May 10, 1869: eight Chinese men set the final rail, polished laurel wood tie"
+  ],
+  "suggestForm": "",
+  "prizeForm": "",
+  "ticketBook": {
+    "bonusColoring": {
+      "file": "depot-bonus-1-coloring.png",
+      "title": "Nose to nose, May 10, 1869"
     },
-    {
-     "title": "Golden Spike National Historical Park",
-     "url": "https://en.wikipedia.org/wiki/Golden_Spike_National_Historical_Park",
-     "used": "Promontory Summit north of the Great Salt Lake; working copies of Jupiter and No. 119 arrived in 1979 for the 110th anniversary; national historical park since 2019"
-    }
-   ],
-   "learn": [
-    {
-     "title": "Golden Spike for Kids",
-     "by": "National Park Service",
-     "url": "https://www.nps.gov/gosp/learn/kidsyouth/index.htm"
-    },
-    {
-     "title": "Chinese Labor and the Iron Road",
-     "by": "National Park Service",
-     "url": "https://www.nps.gov/gosp/learn/historyculture/chinese-labor-and-the-iron-road.htm"
-    },
-    {
-     "title": "Be a Virtual Junior Ranger at Golden Spike",
-     "by": "National Park Service",
-     "url": "https://www.nps.gov/gosp/learn/kidsyouth/be-a-virtual-junior-ranger.htm"
-    }
-   ],
-   "coloring": [
-    {
-     "file": "depot-stop-2-coloring.png",
-     "title": "Stop 2: Golden Spike",
-     "level": "For littles (about ages 3 to 6)"
-    },
-    {
-     "file": "depot-stop-2-coloring-big.png",
-     "title": "The 10-Mile Day",
-     "level": "For bigger kids (about 7 and up)"
-    }
-   ],
-   "wordSearch": [
-    "PROMONTORY",
-    "SPIKE",
-    "JUPITER",
-    "LAUREL",
-    "RAILS",
-    "TIES",
-    "WORKERS",
-    "RECORD",
-    "TELEGRAPH",
-    "SUMMIT"
-   ],
-   "next": {
-    "name": "Dinosaur Park",
-    "line": "Timmy the Tyrannosaurus takes us to meet more than 100 dinosaurs",
-    "miles": 42,
-    "when": "The story comes next week.",
-    "id": "dinosaur-park",
-    "lat": 41.2298,
-    "lon": -111.9262
-   }
+    "secretFact": "Secret caboose fact: Ogden's 1924 Union Station was designed by John and Donald Parkinson in a style called Spanish Colonial Revival. It was built in 1924 on the foundation of the station that burned.",
+    "secretSource": "https://www.intermountainhistories.org/items/show/239"
   },
-  {
-   "n": 3,
-   "place": "Ogden",
-   "title": "Dinos in the Snow",
-   "posted": "2026-12-01",
-   "lat": 41.2298,
-   "lon": -111.9262,
-   "milesThisTrip": 42,
-   "roadMiles": 0,
-   "story": [
-    "All aboard! Our train rolled about 42 miles back from Promontory Summit to Ogden, to Timmy the Tyrannosaurus's favorite place in the whole world: the George S. Eccles Dinosaur Park, along the Ogden River Parkway.",
-    "Timmy could hardly sit still. The park opened in April 1993, and today it has more than 100 exhibits on 8.5 acres. The dinosaur sculptures are full size, and they are based on real fossils and skeletons. Some of them even move and roar, thanks to robots and speakers hidden inside!",
-    "Inside the park's museum are real dinosaur fossils. There is also a paleontology lab, where you can watch people carefully clean fossils out of rock. One of the park's leaders says paleontology changes every day, because people keep finding new things.",
-    "Utah is a great place for dinosaurs. Long ago, dinosaurs lived all over Utah. In 1988, Utah picked the Allosaurus as its state fossil. In 2018, Utah picked the Utahraptor as its state dinosaur. Here's the best part: the Utahraptor idea came from a 10-year-old boy named Kenyon Roberts, who asked a state senator to help. Kids can make a difference!",
-    "In December, the park has a special event called Dinos in the Snow, on four evenings: December 11, 12, 18 and 19. Families can make ornaments and hear stories with hot chocolate.",
-    "Then our friend Ben La Moose had an idea. 'Want to see Santa?' Ben, Timmy and the whole train crew rode about 2 miles across town to Christmas Village on Washington Boulevard in Ogden. The lights come on at 5 o'clock every evening, and it's free to visit through New Year's Day.",
-    "Santa was there, too! Santa visits Christmas Village until December 23. Timmy told Santa he wished for a new dinosaur book. Ben wished for snow, lots of snow. Next month, our train heads back where we started: Union Station. This time, we're going inside to explore! All aboard!"
-   ],
-   "quiz": [
-    {
-     "q": "The dinosaur sculptures at Dinosaur Park are full size.",
-     "a": true,
-     "why": "They are full-sized, and they are based on real fossils and skeletons."
-    },
-    {
-     "q": "Utah's state dinosaur is the Tyrannosaurus.",
-     "a": false,
-     "why": "Utah's state dinosaur is the Utahraptor (2018). The state fossil is the Allosaurus (1988)."
-    },
-    {
-     "q": "A 10-year-old helped Utah pick its state dinosaur.",
-     "a": true,
-     "why": "Kenyon Roberts, age 10, asked a senator to sponsor the Utahraptor bill. It passed in 2018."
-    }
-   ],
-   "draw": "Draw your own dinosaur in the snow. Give it a scarf, a hat and a name! Is it a meat eater or a plant eater?",
-   "find": "Look for a rock with lines or tiny shapes in it. That's how fossils can hide! Or, with a grown-up, visit Dinosaur Park (1544 Park Blvd., Ogden) or Christmas Village (2549 Washington Blvd., Ogden). Dinos in the Snow needs an event ticket from dinosaurpark.org.",
-   "word": {
-    "w": "Paleontologist",
-    "def": "A paleontologist (PAY-lee-on-TOL-oh-jist) is a scientist who studies fossils to learn about plants and animals that lived long ago. Can you say it three times fast?"
-   },
-   "math": "Dinos in the Snow runs from 5 to 8 p.m. That's 3 hours a night. It happens on 4 nights. How many hours is that in all?",
-   "sources": [
-    {
-     "title": "George S. Eccles Dinosaur Park",
-     "url": "https://dinosaurpark.org/",
-     "used": "1544 Park Blvd, Ogden; 8.5-acre sculpture park; Stewart Museum of Paleontology and paleontology lab; Dinos in the Snow Dec 11, 12, 18 and 19, 2026, 5–8 PM, event ticket required"
-    },
-    {
-     "title": "Dinos in the Snow 2026 (Dinosaur Park sponsorship page)",
-     "url": "https://dinosaurpark.org/sponsorships",
-     "used": "ornament making, storytelling with hot chocolate; park closed Dec 20 – Jan 4, reopens Jan 5"
-    },
-    {
-     "title": "Ogden's George S. Eccles Dinosaur Park, Visit Utah",
-     "url": "https://www.visitutah.com/articles/ogden-eccles-dinosaur-park",
-     "used": "opened April 1993; more than 100 exhibits; full-sized replicas based on real fossils and skeletons; some move through robotics and sound; real fossils and fossil lab; park director quote that paleontology changes every day; Ogden River Parkway"
-    },
-    {
-     "title": "State Fossil: Allosaurus, Utah State Library",
-     "url": "https://onlinelibrary.utah.gov/state-symbol/fossil/",
-     "used": "Allosaurus designated state fossil in 1988"
-    },
-    {
-     "title": "State Dinosaur: Utahraptor, Utah State Library",
-     "url": "https://onlinelibrary.utah.gov/state-symbol/dinosaur/",
-     "used": "Utahraptor named state dinosaur in 2018 (S.B. 43); 10-year-old Kenyon Roberts convinced Sen. Curtis Bramble to sponsor it"
-    },
-    {
-     "title": "Christmas Village, Ogden City",
-     "url": "https://bids.ogdencity.com/452",
-     "used": "2549 Washington Blvd; free; open Nov 28, 2026 through Jan 1, 2027; lights on at 5 PM; Santa Nov 28 – Dec 23"
-    }
-   ],
-   "learn": [
-    {
-     "title": "Educator Resources",
-     "by": "George S. Eccles Dinosaur Park",
-     "url": "https://dinosaurpark.org/educator-resources/"
-    },
-    {
-     "title": "Utah's State Dinosaur: Utahraptor",
-     "by": "Utah State Library",
-     "url": "https://onlinelibrary.utah.gov/state-symbol/dinosaur/"
-    },
-    {
-     "title": "The State Fossil of Utah: Allosaurus",
-     "by": "Natural History Museum of Utah",
-     "url": "https://nhmu.utah.edu/allosaurus"
-    }
-   ],
-   "coloring": [
-    {
-     "file": "depot-stop-3-coloring.png",
-     "title": "Stop 3: Dinos in the Snow",
-     "level": "For littles (about ages 3 to 6)"
-    },
-    {
-     "file": "depot-stop-3-coloring-big.png",
-     "title": "Timmy's Favorite Place",
-     "level": "For bigger kids (about 7 and up)"
-    }
-   ],
-   "wordSearch": [
-    "DINOSAUR",
-    "FOSSIL",
-    "ALLOSAURUS",
-    "UTAHRAPTOR",
-    "SCULPTURE",
-    "MUSEUM",
-    "SNOW",
-    "SANTA",
-    "VILLAGE",
-    "LIGHTS"
-   ],
-   "next": {
+  "voteOld": {
+    "id": "stop-2",
+    "options": [
+      {
+        "id": "golden-spike",
+        "name": "Golden Spike",
+        "line": "See where the two railroads met in 1869",
+        "lat": 41.6185,
+        "lon": -112.5517,
+        "miles": 40
+      },
+      {
+        "id": "antelope-island",
+        "name": "Antelope Island",
+        "line": "An island in the Great Salt Lake",
+        "lat": 41.0436,
+        "lon": -112.2533,
+        "miles": 19
+      },
+      {
+        "id": "bear-lake",
+        "name": "Bear Lake",
+        "line": "A big lake on the Utah–Idaho line",
+        "lat": 41.9466,
+        "lon": -111.3936,
+        "miles": 59
+      }
+    ]
+  },
+  "nextStop": {
     "name": "Union Station",
     "line": "Back home to Ogden's 1924 station, this time to explore the museums inside",
     "miles": 3,
@@ -338,55 +523,124 @@
     "id": "union-station",
     "lat": 41.2206,
     "lon": -111.9806
-   }
-  }
- ],
- "suggestForm": "",
- "prizeForm": "",
- "ticketBook": {
-  "bonusColoring": {
-   "file": "depot-bonus-1-coloring.png",
-   "title": "Nose to nose, May 10, 1869"
   },
-  "secretFact": "Secret caboose fact: Ogden's 1924 Union Station was designed by John and Donald Parkinson in a style called Spanish Colonial Revival. It was built in 1924 on the foundation of the station that burned.",
-  "secretSource": "https://www.intermountainhistories.org/items/show/239"
- },
- "voteOld": {
-  "id": "stop-2",
-  "options": [
-   {
-    "id": "golden-spike",
-    "name": "Golden Spike",
-    "line": "See where the two railroads met in 1869",
-    "lat": 41.6185,
-    "lon": -112.5517,
-    "miles": 40
-   },
-   {
-    "id": "antelope-island",
-    "name": "Antelope Island",
-    "line": "An island in the Great Salt Lake",
-    "lat": 41.0436,
-    "lon": -112.2533,
-    "miles": 19
-   },
-   {
-    "id": "bear-lake",
-    "name": "Bear Lake",
-    "line": "A big lake on the Utah–Idaho line",
-    "lat": 41.9466,
-    "lon": -111.3936,
-    "miles": 59
-   }
-  ]
- },
- "nextStop": {
-  "name": "Union Station",
-  "line": "Back home to Ogden's 1924 station, this time to explore the museums inside",
-  "miles": 3,
-  "when": "The story comes Jan. 1.",
-  "id": "union-station",
-  "lat": 41.2206,
-  "lon": -111.9806
- }
+  "route": {
+    "note": "The spring route. Shows on the map once stop 4 is out. 'via' = points along the real track (lat, lon). As each story is added to stops, copy its via over and it drops off this list by date.",
+    "title": "Where we're headed this spring",
+    "fromStop": 4,
+    "legs": [
+      {
+        "month": "2027-02",
+        "label": "February",
+        "place": "Salt Lake City",
+        "story": "The Teacher Who Voted First",
+        "line": "Seraph Young cast her vote here on Feb. 14, 1870.",
+        "track": "Track finished from Ogden in January 1870",
+        "miles": 31,
+        "lat": 40.7774,
+        "lon": -111.8882,
+        "via": [
+          [
+            41.06,
+            -111.97
+          ],
+          [
+            40.9,
+            -111.89
+          ]
+        ]
+      },
+      {
+        "month": "2027-03",
+        "label": "March",
+        "place": "Provo",
+        "story": "The Farm Boy Who Dreamed Up TV",
+        "line": "Philo Farnsworth got his big idea at 14, then went to school here.",
+        "track": "Track reached Provo in 1873",
+        "miles": 40,
+        "lat": 40.2266,
+        "lon": -111.6637,
+        "via": [
+          [
+            40.52,
+            -111.89
+          ],
+          [
+            40.45,
+            -111.91
+          ],
+          [
+            40.38,
+            -111.83
+          ]
+        ]
+      },
+      {
+        "month": "2027-04",
+        "label": "April",
+        "place": "Heber City",
+        "story": "The Heber Creeper",
+        "line": "A train so slow it got a funny nickname. It still gives rides!",
+        "track": "Track came up Provo Canyon in 1899",
+        "miles": 23,
+        "lat": 40.5022,
+        "lon": -111.4245,
+        "via": [
+          [
+            40.31,
+            -111.655
+          ],
+          [
+            40.355,
+            -111.574
+          ],
+          [
+            40.43,
+            -111.49
+          ]
+        ]
+      },
+      {
+        "month": "2027-05",
+        "label": "May",
+        "place": "Helper",
+        "story": "The Town Named for a Train",
+        "line": "Extra \"helper\" engines waited here to push trains up the mountain.",
+        "track": "Back to Provo, then over Soldier Summit",
+        "miles": 64,
+        "lat": 39.6853,
+        "lon": -110.855,
+        "via": [
+          [
+            40.43,
+            -111.49
+          ],
+          [
+            40.355,
+            -111.574
+          ],
+          [
+            40.31,
+            -111.655
+          ],
+          [
+            40.2266,
+            -111.6637
+          ],
+          [
+            40.11,
+            -111.62
+          ],
+          [
+            39.99,
+            -111.5
+          ],
+          [
+            39.93,
+            -111.08
+          ]
+        ]
+      }
+    ]
+  }
 }
