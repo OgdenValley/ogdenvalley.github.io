@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-28T22:30:39.826Z",
+ "updated": "2026-12-28T23:17:33.816Z",
  "items": [
+  {
+   "t": 1798499853816,
+   "src": "Utah Air Quality",
+   "text": "Weber County forecast: Monday good · Tuesday good · Wednesday good",
+   "kind": "air",
+   "link": "https://air.utah.gov/forecast.php?id=hv"
+  },
   {
    "t": 1798474650727,
    "src": "Utah Air Quality",
@@ -75,6 +82,6 @@
    "US-89 @ MP 406 Weber River": 0
   },
   "nws": {},
-  "air": "December 28, 2026 8:28 AM|Good/Unrestricted,Good/Unrestricted,Good/Unrestricted"
+  "air": "December 28, 2026 3:32 PM|Good/Unrestricted,Good/Unrestricted,Good/Unrestricted"
  }
 }

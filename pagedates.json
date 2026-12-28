@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:17:44.963Z",
+ "updated": "2026-12-28T23:17:47.360Z",
  "pages": {
   "404.html": {
    "posted": "2026-10-06",
@@ -63,8 +63,8 @@
   },
   "fun.html": {
    "posted": "2026-10-07",
-   "updated": "2026-10-30",
-   "hash": "daad00c8cc6a"
+   "updated": "2026-12-28",
+   "hash": "29660149e4fb"
   },
   "garden.html": {
    "posted": "2026-10-07",
@@ -93,8 +93,8 @@
   },
   "kids.html": {
    "posted": "2026-10-11",
-   "updated": "2026-10-27",
-   "hash": "e916db39db51"
+   "updated": "2026-12-28",
+   "hash": "f442ca6b9ad5"
   },
   "know-how-feature.html": {
    "posted": "2026-10-08",
@@ -405,6 +405,11 @@
    "posted": "2026-12-24",
    "updated": "2026-12-24",
    "hash": "37834966db40"
+  },
+  "where-moose-2026-12-christmas-village.html": {
+   "posted": "2026-12-28",
+   "updated": "2026-12-28",
+   "hash": "c1020008121e"
   }
  }
 }
