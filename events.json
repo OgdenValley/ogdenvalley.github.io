@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:17:19.812Z",
+ "updated": "2026-12-29T02:17:23.055Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -2466,6 +2466,16 @@
      "loc": "Z's Sweets, 3920 Washington Blvd., Ogden",
      "allDay": false,
      "desc": "Free shows, all ages. Every Thursday, Friday and Saturday.",
+     "url": "",
+     "src": "Weekly regular"
+    },
+    {
+     "s": 1803693600000,
+     "e": 1803700800000,
+     "t": "Friday Night Jazz",
+     "loc": "Two Bit Bistro, 2510 Washington Blvd., Ogden",
+     "allDay": false,
+     "desc": "Free show, all ages. Every Friday.",
      "url": "",
      "src": "Weekly regular"
     },
