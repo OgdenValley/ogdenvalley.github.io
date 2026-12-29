@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:35:26.319Z",
+ "updated": "2026-12-29T21:45:26.100Z",
  "items": [
   {
    "t": 1798569326318,
@@ -45,9 +45,6 @@
   },
   "al": {},
   "cond": {
-   "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (NB)#444": "Dry · None",
-   "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB)#457": "Dry · None",
-   "US-89 (I-84 Uintah Junction to WB/BE County Line) (NB)#459": "Dry · None",
    "US-89 (SR-193 Layton to I-84 Uintah Junction) (SB)#464": "Dry · None",
    "I-84 (I-15 Riverdale to US-89 Uintah Junction) (EB)#492": "Dry · None",
    "US-89 (I-84 Uintah Junction to WB/BE County Line) (SB)#499": "Dry · None",
@@ -66,7 +63,10 @@
    "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (SB)#677": "Dry · None",
    "SR-226 (SR-167 Trappers Loop to Snowbasin) (EB)#687": "Dry · None",
    "SR-39 (SR-203 Harrison Blvd to SR-167 Trappers Loop) (WB)#691": "Dry · None",
-   "SR-226 (SR-167 Trappers Loop to Snowbasin) (WB)#696": "Dry · None"
+   "SR-226 (SR-167 Trappers Loop to Snowbasin) (WB)#696": "Dry · None",
+   "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (NB)#444": "Dry · None",
+   "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB)#457": "Dry · None",
+   "US-89 (I-84 Uintah Junction to WB/BE County Line) (NB)#459": "Dry · None"
   },
   "pass": {},
   "ice": {
