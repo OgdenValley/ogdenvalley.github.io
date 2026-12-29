@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T14:17:31.073Z",
+ "updated": "2026-12-29T15:17:30.709Z",
  "place": "Weber County (monitor in Harrisville)",
  "source": "Utah Division of Air Quality",
  "link": "https://air.utah.gov/forecast.php?id=hv",
  "now": {
-  "when": "12/29/2026 05:00:00",
-  "pm25": 7.2,
+  "when": "12/29/2026 06:00:00",
+  "pm25": 7.3,
   "ozone": 0.004,
   "level": 0,
   "name": "Good",
