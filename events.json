@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:17:18.989Z",
+ "updated": "2026-12-29T21:17:21.670Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -2467,6 +2467,16 @@
      "loc": "Two Bit Bistro, 2510 Washington Blvd., Ogden",
      "allDay": false,
      "desc": "Free show, all ages. Every Friday.",
+     "url": "",
+     "src": "Weekly regular"
+    },
+    {
+     "s": 1803762000000,
+     "e": 1803769200000,
+     "t": "Craft n Cry",
+     "loc": "Kaffe Mercantile, 1221 26th St., Ogden",
+     "allDay": false,
+     "desc": "Bring a craft project and chat with other creatives. Free, every Saturday.",
      "url": "",
      "src": "Weekly regular"
     },
