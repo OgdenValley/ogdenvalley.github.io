@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:10:20.549Z",
+ "updated": "2026-12-29T23:20:27.230Z",
  "place": "Eden, Liberty and Huntsville area",
  "days": [
   {
@@ -12,7 +12,7 @@
    "short": "Sunny",
    "both": "Sunny / Chance Light Snow",
    "snow": true,
-   "wind": "7 mph"
+   "wind": "3 to 7 mph"
   },
   {
    "date": "2026-12-30",
@@ -87,7 +87,7 @@
    "wind": "2 mph"
   }
  ],
- "today": "This Afternoon: Sunny. High near 41, with temperatures falling to around 36 in the afternoon. Southeast wind around 7 mph.",
+ "today": "This Afternoon: Sunny. High near 41, with temperatures falling to around 36 in the afternoon. East southeast wind 3 to 7 mph.",
  "valleySnowDays": [
   "Tue",
   "Wed",
