@@ -1,8 +1,17 @@
 {
- "updated": "2026-12-29T15:10:39.280Z",
+ "updated": "2026-12-29T17:05:39.564Z",
  "weather": [],
  "fires": [],
- "city": [],
+ "city": [
+  {
+   "title": "Hislop Dr from 11th St to Maxfield Dr",
+   "link": "https://www.ogdencity.gov/AlertCenter.aspx?AID=2121",
+   "date": 1798563903000,
+   "text": "Emergency Water Shutdown",
+   "source": "Ogden City Alerts",
+   "sourceLink": "https://www.ogdencity.gov/AlertCenter.aspx"
+  }
+ ],
  "status": {
   "weather": "ok",
   "fires": "ok",
