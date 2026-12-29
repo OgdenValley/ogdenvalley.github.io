@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:25:23.748Z",
+ "updated": "2026-12-29T21:30:34.768Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1798579475000,
+   "updated": 1798579715000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1798579475000,
+   "updated": 1798579715000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1798579475000,
+   "updated": 1798579715000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -271,13 +271,13 @@
   },
   {
    "name": "I-84 @ Weber Canyon",
-   "air": 43.92,
-   "surface": 39.6,
+   "air": 44.64,
+   "surface": 39.4,
    "status": "Dry",
-   "gust": 21.26,
+   "gust": 23.45,
    "lat": 41.1379,
    "lng": -111.8868,
-   "updated": 1798578600000,
+   "updated": 1798579200000,
    "ice": false
   },
   {
@@ -304,13 +304,13 @@
   },
   {
    "name": "SR-167 @ Trappers Loop",
-   "air": 41.73,
+   "air": 41.55,
    "surface": 43,
    "status": "Dry",
-   "gust": 22.14,
+   "gust": 21.48,
    "lat": 41.2058,
    "lng": -111.8166,
-   "updated": 1798578600000,
+   "updated": 1798579200000,
    "ice": false
   },
   {
@@ -365,7 +365,7 @@
    "elev": 5315,
    "surface": 42.8,
    "status": "Dry",
-   "air": 38.7,
+   "air": 38.93,
    "closures": [],
    "seasonal": ""
   },
@@ -373,9 +373,9 @@
    "name": "I-84 Whites Valley",
    "road": "I-84 Blue Creek Summit to Tremonton",
    "elev": 5295,
-   "surface": 45.9,
+   "surface": 45.7,
    "status": "Dry",
-   "air": 39.7,
+   "air": 39.72,
    "closures": [],
    "seasonal": ""
   },
@@ -415,7 +415,7 @@
    "elev": 6600,
    "surface": 43,
    "status": "Dry",
-   "air": 41.73,
+   "air": 41.55,
    "closures": [],
    "seasonal": ""
   },
@@ -425,7 +425,7 @@
    "elev": 6050,
    "surface": 43,
    "status": "Dry",
-   "air": 41.73,
+   "air": 41.55,
    "closures": [],
    "seasonal": ""
   }
