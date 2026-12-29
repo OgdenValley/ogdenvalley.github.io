@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:17:28.809Z",
+ "updated": "2026-12-29T08:41:54.399Z",
  "meetings": [
   {
    "body": "Weber County Commission",
@@ -119,12 +119,12 @@
    "name": "Ben Lomond Peak",
    "elev": 7690,
    "depth": {
-    "value": 24,
-    "date": "2026-12-27"
+    "value": 23,
+    "date": "2026-12-28"
    },
    "water": {
-    "value": 7.3,
-    "date": "2026-12-27"
+    "value": 7.4,
+    "date": "2026-12-28"
    },
    "link": "https://wcc.sc.egov.usda.gov/nwcc/site?sitenum=332",
    "source": "USDA NRCS SNOTEL"
@@ -134,11 +134,11 @@
    "elev": 5970,
    "depth": {
     "value": 16,
-    "date": "2026-12-27"
+    "date": "2026-12-28"
    },
    "water": {
-    "value": 4.3,
-    "date": "2026-12-27"
+    "value": 4.2,
+    "date": "2026-12-28"
    },
    "link": "https://wcc.sc.egov.usda.gov/nwcc/site?sitenum=333",
    "source": "USDA NRCS SNOTEL"
@@ -147,12 +147,12 @@
    "name": "Monte Cristo",
    "elev": 8930,
    "depth": {
-    "value": 33,
-    "date": "2026-12-27"
+    "value": 32,
+    "date": "2026-12-28"
    },
    "water": {
-    "value": 8.1,
-    "date": "2026-12-27"
+    "value": 8.2,
+    "date": "2026-12-28"
    },
    "link": "https://wcc.sc.egov.usda.gov/nwcc/site?sitenum=634",
    "source": "USDA NRCS SNOTEL"
@@ -172,6 +172,6 @@
   "Weber County Commission": "ok",
   "Huntsville Town website": "failed",
   "snow": "ok",
-  "pineview": "failed"
+  "pineview": "ok"
  }
 }
