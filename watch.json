@@ -1,9 +1,16 @@
 {
- "updated": "2026-12-29T16:40:25.849Z",
- "needed": false,
- "since": null,
+ "updated": "2026-12-29T18:35:23.265Z",
+ "needed": true,
+ "since": "2026-12-29T18:35:23.265Z",
  "lastPosted": "2026-12-29T16:23:00.000Z",
  "reasons": [
+  {
+   "kind": "nws",
+   "key": "nws:Winter Weather Advisory:2026-12-30T20:00:00-07:00",
+   "text": "National Weather Service Winter Weather Advisory for Weber County, until 5:00 a.m. Jan. 1.",
+   "firstSeen": "2026-12-29T18:35:23.265Z",
+   "covered": false
+  },
   {
    "kind": "snow",
    "key": "snow:2026-12-29,2026-12-30,2026-12-31,2027-01-01,2027-01-02,2027-01-03,2027-01-04",
@@ -21,8 +28,8 @@
  ],
  "forecastIssued": "2026-12-29T06:31:24+00:00",
  "draft": {
-  "made": "2026-12-29T13:35:25.537Z",
-  "why": "New reason for a briefing: Snow is in the Valley forecast for Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday, Monday.",
+  "made": "2026-12-29T18:35:23.265Z",
+  "why": "New reason for a briefing: National Weather Service Winter Weather Advisory for Weber County, until 5:00 a.m. Jan. 1.",
   "image": "weather-draft.png",
   "forecastIssued": "2026-12-29T06:31:24+00:00"
  }
