@@ -1,18 +1,9 @@
 {
- "updated": "2026-12-29T02:17:23.055Z",
+ "updated": "2026-12-29T03:17:22.028Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
    "events": [
-    {
-     "s": 1798408800000,
-     "e": 1798426800000,
-     "t": "Night Skiing at Nordic Valley",
-     "loc": "Nordic Valley, 3567 Nordic Valley Way, Eden, UT 84310",
-     "allDay": false,
-     "desc": "Night skiing is back on the Bridger lift, 3 to 8 PM nightly Dec. 26 through Jan. 2, then Fridays and Saturdays. Conditions permitting, so check before you go: https://www.nordicvalley.ski",
-     "url": "https://www.nordicvalley.ski"
-    },
     {
      "s": 1798495200000,
      "e": 1798513200000,
