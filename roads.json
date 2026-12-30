@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:05:23.436Z",
+ "updated": "2026-12-30T14:10:22.503Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1798639416000,
+   "updated": 1798639775000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1798639416000,
+   "updated": 1798639775000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1798639416000,
+   "updated": 1798639775000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -253,10 +253,16 @@
    "updated": 1798638338000
   },
   {
-   "bearing": "339",
-   "lat": 41.224745,
-   "lng": -111.788867,
-   "updated": 1798639193000
+   "bearing": "11",
+   "lat": 41.249853,
+   "lng": -111.761235,
+   "updated": 1798639464000
+  },
+  {
+   "bearing": "95",
+   "lat": 41.34936,
+   "lng": -111.817901,
+   "updated": 1798639467000
   }
  ],
  "stations": [
@@ -284,13 +290,13 @@
   },
   {
    "name": "I-84 @ Weber Canyon",
-   "air": 35.88,
-   "surface": 39.2,
+   "air": 35.39,
+   "surface": 39.4,
    "status": "Dry",
-   "gust": 7.89,
+   "gust": 6.58,
    "lat": 41.1379,
    "lng": -111.8868,
-   "updated": 1798638600000,
+   "updated": 1798639200000,
    "ice": false
   },
   {
@@ -317,13 +323,13 @@
   },
   {
    "name": "SR-167 @ Trappers Loop",
-   "air": 33.27,
-   "surface": 32,
+   "air": 33.38,
+   "surface": 31.6,
    "status": "Damp",
-   "gust": 4.16,
+   "gust": 1.75,
    "lat": 41.2058,
    "lng": -111.8166,
-   "updated": 1798638600000,
+   "updated": 1798639200000,
    "ice": true
   },
   {
@@ -378,7 +384,7 @@
    "elev": 5315,
    "surface": 32.9,
    "status": "Damp",
-   "air": 35.41,
+   "air": 36.23,
    "closures": [],
    "seasonal": ""
   },
@@ -386,9 +392,9 @@
    "name": "I-84 Whites Valley",
    "road": "I-84 Blue Creek Summit to Tremonton",
    "elev": 5295,
-   "surface": 34.9,
+   "surface": 35.2,
    "status": "Dry",
-   "air": 38.09,
+   "air": 38.68,
    "closures": [],
    "seasonal": ""
   },
@@ -426,9 +432,9 @@
    "name": "SR-226 Snowbasin",
    "road": "SR-226 to Snowbasin",
    "elev": 6600,
-   "surface": 32,
+   "surface": 31.6,
    "status": "Damp",
-   "air": 33.27,
+   "air": 33.38,
    "closures": [],
    "seasonal": ""
   },
@@ -436,9 +442,9 @@
    "name": "SR-167 Trappers Loop Summit",
    "road": "SR-167 Trappers Loop I-84 to Huntsville",
    "elev": 6050,
-   "surface": 32,
+   "surface": 31.6,
    "status": "Damp",
-   "air": 33.27,
+   "air": 33.38,
    "closures": [],
    "seasonal": ""
   }
