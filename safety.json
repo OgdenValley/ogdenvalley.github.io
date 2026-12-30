@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:30:22.795Z",
+ "updated": "2026-12-30T20:45:19.665Z",
  "weather": [
   {
    "event": "Winter Weather Advisory",
@@ -15,7 +15,16 @@
   }
  ],
  "fires": [],
- "city": [],
+ "city": [
+  {
+   "title": "North end of the City, from Monroe Blvd to Mountains on the East, and from 12th St to the North Boundary of the City",
+   "link": "https://www.ogdencity.gov/AlertCenter.aspx?AID=2122",
+   "date": 1798663261000,
+   "text": "Emergency Water Shutdown",
+   "source": "Ogden City Alerts",
+   "sourceLink": "https://www.ogdencity.gov/AlertCenter.aspx"
+  }
+ ],
  "status": {
   "weather": "ok",
   "fires": "ok",
