@@ -3,8 +3,18 @@
   "items": [
     {
       "type": "update",
-      "date": "2026-12-29T12:46:00-07:00",
+      "date": "2026-12-30T09:05:00-07:00",
       "ends": "2027-01-01T09:00:00-07:00",
+      "title": "Ben's Weather Desk: 6 to 12 inches for the mountains, 8 PM tonight to 5 AM Friday",
+      "summary": "The National Weather Service raised its mountain forecast to 6 to 12 inches. The Winter Weather Advisory covers the mountains around the Valley from 8 p.m. Wednesday, Dec. 30 to 5 a.m. Friday, Jan. 1, with the heaviest snow Thursday afternoon and evening. Huntsville itself isn't under the advisory. In Huntsville: rain likely tonight (70%), low around 32; rain and snow Thursday, high near 40, with less than half an inch; around an inch of snow Thursday night. New Year's Day: a chance of rain and snow, high near 42. Slow down and give the plows room.",
+      "image": "ove-ben-weather-desk-2026-12-30.png",
+      "alt": "Ben's Weather Desk for Ogden Valley, Wed. Dec. 30. Ben the moose driving a snowplow. Winter Weather Advisory for the mountains, 8 PM tonight to 5 AM Friday, New Year's Day. 6 to 12 inches in the mountains, heaviest Thursday afternoon and evening. Huntsville: chance of rain today, high near 43; rain likely tonight, low 32; Thursday rain and snow, high 40, about 1 inch Thursday night; Friday chance of rain and snow, high 42; Saturday snow, maybe mixed with rain, high 39. National Weather Service.",
+      "source": "National Weather Service Salt Lake City, Winter Weather Advisory issued 10:39 p.m. and Huntsville forecast issued 11:31 p.m. Dec. 29, 2026"
+    },
+    {
+      "type": "update",
+      "date": "2026-12-29T12:46:00-07:00",
+      "ends": "2026-12-30T09:05:00-07:00",
       "title": "Ben's Weather Desk: Winter Weather Advisory, 8 PM Wednesday to 5 AM Friday",
       "summary": "The National Weather Service has a Winter Weather Advisory for the Wasatch Mountains from 8 p.m. Wednesday, Dec. 30 to 5 a.m. Friday, Jan. 1. The mountains could get 5 to 10 inches, with the heaviest snow Thursday afternoon and evening. In Huntsville, rain and snow Wednesday night (100%) and Thursday (high near 40), with under 1 inch at a time. Friday: a chance of rain and snow early, then mostly cloudy, high near 43. Saturday looks wet too, with rain and snow and a high near 41. Slow down and give the plows room.",
       "image": "ove-ben-weather-desk-2026-12-29-advisory.png",
