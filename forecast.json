@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:15:22.346Z",
+ "updated": "2026-12-30T21:17:22.007Z",
  "place": "Eden, Liberty and Huntsville area",
  "days": [
   {
@@ -12,7 +12,7 @@
    "short": "Slight Chance Light Rain",
    "both": "Slight Chance Light Rain / Rain And Snow Likely",
    "snow": true,
-   "wind": "8 to 14 mph"
+   "wind": "14 mph"
   },
   {
    "date": "2026-12-31",
@@ -87,7 +87,7 @@
    "wind": "1 mph"
   }
  ],
- "today": "This Afternoon: A slight chance of rain after 5pm. Mostly cloudy, with a high near 43. Southeast wind 8 to 14 mph. Chance of precipitation is 20%.",
+ "today": "This Afternoon: A slight chance of rain after 5pm. Mostly cloudy, with a high near 43. Southeast wind around 14 mph. Chance of precipitation is 20%.",
  "valleySnowDays": [
   "Wed",
   "Thu",
