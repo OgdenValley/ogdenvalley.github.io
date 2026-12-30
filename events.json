@@ -1,18 +1,9 @@
 {
- "updated": "2026-12-30T02:17:25.914Z",
+ "updated": "2026-12-30T03:17:19.809Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
    "events": [
-    {
-     "s": 1798495200000,
-     "e": 1798513200000,
-     "t": "Night Skiing at Nordic Valley",
-     "loc": "Nordic Valley, 3567 Nordic Valley Way, Eden, UT 84310",
-     "allDay": false,
-     "desc": "Night skiing is back on the Bridger lift, 3 to 8 PM nightly Dec. 26 through Jan. 2, then Fridays and Saturdays. Conditions permitting, so check before you go: https://www.nordicvalley.ski",
-     "url": "https://www.nordicvalley.ski"
-    },
     {
      "s": 1798581600000,
      "e": 1798599600000,
@@ -55,7 +46,7 @@
      "t": "New Year's Eve Torchlight Parade at Powder Mountain",
      "loc": "Sundown Base Area, Powder Mountain, Eden, UT 84310",
      "allDay": false,
-     "desc": "Night skiing starts at 4 PM. A kid-friendly LED torchlight parade comes first, then the main torchlight parade. Powder Mountain has not posted the parade start time yet, so check before you go. Register to take part: https://powdermountain.com/events/new-years-eve-torchlight-parade",
+     "desc": "Night skiing starts at 4 PM. A kid-friendly LED torchlight parade comes first, then the main torchlight parade. The parade begins at 6 PM, with the kids' LED parade first. To ride in it, check in 3 to 5 PM at Sundown Center. Times are approximate, so check before you go. Register to take part: https://powdermountain.com/events/new-years-eve-torchlight-parade",
      "url": "https://powdermountain.com/events/new-years-eve-torchlight-parade"
     },
     {
@@ -879,16 +870,6 @@
      "desc": "Giddy-up Jingle Horse! Create magical memories with your own Ogden Christmas Village Horse Drawn Carriage Ride. Experience the festive lights and holiday cheer from your choice of carriages. Our friendly drivers are pleased to provide warm blankets and the merriest music.\n\nRides start Nov 30 to Dec 31 for M-Th 6pm-10pm and F-S 6pm-midnight. We are closed on Sundays. Our Vis-a-Vis carriage can hold up to 4 average-sized adults and 2 lap children under the age of 2 (or some variation of this). Our Wagonette can hold up to 9 average-sized adults. We offer 3 different routes around the Ogden Chris",
      "url": "www.TheCarriageEstablishment.com",
      "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
-     "s": 1798506000000,
-     "e": 1798513200000,
-     "t": "Mystic Mondays: tarot readings",
-     "loc": "Two Bit Bistro, 2510 Washington Blvd., Ogden",
-     "allDay": false,
-     "desc": "$5 readings. Every Monday.",
-     "url": "",
-     "src": "Weekly regular"
     },
     {
      "s": 1798515000000,
