@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:17:29.942Z",
+ "updated": "2026-12-30T16:20:26.653Z",
  "items": [
   {
    "t": 1798647449941,
@@ -42,13 +42,6 @@
    "text": "Winter Weather Advisory until Fri 5:00 AM · Wasatch Mountains I-80 North; Wasatch Mountains South of I-80; Western Uinta Mountains",
    "kind": "weather",
    "link": "https://www.weather.gov/slc/"
-  },
-  {
-   "t": 1798561057964,
-   "src": "Utah Air Quality",
-   "text": "Weber County forecast: Tuesday good · Wednesday good · Thursday good",
-   "kind": "air",
-   "link": "https://air.utah.gov/forecast.php?id=hv"
   }
  ],
  "seen": {
