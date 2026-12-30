@@ -156,7 +156,7 @@ async function calendars(){
   // events Claude adds by hand from the OVE Facebook events tab (extra-events.json): {t, start, end?, loc, url, desc, into: "ov"|"weber", src}
   { let list = []; try { list = JSON.parse(fs.readFileSync("extra-events.json", "utf8")).events || []; } catch (e) { console.log("extra-events.json not read:", e.message); }
     let n = 0;
-    // weekly regulars: {t, weekly: {days: ["MO","WE"], time: "20:30", hours: 3.5, from: "YYYY-MM-DD", until?: "YYYY-MM-DD"}, loc, desc, into}
+    // weekly regulars: {t, weekly: {days: ["MO","WE"], time: "20:30", hours: 3.5, from: "YYYY-MM-DD", until?: "YYYY-MM-DD", skip?: ["YYYY-MM-DD"]}, loc, desc, into}
     // become one event per matching day in the next 60 days (Mountain time, daylight saving handled)
     const DOWS = {SU: 0, MO: 1, TU: 2, WE: 3, TH: 4, FR: 5, SA: 6}, expanded = [];
     for (const x of list) {
@@ -166,6 +166,7 @@ async function calendars(){
       for (let i = -1; i < 61; i++) {
         const d = new Date(now + i * 864e5); const local = new Date(d.toLocaleString("en-US", {timeZone: "America/Denver"}));
         if (!days.includes(local.getDay())) continue;
+        if ((w.skip || []).includes(local.getFullYear() + "-" + String(local.getMonth() + 1).padStart(2, "0") + "-" + String(local.getDate()).padStart(2, "0"))) continue; // closed that day
         const g = Date.UTC(local.getFullYear(), local.getMonth(), local.getDate(), hh, mm); const off = icsTzOff(g, "America/Denver"); const st = g - (off == null ? -6 * 36e5 : off);
         if (st < fromD || st > until) continue;
         expanded.push(Object.assign({}, x, {weekly: undefined, start: new Date(st).toISOString(), end: new Date(st + (w.hours || 2) * 36e5).toISOString()}));
@@ -465,6 +466,7 @@ async function local(){
         let t = null;
         if (d) { let h = +d[4] % 12; if ((d[6] || "").toUpperCase() === "PM") h += 12; const guess = Date.UTC(+d[1], +d[2] - 1, +d[3], h, +d[5]); t = guess - icsTzOff(guess, "America/Denver"); }
         if (!title) continue;
+        if (/\bmeeting schedule\b/i.test(title)) continue; // a yearly list of dates, not a meeting (state site dates it Jan 1)
         const link = r[1].startsWith("http") ? r[1] : "https://www.utah.gov" + r[1];
         out.meetings.push({body: b.name, title, start: t, link, source: "Utah Public Notice Website"}); n++;
       }

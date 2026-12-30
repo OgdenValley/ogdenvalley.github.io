@@ -75,6 +75,7 @@ export async function meetings({getText, writeIfChanged, oldJSON}){
     catch (e) { out.status[b.name] = "failed"; console.log("meetings", b.name, "failed:", e.message); out.meetings.push(...(old.meetings || []).filter(m => m.bodyId === b.id)); continue; }
     for (const n of list) {
       if (n.start && (n.start < now - PAST || n.start > now + AHEAD)) continue;
+      if (/\bmeeting schedule\b/i.test(n.title)) continue; // a yearly list of dates, not a meeting (state site dates it Jan 1)
       const prev = byId.get(n.id), past = n.start && n.start < now - 3 * 36e5;
       let d = prev && past && prev.read && now - prev.read < REREAD_PAST ? prev : null;
       if (!d) { try { d = {...parseNotice(await getText(n.link)), read: now}; } catch (e) { d = prev || {}; console.log("notice", n.id, "failed:", e.message); } }
