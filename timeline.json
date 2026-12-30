@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-30T16:15:30.154Z",
+ "updated": "2026-12-30T16:17:29.942Z",
  "items": [
+  {
+   "t": 1798647449941,
+   "src": "Utah Air Quality",
+   "text": "Weber County forecast: Wednesday good · Thursday good · Friday good",
+   "kind": "air",
+   "link": "https://air.utah.gov/forecast.php?id=hv"
+  },
   {
    "t": 1798646726524,
    "src": "UDOT road sensor",
@@ -91,6 +98,6 @@
   "nws": {
    "Winter Weather Advisory|2026-12-30T20:00:00-07:00|2027-01-01T05:00:00-07:00": 1
   },
-  "air": "December 29, 2026 3:32 PM|Good/Unrestricted,Good/Unrestricted,Good/Unrestricted"
+  "air": "December 30, 2026 8:26 AM|Good/Unrestricted,Good/Unrestricted,Good/Unrestricted"
  }
 }
