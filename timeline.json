@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-30T19:15:26.797Z",
+ "updated": "2026-12-30T23:17:35.863Z",
  "items": [
+  {
+   "t": 1798672655863,
+   "src": "Utah Air Quality",
+   "text": "Weber County forecast: Wednesday good · Thursday good · Friday good",
+   "kind": "air",
+   "link": "https://air.utah.gov/forecast.php?id=hv"
+  },
   {
    "t": 1798658126796,
    "src": "UDOT",
@@ -42,13 +49,6 @@
    "text": "SR-158 @ MP 11.5 Powder Mountain: pavement 26°F, damp. Watch for ice.",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798586249636,
-   "src": "Utah Air Quality",
-   "text": "Weber County forecast: Tuesday good · Wednesday good · Thursday good",
-   "kind": "air",
-   "link": "https://air.utah.gov/forecast.php?id=hv"
   }
  ],
  "seen": {
@@ -98,6 +98,6 @@
   "nws": {
    "Winter Weather Advisory|2026-12-30T20:00:00-07:00|2027-01-01T05:00:00-07:00": 1
   },
-  "air": "December 30, 2026 8:26 AM|Good/Unrestricted,Good/Unrestricted,Good/Unrestricted"
+  "air": "December 30, 2026 3:31 PM|Good/Unrestricted,Good/Unrestricted,Good/Unrestricted"
  }
 }
