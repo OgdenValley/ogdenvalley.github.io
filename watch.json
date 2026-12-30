@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:40:31.401Z",
+ "updated": "2026-12-30T06:45:26.282Z",
  "needed": false,
  "since": null,
  "lastPosted": "2026-12-29T19:46:00.000Z",
@@ -20,17 +20,17 @@
   },
   {
    "kind": "wet",
-   "key": "wet:2027-01-02",
-   "text": "Two wet days in a row: Saturday 90% and Sunday 78%.",
+   "key": "wet:2026-12-30",
+   "text": "Two wet days in a row: Wednesday 98% and Thursday 98%.",
    "firstSeen": "2026-12-27T19:15:32.543Z",
    "covered": true
   }
  ],
- "forecastIssued": "2026-12-30T06:31:30+00:00",
+ "forecastIssued": "2026-12-30T05:41:33+00:00",
  "draft": {
-  "made": "2026-12-30T06:40:31.401Z",
-  "why": "New reason for a briefing: Two wet days in a row: Saturday 90% and Sunday 78%.",
+  "made": "2026-12-30T06:45:26.282Z",
+  "why": "New reason for a briefing: Two wet days in a row: Wednesday 98% and Thursday 98%.",
   "image": "weather-draft.png",
-  "forecastIssued": "2026-12-30T06:31:30+00:00"
+  "forecastIssued": "2026-12-30T05:41:33+00:00"
  }
 }
