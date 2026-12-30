@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:55:22.535Z",
+ "updated": "2026-12-30T00:00:32.670Z",
  "place": "Eden, Liberty and Huntsville area",
  "days": [
   {
@@ -12,7 +12,7 @@
    "short": "Sunny",
    "both": "Sunny / Chance Light Snow",
    "snow": true,
-   "wind": "7 mph"
+   "wind": "3 to 7 mph"
   },
   {
    "date": "2026-12-30",
@@ -87,7 +87,7 @@
    "wind": "2 mph"
   }
  ],
- "today": "This Afternoon: Sunny. High near 41, with temperatures falling to around 36 in the afternoon. Southeast wind around 7 mph.",
+ "today": "This Afternoon: Sunny. High near 41, with temperatures falling to around 36 in the afternoon. East southeast wind 3 to 7 mph.",
  "valleySnowDays": [
   "Tue",
   "Wed",
@@ -98,7 +98,7 @@
   "Mon"
  ],
  "snowLevelFt": 3800,
- "snowInches48": 0,
+ "snowInches48": 0.2,
  "forecastIssued": "2026-12-29T18:31:32+00:00",
  "link": "https://forecast.weather.gov/MapClick.php?lat=41.3013&lon=-111.8219",
  "source": "National Weather Service Salt Lake City",
