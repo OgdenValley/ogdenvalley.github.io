@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-30T22:17:28.184Z",
+ "updated": "2026-12-30T22:26:04.892Z",
  "meetings": [
   {
    "body": "Ogden Valley City Council",
    "title": "NOTICE OF OGDEN VALLEY SPECIAL CITY COUNCIL MEETING - December 29, 2026, 6:00 p.m.",
    "start": 1798592400000,
    "link": "https://www.utah.gov/pmn/sitemap/notice/1133041.html",
-   "source": "Utah Public Notice Website"
-  },
-  {
-   "body": "Huntsville Town Council",
-   "title": "Huntsville Town Annual Meeting Schedule 2027",
-   "start": 1798786800000,
-   "link": "https://www.utah.gov/pmn/sitemap/notice/1130571.html",
    "source": "Utah Public Notice Website"
   },
   {
@@ -156,7 +149,7 @@
   "Ogden Valley Planning Commission": "ok",
   "Huntsville Town Council": "ok",
   "Weber County Commission": "ok",
-  "Huntsville Town website": "failed",
+  "Huntsville Town website": "ok",
   "snow": "ok",
   "pineview": "ok"
  }

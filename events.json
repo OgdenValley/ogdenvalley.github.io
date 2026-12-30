@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:17:25.543Z",
+ "updated": "2026-12-30T22:26:02.147Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -58,16 +58,6 @@
      "desc": "",
      "url": "https://huntsvilleutah.gov/upcoming-events",
      "src": "Huntsville Town"
-    },
-    {
-     "s": 1798833600000,
-     "e": 1798840800000,
-     "t": "New World Distillery tasting tour",
-     "loc": "New World Distillery, Eden",
-     "allDay": false,
-     "desc": "Tours at 1 and 3 p.m., $20. Every Friday, Saturday and Sunday.",
-     "url": "",
-     "src": "Weekly regular"
     },
     {
      "s": 1798840800000,
@@ -134,6 +124,16 @@
      "allDay": false,
      "desc": "Weekly hiking events that vary slightly with the seasons. Please check https://www.meetup.com/webercountyoutdoors/ for details",
      "url": "https://www.meetup.com/webercountyoutdoors/"
+    },
+    {
+     "s": 1799370000000,
+     "e": 1799377200000,
+     "t": "Huntsville Town Council meeting",
+     "loc": "Huntsville Town Hall, 7474 E 200 S, Huntsville, UT 84317",
+     "allDay": false,
+     "desc": "First Town Council meeting of 2027. Council meets the first and third Thursday of each month at 6 PM. Dates are from the town's 2027 meeting schedule.",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1130571.html",
+     "src": "Ogden Valley Information and Events"
     },
     {
      "s": 1799438400000,
