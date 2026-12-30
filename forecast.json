@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:40:22.231Z",
+ "updated": "2026-12-30T12:00:48.430Z",
  "place": "Eden, Liberty and Huntsville area",
  "days": [
   {
@@ -96,7 +96,7 @@
   "Sun",
   "Mon"
  ],
- "snowLevelFt": 5100,
+ "snowLevelFt": 5500,
  "snowInches48": 0.4,
  "forecastIssued": "2026-12-30T06:31:30+00:00",
  "link": "https://forecast.weather.gov/MapClick.php?lat=41.3013&lon=-111.8219",
