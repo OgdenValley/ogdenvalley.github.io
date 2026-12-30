@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T08:17:23.115Z",
+ "updated": "2026-12-30T09:17:37.495Z",
  "meetings": [
   {
    "body": "Weber County Commission",
@@ -113,11 +113,11 @@
    "elev": 7690,
    "depth": {
     "value": 23,
-    "date": "2026-12-28"
+    "date": "2026-12-29"
    },
    "water": {
-    "value": 7.4,
-    "date": "2026-12-28"
+    "value": 7.3,
+    "date": "2026-12-29"
    },
    "link": "https://wcc.sc.egov.usda.gov/nwcc/site?sitenum=332",
    "source": "USDA NRCS SNOTEL"
@@ -127,11 +127,11 @@
    "elev": 5970,
    "depth": {
     "value": 16,
-    "date": "2026-12-28"
+    "date": "2026-12-29"
    },
    "water": {
     "value": 4.2,
-    "date": "2026-12-28"
+    "date": "2026-12-29"
    },
    "link": "https://wcc.sc.egov.usda.gov/nwcc/site?sitenum=333",
    "source": "USDA NRCS SNOTEL"
@@ -141,11 +141,11 @@
    "elev": 8930,
    "depth": {
     "value": 32,
-    "date": "2026-12-28"
+    "date": "2026-12-29"
    },
    "water": {
-    "value": 8.2,
-    "date": "2026-12-28"
+    "value": 8.1,
+    "date": "2026-12-29"
    },
    "link": "https://wcc.sc.egov.usda.gov/nwcc/site?sitenum=634",
    "source": "USDA NRCS SNOTEL"
@@ -163,7 +163,7 @@
   "Ogden Valley Planning Commission": "ok",
   "Huntsville Town Council": "ok",
   "Weber County Commission": "ok",
-  "Huntsville Town website": "ok",
+  "Huntsville Town website": "failed",
   "snow": "ok",
   "pineview": "ok"
  }
