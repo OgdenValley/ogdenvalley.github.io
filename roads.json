@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:17:30.227Z",
+ "updated": "2026-12-31T06:25:38.416Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -250,23 +250,23 @@
   {
    "name": "I-84 @ MP 91 Devils Gate",
    "air": null,
-   "surface": 45,
+   "surface": 45.1,
    "status": "Dry",
    "gust": null,
    "lat": 41.1397,
    "lng": -111.8539,
-   "updated": 1798696800000,
+   "updated": 1798697400000,
    "ice": false
   },
   {
    "name": "I-84 @ MP 97 Peterson",
-   "air": 46.46,
-   "surface": 42.1,
+   "air": 46.39,
+   "surface": 43.5,
    "status": "Dry",
-   "gust": 19.73,
+   "gust": 21.48,
    "lat": 41.114,
    "lng": -111.7631,
-   "updated": 1798696800000,
+   "updated": 1798697400000,
    "ice": false
   },
   {
@@ -293,13 +293,13 @@
   },
   {
    "name": "SR-158 @ MP 11.5 Powder Mountain",
-   "air": 33.13,
+   "air": 33.32,
    "surface": 29.3,
    "status": "Slushy",
-   "gust": 23.47,
+   "gust": 28.32,
    "lat": 41.37884,
    "lng": -111.7841,
-   "updated": 1798696800000,
+   "updated": 1798697400000,
    "ice": true
   },
   {
@@ -315,24 +315,24 @@
   },
   {
    "name": "SR-39 @ MP 14 Pineview Dam",
-   "air": 47.09,
-   "surface": 38.8,
+   "air": 47.71,
+   "surface": 39.2,
    "status": "Damp",
    "gust": 17.76,
    "lat": 41.2537,
    "lng": -111.8413,
-   "updated": 1798696800000,
+   "updated": 1798697400000,
    "ice": false
   },
   {
    "name": "SR-39 @ MP 17.5 Huntsville",
-   "air": 47.1,
-   "surface": 38.7,
+   "air": 45.76,
+   "surface": 40.1,
    "status": "Dry",
-   "gust": 26.08,
+   "gust": 17.54,
    "lat": 41.24793,
    "lng": -111.77576,
-   "updated": 1798696800000,
+   "updated": 1798697400000,
    "ice": false
   },
   {
@@ -348,13 +348,13 @@
   },
   {
    "name": "US-89 @ MP 406 Weber River",
-   "air": 50.16,
-   "surface": 47.3,
+   "air": 50.12,
+   "surface": 47.1,
    "status": "Dry",
-   "gust": 28.06,
+   "gust": 21.04,
    "lat": 41.1351,
    "lng": -111.91205,
-   "updated": 1798696800000,
+   "updated": 1798697400000,
    "ice": false
   }
  ],
@@ -405,7 +405,7 @@
    "elev": 8252,
    "surface": 29.3,
    "status": "Slushy",
-   "air": 33.13,
+   "air": 33.32,
    "closures": [],
    "seasonal": ""
   },
