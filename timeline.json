@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-31T13:25:51.055Z",
+ "updated": "2026-12-31T14:30:34.589Z",
  "items": [
+  {
+   "t": 1798727434588,
+   "src": "UDOT",
+   "text": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB): Patchy Snow · None (Snow)",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1798727434588,
+   "src": "UDOT",
+   "text": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (NB): Patchy Snow · None (Snow)",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1798727434588,
+   "src": "UDOT",
+   "text": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (NB): Patchy Snow · None (Snow)",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1798727434588,
+   "src": "UDOT",
+   "text": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (SB): Patchy Snow · None (Snow)",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1798723551054,
    "src": "National Weather Service",
@@ -234,10 +262,6 @@
   },
   "al": {},
   "cond": {
-   "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB)#457": "Slushy · None",
-   "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (NB)#624": "Wet · None",
-   "SR-158 (SR-39 Pineview Dam to Powder Mountain) (NB)#656": "Slushy · None",
-   "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (SB)#677": "Wet · None",
    "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (NB)#444": "Wet · None",
    "SR-39 (SR-203 Harrison Blvd to SR-167 Trappers Loop) (EB)#543": "Wet · None",
    "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (SB)#555": "Wet · None",
@@ -255,7 +279,11 @@
    "US-89 (I-15 Farmington to SR-193 Layton) (SB)#502": "Wet · None",
    "I-84 (I-15 Riverdale to US-89 Uintah Junction) (WB)#560": "Wet · None",
    "US-89 (I-15 Farmington to SR-193 Layton) (NB)#579": "Wet · None",
-   "US-89 (SR-193 Layton to I-84 Uintah Junction) (NB)#593": "Wet · None"
+   "US-89 (SR-193 Layton to I-84 Uintah Junction) (NB)#593": "Wet · None",
+   "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB)#457": "Patchy Snow · None",
+   "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (NB)#624": "Patchy Snow · None",
+   "SR-158 (SR-39 Pineview Dam to Powder Mountain) (NB)#656": "Patchy Snow · None",
+   "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (SB)#677": "Patchy Snow · None"
   },
   "pass": {},
   "ice": {
