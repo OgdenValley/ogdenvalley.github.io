@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:30:20.190Z",
+ "updated": "2026-12-31T09:50:21.946Z",
  "items": [
   {
    "t": 1798709420189,
@@ -138,13 +138,6 @@
    "t": 1798631423386,
    "src": "UDOT road sensor",
    "text": "SR-167 @ Trappers Loop: pavement 32°F, damp. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798623925983,
-   "src": "UDOT road sensor",
-   "text": "SR-158 @ MP 11.5 Powder Mountain: pavement 26°F, damp. Watch for ice.",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
