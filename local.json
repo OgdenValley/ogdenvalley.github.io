@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:17:17.214Z",
+ "updated": "2026-12-31T18:44:23.383Z",
  "meetings": [
   {
    "body": "Weber County Commission",
@@ -149,7 +149,7 @@
   "Ogden Valley Planning Commission": "ok",
   "Huntsville Town Council": "ok",
   "Weber County Commission": "ok",
-  "Huntsville Town website": "ok",
+  "Huntsville Town website": "failed",
   "snow": "ok",
   "pineview": "ok"
  }
