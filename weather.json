@@ -3,8 +3,18 @@
   "items": [
     {
       "type": "update",
+      "date": "2026-12-31T12:46:00-07:00",
+      "ends": "2027-01-03T09:00:00-07:00",
+      "title": "Ben's Weather Desk: new advisory, 8 to 14 inches for the mountains, 11 PM Friday to 5 AM Sunday",
+      "summary": "The National Weather Service issued a new Winter Weather Advisory for the mountains around the Valley from 11 p.m. Friday, Jan. 1 to 5 a.m. Sunday, Jan. 3: 8 to 14 inches, up to 18 inches above 9,000 feet, heaviest midday Saturday. Today's advisory stays on until 5 a.m. Friday, with up to 10 more inches in the mountains. Huntsville: rain this afternoon, high near 41. Friday: rain likely, high 44. Saturday: rain and snow, about an inch, then 1 to 2 inches Saturday night, low 17. Sunday: snow after 11 a.m., high 34. Slow down and give the plows room.",
+      "image": "ove-ben-weather-desk-2026-12-31-pm.png",
+      "alt": "Ben's Weather Desk for Ogden Valley, Thu. Dec. 31. Ben the moose at the weather desk holding a snow shovel. New Winter Weather Advisory for the mountains, 11 PM Friday to 5 AM Sunday, Jan. 3: 8 to 14 inches, up to 18 inches above 9,000 feet. Today's advisory still on until 5 AM Friday, up to 10 more inches. Huntsville: rain today, high near 41. Friday rain likely, high 44. Saturday rain and snow, high 40, 1 to 2 inches Saturday night, low 17. Sunday snow after 11 AM, high 34. National Weather Service.",
+      "source": "National Weather Service Salt Lake City, Winter Weather Advisories issued 12:23 p.m. and Huntsville forecast issued 12:26 p.m. Dec. 31, 2026"
+    },
+    {
+      "type": "update",
       "date": "2026-12-31T08:55:00-07:00",
-      "ends": "2027-01-01T09:00:00-07:00",
+      "ends": "2026-12-31T12:46:00-07:00",
       "title": "Ben's Weather Desk: now 8 to 18 inches for the mountains, until 5 AM Friday",
       "summary": "The National Weather Service raised its mountain forecast to 8 to 18 inches, and up to 2 feet in some spots. Ridge winds could top 50 mph. The Winter Weather Advisory covers the mountains around the Valley until 5 a.m. Friday, Jan. 1. Huntsville itself isn't under the advisory: rain and snow today, high near 41, with half to three quarters of an inch of rain. Friday: rain and snow. Saturday night: 1 to 3 inches of snow. Slow down and give the plows room.",
       "image": "ove-ben-weather-desk-2026-12-31.png",
