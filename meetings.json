@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:17:27.418Z",
+ "updated": "2026-12-31T18:17:20.166Z",
  "source": "Utah Public Notice Website (utah.gov/pmn)",
  "bodies": [
   {
@@ -547,20 +547,6 @@
    "link": "https://www.utah.gov/pmn/sitemap/notice/1129793.html"
   },
   {
-   "title": "Public Notice of Vacancy for the Ogden Valley Transmitter & Recreation Special Service District (Ogden Valley TV Board)",
-   "start": 1797001200000,
-   "end": 1799625600000,
-   "place": "2380 Washington Blvd., Suite 360, Ogden, UT 84401",
-   "canceled": false,
-   "files": [],
-   "read": 1798726647418,
-   "id": "1130311",
-   "bodyId": 2167,
-   "body": "Weber County Commission",
-   "short": "County Commission",
-   "link": "https://www.utah.gov/pmn/sitemap/notice/1130311.html"
-  },
-  {
    "title": "Meeting of the Board of Commissioners of Weber County Utah",
    "start": 1797278400000,
    "end": 1797290100000,
@@ -846,6 +832,25 @@
    "body": "Ogden Valley City Council",
    "short": "OV City Council",
    "link": "https://www.utah.gov/pmn/sitemap/notice/1133041.html"
+  },
+  {
+   "title": "Weber County Commission Meeting",
+   "start": 1799197200000,
+   "end": null,
+   "place": "2380 Washington Blvd., Chambers, Ogden, UT 84401",
+   "items": [
+    "Request for approval of warrants#110224- 110256 and #499673- 499729 on the amount of $804,634.58.",
+    "Summary of warrants and purchase orders.  G. Action Items",
+    "Discussion and/or action on Chair and Vice Chair of the Weber County Commission.   H. Adjourn-  CERTIFICATE OF"
+   ],
+   "canceled": false,
+   "files": [],
+   "read": 1798741040166,
+   "id": "1133761",
+   "bodyId": 2167,
+   "body": "Weber County Commission",
+   "short": "County Commission",
+   "link": "https://www.utah.gov/pmn/sitemap/notice/1133761.html"
   }
  ],
  "status": {
