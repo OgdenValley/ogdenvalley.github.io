@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:15:17.377Z",
+ "updated": "2026-12-31T14:17:35.083Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1798726415000,
+   "updated": 1798726535000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1798726415000,
+   "updated": 1798726535000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1798726415000,
+   "updated": 1798726535000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -247,16 +247,22 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "90",
-   "lat": 41.35527,
-   "lng": -111.795029,
-   "updated": 1798726163000
+   "bearing": "3",
+   "lat": 41.370934,
+   "lng": -111.781064,
+   "updated": 1798726463000
   },
   {
-   "bearing": "280",
-   "lat": 41.207349,
-   "lng": -111.815553,
-   "updated": 1798726143000
+   "bearing": "316",
+   "lat": 41.212653,
+   "lng": -111.851918,
+   "updated": 1798726473000
+  },
+  {
+   "bearing": "102",
+   "lat": 41.26814,
+   "lng": -111.683172,
+   "updated": 1798726374000
   }
  ],
  "stations": [
@@ -284,13 +290,13 @@
   },
   {
    "name": "I-84 @ Weber Canyon",
-   "air": 42.53,
-   "surface": 44.4,
+   "air": 40.3,
+   "surface": 44.1,
    "status": "Damp",
-   "gust": 28.06,
+   "gust": 21.7,
    "lat": 41.1379,
    "lng": -111.8868,
-   "updated": 1798725600000,
+   "updated": 1798726200000,
    "ice": false
   },
   {
@@ -317,13 +323,13 @@
   },
   {
    "name": "SR-167 @ Trappers Loop",
-   "air": 37.88,
-   "surface": 35.4,
+   "air": 37.84,
+   "surface": 35.6,
    "status": "Wet",
-   "gust": 9.43,
+   "gust": 16.66,
    "lat": 41.2058,
    "lng": -111.8166,
-   "updated": 1798725600000,
+   "updated": 1798726200000,
    "ice": false
   },
   {
