@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T04:45:21.579Z",
+ "updated": "2026-12-31T06:45:28.779Z",
  "weather": [
   {
    "event": "Winter Weather Advisory",
@@ -15,7 +15,16 @@
   }
  ],
  "fires": [],
- "city": [],
+ "city": [
+  {
+   "title": "N Orchard Ave from 1126 N to 1200 N, and 1150 N from N Orchard Ave to N Madison Ave",
+   "link": "https://www.ogdencity.gov/AlertCenter.aspx?AID=2123",
+   "date": 1798699323000,
+   "text": "Emergency Water Shutdown",
+   "source": "Ogden City Alerts",
+   "sourceLink": "https://www.ogdencity.gov/AlertCenter.aspx"
+  }
+ ],
  "status": {
   "weather": "ok",
   "fires": "ok",
