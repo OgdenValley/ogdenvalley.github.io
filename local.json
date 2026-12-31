@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:17:17.973Z",
+ "updated": "2026-12-31T09:17:25.161Z",
  "meetings": [
   {
    "body": "Huntsville Town Planning Commission",
@@ -91,12 +91,12 @@
    "name": "Ben Lomond Peak",
    "elev": 7690,
    "depth": {
-    "value": 23,
-    "date": "2026-12-29"
+    "value": 22,
+    "date": "2026-12-30"
    },
    "water": {
     "value": 7.3,
-    "date": "2026-12-29"
+    "date": "2026-12-30"
    },
    "link": "https://wcc.sc.egov.usda.gov/nwcc/site?sitenum=332",
    "source": "USDA NRCS SNOTEL"
@@ -105,12 +105,12 @@
    "name": "Ben Lomond Trail",
    "elev": 5970,
    "depth": {
-    "value": 16,
-    "date": "2026-12-29"
+    "value": 15,
+    "date": "2026-12-30"
    },
    "water": {
     "value": 4.2,
-    "date": "2026-12-29"
+    "date": "2026-12-30"
    },
    "link": "https://wcc.sc.egov.usda.gov/nwcc/site?sitenum=333",
    "source": "USDA NRCS SNOTEL"
@@ -119,12 +119,12 @@
    "name": "Monte Cristo",
    "elev": 8930,
    "depth": {
-    "value": 32,
-    "date": "2026-12-29"
+    "value": 33,
+    "date": "2026-12-30"
    },
    "water": {
-    "value": 8.2,
-    "date": "2026-12-29"
+    "value": 8.3,
+    "date": "2026-12-30"
    },
    "link": "https://wcc.sc.egov.usda.gov/nwcc/site?sitenum=634",
    "source": "USDA NRCS SNOTEL"
