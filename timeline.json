@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:55:25.170Z",
+ "updated": "2026-12-31T19:15:42.385Z",
  "items": [
   {
    "t": 1798739725169,
@@ -273,20 +273,6 @@
    "text": "Weber County forecast: Wednesday good · Thursday good · Friday good",
    "kind": "air",
    "link": "https://air.utah.gov/forecast.php?id=hv"
-  },
-  {
-   "t": 1798658126796,
-   "src": "UDOT",
-   "text": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB): Wet · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798658126796,
-   "src": "UDOT",
-   "text": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (NB): Wet · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
