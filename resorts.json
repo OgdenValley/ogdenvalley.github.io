@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:17:27.866Z",
+ "updated": "2026-12-31T12:17:32.773Z",
  "note": "Numbers from each resort's own snow report. Check the resort before you go.",
  "resorts": [
   {
@@ -9,17 +9,17 @@
    "source": "Snowbasin",
    "since5am": null,
    "overnight": 0,
-   "new24": 0,
-   "new7d": 0,
+   "new24": 1,
+   "new7d": 1,
    "base": 42,
-   "season": 91,
+   "season": 92,
    "liftsOpen": 9,
    "liftsTotal": 13,
    "trailsOpen": 105,
    "trailsTotal": 115,
-   "resortUpdated": "Dec 30 5:29 AM MT",
+   "resortUpdated": "Dec 31 5:03 AM MT",
    "open": true,
-   "checked": "2026-12-31T11:17:28.391Z",
+   "checked": "2026-12-31T12:17:33.289Z",
    "status": "ok"
   },
   {
@@ -62,7 +62,7 @@
    "new7d": 0,
    "base": 4,
    "season": 26,
-   "checked": "2026-12-31T11:17:29.150Z",
+   "checked": "2026-12-31T12:17:34.438Z",
    "status": "ok"
   }
  ]
