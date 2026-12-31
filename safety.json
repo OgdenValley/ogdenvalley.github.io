@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:55:19.952Z",
+ "updated": "2026-12-31T18:50:18.585Z",
  "weather": [
   {
    "event": "Winter Weather Advisory",
@@ -15,7 +15,16 @@
   }
  ],
  "fires": [],
- "city": [],
+ "city": [
+  {
+   "title": "Liberty Ave from 15th St to Canyon Rd",
+   "link": "https://www.ogdencity.gov/AlertCenter.aspx?AID=2124",
+   "date": 1798742924000,
+   "text": "Emergency Water Shutdown",
+   "source": "Ogden City Alerts",
+   "sourceLink": "https://www.ogdencity.gov/AlertCenter.aspx"
+  }
+ ],
  "status": {
   "weather": "ok",
   "fires": "ok",
