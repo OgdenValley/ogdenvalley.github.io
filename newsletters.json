@@ -1,6 +1,388 @@
 {
- "updated": "2026-12-24T13:18:07.423Z",
+ "updated": "2026-12-31T13:17:51.604Z",
  "issues": [
+  {
+   "start": "2026-12-31",
+   "end": "2027-01-07",
+   "made": "2026-12-31T13:17:51.589Z",
+   "featured": [
+    {
+     "title": "New Year's Eve Torchlight Parade",
+     "date": "2026-12-31",
+     "time": "parade at 6 PM, night skiing from 4 PM",
+     "place": "Sundown Base Area, Powder Mountain",
+     "town": "Eden",
+     "image": "ogden-valley-holiday-week-events-dec-2026.jpg",
+     "line": "A kid-friendly LED parade comes first, then the main torchlight parade. Times are approximate and can change, so check their page.",
+     "link": "https://powdermountain.com/events/new-years-eve-torchlight-parade",
+     "linkText": ""
+    }
+   ],
+   "news": [],
+   "events": [
+    {
+     "day": "2026-12-31",
+     "items": [
+      {
+       "time": "All day",
+       "t": "La Vrille: public art by elparo",
+       "url": "https://www.weber.edu/shawgallery/upcoming.html",
+       "loc": "Dumke Arts Plaza"
+      },
+      {
+       "time": "All day",
+       "t": "Words/Inspired by Books - Community Art Show",
+       "url": "https://www.ogdencity.gov/2581/Community-Art-Show",
+       "loc": "Ogden Union Station"
+      },
+      {
+       "time": "All day",
+       "t": "Christmas Village",
+       "url": "https://www.ogdencity.com/452/Christmas-Village",
+       "loc": "Municipal Gardens"
+      },
+      {
+       "time": "6:30 p.m.",
+       "t": "Ogden's Christmas Village (open daily)",
+       "url": "https://visitogden.com/events/signature/christmas-village",
+       "loc": "Ogden Municipal Gardens"
+      },
+      {
+       "time": "3 p.m.",
+       "t": "Night Skiing at Nordic Valley",
+       "url": "https://www.nordicvalley.ski",
+       "loc": "Nordic Valley"
+      },
+      {
+       "time": "4 p.m.",
+       "t": "New Year's Eve Torchlight Parade at Powder Mountain",
+       "url": "https://powdermountain.com/events/new-years-eve-torchlight-parade",
+       "loc": "Sundown Base Area"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Ogden Christmas Village Horse Drawn Carriage Rides",
+       "url": "www.TheCarriageEstablishment.com",
+       "loc": "Ogden Christmas Village Horse Carriage Stop at 2550 Grant Avenue"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Free live music & ice cream at Z's Sweets",
+       "url": "",
+       "loc": "Z's Sweets"
+      },
+      {
+       "time": "7 p.m.",
+       "t": "Snowflake Ball 2026",
+       "url": "https://huntsvilleutah.gov/upcoming-events",
+       "loc": "Huntsville Town"
+      },
+      {
+       "time": "7:30 p.m.",
+       "t": "Bull Wars",
+       "url": "https://www.etix.com/ticket/p/63954306/new-years-eve-2026-bull-wars-ogden-golden-spike-event-center?fbclid=IwY2xjawVpvCJleHRuA2FlbQIxMABwZG9mAWJyaWQRMUl4cnpCREJ0dUk4akNZSFFzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfhtyWZa8vFKKZibnluntZ8-a0iqYJO1ehbu2QjfuuT",
+       "loc": "Golden Spike Event Center"
+      },
+      {
+       "time": "8:30 p.m.",
+       "t": "Country Dancing",
+       "url": "",
+       "loc": "Neptune Skating Center"
+      },
+      {
+       "time": "9:30 p.m.",
+       "t": "New Years Eve Morning Sound Bath",
+       "url": "https://www.thejungleroomplants.com/events",
+       "loc": "The Jungle Room Plant + Candle Co."
+      }
+     ]
+    },
+    {
+     "day": "2027-01-01",
+     "items": [
+      {
+       "time": "3 p.m.",
+       "t": "Night Skiing at Nordic Valley",
+       "url": "https://www.nordicvalley.ski",
+       "loc": "Nordic Valley"
+      },
+      {
+       "time": "5:30 p.m.",
+       "t": "Steppin' The Ogden Way dance class",
+       "url": "",
+       "loc": "Marshall White Center"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Ogden's First Friday Art Stroll",
+       "url": "http://www.ogdencityarts.org",
+       "loc": "Downtown Ogden"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Free live music & ice cream at Z's Sweets",
+       "url": "",
+       "loc": "Z's Sweets"
+      },
+      {
+       "time": "7 p.m.",
+       "t": "Friday Night Jazz",
+       "url": "",
+       "loc": "Two Bit Bistro"
+      }
+     ]
+    },
+    {
+     "day": "2027-01-02",
+     "items": [
+      {
+       "time": "1 p.m.",
+       "t": "New World Distillery tasting tour",
+       "url": "",
+       "loc": "New World Distillery"
+      },
+      {
+       "time": "2 p.m.",
+       "t": "Cinema Saturday Feature Films",
+       "url": "",
+       "loc": "Ogden Valley Library @ 131 S 7400 E"
+      },
+      {
+       "time": "2 p.m.",
+       "t": "Craft n Cry",
+       "url": "",
+       "loc": "Kaffe Mercantile"
+      },
+      {
+       "time": "3 p.m.",
+       "t": "Night Skiing at Nordic Valley",
+       "url": "https://www.nordicvalley.ski",
+       "loc": "Nordic Valley"
+      },
+      {
+       "time": "3 p.m.",
+       "t": "Planting Intentions",
+       "url": "https://www.thejungleroomplants.com/events",
+       "loc": "The Jungle Room Plant + Candle Co."
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Free live music & ice cream at Z's Sweets",
+       "url": "",
+       "loc": "Z's Sweets"
+      },
+      {
+       "time": "7 p.m.",
+       "t": "Singles Mingle",
+       "url": "",
+       "loc": "Grounds for Coffee"
+      }
+     ]
+    },
+    {
+     "day": "2027-01-03",
+     "items": [
+      {
+       "time": "1 p.m.",
+       "t": "New World Distillery tasting tour",
+       "url": "",
+       "loc": "New World Distillery"
+      }
+     ]
+    },
+    {
+     "day": "2027-01-04",
+     "items": [
+      {
+       "time": "6 p.m.",
+       "t": "Mystic Mondays: tarot readings",
+       "url": "",
+       "loc": "Two Bit Bistro"
+      },
+      {
+       "time": "8:30 p.m.",
+       "t": "Country Dancing",
+       "url": "",
+       "loc": "Neptune Skating Center"
+      }
+     ]
+    },
+    {
+     "day": "2027-01-05",
+     "items": [
+      {
+       "time": "1:30 p.m.",
+       "t": "Gentle Movements",
+       "url": "https://weberpl.events.mylibrary.digital/",
+       "loc": "Main Library"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Bingo Night with the Mountain Town Social Club",
+       "url": "https://www.facebook.com/events/4623903617877682",
+       "loc": "American Legion Post 129"
+      },
+      {
+       "time": "6:30 p.m.",
+       "t": "Rough Stock Practice",
+       "url": "",
+       "loc": "Golden Spike Event Center"
+      }
+     ]
+    },
+    {
+     "day": "2027-01-06",
+     "items": [
+      {
+       "time": "5 p.m.",
+       "t": "Ogden City Planning Commission Meeting",
+       "url": "http://www.ogdencity.com/index.php?module=ibcms&fxn=plan.main",
+       "loc": "2549 Washington Blvd."
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Wednesday Night Hikers",
+       "url": "https://www.meetup.com/webercountyoutdoors/",
+       "loc": "Varies"
+      },
+      {
+       "time": "6:30 p.m.",
+       "t": "Yoga",
+       "url": "https://weberpl.events.mylibrary.digital/",
+       "loc": "Main Library"
+      },
+      {
+       "time": "8:30 p.m.",
+       "t": "Country Dancing",
+       "url": "",
+       "loc": "Neptune Skating Center"
+      }
+     ]
+    },
+    {
+     "day": "2027-01-07",
+     "items": [
+      {
+       "time": "6 p.m.",
+       "t": "Huntsville Town Council meeting",
+       "url": "https://www.utah.gov/pmn/sitemap/notice/1130571.html",
+       "loc": "Huntsville Town Hall"
+      },
+      {
+       "time": "6 p.m.",
+       "t": "Free live music & ice cream at Z's Sweets",
+       "url": "",
+       "loc": "Z's Sweets"
+      },
+      {
+       "time": "7:30 p.m.",
+       "t": "Rachmaninoff's Symphony No 3",
+       "url": "https://www.onstageogden.org/show-item/rachmaninoff-symphony-no-3/",
+       "loc": "Browning Center at Weber State"
+      },
+      {
+       "time": "8:30 p.m.",
+       "t": "Country Dancing",
+       "url": "",
+       "loc": "Neptune Skating Center"
+      }
+     ]
+    }
+   ],
+   "weather": [
+    {
+     "type": "update",
+     "date": "2026-12-30T09:05:00-07:00",
+     "title": "Ben's Weather Desk: 6 to 12 inches for the mountains, 8 PM tonight to 5 AM Friday",
+     "summary": "The National Weather Service raised its mountain forecast to 6 to 12 inches. The Winter Weather Advisory covers the mountains around the Valley from 8 p.m. Wednesday, Dec. 30 to 5 a.m. Friday, Jan. 1, with the heaviest snow Thursday afternoon and evening. Huntsville itself isn't under the advisory. In Huntsville: rain likely tonight (70%), low around 32; rain and snow Thursday, high near 40, with less than half an inch; around an inch of snow Thursday night. New Year's Day: a chance of rain and snow, high near 42. Slow down and give the plows room.",
+     "image": "ove-ben-weather-desk-2026-12-30.png",
+     "alt": "Ben's Weather Desk for Ogden Valley, Wed. Dec. 30. Ben the moose driving a snowplow. Winter Weather Advisory for the mountains, 8 PM tonight to 5 AM Friday, New Year's Day. 6 to 12 inches in the mountains, heaviest Thursday afternoon and evening. Huntsville: chance of rain today, high near 43; rain likely tonight, low 32; Thursday rain and snow, high 40, about 1 inch Thursday night; Friday chance of rain and snow, high 42; Saturday snow, maybe mixed with rain, high 39. National Weather Service.",
+     "source": "National Weather Service Salt Lake City, Winter Weather Advisory issued 10:39 p.m. and Huntsville forecast issued 11:31 p.m. Dec. 29, 2026"
+    },
+    {
+     "type": "update",
+     "date": "2026-12-29T12:46:00-07:00",
+     "title": "Ben's Weather Desk: Winter Weather Advisory, 8 PM Wednesday to 5 AM Friday",
+     "summary": "The National Weather Service has a Winter Weather Advisory for the Wasatch Mountains from 8 p.m. Wednesday, Dec. 30 to 5 a.m. Friday, Jan. 1. The mountains could get 5 to 10 inches, with the heaviest snow Thursday afternoon and evening. In Huntsville, rain and snow Wednesday night (100%) and Thursday (high near 40), with under 1 inch at a time. Friday: a chance of rain and snow early, then mostly cloudy, high near 43. Saturday looks wet too, with rain and snow and a high near 41. Slow down and give the plows room.",
+     "image": "ove-ben-weather-desk-2026-12-29-advisory.png",
+     "alt": "Ben's Weather Desk for Ogden Valley, Tue. Dec. 29. Ben the moose driving a snowplow. Winter Weather Advisory, 8 PM Wed. to 5 AM Fri., New Year's Day. 5 to 10 inches in the mountains; Huntsville under 1 inch each half-day. Wed: rain and snow by night, high 42, low 32. Thu: rain and snow, high 40, heaviest snow afternoon to evening. Fri: chance of rain and snow early, then mostly cloudy, high 43. National Weather Service, Dec. 29.",
+     "source": "National Weather Service Salt Lake City, Winter Weather Advisory and Huntsville forecast, both issued 11:31 a.m. Dec. 29, 2026"
+    },
+    {
+     "type": "update",
+     "date": "2026-12-29T09:23:00-07:00",
+     "title": "Ben's Weather Desk: a wet week, then snow Saturday",
+     "summary": "No National Weather Service alert is out for the Valley right now. The NWS forecast for Huntsville has snow, then rain likely Wednesday (high 42), rain and snow Thursday (high 41, little or no snow), and rain and snow Saturday (high 39) with 1 to 2 inches possible, then 1 to 3 inches Saturday night. Slow down and give the plows room.",
+     "image": "ove-ben-weather-desk-2026-12-29.png",
+     "alt": "Ben's Weather Desk for Ogden Valley, Tue. Dec. 29. Ben the moose at a news desk with a snow shovel. No NWS alert right now. Today mostly sunny, high near 36; tonight low 21, 30% chance of snow after 5 a.m. Wednesday snow then rain likely, high 42. Thursday rain and snow, high 41, little or no snow. Saturday rain and snow, high 39, 1 to 2 inches, then 1 to 3 inches Saturday night. National Weather Service, Dec. 28.",
+     "source": "National Weather Service Salt Lake City forecast for Huntsville, issued 11:31 p.m. Dec. 28, 2026"
+    },
+    {
+     "type": "update",
+     "date": "2026-12-24T11:30:00-07:00",
+     "title": "Ben's Weather Update: Christmas snow is looking more likely",
+     "summary": "The National Weather Service now gives Huntsville an 80% chance of snow on Christmas Day, mainly after 11 a.m., with 1 to 2 inches possible and a high near 34°. More snow is likely late Saturday night, another 1 to 2 inches. Forecasts change, so check before you head out.",
+     "image": "ove-ben-santa-christmas-snow-2026-12-24.png",
+     "alt": "Ben the moose in a red Christmas sweater grins at Santa coming out of the chimney while snow falls outside. Santa packed snow. Christmas Day: 80% chance of snow, 1 to 2 inches possible after 11 AM. Snow likely again late Saturday night. Huntsville forecast, National Weather Service, Dec. 24.",
+     "source": "National Weather Service forecast for Huntsville, checked the morning of Dec. 24, 2026"
+    }
+   ],
+   "roads": [
+    {
+     "title": "Monte Cristo (SR-39) closed for winter",
+     "text": "Closed starting Friday, Nov. 27, at 11 a.m., until at least spring.",
+     "image": "roadwork-2026-11-27-monte-cristo-closed.png",
+     "alt": "Monte Cristo Highway SR-39 closed for winter from milepost 37 near Ant Flat Road to milepost 56 near Woodruff, starting Friday, Nov. 27, 2026 at 11 a.m., until spring"
+    },
+    {
+     "title": "Ogden Canyon lane closure (SR-39)",
+     "text": "In place now: one lane closed through April 2027. The closure started Monday, Nov. 2, from The Oaks to the Ogden Canyon Water Treatment Plant. Dates can still change, so check udottraffic.utah.gov before you drive.",
+     "image": "roadwork-2026-11-02-ogden-canyon-pipeline.png",
+     "alt": "Ogden Canyon lane closure: one lane of SR-39 closed for about a quarter mile between The Oaks Restaurant and the Ogden Canyon Water Treatment Plant, alternating traffic 24/7, 5 to 10 minute delays, as early as Nov. 2, 2026 through April 2027"
+    }
+   ],
+   "fresh": [],
+   "jobs": [],
+   "spot": {
+    "image": "spot-2026-12-02.jpg",
+    "hint": "Every color of the rainbow, lined up and waiting for someone to light them. Where in the Valley are we?"
+   },
+   "winner": {
+    "image": "photo-2026-11-danica-mickelson-zindel-wolf-creek.jpg",
+    "title": "Wolf Creek",
+    "name": "Danica Mickelson Zindel"
+   },
+   "sponsors": [
+    {
+     "name": "Yes, I Can Fix That",
+     "link": "https://icanfixthatut.com",
+     "line": "Veteran-owned handyman serving all of Ogden Valley: drywall, doors, home maintenance and DIY classes.",
+     "photos": [
+      {
+       "src": "yicft-class-1-practice-boards.jpg",
+       "alt": "Lisa smiling next to the Yes, I Can Fix That wiring practice boards"
+      },
+      {
+       "src": "yicft-class-2-test-before-you-touch.jpg",
+       "alt": "Lisa holding the light fixture up to the ceiling box"
+      },
+      {
+       "src": "yicft-class-3-mount-the-light.jpg",
+       "alt": "Lisa on a step stool finishing her new light fixture with a drill"
+      }
+     ],
+     "photosLink": "https://icanfixthatut.com/learn.html",
+     "photosText": "Learn to fix it yourself: Lisa's first in-home electrical lesson, from practice boards to her new light"
+    }
+   ],
+   "forms": {
+    "event": "https://docs.google.com/forms/d/e/1FAIpQLSdq-tr_1dUMWJvoD06p9oZAXQWuK5-SnkucboHFwVEFmeZSZg/viewform",
+    "photo": "https://docs.google.com/forms/d/e/1FAIpQLSe9nppeo6jqEILr9SLywvxZ3jgXA-7V0RiaQ3DSvzk0VCst8A/viewform",
+    "business": "https://docs.google.com/forms/d/e/1FAIpQLSc-jh9kRzlErQ1jv698LT4prqLnCWFkdoJy6Bj5KcUeCZCL7A/viewform",
+    "jobs": "https://docs.google.com/forms/d/e/1FAIpQLScOzyUB6XfbZWbwNCMR1FIAjCyWWt-aQFQSGKN2pR5YJvtwkw/viewform",
+    "report": "https://docs.google.com/forms/d/e/1FAIpQLSeeDFHHAo4biQ0t4BzoG0TmCzcFgXUc5iBN33pOrKYpmK1Eng/viewform"
+   }
+  },
   {
    "start": "2026-12-24",
    "end": "2026-12-31",
