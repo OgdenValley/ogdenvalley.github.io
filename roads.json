@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:50:23.104Z",
+ "updated": "2026-12-31T05:55:30.967Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -255,18 +255,18 @@
    "gust": null,
    "lat": 41.1397,
    "lng": -111.8539,
-   "updated": 1798695000000,
+   "updated": 1798695600000,
    "ice": false
   },
   {
    "name": "I-84 @ MP 97 Peterson",
-   "air": 46.6,
+   "air": 45.52,
    "surface": 41.7,
    "status": "Dry",
-   "gust": 21.26,
+   "gust": 21.04,
    "lat": 41.114,
    "lng": -111.7631,
-   "updated": 1798695000000,
+   "updated": 1798695600000,
    "ice": false
   },
   {
@@ -293,13 +293,13 @@
   },
   {
    "name": "SR-158 @ MP 11.5 Powder Mountain",
-   "air": 33.03,
+   "air": 32.99,
    "surface": 29.1,
    "status": "Slushy",
-   "gust": 23.47,
+   "gust": 24.22,
    "lat": 41.37884,
    "lng": -111.7841,
-   "updated": 1798695000000,
+   "updated": 1798695600000,
    "ice": true
   },
   {
@@ -315,24 +315,24 @@
   },
   {
    "name": "SR-39 @ MP 14 Pineview Dam",
-   "air": 47.81,
-   "surface": 38.7,
+   "air": 48.03,
+   "surface": 37.8,
    "status": "Damp",
-   "gust": 23.45,
+   "gust": 17.32,
    "lat": 41.2537,
    "lng": -111.8413,
-   "updated": 1798695000000,
+   "updated": 1798695600000,
    "ice": false
   },
   {
    "name": "SR-39 @ MP 17.5 Huntsville",
-   "air": 45.21,
-   "surface": 39.4,
+   "air": 46.66,
+   "surface": 39.7,
    "status": "Dry",
-   "gust": 7.45,
+   "gust": 11.18,
    "lat": 41.24793,
    "lng": -111.77576,
-   "updated": 1798695000000,
+   "updated": 1798695600000,
    "ice": false
   },
   {
@@ -348,13 +348,13 @@
   },
   {
    "name": "US-89 @ MP 406 Weber River",
-   "air": 50.12,
+   "air": 50.19,
    "surface": 47.5,
    "status": "Dry",
-   "gust": 22.58,
+   "gust": 24.11,
    "lat": 41.1351,
    "lng": -111.91205,
-   "updated": 1798695000000,
+   "updated": 1798695600000,
    "ice": false
   }
  ],
@@ -405,7 +405,7 @@
    "elev": 8252,
    "surface": 29.1,
    "status": "Slushy",
-   "air": 33.03,
+   "air": 32.99,
    "closures": [],
    "seasonal": ""
   },
