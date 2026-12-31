@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-31T16:45:19.481Z",
+ "updated": "2026-12-31T17:55:25.170Z",
  "items": [
+  {
+   "t": 1798739725169,
+   "src": "National Weather Service",
+   "text": "Winter Weather Advisory until Fri 5:00 AM · Wasatch Mountains I-80 North; Wasatch Mountains South of I-80; Western Uinta Mountains",
+   "kind": "weather",
+   "link": "https://www.weather.gov/slc/"
+  },
   {
    "t": 1798735519480,
    "src": "UDOT road sensor",
@@ -327,7 +334,7 @@
    "US-89 @ MP 406 Weber River": 0
   },
   "nws": {
-   "Winter Weather Advisory|2026-12-31T06:20:00-07:00|2027-01-01T05:00:00-07:00": 1
+   "Winter Weather Advisory|2026-12-31T10:53:00-07:00|2027-01-01T05:00:00-07:00": 1
   },
   "air": "December 31, 2026 8:26 AM|Good/Unrestricted,Good/Unrestricted,Good/Unrestricted"
  }
