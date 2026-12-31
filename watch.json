@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-31T08:50:24.145Z",
+ "updated": "2026-12-31T13:25:33.959Z",
  "needed": true,
  "since": "2026-12-31T04:45:24.339Z",
  "lastPosted": "2026-12-30T16:05:00.000Z",
  "reasons": [
   {
    "kind": "nws",
-   "key": "nws:Winter Weather Advisory:2026-12-31T00:47:00-07:00",
+   "key": "nws:Winter Weather Advisory:2026-12-31T06:20:00-07:00",
    "text": "National Weather Service Winter Weather Advisory for Weber County, until 5:00 a.m. Jan. 1.",
-   "firstSeen": "2026-12-31T07:47:00.000Z",
+   "firstSeen": "2026-12-31T13:20:00.000Z",
    "covered": false
   },
   {
@@ -28,9 +28,9 @@
  ],
  "forecastIssued": "2026-12-31T07:52:07+00:00",
  "draft": {
-  "made": "2026-12-31T07:50:23.740Z",
+  "made": "2026-12-31T13:25:33.959Z",
   "why": "New reason for a briefing: National Weather Service Winter Weather Advisory for Weber County, until 5:00 a.m. Jan. 1.",
   "image": "weather-draft.png",
-  "forecastIssued": "2026-12-31T06:51:43+00:00"
+  "forecastIssued": "2026-12-31T07:52:07+00:00"
  }
 }
