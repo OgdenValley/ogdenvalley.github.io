@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:17:29.237Z",
+ "updated": "2026-12-31T09:20:33.997Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1798708535000,
+   "updated": 1798708775000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1798708535000,
+   "updated": 1798708775000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1798708535000,
+   "updated": 1798708775000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -164,14 +164,6 @@
    "updated": 1798657889000
   },
   {
-   "id": "624",
-   "road": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (NB)",
-   "cond": "Dry",
-   "weather": "Fair",
-   "restriction": "None",
-   "updated": 1798657911000
-  },
-  {
    "id": "626",
    "road": "I-84 (US-89 Uintah Junction to SR-167 Mountain Green) (EB)",
    "cond": "Dry",
@@ -194,14 +186,6 @@
    "weather": "Fair",
    "restriction": "None",
    "updated": 1798657898000
-  },
-  {
-   "id": "677",
-   "road": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (SB)",
-   "cond": "Dry",
-   "weather": "Fair",
-   "restriction": "None",
-   "updated": 1798657911000
   },
   {
    "id": "687",
@@ -230,18 +214,34 @@
   {
    "id": "457",
    "road": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB)",
-   "cond": "Unknown",
-   "weather": "Unknown",
-   "restriction": "Unknown",
-   "updated": 1798657936000
+   "cond": "Slushy",
+   "weather": "Snow",
+   "restriction": "None",
+   "updated": 1798708770000
+  },
+  {
+   "id": "624",
+   "road": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (NB)",
+   "cond": "Wet",
+   "weather": "Rain",
+   "restriction": "None",
+   "updated": 1798708789000
   },
   {
    "id": "656",
    "road": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (NB)",
-   "cond": "Unknown",
-   "weather": "Unknown",
-   "restriction": "Unknown",
-   "updated": 1798657936000
+   "cond": "Slushy",
+   "weather": "Snow",
+   "restriction": "None",
+   "updated": 1798708770000
+  },
+  {
+   "id": "677",
+   "road": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (SB)",
+   "cond": "Wet",
+   "weather": "Rain",
+   "restriction": "None",
+   "updated": 1798708789000
   }
  ],
  "alerts": [],
@@ -271,13 +271,13 @@
   },
   {
    "name": "I-84 @ Weber Canyon",
-   "air": 45.68,
-   "surface": 46.9,
+   "air": 45.89,
+   "surface": 46.8,
    "status": "Dry",
-   "gust": 36.39,
+   "gust": 27.4,
    "lat": 41.1379,
    "lng": -111.8868,
-   "updated": 1798707600000,
+   "updated": 1798708200000,
    "ice": false
   },
   {
@@ -305,12 +305,12 @@
   {
    "name": "SR-167 @ Trappers Loop",
    "air": 39.89,
-   "surface": 37,
-   "status": "Damp",
-   "gust": 24.11,
+   "surface": 36.9,
+   "status": "Wet",
+   "gust": 22.8,
    "lat": 41.2058,
    "lng": -111.8166,
-   "updated": 1798707600000,
+   "updated": 1798708200000,
    "ice": false
   },
   {
@@ -365,7 +365,7 @@
    "elev": 5315,
    "surface": 35.2,
    "status": "Damp",
-   "air": 37.28,
+   "air": 37.18,
    "closures": [],
    "seasonal": ""
   },
@@ -373,9 +373,9 @@
    "name": "I-84 Whites Valley",
    "road": "I-84 Blue Creek Summit to Tremonton",
    "elev": 5295,
-   "surface": 38.3,
+   "surface": 37.4,
    "status": "Wet",
-   "air": 40.3,
+   "air": 40.96,
    "closures": [],
    "seasonal": ""
   },
@@ -413,8 +413,8 @@
    "name": "SR-226 Snowbasin",
    "road": "SR-226 to Snowbasin",
    "elev": 6600,
-   "surface": 37,
-   "status": "Damp",
+   "surface": 36.9,
+   "status": "Wet",
    "air": 39.89,
    "closures": [],
    "seasonal": ""
@@ -423,8 +423,8 @@
    "name": "SR-167 Trappers Loop Summit",
    "road": "SR-167 Trappers Loop I-84 to Huntsville",
    "elev": 6050,
-   "surface": 37,
-   "status": "Damp",
+   "surface": 36.9,
+   "status": "Wet",
    "air": 39.89,
    "closures": [],
    "seasonal": ""
