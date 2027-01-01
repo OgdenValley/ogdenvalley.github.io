@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:17:14.843Z",
+ "updated": "2027-01-01T20:17:28.971Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -153,21 +153,21 @@
     },
     {
      "s": 1799283600000,
-     "e": 1799287200000,
-     "t": "Snowflakes at the Library",
-     "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
-     "allDay": false,
-     "desc": "Ages 3 to 7. The end time isn't posted here, so check the library's calendar. https://weberpl.events.mylibrary.digital/",
-     "url": "https://weberpl.events.mylibrary.digital/"
-    },
-    {
-     "s": 1799283600000,
      "e": 1799292600000,
      "t": "Wednesday Night Hikers",
      "loc": "Varies",
      "allDay": false,
      "desc": "Weekly hiking events that vary slightly with the seasons. Please check https://www.meetup.com/webercountyoutdoors/ for details",
      "url": "https://www.meetup.com/webercountyoutdoors/"
+    },
+    {
+     "s": 1799283600000,
+     "e": 1799287200000,
+     "t": "Snowflakes at the Library",
+     "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
+     "allDay": false,
+     "desc": "Ages 3 to 7. The end time isn't posted here, so check the library's calendar. https://weberpl.events.mylibrary.digital/",
+     "url": "https://weberpl.events.mylibrary.digital/"
     },
     {
      "s": 1799370000000,
