@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:17:13.714Z",
+ "updated": "2027-01-01T07:17:36.156Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -833,16 +833,6 @@
      "desc": "Free. Lighted cottages and displays around the Municipal Building, Nov. 28 through Jan. 1.",
      "url": "https://visitogden.com/events/signature/christmas-village",
      "src": "Visit Ogden Christmas Village page and Ogden City Christmas Village page, checked Nov. 27, 2026"
-    },
-    {
-     "s": 1798687800000,
-     "e": 1798700400000,
-     "t": "Country Dancing",
-     "loc": "Neptune Skating Center, 2770 Washington Blvd., Ogden",
-     "allDay": false,
-     "desc": "Swing and line dancing, lessons 8:30-9 p.m., $6, all ages. Every Monday, Wednesday and Thursday.",
-     "url": "",
-     "src": "Weekly regular"
     },
     {
      "s": 1798765200000,
@@ -1945,6 +1935,36 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1801600200000,
+     "e": 1801603800000,
+     "t": "Gentle Movements",
+     "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "This vibrant low-impact class combines gentle yoga, strength and stretch, guided dance, and meditation. Presented as a combined approach, selected activities help the body with balance, dexterity, strength, and circulation.",
+     "url": "https://weberpl.events.mylibrary.digital/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1801699200000,
+     "e": 1801713600000,
+     "t": "Ogden City Planning Commission Meeting",
+     "loc": "2549 Washington Blvd., Council Chambers, 3rd floor, Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Ogden City Planning Commission",
+     "url": "http://www.ogdencity.com/index.php?module=ibcms&fxn=plan.main",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1801704600000,
+     "e": 1801708200000,
+     "t": "Yoga",
+     "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Our certified instructor will provide an invigorating workout and help improve mental wellness. This low-impact activity promotes relaxation and helps reduce stress. Don’t forget your yoga mat!",
+     "url": "https://weberpl.events.mylibrary.digital/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
      "s": 1801711800000,
      "e": 1801724400000,
      "t": "Country Dancing",
@@ -1986,6 +2006,16 @@
     },
     {
      "s": 1801875600000,
+     "e": 1801886400000,
+     "t": "Ogden's First Friday Art Stroll",
+     "loc": "Downtown Ogden",
+     "allDay": false,
+     "desc": "Ogden's First Friday Art Stroll is held the first Friday of the month from 6-9 PM, Ogden’s First Friday Art Stroll is abuzz year ‘round with exciting exhibit openings, artist receptions and live music of all genres in venues and in the streets. As the art stroll becomes the virtual front porch of Ogden, those that venture here are treated to great art, an atmosphere of camaraderie and inclusion and amazing night life; small town feel, big city offerings.\n\nEnjoy your journey. We hope you are inspired, delighted and challenged along the way.",
+     "url": "http://www.ogdencityarts.org",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1801875600000,
      "e": 1801882800000,
      "t": "Free live music & ice cream at Z's Sweets",
      "loc": "Z's Sweets, 3920 Washington Blvd., Ogden",
@@ -2003,6 +2033,16 @@
      "desc": "Free show, all ages. Every Friday.",
      "url": "",
      "src": "Weekly regular"
+    },
+    {
+     "s": 1801881000000,
+     "e": 1801888200000,
+     "t": "Onstage Ogden presents: Simply Three",
+     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Violin, cello, and bass collide with pop and rock as Simply Three transforms familiar hits into cinematic string arrangements. Hear music by Coldplay, Queen, Led Zeppelin, Hozier, Journey, Adele, and more, performed without backing tracks or drums. Three classically trained musicians create the sound and energy of a full band.",
+     "url": "https://ogdenpet.com/event/simply-three-2027/peerys-egyptian-theater/",
+     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1801947600000,
@@ -2065,6 +2105,46 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1802188800000,
+     "e": 1802192400000,
+     "t": "Browning Gun Club Meeting",
+     "loc": "Union Station - Wattis Dumke Room, 2501 Wall Avenue, Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Club Meets every second Tuesday morning, Sept thru May at Union Station upstairs in the Wattis Dumke Room next to the Browning Gun Museum. Donuts and juice are served.\n\nJan 8, 2019 – Presenter & subject TBA\nFeb 12, 2019 – John Spangler – Subject TBA\nMar 12, 2019 – Presenter & subject TBA\nApr 9, 2019 – Presenter & Subject TBA\nMay 14, 2019 – Presenter & Subject TBA",
+     "url": "",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1802205000000,
+     "e": 1802208600000,
+     "t": "Gentle Movements",
+     "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "This vibrant low-impact class combines gentle yoga, strength and stretch, guided dance, and meditation. Presented as a combined approach, selected activities help the body with balance, dexterity, strength, and circulation.",
+     "url": "https://weberpl.events.mylibrary.digital/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1802309400000,
+     "e": 1802313000000,
+     "t": "Yoga",
+     "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Our certified instructor will provide an invigorating workout and help improve mental wellness. This low-impact activity promotes relaxation and helps reduce stress. Don’t forget your yoga mat!",
+     "url": "https://weberpl.events.mylibrary.digital/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1802313000000,
+     "e": 1802320200000,
+     "t": "El David Aguilar",
+     "loc": "The Monarch, 455 25th Street, Ogden, UT 84401",
+     "allDay": false,
+     "desc": "El David Aguilar is the kind of artist who makes a room feel smaller in the best way, and Ogden gets to find out firsthand when he plays The Monarch on October 28. Born in Culiacán, Sinaloa, and now based in Monterrey, Aguilar takes Mexican folklore, Brazilian bossa nova, ’60s folk, and ’90s rock and bends them into something that shouldn’t work together but absolutely does. His latest album, “Compita del Destino” (loosely: “Buddy of Destiny”), earned a Grammy nomination for Best Latin Rock or Alternative Album. Fourteen tracks of sun-drenched melodies, including a duet with Jorge Drexler on “",
+     "url": "https://www.onstageogden.org/show-item/el-david-aguilar/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
      "s": 1802316600000,
      "e": 1802329200000,
      "t": "Country Dancing",
@@ -2083,6 +2163,16 @@
      "desc": "Free shows, all ages. Every Thursday, Friday and Saturday.",
      "url": "",
      "src": "Weekly regular"
+    },
+    {
+     "s": 1802397600000,
+     "e": 1802408400000,
+     "t": "Banff Film Festival 2027",
+     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Banff Centre Mountain Film and Book Festival is one of the largest and most prestigious mountain festivals in the world! Hot on the heels of the Festival that is held every fall in beautiful Banff, Alberta, the Banff Centre Mountain Film Festival World Tour hits the road. With stops planned in over 600 communities and more than 40 countries across the globe, the Banff World Tour celebrates amazing achievements in outdoor storytelling and filmmaking worldwide. From the over 400 entries submitted to the Festival competition each year, award-winners and audience favorites are among the films that",
+     "url": "https://ogdenpet.com/events/category/series/banff-film-festival-2027/peerys-egyptian-theater/",
+     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1802403000000,
@@ -2116,6 +2206,16 @@
     },
     {
      "s": 1802484000000,
+     "e": 1802494800000,
+     "t": "Banff Film Festival 2027",
+     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Banff Centre Mountain Film and Book Festival is one of the largest and most prestigious mountain festivals in the world! Hot on the heels of the Festival that is held every fall in beautiful Banff, Alberta, the Banff Centre Mountain Film Festival World Tour hits the road. With stops planned in over 600 communities and more than 40 countries across the globe, the Banff World Tour celebrates amazing achievements in outdoor storytelling and filmmaking worldwide. From the over 400 entries submitted to the Festival competition each year, award-winners and audience favorites are among the films that",
+     "url": "https://ogdenpet.com/events/category/series/banff-film-festival-2027/peerys-egyptian-theater/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1802484000000,
      "e": 1802491200000,
      "t": "Friday Night Jazz",
      "loc": "Two Bit Bistro, 2510 Washington Blvd., Ogden",
@@ -2123,6 +2223,26 @@
      "desc": "Free show, all ages. Every Friday.",
      "url": "",
      "src": "Weekly regular"
+    },
+    {
+     "s": 1802489400000,
+     "e": 1802493900000,
+     "t": "Candlelight: Tribute to Adele",
+     "loc": "The Monarch, 455 25th Street, Ogden, Utah 84401",
+     "allDay": false,
+     "desc": "Experience Adele's most powerful and emotional songs reimagined in an intimate Candlelight setting. From Rolling in the Deep to Someone Like You and Easy On Me, rediscover the raw honesty and soaring vocals that have moved millions.",
+     "url": "https://feverup.com/m/633234",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1802534400000,
+     "e": 1802563200000,
+     "t": "Rocky Mountain Gun Show",
+     "loc": "Golden Spike Event Center",
+     "allDay": false,
+     "desc": "Rocky Mountain Gun Shows offers something for every outdoor adventurer, gun enthusiast, and hunter. Experience one of the largest gun shows in the beehive state. Thousands of fellow gun enthusiasts join to share our passion for gun rights and unique displayed products.",
+     "url": "https://www.rockymountaingunshows.com/",
+     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1802552400000,
@@ -2136,6 +2256,16 @@
     },
     {
      "s": 1802566800000,
+     "e": 1802577600000,
+     "t": "Valentine's Day Dinner & Dance",
+     "loc": "Ogden Eccles Conference Center, 2415 Washington Blvd., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Join us at the Ogden Eccles Conference Center for a Valentine’s Day Dinner & Dance – A decade of Valentine’s tradition!\n\nFeaturing live 20-piece band jazz music by Caleb Chapman’s Crescent Super Band and the Voodoo Orchestra of Soundhouse.\nDinner and Dancing.\n\nAbout the The Crescent Super Band and The Voodoo Orchestra of Soundhouse:\nYou have never heard a big band like this before! These musicians ages range from 10-18 and they perform regularly in a wide range of professional venues – from club stages to world-famous venues like Carnegie Hall and the Apollo Theater. They’ve toured across the ",
+     "url": "https://ogdenpet.com/event/valentines-day-dinner-dance-2027/peerys-egyptian-theater/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1802566800000,
      "e": 1802574000000,
      "t": "Free live music & ice cream at Z's Sweets",
      "loc": "Z's Sweets, 3920 Washington Blvd., Ogden",
@@ -2146,6 +2276,16 @@
     },
     {
      "s": 1802570400000,
+     "e": 1802581200000,
+     "t": "Banff Film Festival 2027",
+     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Banff Centre Mountain Film and Book Festival is one of the largest and most prestigious mountain festivals in the world! Hot on the heels of the Festival that is held every fall in beautiful Banff, Alberta, the Banff Centre Mountain Film Festival World Tour hits the road. With stops planned in over 600 communities and more than 40 countries across the globe, the Banff World Tour celebrates amazing achievements in outdoor storytelling and filmmaking worldwide. From the over 400 entries submitted to the Festival competition each year, award-winners and audience favorites are among the films that",
+     "url": "https://ogdenpet.com/events/category/series/banff-film-festival-2027/peerys-egyptian-theater/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1802570400000,
      "e": 1802577600000,
      "t": "Singles Mingle",
      "loc": "Grounds for Coffee, 111 25th Street, Ogden",
@@ -2153,6 +2293,16 @@
      "desc": "Free. Every Saturday.",
      "url": "",
      "src": "Weekly regular"
+    },
+    {
+     "s": 1802620800000,
+     "e": 1802649600000,
+     "t": "Rocky Mountain Gun Show",
+     "loc": "Golden Spike Event Center",
+     "allDay": false,
+     "desc": "Rocky Mountain Gun Shows offers something for every outdoor adventurer, gun enthusiast, and hunter. Experience one of the largest gun shows in the beehive state. Thousands of fellow gun enthusiasts join to share our passion for gun rights and unique displayed products.",
+     "url": "https://www.rockymountaingunshows.com/",
+     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1802739600000,
@@ -2175,6 +2325,46 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1802809800000,
+     "e": 1802813400000,
+     "t": "Gentle Movements",
+     "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "This vibrant low-impact class combines gentle yoga, strength and stretch, guided dance, and meditation. Presented as a combined approach, selected activities help the body with balance, dexterity, strength, and circulation.",
+     "url": "https://weberpl.events.mylibrary.digital/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1802829600000,
+     "e": 1802836800000,
+     "t": "Wasatch Audubon Monthly Program",
+     "loc": "Ogden Nature Center, 966 W. 12th Street, Ogden, UT 84404",
+     "allDay": false,
+     "desc": "The Audubon Society presents a different speaker or slide show every month. Meetings are hybrid - in person and Zoom. Please visit www.wasatchaudubon.org or call the Ogden Nature Center for details at 801-621-7595.",
+     "url": "http://www.wasatchaudubon.org",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1802908800000,
+     "e": 1802916000000,
+     "t": "Ogden City Planning Commission Worksession",
+     "loc": "2549 Washington Blvd., Room #310, Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Ogden City Planning Commission Worksession",
+     "url": "",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1802914200000,
+     "e": 1802917800000,
+     "t": "Yoga",
+     "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Our certified instructor will provide an invigorating workout and help improve mental wellness. This low-impact activity promotes relaxation and helps reduce stress. Don’t forget your yoga mat!",
+     "url": "https://weberpl.events.mylibrary.digital/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
      "s": 1802921400000,
      "e": 1802934000000,
      "t": "Country Dancing",
@@ -2183,6 +2373,16 @@
      "desc": "Swing and line dancing, lessons 8:30-9 p.m., $6, all ages. Every Monday, Wednesday and Thursday.",
      "url": "",
      "src": "Weekly regular"
+    },
+    {
+     "s": 1802993400000,
+     "e": 1802997000000,
+     "t": "Ogden Trails Network Committee Meeting",
+     "loc": "2549 Washington Blvd., Room 710, Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Ogden Trails Network Committee Meeting",
+     "url": "",
+     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1802998800000,
@@ -2203,6 +2403,26 @@
      "desc": "Swing and line dancing, lessons 8:30-9 p.m., $6, all ages. Every Monday, Wednesday and Thursday.",
      "url": "",
      "src": "Weekly regular"
+    },
+    {
+     "s": 1803063600000,
+     "e": 1803088800000,
+     "t": "Nation Wide Home Show",
+     "loc": "Golden Spike Event Center",
+     "allDay": false,
+     "desc": "Friday 12:00pm – 7:00pm\nSaturday 10:00am – 5:00pm\nSunday 11:00am – 4:00pm\n\nFREE admission, find more information at nationwideexpos.com",
+     "url": "https://nationwideexpos.com/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1803063600000,
+     "e": 1803085200000,
+     "t": "FREE Ogden Home Show, February 2027",
+     "loc": "Golden Spike Event Center 1000 1200 West Street Ogden, UT 84404",
+     "allDay": false,
+     "desc": "Step into the Home Show for hands-on demonstrations, expert advice, and exclusive offers to elevate your home. Free Admission for all!\n\nFREE ADMISSION\n\nThe Ogden Home Show is taking place February 19–21, 2027 at the Golden Spike Event Center\n\nWhy YOU Will Love the Home Show\n• HUGE SAVINGS — Take advantage of exclusive show-only deals from trusted local experts!\n• LIVE DEMOS — See demonstrations LIVE and discover new products in action!\n• WIN PRIZES — Participate in exciting giveaways happening throughout the weekend!\n• ONE STOP — Meet top contractors, designers, and remodelers all in one place",
+     "url": "https://eventvesta.com/events/164061/t/tickets",
+     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1803083400000,
@@ -2235,6 +2455,46 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1803090600000,
+     "e": 1803099600000,
+     "t": "Ogden Musical Theatre Presents: West Side Story - In Concert",
+     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "From the first notes to the final breath, West Side Story is one of the most memorable musicals and greatest love stories of all time. Arthur Laurents' book remains as powerful, poignant and timely as ever. The score by Leonard Bernstein and lyrics by Stephen Sondheim are widely regarded as among the best ever written. The world's greatest love story takes to the streets in this landmark Broadway musical that is one of the theatre's finest accomplishments.\n\nShakespeare's Romeo and Juliet is transported to modern-day New York City as two young, idealistic lovers find themselves caught between w",
+     "url": "https://ogdenpet.com/events/category/series/west-side-story-2027/peerys-egyptian-theater/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1803142800000,
+     "e": 1803168000000,
+     "t": "Nation Wide Home Show",
+     "loc": "Golden Spike Event Center",
+     "allDay": false,
+     "desc": "Friday 12:00pm – 7:00pm\nSaturday 10:00am – 5:00pm\nSunday 11:00am – 4:00pm\n\nFREE admission, find more information at nationwideexpos.com",
+     "url": "https://nationwideexpos.com/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1803150000000,
+     "e": 1803171600000,
+     "t": "FREE Ogden Home Show, February 2027",
+     "loc": "Golden Spike Event Center 1000 1200 West Street Ogden, UT 84404",
+     "allDay": false,
+     "desc": "Step into the Home Show for hands-on demonstrations, expert advice, and exclusive offers to elevate your home. Free Admission for all!\n\nFREE ADMISSION\n\nThe Ogden Home Show is taking place February 19–21, 2027 at the Golden Spike Event Center\n\nWhy YOU Will Love the Home Show\n• HUGE SAVINGS — Take advantage of exclusive show-only deals from trusted local experts!\n• LIVE DEMOS — See demonstrations LIVE and discover new products in action!\n• WIN PRIZES — Participate in exciting giveaways happening throughout the weekend!\n• ONE STOP — Meet top contractors, designers, and remodelers all in one place",
+     "url": "https://eventvesta.com/events/164061/t/tickets",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1803157200000,
+     "e": 1803166200000,
+     "t": "Ogden Musical Theatre Presents: West Side Story - In Concert",
+     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "From the first notes to the final breath, West Side Story is one of the most memorable musicals and greatest love stories of all time. Arthur Laurents' book remains as powerful, poignant and timely as ever. The score by Leonard Bernstein and lyrics by Stephen Sondheim are widely regarded as among the best ever written. The world's greatest love story takes to the streets in this landmark Broadway musical that is one of the theatre's finest accomplishments.\n\nShakespeare's Romeo and Juliet is transported to modern-day New York City as two young, idealistic lovers find themselves caught between w",
+     "url": "https://ogdenpet.com/events/category/series/west-side-story-2027/peerys-egyptian-theater/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
      "s": 1803157200000,
      "e": 1803164400000,
      "t": "Craft n Cry",
@@ -2265,6 +2525,36 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1803177000000,
+     "e": 1803186000000,
+     "t": "Ogden Musical Theatre Presents: West Side Story - In Concert",
+     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "From the first notes to the final breath, West Side Story is one of the most memorable musicals and greatest love stories of all time. Arthur Laurents' book remains as powerful, poignant and timely as ever. The score by Leonard Bernstein and lyrics by Stephen Sondheim are widely regarded as among the best ever written. The world's greatest love story takes to the streets in this landmark Broadway musical that is one of the theatre's finest accomplishments.\n\nShakespeare's Romeo and Juliet is transported to modern-day New York City as two young, idealistic lovers find themselves caught between w",
+     "url": "https://ogdenpet.com/events/category/series/west-side-story-2027/peerys-egyptian-theater/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1803232800000,
+     "e": 1803250800000,
+     "t": "Nation Wide Home Show",
+     "loc": "Golden Spike Event Center",
+     "allDay": false,
+     "desc": "Friday 12:00pm – 7:00pm\nSaturday 10:00am – 5:00pm\nSunday 11:00am – 4:00pm\n\nFREE admission, find more information at nationwideexpos.com",
+     "url": "https://nationwideexpos.com/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1803236400000,
+     "e": 1803258000000,
+     "t": "FREE Ogden Home Show, February 2027",
+     "loc": "Golden Spike Event Center 1000 1200 West Street Ogden, UT 84404",
+     "allDay": false,
+     "desc": "Step into the Home Show for hands-on demonstrations, expert advice, and exclusive offers to elevate your home. Free Admission for all!\n\nFREE ADMISSION\n\nThe Ogden Home Show is taking place February 19–21, 2027 at the Golden Spike Event Center\n\nWhy YOU Will Love the Home Show\n• HUGE SAVINGS — Take advantage of exclusive show-only deals from trusted local experts!\n• LIVE DEMOS — See demonstrations LIVE and discover new products in action!\n• WIN PRIZES — Participate in exciting giveaways happening throughout the weekend!\n• ONE STOP — Meet top contractors, designers, and remodelers all in one place",
+     "url": "https://eventvesta.com/events/164061/t/tickets",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
      "s": 1803344400000,
      "e": 1803351600000,
      "t": "Mystic Mondays: tarot readings",
@@ -2273,6 +2563,16 @@
      "desc": "$5 readings. Every Monday.",
      "url": "",
      "src": "Weekly regular"
+    },
+    {
+     "s": 1803349800000,
+     "e": 1803358800000,
+     "t": "Ogden Musical Theatre Presents: West Side Story - In Concert",
+     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "From the first notes to the final breath, West Side Story is one of the most memorable musicals and greatest love stories of all time. Arthur Laurents' book remains as powerful, poignant and timely as ever. The score by Leonard Bernstein and lyrics by Stephen Sondheim are widely regarded as among the best ever written. The world's greatest love story takes to the streets in this landmark Broadway musical that is one of the theatre's finest accomplishments.\n\nShakespeare's Romeo and Juliet is transported to modern-day New York City as two young, idealistic lovers find themselves caught between w",
+     "url": "https://ogdenpet.com/events/category/series/west-side-story-2027/peerys-egyptian-theater/",
+     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1803353400000,
@@ -2285,6 +2585,36 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1803414600000,
+     "e": 1803418200000,
+     "t": "Gentle Movements",
+     "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "This vibrant low-impact class combines gentle yoga, strength and stretch, guided dance, and meditation. Presented as a combined approach, selected activities help the body with balance, dexterity, strength, and circulation.",
+     "url": "https://weberpl.events.mylibrary.digital/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1803432600000,
+     "e": 1803441600000,
+     "t": "Rough Stock Practice",
+     "loc": "Golden Spike Event Center",
+     "allDay": false,
+     "desc": "Ready to ride? Join us at Golden Spike Arena for Rough Stock Practice! Riders of all skill levels are welcome to come out, get some practice, and sharpen their skills in the arena.\n\n📍 Location: Golden Spike Arena\n🕡 Start Time: 6:30 PM\n💲 Cost: $25 per bull/horse\n\n📅 Upcoming Practice Dates:November 16December 8, 22 & 29January 5 & 12February 17 & 23March 15, 22 & 30A few things to know before you ride:\n• All participants must sign a release waiver.\n• Participants under 18 must have a parent or guardian sign the waiver.\nWhether you're building confidence or looking to stay sharp, come join us",
+     "url": "",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1803519000000,
+     "e": 1803522600000,
+     "t": "Yoga",
+     "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Our certified instructor will provide an invigorating workout and help improve mental wellness. This low-impact activity promotes relaxation and helps reduce stress. Don’t forget your yoga mat!",
+     "url": "https://weberpl.events.mylibrary.digital/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
      "s": 1803526200000,
      "e": 1803538800000,
      "t": "Country Dancing",
@@ -2293,6 +2623,16 @@
      "desc": "Swing and line dancing, lessons 8:30-9 p.m., $6, all ages. Every Monday, Wednesday and Thursday.",
      "url": "",
      "src": "Weekly regular"
+    },
+    {
+     "s": 1803598200000,
+     "e": 1803601800000,
+     "t": "Ogden City Landmarks Commission",
+     "loc": "2549 Washington Blvd., City Council Chambers, Ogden, UT 84401",
+     "allDay": false,
+     "desc": "Ogden City Landmarks Commission",
+     "url": "http://www.ogdencity.com/index.php?module=ibcms&fxn=plan.main",
+     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1803603600000,
@@ -2345,6 +2685,26 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1803695400000,
+     "e": 1803704400000,
+     "t": "Ogden Musical Theatre Presents: West Side Story - In Concert",
+     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "From the first notes to the final breath, West Side Story is one of the most memorable musicals and greatest love stories of all time. Arthur Laurents' book remains as powerful, poignant and timely as ever. The score by Leonard Bernstein and lyrics by Stephen Sondheim are widely regarded as among the best ever written. The world's greatest love story takes to the streets in this landmark Broadway musical that is one of the theatre's finest accomplishments.\n\nShakespeare's Romeo and Juliet is transported to modern-day New York City as two young, idealistic lovers find themselves caught between w",
+     "url": "https://ogdenpet.com/events/category/series/west-side-story-2027/peerys-egyptian-theater/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
+     "s": 1803762000000,
+     "e": 1803771000000,
+     "t": "Ogden Musical Theatre Presents: West Side Story - In Concert",
+     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "From the first notes to the final breath, West Side Story is one of the most memorable musicals and greatest love stories of all time. Arthur Laurents' book remains as powerful, poignant and timely as ever. The score by Leonard Bernstein and lyrics by Stephen Sondheim are widely regarded as among the best ever written. The world's greatest love story takes to the streets in this landmark Broadway musical that is one of the theatre's finest accomplishments.\n\nShakespeare's Romeo and Juliet is transported to modern-day New York City as two young, idealistic lovers find themselves caught between w",
+     "url": "https://ogdenpet.com/events/category/series/west-side-story-2027/peerys-egyptian-theater/",
+     "src": "Ogden Area Events (Visit Ogden)"
+    },
+    {
      "s": 1803762000000,
      "e": 1803769200000,
      "t": "Craft n Cry",
@@ -2373,6 +2733,16 @@
      "desc": "Free. Every Saturday.",
      "url": "",
      "src": "Weekly regular"
+    },
+    {
+     "s": 1803781800000,
+     "e": 1803790800000,
+     "t": "Ogden Musical Theatre Presents: West Side Story - In Concert",
+     "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+     "allDay": false,
+     "desc": "From the first notes to the final breath, West Side Story is one of the most memorable musicals and greatest love stories of all time. Arthur Laurents' book remains as powerful, poignant and timely as ever. The score by Leonard Bernstein and lyrics by Stephen Sondheim are widely regarded as among the best ever written. The world's greatest love story takes to the streets in this landmark Broadway musical that is one of the theatre's finest accomplishments.\n\nShakespeare's Romeo and Juliet is transported to modern-day New York City as two young, idealistic lovers find themselves caught between w",
+     "url": "https://ogdenpet.com/events/category/series/west-side-story-2027/peerys-egyptian-theater/",
+     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1803949200000,
@@ -2957,6 +3327,386 @@
     "allDay": false,
     "desc": "The Crystal Festival is a rock, mineral, gem, fossil and crystal show featuring a diverse group of vendors with the highest quality rocks, minerals, gems, crystals, fossils and more. Fun for the whole family, with a kids corner, Geology Walk and Scavenger Hunt, microscope lab and coloring tables. Come shop thousands of new minerals, gems, and crystals straight from Brazil. Free admission, free parking, family friendly.",
     "url": "https://www.CrystalFestival.org",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1801600200000,
+    "e": 1801603800000,
+    "t": "Gentle Movements",
+    "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "This vibrant low-impact class combines gentle yoga, strength and stretch, guided dance, and meditation. Presented as a combined approach, selected activities help the body with balance, dexterity, strength, and circulation.",
+    "url": "https://weberpl.events.mylibrary.digital/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1801699200000,
+    "e": 1801713600000,
+    "t": "Ogden City Planning Commission Meeting",
+    "loc": "2549 Washington Blvd., Council Chambers, 3rd floor, Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Ogden City Planning Commission",
+    "url": "http://www.ogdencity.com/index.php?module=ibcms&fxn=plan.main",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1801704600000,
+    "e": 1801708200000,
+    "t": "Yoga",
+    "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Our certified instructor will provide an invigorating workout and help improve mental wellness. This low-impact activity promotes relaxation and helps reduce stress. Don’t forget your yoga mat!",
+    "url": "https://weberpl.events.mylibrary.digital/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1801875600000,
+    "e": 1801886400000,
+    "t": "Ogden's First Friday Art Stroll",
+    "loc": "Downtown Ogden",
+    "allDay": false,
+    "desc": "Ogden's First Friday Art Stroll is held the first Friday of the month from 6-9 PM, Ogden’s First Friday Art Stroll is abuzz year ‘round with exciting exhibit openings, artist receptions and live music of all genres in venues and in the streets. As the art stroll becomes the virtual front porch of Ogden, those that venture here are treated to great art, an atmosphere of camaraderie and inclusion and amazing night life; small town feel, big city offerings.\n\nEnjoy your journey. We hope you are inspired, delighted and challenged along the way.",
+    "url": "http://www.ogdencityarts.org",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1801881000000,
+    "e": 1801888200000,
+    "t": "Onstage Ogden presents: Simply Three",
+    "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Violin, cello, and bass collide with pop and rock as Simply Three transforms familiar hits into cinematic string arrangements. Hear music by Coldplay, Queen, Led Zeppelin, Hozier, Journey, Adele, and more, performed without backing tracks or drums. Three classically trained musicians create the sound and energy of a full band.",
+    "url": "https://ogdenpet.com/event/simply-three-2027/peerys-egyptian-theater/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1802188800000,
+    "e": 1802192400000,
+    "t": "Browning Gun Club Meeting",
+    "loc": "Union Station - Wattis Dumke Room, 2501 Wall Avenue, Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Club Meets every second Tuesday morning, Sept thru May at Union Station upstairs in the Wattis Dumke Room next to the Browning Gun Museum. Donuts and juice are served.\n\nJan 8, 2019 – Presenter & subject TBA\nFeb 12, 2019 – John Spangler – Subject TBA\nMar 12, 2019 – Presenter & subject TBA\nApr 9, 2019 – Presenter & Subject TBA\nMay 14, 2019 – Presenter & Subject TBA",
+    "url": "",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1802205000000,
+    "e": 1802208600000,
+    "t": "Gentle Movements",
+    "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "This vibrant low-impact class combines gentle yoga, strength and stretch, guided dance, and meditation. Presented as a combined approach, selected activities help the body with balance, dexterity, strength, and circulation.",
+    "url": "https://weberpl.events.mylibrary.digital/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1802309400000,
+    "e": 1802313000000,
+    "t": "Yoga",
+    "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Our certified instructor will provide an invigorating workout and help improve mental wellness. This low-impact activity promotes relaxation and helps reduce stress. Don’t forget your yoga mat!",
+    "url": "https://weberpl.events.mylibrary.digital/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1802313000000,
+    "e": 1802320200000,
+    "t": "El David Aguilar",
+    "loc": "The Monarch, 455 25th Street, Ogden, UT 84401",
+    "allDay": false,
+    "desc": "El David Aguilar is the kind of artist who makes a room feel smaller in the best way, and Ogden gets to find out firsthand when he plays The Monarch on October 28. Born in Culiacán, Sinaloa, and now based in Monterrey, Aguilar takes Mexican folklore, Brazilian bossa nova, ’60s folk, and ’90s rock and bends them into something that shouldn’t work together but absolutely does. His latest album, “Compita del Destino” (loosely: “Buddy of Destiny”), earned a Grammy nomination for Best Latin Rock or Alternative Album. Fourteen tracks of sun-drenched melodies, including a duet with Jorge Drexler on “",
+    "url": "https://www.onstageogden.org/show-item/el-david-aguilar/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1802397600000,
+    "e": 1802408400000,
+    "t": "Banff Film Festival 2027",
+    "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Banff Centre Mountain Film and Book Festival is one of the largest and most prestigious mountain festivals in the world! Hot on the heels of the Festival that is held every fall in beautiful Banff, Alberta, the Banff Centre Mountain Film Festival World Tour hits the road. With stops planned in over 600 communities and more than 40 countries across the globe, the Banff World Tour celebrates amazing achievements in outdoor storytelling and filmmaking worldwide. From the over 400 entries submitted to the Festival competition each year, award-winners and audience favorites are among the films that",
+    "url": "https://ogdenpet.com/events/category/series/banff-film-festival-2027/peerys-egyptian-theater/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1802484000000,
+    "e": 1802494800000,
+    "t": "Banff Film Festival 2027",
+    "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Banff Centre Mountain Film and Book Festival is one of the largest and most prestigious mountain festivals in the world! Hot on the heels of the Festival that is held every fall in beautiful Banff, Alberta, the Banff Centre Mountain Film Festival World Tour hits the road. With stops planned in over 600 communities and more than 40 countries across the globe, the Banff World Tour celebrates amazing achievements in outdoor storytelling and filmmaking worldwide. From the over 400 entries submitted to the Festival competition each year, award-winners and audience favorites are among the films that",
+    "url": "https://ogdenpet.com/events/category/series/banff-film-festival-2027/peerys-egyptian-theater/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1802489400000,
+    "e": 1802493900000,
+    "t": "Candlelight: Tribute to Adele",
+    "loc": "The Monarch, 455 25th Street, Ogden, Utah 84401",
+    "allDay": false,
+    "desc": "Experience Adele's most powerful and emotional songs reimagined in an intimate Candlelight setting. From Rolling in the Deep to Someone Like You and Easy On Me, rediscover the raw honesty and soaring vocals that have moved millions.",
+    "url": "https://feverup.com/m/633234",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1802534400000,
+    "e": 1802563200000,
+    "t": "Rocky Mountain Gun Show",
+    "loc": "Golden Spike Event Center",
+    "allDay": false,
+    "desc": "Rocky Mountain Gun Shows offers something for every outdoor adventurer, gun enthusiast, and hunter. Experience one of the largest gun shows in the beehive state. Thousands of fellow gun enthusiasts join to share our passion for gun rights and unique displayed products.",
+    "url": "https://www.rockymountaingunshows.com/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1802566800000,
+    "e": 1802577600000,
+    "t": "Valentine's Day Dinner & Dance",
+    "loc": "Ogden Eccles Conference Center, 2415 Washington Blvd., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Join us at the Ogden Eccles Conference Center for a Valentine’s Day Dinner & Dance – A decade of Valentine’s tradition!\n\nFeaturing live 20-piece band jazz music by Caleb Chapman’s Crescent Super Band and the Voodoo Orchestra of Soundhouse.\nDinner and Dancing.\n\nAbout the The Crescent Super Band and The Voodoo Orchestra of Soundhouse:\nYou have never heard a big band like this before! These musicians ages range from 10-18 and they perform regularly in a wide range of professional venues – from club stages to world-famous venues like Carnegie Hall and the Apollo Theater. They’ve toured across the ",
+    "url": "https://ogdenpet.com/event/valentines-day-dinner-dance-2027/peerys-egyptian-theater/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1802570400000,
+    "e": 1802581200000,
+    "t": "Banff Film Festival 2027",
+    "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Banff Centre Mountain Film and Book Festival is one of the largest and most prestigious mountain festivals in the world! Hot on the heels of the Festival that is held every fall in beautiful Banff, Alberta, the Banff Centre Mountain Film Festival World Tour hits the road. With stops planned in over 600 communities and more than 40 countries across the globe, the Banff World Tour celebrates amazing achievements in outdoor storytelling and filmmaking worldwide. From the over 400 entries submitted to the Festival competition each year, award-winners and audience favorites are among the films that",
+    "url": "https://ogdenpet.com/events/category/series/banff-film-festival-2027/peerys-egyptian-theater/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1802620800000,
+    "e": 1802649600000,
+    "t": "Rocky Mountain Gun Show",
+    "loc": "Golden Spike Event Center",
+    "allDay": false,
+    "desc": "Rocky Mountain Gun Shows offers something for every outdoor adventurer, gun enthusiast, and hunter. Experience one of the largest gun shows in the beehive state. Thousands of fellow gun enthusiasts join to share our passion for gun rights and unique displayed products.",
+    "url": "https://www.rockymountaingunshows.com/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1802809800000,
+    "e": 1802813400000,
+    "t": "Gentle Movements",
+    "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "This vibrant low-impact class combines gentle yoga, strength and stretch, guided dance, and meditation. Presented as a combined approach, selected activities help the body with balance, dexterity, strength, and circulation.",
+    "url": "https://weberpl.events.mylibrary.digital/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1802829600000,
+    "e": 1802836800000,
+    "t": "Wasatch Audubon Monthly Program",
+    "loc": "Ogden Nature Center, 966 W. 12th Street, Ogden, UT 84404",
+    "allDay": false,
+    "desc": "The Audubon Society presents a different speaker or slide show every month. Meetings are hybrid - in person and Zoom. Please visit www.wasatchaudubon.org or call the Ogden Nature Center for details at 801-621-7595.",
+    "url": "http://www.wasatchaudubon.org",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1802908800000,
+    "e": 1802916000000,
+    "t": "Ogden City Planning Commission Worksession",
+    "loc": "2549 Washington Blvd., Room #310, Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Ogden City Planning Commission Worksession",
+    "url": "",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1802914200000,
+    "e": 1802917800000,
+    "t": "Yoga",
+    "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Our certified instructor will provide an invigorating workout and help improve mental wellness. This low-impact activity promotes relaxation and helps reduce stress. Don’t forget your yoga mat!",
+    "url": "https://weberpl.events.mylibrary.digital/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1802993400000,
+    "e": 1802997000000,
+    "t": "Ogden Trails Network Committee Meeting",
+    "loc": "2549 Washington Blvd., Room 710, Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Ogden Trails Network Committee Meeting",
+    "url": "",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1803063600000,
+    "e": 1803088800000,
+    "t": "Nation Wide Home Show",
+    "loc": "Golden Spike Event Center",
+    "allDay": false,
+    "desc": "Friday 12:00pm – 7:00pm\nSaturday 10:00am – 5:00pm\nSunday 11:00am – 4:00pm\n\nFREE admission, find more information at nationwideexpos.com",
+    "url": "https://nationwideexpos.com/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1803063600000,
+    "e": 1803085200000,
+    "t": "FREE Ogden Home Show, February 2027",
+    "loc": "Golden Spike Event Center 1000 1200 West Street Ogden, UT 84404",
+    "allDay": false,
+    "desc": "Step into the Home Show for hands-on demonstrations, expert advice, and exclusive offers to elevate your home. Free Admission for all!\n\nFREE ADMISSION\n\nThe Ogden Home Show is taking place February 19–21, 2027 at the Golden Spike Event Center\n\nWhy YOU Will Love the Home Show\n• HUGE SAVINGS — Take advantage of exclusive show-only deals from trusted local experts!\n• LIVE DEMOS — See demonstrations LIVE and discover new products in action!\n• WIN PRIZES — Participate in exciting giveaways happening throughout the weekend!\n• ONE STOP — Meet top contractors, designers, and remodelers all in one place",
+    "url": "https://eventvesta.com/events/164061/t/tickets",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1803090600000,
+    "e": 1803099600000,
+    "t": "Ogden Musical Theatre Presents: West Side Story - In Concert",
+    "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "From the first notes to the final breath, West Side Story is one of the most memorable musicals and greatest love stories of all time. Arthur Laurents' book remains as powerful, poignant and timely as ever. The score by Leonard Bernstein and lyrics by Stephen Sondheim are widely regarded as among the best ever written. The world's greatest love story takes to the streets in this landmark Broadway musical that is one of the theatre's finest accomplishments.\n\nShakespeare's Romeo and Juliet is transported to modern-day New York City as two young, idealistic lovers find themselves caught between w",
+    "url": "https://ogdenpet.com/events/category/series/west-side-story-2027/peerys-egyptian-theater/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1803142800000,
+    "e": 1803168000000,
+    "t": "Nation Wide Home Show",
+    "loc": "Golden Spike Event Center",
+    "allDay": false,
+    "desc": "Friday 12:00pm – 7:00pm\nSaturday 10:00am – 5:00pm\nSunday 11:00am – 4:00pm\n\nFREE admission, find more information at nationwideexpos.com",
+    "url": "https://nationwideexpos.com/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1803150000000,
+    "e": 1803171600000,
+    "t": "FREE Ogden Home Show, February 2027",
+    "loc": "Golden Spike Event Center 1000 1200 West Street Ogden, UT 84404",
+    "allDay": false,
+    "desc": "Step into the Home Show for hands-on demonstrations, expert advice, and exclusive offers to elevate your home. Free Admission for all!\n\nFREE ADMISSION\n\nThe Ogden Home Show is taking place February 19–21, 2027 at the Golden Spike Event Center\n\nWhy YOU Will Love the Home Show\n• HUGE SAVINGS — Take advantage of exclusive show-only deals from trusted local experts!\n• LIVE DEMOS — See demonstrations LIVE and discover new products in action!\n• WIN PRIZES — Participate in exciting giveaways happening throughout the weekend!\n• ONE STOP — Meet top contractors, designers, and remodelers all in one place",
+    "url": "https://eventvesta.com/events/164061/t/tickets",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1803157200000,
+    "e": 1803166200000,
+    "t": "Ogden Musical Theatre Presents: West Side Story - In Concert",
+    "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "From the first notes to the final breath, West Side Story is one of the most memorable musicals and greatest love stories of all time. Arthur Laurents' book remains as powerful, poignant and timely as ever. The score by Leonard Bernstein and lyrics by Stephen Sondheim are widely regarded as among the best ever written. The world's greatest love story takes to the streets in this landmark Broadway musical that is one of the theatre's finest accomplishments.\n\nShakespeare's Romeo and Juliet is transported to modern-day New York City as two young, idealistic lovers find themselves caught between w",
+    "url": "https://ogdenpet.com/events/category/series/west-side-story-2027/peerys-egyptian-theater/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1803177000000,
+    "e": 1803186000000,
+    "t": "Ogden Musical Theatre Presents: West Side Story - In Concert",
+    "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "From the first notes to the final breath, West Side Story is one of the most memorable musicals and greatest love stories of all time. Arthur Laurents' book remains as powerful, poignant and timely as ever. The score by Leonard Bernstein and lyrics by Stephen Sondheim are widely regarded as among the best ever written. The world's greatest love story takes to the streets in this landmark Broadway musical that is one of the theatre's finest accomplishments.\n\nShakespeare's Romeo and Juliet is transported to modern-day New York City as two young, idealistic lovers find themselves caught between w",
+    "url": "https://ogdenpet.com/events/category/series/west-side-story-2027/peerys-egyptian-theater/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1803232800000,
+    "e": 1803250800000,
+    "t": "Nation Wide Home Show",
+    "loc": "Golden Spike Event Center",
+    "allDay": false,
+    "desc": "Friday 12:00pm – 7:00pm\nSaturday 10:00am – 5:00pm\nSunday 11:00am – 4:00pm\n\nFREE admission, find more information at nationwideexpos.com",
+    "url": "https://nationwideexpos.com/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1803236400000,
+    "e": 1803258000000,
+    "t": "FREE Ogden Home Show, February 2027",
+    "loc": "Golden Spike Event Center 1000 1200 West Street Ogden, UT 84404",
+    "allDay": false,
+    "desc": "Step into the Home Show for hands-on demonstrations, expert advice, and exclusive offers to elevate your home. Free Admission for all!\n\nFREE ADMISSION\n\nThe Ogden Home Show is taking place February 19–21, 2027 at the Golden Spike Event Center\n\nWhy YOU Will Love the Home Show\n• HUGE SAVINGS — Take advantage of exclusive show-only deals from trusted local experts!\n• LIVE DEMOS — See demonstrations LIVE and discover new products in action!\n• WIN PRIZES — Participate in exciting giveaways happening throughout the weekend!\n• ONE STOP — Meet top contractors, designers, and remodelers all in one place",
+    "url": "https://eventvesta.com/events/164061/t/tickets",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1803349800000,
+    "e": 1803358800000,
+    "t": "Ogden Musical Theatre Presents: West Side Story - In Concert",
+    "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "From the first notes to the final breath, West Side Story is one of the most memorable musicals and greatest love stories of all time. Arthur Laurents' book remains as powerful, poignant and timely as ever. The score by Leonard Bernstein and lyrics by Stephen Sondheim are widely regarded as among the best ever written. The world's greatest love story takes to the streets in this landmark Broadway musical that is one of the theatre's finest accomplishments.\n\nShakespeare's Romeo and Juliet is transported to modern-day New York City as two young, idealistic lovers find themselves caught between w",
+    "url": "https://ogdenpet.com/events/category/series/west-side-story-2027/peerys-egyptian-theater/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1803414600000,
+    "e": 1803418200000,
+    "t": "Gentle Movements",
+    "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "This vibrant low-impact class combines gentle yoga, strength and stretch, guided dance, and meditation. Presented as a combined approach, selected activities help the body with balance, dexterity, strength, and circulation.",
+    "url": "https://weberpl.events.mylibrary.digital/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1803432600000,
+    "e": 1803441600000,
+    "t": "Rough Stock Practice",
+    "loc": "Golden Spike Event Center",
+    "allDay": false,
+    "desc": "Ready to ride? Join us at Golden Spike Arena for Rough Stock Practice! Riders of all skill levels are welcome to come out, get some practice, and sharpen their skills in the arena.\n\n📍 Location: Golden Spike Arena\n🕡 Start Time: 6:30 PM\n💲 Cost: $25 per bull/horse\n\n📅 Upcoming Practice Dates:November 16December 8, 22 & 29January 5 & 12February 17 & 23March 15, 22 & 30A few things to know before you ride:\n• All participants must sign a release waiver.\n• Participants under 18 must have a parent or guardian sign the waiver.\nWhether you're building confidence or looking to stay sharp, come join us",
+    "url": "",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1803519000000,
+    "e": 1803522600000,
+    "t": "Yoga",
+    "loc": "Main Library, 2464 Jefferson Ave., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Our certified instructor will provide an invigorating workout and help improve mental wellness. This low-impact activity promotes relaxation and helps reduce stress. Don’t forget your yoga mat!",
+    "url": "https://weberpl.events.mylibrary.digital/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1803598200000,
+    "e": 1803601800000,
+    "t": "Ogden City Landmarks Commission",
+    "loc": "2549 Washington Blvd., City Council Chambers, Ogden, UT 84401",
+    "allDay": false,
+    "desc": "Ogden City Landmarks Commission",
+    "url": "http://www.ogdencity.com/index.php?module=ibcms&fxn=plan.main",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1803695400000,
+    "e": 1803704400000,
+    "t": "Ogden Musical Theatre Presents: West Side Story - In Concert",
+    "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "From the first notes to the final breath, West Side Story is one of the most memorable musicals and greatest love stories of all time. Arthur Laurents' book remains as powerful, poignant and timely as ever. The score by Leonard Bernstein and lyrics by Stephen Sondheim are widely regarded as among the best ever written. The world's greatest love story takes to the streets in this landmark Broadway musical that is one of the theatre's finest accomplishments.\n\nShakespeare's Romeo and Juliet is transported to modern-day New York City as two young, idealistic lovers find themselves caught between w",
+    "url": "https://ogdenpet.com/events/category/series/west-side-story-2027/peerys-egyptian-theater/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1803762000000,
+    "e": 1803771000000,
+    "t": "Ogden Musical Theatre Presents: West Side Story - In Concert",
+    "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "From the first notes to the final breath, West Side Story is one of the most memorable musicals and greatest love stories of all time. Arthur Laurents' book remains as powerful, poignant and timely as ever. The score by Leonard Bernstein and lyrics by Stephen Sondheim are widely regarded as among the best ever written. The world's greatest love story takes to the streets in this landmark Broadway musical that is one of the theatre's finest accomplishments.\n\nShakespeare's Romeo and Juliet is transported to modern-day New York City as two young, idealistic lovers find themselves caught between w",
+    "url": "https://ogdenpet.com/events/category/series/west-side-story-2027/peerys-egyptian-theater/",
+    "src": "Ogden Area Events (Visit Ogden)"
+   },
+   {
+    "s": 1803781800000,
+    "e": 1803790800000,
+    "t": "Ogden Musical Theatre Presents: West Side Story - In Concert",
+    "loc": "Peery's Egyptian Theater, 2415 Washington Blvd., Ogden, UT 84401",
+    "allDay": false,
+    "desc": "From the first notes to the final breath, West Side Story is one of the most memorable musicals and greatest love stories of all time. Arthur Laurents' book remains as powerful, poignant and timely as ever. The score by Leonard Bernstein and lyrics by Stephen Sondheim are widely regarded as among the best ever written. The world's greatest love story takes to the streets in this landmark Broadway musical that is one of the theatre's finest accomplishments.\n\nShakespeare's Romeo and Juliet is transported to modern-day New York City as two young, idealistic lovers find themselves caught between w",
+    "url": "https://ogdenpet.com/events/category/series/west-side-story-2027/peerys-egyptian-theater/",
     "src": "Ogden Area Events (Visit Ogden)"
    }
   ],
