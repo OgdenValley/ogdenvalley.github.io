@@ -1,6 +1,13 @@
 {
- "updated": "2027-01-01T03:45:18.321Z",
+ "updated": "2027-01-01T04:10:20.100Z",
  "items": [
+  {
+   "t": 1798776620099,
+   "src": "UDOT",
+   "text": "Crash or incident: SR 158. Crash, SB SR-158 MP 10. No Lanes Blocked.",
+   "kind": "crash",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1798775118320,
    "src": "UDOT",
@@ -553,20 +560,14 @@
    "text": "SR-39 (SR-203 Harrison Blvd to SR-167 Trappers Loop) (EB): Wet · None (Rain)",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798709420189,
-   "src": "UDOT",
-   "text": "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (SB): Wet · None (Rain)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
   "ev": {
    "39014": "SR 39|Day- and nighttime single lane closure with one-way alternating traffic for water pipeline replacement work.",
    "39113": "I 84|Construction resumes Spring 2027: Eastbound traffic will use the new bridge, with two lanes open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
-   "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge"
+   "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
+   "41796": "SR 158|Crash, SB SR-158 MP 10. No Lanes Blocked."
   },
   "al": {},
   "cond": {
