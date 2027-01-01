@@ -1,6 +1,13 @@
 {
- "updated": "2027-01-01T21:35:19.915Z",
+ "updated": "2027-01-01T21:40:18.708Z",
  "items": [
+  {
+   "t": 1798839618708,
+   "src": "UDOT",
+   "text": "Cleared: SR 167. Crash, SR-167 at MP 7 (Morgan County). No Lanes Blocked.",
+   "kind": "clear",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1798839319914,
    "src": "UDOT",
@@ -553,21 +560,13 @@
    "text": "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (NB): Unknown · Unknown (Unknown)",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798769421119,
-   "src": "UDOT",
-   "text": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB): Unknown · Unknown (Unknown)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
   "ev": {
    "39014": "SR 39|Day- and nighttime single lane closure with one-way alternating traffic for water pipeline replacement work.",
    "39113": "I 84|Construction resumes Spring 2027: Eastbound traffic will use the new bridge, with two lanes open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
-   "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
-   "41812": "SR 167|Crash, SR-167 at MP 7 (Morgan County). No Lanes Blocked."
+   "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge"
   },
   "al": {},
   "cond": {
