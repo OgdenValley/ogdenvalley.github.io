@@ -1,14 +1,14 @@
 {
- "updated": "2027-01-01T00:05:21.455Z",
+ "updated": "2027-01-01T04:20:13.013Z",
  "weather": [
   {
    "event": "Winter Weather Advisory",
    "severity": "Moderate",
-   "headline": "Winter Weather Advisory issued December 31 at 12:55PM MST until January 1 at 5:00AM MST by NWS Salt Lake City UT",
+   "headline": "Winter Weather Advisory issued December 31 at 9:08PM MST until January 1 at 5:00AM MST by NWS Salt Lake City UT",
    "area": "Wasatch Mountains I-80 North; Wasatch Mountains South of I-80; Western Uinta Mountains",
-   "starts": "2026-12-31T12:55:00-07:00",
+   "starts": "2026-12-31T21:08:00-07:00",
    "ends": "2027-01-01T05:00:00-07:00",
-   "text": "* WHAT...Snow. For the first Winter Weather Advisory, additional snow\naccumulations up to 10 to 15 inches. Ridgeline winds gusting in\nexcess of 50 mph. For the second Winter Weather Advisory, total\nsnow accumulations of 8 to 14 inches, with locally higher amounts\nup to 18 inches above 9000 feet in the Wasatch Mountains.\n\n* WHERE...The Wasatch Mountains and Western Uinta Mountains.\n\n* WHEN...For the first Winter Weather Advisory, until 5 AM MST\nFriday. For the second Winter Weather Advisory, from 11 PM Friday\nto 5 AM MST Sunday.\n\n* IMPACTS...Winter driving conditions can be expected. Traction law\nrestrictions may be enacted.\n\n* ADDITIONAL DETAILS...The period of heaviest snowfall is expected\nThursday afternoon through Thursday evening, followed by a lull on\nFriday. Snowfall will redevelop Friday evening, with the heaviest\nsnowfall rates expected mid day Saturday.",
+   "text": "* WHAT...Snow. For the first Winter Weather Advisory, additional snow\naccumulations up to 3 to 8 inches. Ridgeline winds gusting in\nexcess of 50 mph. For the second Winter Weather Advisory, total\nsnow accumulations of 6 to 12 inches, with locally higher amounts\nup to 16 inches above 9000 feet in the Wasatch Mountains.\n\n* WHERE...The Wasatch Mountains, and Western Uinta Mountains.\n\n* WHEN...For the first Winter Weather Advisory, until 5 AM MST\nFriday. For the second Winter Weather Advisory, from 11 PM Friday\nto 5 AM MST Sunday.\n\n* IMPACTS...Winter driving conditions can be expected. Traction law\nrestrictions may be enacted.\n\n* ADDITIONAL DETAILS...Periods of heavy snow will continue into\nFriday morning, followed by a lull during the daytime Friday.\nSnowfall will redevelop Friday night, with the heaviest snowfall\nrates expected mid day Saturday into the overnight hours.",
    "instruction": "Slow down and use caution while traveling. For winter road conditions\nfrom the Utah Department of Transportation, visit\nhttp://www.udottraffic.utah.gov.\n\nFor graphical depictions of the snowfall forecast, including Official\nNWS Forecast, High End Amount, and Low End Amount, visit\nweather.gov/slc/winter.",
    "link": "https://forecast.weather.gov/MapClick.php?lat=41.3013&lon=-111.8219",
    "source": "National Weather Service"
@@ -16,11 +16,11 @@
   {
    "event": "Winter Weather Advisory",
    "severity": "Moderate",
-   "headline": "Winter Weather Advisory issued December 31 at 12:55PM MST until January 3 at 5:00AM MST by NWS Salt Lake City UT",
+   "headline": "Winter Weather Advisory issued December 31 at 9:08PM MST until January 3 at 5:00AM MST by NWS Salt Lake City UT",
    "area": "Wasatch Mountains I-80 North; Wasatch Mountains South of I-80; Western Uinta Mountains",
    "starts": "2027-01-01T23:00:00-07:00",
    "ends": "2027-01-03T05:00:00-07:00",
-   "text": "* WHAT...Snow. For the first Winter Weather Advisory, additional snow\naccumulations up to 10 to 15 inches. Ridgeline winds gusting in\nexcess of 50 mph. For the second Winter Weather Advisory, total\nsnow accumulations of 8 to 14 inches, with locally higher amounts\nup to 18 inches above 9000 feet in the Wasatch Mountains.\n\n* WHERE...The Wasatch Mountains and Western Uinta Mountains.\n\n* WHEN...For the first Winter Weather Advisory, until 5 AM MST\nFriday. For the second Winter Weather Advisory, from 11 PM Friday\nto 5 AM MST Sunday.\n\n* IMPACTS...Winter driving conditions can be expected. Traction law\nrestrictions may be enacted.\n\n* ADDITIONAL DETAILS...The period of heaviest snowfall is expected\nThursday afternoon through Thursday evening, followed by a lull on\nFriday. Snowfall will redevelop Friday evening, with the heaviest\nsnowfall rates expected mid day Saturday.",
+   "text": "* WHAT...Snow. For the first Winter Weather Advisory, additional snow\naccumulations up to 3 to 8 inches. Ridgeline winds gusting in\nexcess of 50 mph. For the second Winter Weather Advisory, total\nsnow accumulations of 6 to 12 inches, with locally higher amounts\nup to 16 inches above 9000 feet in the Wasatch Mountains.\n\n* WHERE...The Wasatch Mountains, and Western Uinta Mountains.\n\n* WHEN...For the first Winter Weather Advisory, until 5 AM MST\nFriday. For the second Winter Weather Advisory, from 11 PM Friday\nto 5 AM MST Sunday.\n\n* IMPACTS...Winter driving conditions can be expected. Traction law\nrestrictions may be enacted.\n\n* ADDITIONAL DETAILS...Periods of heavy snow will continue into\nFriday morning, followed by a lull during the daytime Friday.\nSnowfall will redevelop Friday night, with the heaviest snowfall\nrates expected mid day Saturday into the overnight hours.",
    "instruction": "Slow down and use caution while traveling. For winter road conditions\nfrom the Utah Department of Transportation, visit\nhttp://www.udottraffic.utah.gov.\n\nFor graphical depictions of the snowfall forecast, including Official\nNWS Forecast, High End Amount, and Low End Amount, visit\nweather.gov/slc/winter.",
    "link": "https://forecast.weather.gov/MapClick.php?lat=41.3013&lon=-111.8219",
    "source": "National Weather Service"
