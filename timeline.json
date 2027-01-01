@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:15:29.876Z",
+ "updated": "2027-01-01T20:15:17.744Z",
  "items": [
   {
    "t": 1798830929875,
@@ -537,27 +537,6 @@
    "t": 1798753522601,
    "src": "UDOT road sensor",
    "text": "SR-158 @ MP 11.5 Powder Mountain: pavement 27°F, snow. Watch for ice.",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798747822440,
-   "src": "UDOT",
-   "text": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB): Slushy · None (Snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798747822440,
-   "src": "UDOT",
-   "text": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (NB): Slushy · None (Snow)",
-   "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798747822440,
-   "src": "UDOT",
-   "text": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (NB): Slushy · None (Snow)",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
   }
