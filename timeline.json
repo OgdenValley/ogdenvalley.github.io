@@ -1,6 +1,13 @@
 {
- "updated": "2027-01-01T05:15:24.295Z",
+ "updated": "2027-01-01T05:45:17.350Z",
  "items": [
+  {
+   "t": 1798782317349,
+   "src": "UDOT",
+   "text": "Cleared: SR 158. Crash, SR-158 at MP 9 (Weber County). No Lanes Blocked. SR-158 SB: No Lanes Blocked. SR-158 NB: No Lanes Blocked..",
+   "kind": "clear",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1798777223775,
    "src": "National Weather Service",
@@ -553,21 +560,13 @@
    "text": "US-89 (SR-193 Layton to I-84 Uintah Junction) (NB): Wet · None (Rain)",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798709420189,
-   "src": "UDOT",
-   "text": "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (NB): Wet · None (Rain)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
   "ev": {
    "39014": "SR 39|Day- and nighttime single lane closure with one-way alternating traffic for water pipeline replacement work.",
    "39113": "I 84|Construction resumes Spring 2027: Eastbound traffic will use the new bridge, with two lanes open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
-   "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge",
-   "41796": "SR 158|Crash, SR-158 at MP 9 (Weber County). No Lanes Blocked. SR-158 SB: No Lanes Blocked. SR-158 NB: No Lanes Blocked.."
+   "39247": "I 84|Construction resumes Spring 2027: Westbound traffic will use the new bridge, with one lane open. Project contact: 801-838-8361 i84weberbridge@utah.gov https://udotinput.utah.gov/i84weberbridge"
   },
   "al": {},
   "cond": {
