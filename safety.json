@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:12:55.231Z",
+ "updated": "2027-01-01T21:05:14.538Z",
  "weather": [
   {
    "event": "Winter Weather Advisory",
@@ -15,16 +15,7 @@
   }
  ],
  "fires": [],
- "city": [
-  {
-   "title": "Washington Blvd from 24th to 25th St",
-   "link": "https://www.ogdencity.gov/AlertCenter.aspx?AID=2125",
-   "date": 1798819939000,
-   "text": "Emergency Water Shutdown",
-   "source": "Ogden City Alerts",
-   "sourceLink": "https://www.ogdencity.gov/AlertCenter.aspx"
-  }
- ],
+ "city": [],
  "status": {
   "weather": "ok",
   "fires": "ok",
