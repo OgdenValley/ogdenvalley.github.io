@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:10:16.466Z",
+ "updated": "2027-01-01T18:20:22.594Z",
  "place": "Eden, Liberty and Huntsville area",
  "days": [
   {
@@ -8,11 +8,11 @@
    "md": "Jan 1",
    "high": 44,
    "low": 34,
-   "pop": 19,
-   "short": "Mostly Cloudy",
-   "both": "Mostly Cloudy / Mostly Cloudy then Slight Chance Rain And Snow",
+   "pop": 69,
+   "short": "Rain And Snow Likely then Mostly Cloudy",
+   "both": "Rain And Snow Likely then Mostly Cloudy / Mostly Cloudy then Slight Chance Rain And Snow",
    "snow": true,
-   "wind": "5 to 13 mph"
+   "wind": "3 to 13 mph"
   },
   {
    "date": "2027-01-02",
@@ -87,7 +87,7 @@
    "wind": "2 mph"
   }
  ],
- "today": "New Year's Day: Mostly cloudy. High near 44, with temperatures falling to around 41 in the afternoon. East southeast wind 5 to 13 mph.",
+ "today": "New Year's Day: Rain and snow likely before 11am. Mostly cloudy. High near 44, with temperatures falling to around 41 in the afternoon. East southeast wind 3 to 13 mph. Chance of precipitation is 70%.",
  "valleySnowDays": [
   "Fri",
   "Sat",
@@ -99,7 +99,7 @@
  ],
  "snowLevelFt": 1900,
  "snowInches48": 1.3,
- "forecastIssued": "2027-01-01T17:41:43+00:00",
+ "forecastIssued": "2027-01-01T12:11:36+00:00",
  "link": "https://forecast.weather.gov/MapClick.php?lat=41.3013&lon=-111.8219",
  "source": "National Weather Service Salt Lake City",
  "status": {
