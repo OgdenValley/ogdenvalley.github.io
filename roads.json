@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:10:18.127Z",
+ "updated": "2027-01-01T19:15:29.222Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -23,7 +23,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1798830515000,
+   "updated": 1798830875000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1798830515000,
+   "updated": 1798830875000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1798830515000,
+   "updated": 1798830875000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -76,48 +76,8 @@
    "updated": 1798817353000
   },
   {
-   "id": "457",
-   "road": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB)",
-   "cond": "Slushy",
-   "weather": "Snow",
-   "restriction": "None",
-   "updated": 1798817250000
-  },
-  {
-   "id": "459",
-   "road": "US-89 (I-84 Uintah Junction to WB/BE County Line) (NB)",
-   "cond": "Wet",
-   "weather": "Rain",
-   "restriction": "None",
-   "updated": 1798817292000
-  },
-  {
    "id": "464",
    "road": "US-89 (SR-193 Layton to I-84 Uintah Junction) (SB)",
-   "cond": "Wet",
-   "weather": "Rain",
-   "restriction": "None",
-   "updated": 1798817292000
-  },
-  {
-   "id": "492",
-   "road": "I-84 (I-15 Riverdale to US-89 Uintah Junction) (EB)",
-   "cond": "Wet",
-   "weather": "Rain",
-   "restriction": "None",
-   "updated": 1798817292000
-  },
-  {
-   "id": "499",
-   "road": "US-89 (I-84 Uintah Junction to WB/BE County Line) (SB)",
-   "cond": "Wet",
-   "weather": "Rain",
-   "restriction": "None",
-   "updated": 1798817292000
-  },
-  {
-   "id": "502",
-   "road": "US-89 (I-15 Farmington to SR-193 Layton) (SB)",
    "cond": "Wet",
    "weather": "Rain",
    "restriction": "None",
@@ -148,22 +108,6 @@
    "updated": 1798817325000
   },
   {
-   "id": "560",
-   "road": "I-84 (I-15 Riverdale to US-89 Uintah Junction) (WB)",
-   "cond": "Wet",
-   "weather": "Rain",
-   "restriction": "None",
-   "updated": 1798817292000
-  },
-  {
-   "id": "579",
-   "road": "US-89 (I-15 Farmington to SR-193 Layton) (NB)",
-   "cond": "Wet",
-   "weather": "Rain",
-   "restriction": "None",
-   "updated": 1798817292000
-  },
-  {
    "id": "593",
    "road": "US-89 (SR-193 Layton to I-84 Uintah Junction) (NB)",
    "cond": "Wet",
@@ -178,14 +122,6 @@
    "weather": "Rain",
    "restriction": "None",
    "updated": 1798817292000
-  },
-  {
-   "id": "656",
-   "road": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (NB)",
-   "cond": "Slushy",
-   "weather": "Snow",
-   "restriction": "None",
-   "updated": 1798817250000
   },
   {
    "id": "663",
@@ -242,6 +178,70 @@
    "weather": "Fair",
    "restriction": "None",
    "updated": 1798819202000
+  },
+  {
+   "id": "457",
+   "road": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB)",
+   "cond": "Wet",
+   "weather": "Fair",
+   "restriction": "None",
+   "updated": 1798830416000
+  },
+  {
+   "id": "459",
+   "road": "US-89 (I-84 Uintah Junction to WB/BE County Line) (NB)",
+   "cond": "Dry",
+   "weather": "Fair",
+   "restriction": "None",
+   "updated": 1798830480000
+  },
+  {
+   "id": "492",
+   "road": "I-84 (I-15 Riverdale to US-89 Uintah Junction) (EB)",
+   "cond": "Dry",
+   "weather": "Fair",
+   "restriction": "None",
+   "updated": 1798830480000
+  },
+  {
+   "id": "499",
+   "road": "US-89 (I-84 Uintah Junction to WB/BE County Line) (SB)",
+   "cond": "Dry",
+   "weather": "Fair",
+   "restriction": "None",
+   "updated": 1798830480000
+  },
+  {
+   "id": "502",
+   "road": "US-89 (I-15 Farmington to SR-193 Layton) (SB)",
+   "cond": "Dry",
+   "weather": "Fair",
+   "restriction": "None",
+   "updated": 1798830480000
+  },
+  {
+   "id": "560",
+   "road": "I-84 (I-15 Riverdale to US-89 Uintah Junction) (WB)",
+   "cond": "Dry",
+   "weather": "Fair",
+   "restriction": "None",
+   "updated": 1798830480000
+  },
+  {
+   "id": "579",
+   "road": "US-89 (I-15 Farmington to SR-193 Layton) (NB)",
+   "cond": "Dry",
+   "weather": "Fair",
+   "restriction": "None",
+   "updated": 1798830480000
+  },
+  {
+   "id": "656",
+   "road": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (NB)",
+   "cond": "Wet",
+   "weather": "Fair",
+   "restriction": "None",
+   "updated": 1798830416000
   }
  ],
  "alerts": [],
@@ -250,23 +250,23 @@
   {
    "name": "I-84 @ MP 91 Devils Gate",
    "air": null,
-   "surface": 41.9,
+   "surface": 42.6,
    "status": "Damp",
    "gust": null,
    "lat": 41.1397,
    "lng": -111.8539,
-   "updated": 1798828800000,
+   "updated": 1798829400000,
    "ice": false
   },
   {
    "name": "I-84 @ MP 97 Peterson",
-   "air": 41.98,
-   "surface": 43,
+   "air": 42.13,
+   "surface": 43.3,
    "status": "Dry",
-   "gust": 6.36,
+   "gust": 5.04,
    "lat": 41.114,
    "lng": -111.7631,
-   "updated": 1798829400000,
+   "updated": 1798830000000,
    "ice": false
   },
   {
@@ -293,13 +293,13 @@
   },
   {
    "name": "SR-158 @ MP 11.5 Powder Mountain",
-   "air": 30.21,
-   "surface": 35.1,
+   "air": 29.92,
+   "surface": 35.2,
    "status": "Damp",
-   "gust": 21.24,
+   "gust": 21.98,
    "lat": 41.37884,
    "lng": -111.7841,
-   "updated": 1798829400000,
+   "updated": 1798830000000,
    "ice": false
   },
   {
@@ -315,24 +315,24 @@
   },
   {
    "name": "SR-39 @ MP 14 Pineview Dam",
-   "air": 37.73,
-   "surface": 38.5,
+   "air": 38.71,
+   "surface": 39.4,
    "status": "Wet",
-   "gust": 10.74,
+   "gust": 9.21,
    "lat": 41.2537,
    "lng": -111.8413,
-   "updated": 1798829400000,
+   "updated": 1798830000000,
    "ice": false
   },
   {
    "name": "SR-39 @ MP 17.5 Huntsville",
-   "air": 39.56,
-   "surface": 38.8,
+   "air": 39.42,
+   "surface": 39.7,
    "status": "Wet",
-   "gust": 3.29,
+   "gust": 3.73,
    "lat": 41.24793,
    "lng": -111.77576,
-   "updated": 1798829400000,
+   "updated": 1798830000000,
    "ice": false
   },
   {
@@ -348,13 +348,13 @@
   },
   {
    "name": "US-89 @ MP 406 Weber River",
-   "air": 41.39,
-   "surface": 44.2,
+   "air": 42.07,
+   "surface": 44.8,
    "status": "Damp",
-   "gust": 4.38,
+   "gust": 3.29,
    "lat": 41.1351,
    "lng": -111.91205,
-   "updated": 1798829400000,
+   "updated": 1798830000000,
    "ice": false
   }
  ],
@@ -403,9 +403,9 @@
    "name": "SR-158 Powder Mountain",
    "road": "SR-158 to Powder Mountain",
    "elev": 8252,
-   "surface": 35.1,
+   "surface": 35.2,
    "status": "Damp",
-   "air": 30.21,
+   "air": 29.92,
    "closures": [],
    "seasonal": ""
   },
