@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:51:12.028Z",
+ "updated": "2027-01-01T16:12:52.896Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -50,6 +50,15 @@
      "url": "https://www.nordicvalley.ski/event/senders-rail-jam/"
     },
     {
+     "s": 1798907400000,
+     "e": 1798911000000,
+     "t": "Zumba at the Library",
+     "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
+     "allDay": false,
+     "desc": "Free, no sign-up. A Latin dance fitness class with a certified instructor, in the library auditorium. https://weberpl.events.mylibrary.digital/event?id=414008",
+     "url": "https://weberpl.events.mylibrary.digital/event?id=414008"
+    },
+    {
      "s": 1798920000000,
      "e": 1798927200000,
      "t": "New World Distillery tasting tour",
@@ -58,15 +67,6 @@
      "desc": "Tours at 1 and 3 p.m., $20. Every Friday, Saturday and Sunday.",
      "url": "",
      "src": "Weekly regular"
-    },
-    {
-     "s": 1798923600000,
-     "e": 1798938000000,
-     "t": "Cinema Saturday Feature Films",
-     "loc": "Ogden Valley Library @ 131 S 7400 E, Huntsville, UT 84317",
-     "allDay": false,
-     "desc": "Kids, bring your parents Saturdays and come watch recent Cinema, family friendly, films.",
-     "url": ""
     },
     {
      "s": 1798925400000,
@@ -115,6 +115,15 @@
      "url": "https://www.mountainartsandmusic.org/service-page/home-school-art-lessons"
     },
     {
+     "s": 1799112600000,
+     "e": 1799116200000,
+     "t": "Chess Club at the Library",
+     "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
+     "allDay": false,
+     "desc": "Free, no sign-up. Friendly games in the library's community room. https://weberpl.events.mylibrary.digital/event?id=414019",
+     "url": "https://weberpl.events.mylibrary.digital/event?id=414019"
+    },
+    {
      "s": 1799197200000,
      "e": 1799204400000,
      "t": "Bingo Night with the Mountain Town Social Club",
@@ -144,6 +153,15 @@
     },
     {
      "s": 1799283600000,
+     "e": 1799292600000,
+     "t": "Wednesday Night Hikers",
+     "loc": "Varies",
+     "allDay": false,
+     "desc": "Weekly hiking events that vary slightly with the seasons. Please check https://www.meetup.com/webercountyoutdoors/ for details",
+     "url": "https://www.meetup.com/webercountyoutdoors/"
+    },
+    {
+     "s": 1799283600000,
      "e": 1799287200000,
      "t": "Snowflakes at the Library",
      "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
@@ -152,13 +170,13 @@
      "url": "https://weberpl.events.mylibrary.digital/"
     },
     {
-     "s": 1799283600000,
-     "e": 1799292600000,
-     "t": "Wednesday Night Hikers",
-     "loc": "Varies",
+     "s": 1799370000000,
+     "e": 1799377200000,
+     "t": "Teen Dungeons & Dragons at the Library",
+     "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
      "allDay": false,
-     "desc": "Weekly hiking events that vary slightly with the seasons. Please check https://www.meetup.com/webercountyoutdoors/ for details",
-     "url": "https://www.meetup.com/webercountyoutdoors/"
+     "desc": "Ages 11 to 18. Free, no sign-up, all skill levels. https://weberpl.events.mylibrary.digital/event?id=426960",
+     "url": "https://weberpl.events.mylibrary.digital/event?id=426960"
     },
     {
      "s": 1799370000000,
@@ -199,6 +217,15 @@
      "url": "https://www.nordicvalley.ski/events/"
     },
     {
+     "s": 1799512200000,
+     "e": 1799515800000,
+     "t": "Zumba at the Library",
+     "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
+     "allDay": false,
+     "desc": "Free, no sign-up. A Latin dance fitness class with a certified instructor, in the library auditorium. https://weberpl.events.mylibrary.digital/event?id=414009",
+     "url": "https://weberpl.events.mylibrary.digital/event?id=414009"
+    },
+    {
      "s": 1799515800000,
      "e": 1799519400000,
      "t": "Family Yoga at the Library",
@@ -216,15 +243,6 @@
      "desc": "Tours at 1 and 3 p.m., $20. Every Friday, Saturday and Sunday.",
      "url": "",
      "src": "Weekly regular"
-    },
-    {
-     "s": 1799528400000,
-     "e": 1799542800000,
-     "t": "Cinema Saturday Feature Films",
-     "loc": "Ogden Valley Library @ 131 S 7400 E, Huntsville, UT 84317",
-     "allDay": false,
-     "desc": "Kids, bring your parents Saturdays and come watch recent Cinema, family friendly, films.",
-     "url": ""
     },
     {
      "s": 1799528400000,
@@ -346,6 +364,15 @@
      "url": "https://www.nordicvalley.ski/events/"
     },
     {
+     "s": 1800117000000,
+     "e": 1800120600000,
+     "t": "Zumba at the Library",
+     "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
+     "allDay": false,
+     "desc": "Free, no sign-up. A Latin dance fitness class with a certified instructor, in the library auditorium. https://weberpl.events.mylibrary.digital/event?id=414010",
+     "url": "https://weberpl.events.mylibrary.digital/event?id=414010"
+    },
+    {
      "s": 1800129600000,
      "e": 1800136800000,
      "t": "New World Distillery tasting tour",
@@ -357,12 +384,12 @@
     },
     {
      "s": 1800133200000,
-     "e": 1800147600000,
-     "t": "Cinema Saturday Feature Films",
-     "loc": "Ogden Valley Library @ 131 S 7400 E, Huntsville, UT 84317",
+     "e": 1800136800000,
+     "t": "Teen Movie Lounge at the Library",
+     "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
      "allDay": false,
-     "desc": "Kids, bring your parents Saturdays and come watch recent Cinema, family friendly, films.",
-     "url": ""
+     "desc": "Ages 12 to 18. Free, no sign-up. Showing: Descendants (TV-G, 2015). The library lists 2 to 3 PM. https://weberpl.events.mylibrary.digital/event?id=426967",
+     "url": "https://weberpl.events.mylibrary.digital/event?id=426967"
     },
     {
      "s": 1800135000000,
@@ -418,6 +445,15 @@
      "allDay": false,
      "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing. https://www.snowbasin.com/events/cinnabar-apres-music/",
      "url": "https://www.snowbasin.com/events/cinnabar-apres-music/"
+    },
+    {
+     "s": 1800322200000,
+     "e": 1800325800000,
+     "t": "Chess Club at the Library",
+     "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
+     "allDay": false,
+     "desc": "Free, no sign-up. Friendly games in the library's community room. https://weberpl.events.mylibrary.digital/event?id=414020",
+     "url": "https://weberpl.events.mylibrary.digital/event?id=414020"
     },
     {
      "s": 1800480600000,
@@ -484,6 +520,15 @@
      "url": "https://www.nordicvalley.ski/events/"
     },
     {
+     "s": 1800721800000,
+     "e": 1800725400000,
+     "t": "Zumba at the Library",
+     "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
+     "allDay": false,
+     "desc": "Free, no sign-up. A Latin dance fitness class with a certified instructor, in the library auditorium. https://weberpl.events.mylibrary.digital/event?id=414011",
+     "url": "https://weberpl.events.mylibrary.digital/event?id=414011"
+    },
+    {
      "s": 1800734400000,
      "e": 1800741600000,
      "t": "New World Distillery tasting tour",
@@ -492,15 +537,6 @@
      "desc": "Tours at 1 and 3 p.m., $20. Every Friday, Saturday and Sunday.",
      "url": "",
      "src": "Weekly regular"
-    },
-    {
-     "s": 1800738000000,
-     "e": 1800752400000,
-     "t": "Cinema Saturday Feature Films",
-     "loc": "Ogden Valley Library @ 131 S 7400 E, Huntsville, UT 84317",
-     "allDay": false,
-     "desc": "Kids, bring your parents Saturdays and come watch recent Cinema, family friendly, films.",
-     "url": ""
     },
     {
      "s": 1800739800000,
@@ -547,6 +583,15 @@
      "allDay": false,
      "desc": "Free. Bring your own art project, or use the watercolors there. 2nd and 4th Tuesdays. https://www.mountainartsandmusic.org/workshops",
      "url": "https://www.mountainartsandmusic.org/workshops"
+    },
+    {
+     "s": 1801013400000,
+     "e": 1801017000000,
+     "t": "Cryptid Hunt at the Library",
+     "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
+     "allDay": false,
+     "desc": "Ages 12 to 18. Free, no sign-up. Help find the cryptids loose in the library. https://weberpl.events.mylibrary.digital/event?id=427082",
+     "url": "https://weberpl.events.mylibrary.digital/event?id=427082"
     },
     {
      "s": 1801085400000,
@@ -622,6 +667,15 @@
      "url": "https://www.ogdennordic.com/event"
     },
     {
+     "s": 1801326600000,
+     "e": 1801330200000,
+     "t": "Zumba at the Library",
+     "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
+     "allDay": false,
+     "desc": "Free, no sign-up. A Latin dance fitness class with a certified instructor, in the library auditorium. https://weberpl.events.mylibrary.digital/event?id=414012",
+     "url": "https://weberpl.events.mylibrary.digital/event?id=414012"
+    },
+    {
      "s": 1801328400000,
      "e": 1801335600000,
      "t": "Pottery: Little Lidded Gift Containers",
@@ -642,12 +696,12 @@
     },
     {
      "s": 1801342800000,
-     "e": 1801357200000,
-     "t": "Cinema Saturday Feature Films",
-     "loc": "Ogden Valley Library @ 131 S 7400 E, Huntsville, UT 84317",
+     "e": 1801346400000,
+     "t": "Teen Movie Lounge at the Library",
+     "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
      "allDay": false,
-     "desc": "Kids, bring your parents Saturdays and come watch recent Cinema, family friendly, films.",
-     "url": ""
+     "desc": "Ages 12 to 18. Free, no sign-up. Showing: Goosebumps (PG, 2015). The library lists 2 to 3 PM. https://weberpl.events.mylibrary.digital/event?id=426968",
+     "url": "https://weberpl.events.mylibrary.digital/event?id=426968"
     },
     {
      "s": 1801344600000,
@@ -678,6 +732,15 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1801531800000,
+     "e": 1801535400000,
+     "t": "Chess Club at the Library",
+     "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
+     "allDay": false,
+     "desc": "Free, no sign-up. Friendly games in the library's community room. https://weberpl.events.mylibrary.digital/event?id=427068",
+     "url": "https://weberpl.events.mylibrary.digital/event?id=427068"
+    },
+    {
      "s": 1801690200000,
      "e": 1801695600000,
      "t": "Kids Rail Jam",
@@ -694,6 +757,15 @@
      "allDay": false,
      "desc": "Weekly hiking events that vary slightly with the seasons. Please check https://www.meetup.com/webercountyoutdoors/ for details",
      "url": "https://www.meetup.com/webercountyoutdoors/"
+    },
+    {
+     "s": 1801789200000,
+     "e": 1801796400000,
+     "t": "Teen Dungeons & Dragons at the Library",
+     "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
+     "allDay": false,
+     "desc": "Ages 11 to 18. Free, no sign-up, all skill levels. https://weberpl.events.mylibrary.digital/event?id=426961",
+     "url": "https://weberpl.events.mylibrary.digital/event?id=426961"
     },
     {
      "s": 1801791000000,
@@ -724,6 +796,15 @@
      "url": "https://www.nordicvalley.ski/events/"
     },
     {
+     "s": 1801931400000,
+     "e": 1801935000000,
+     "t": "Zumba at the Library",
+     "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
+     "allDay": false,
+     "desc": "Free, no sign-up. A Latin dance fitness class with a certified instructor, in the library auditorium. https://weberpl.events.mylibrary.digital/event?id=427060",
+     "url": "https://weberpl.events.mylibrary.digital/event?id=427060"
+    },
+    {
      "s": 1801933200000,
      "e": 1801940400000,
      "t": "Pottery: Little Lidded Gift Containers",
@@ -741,15 +822,6 @@
      "desc": "Tours at 1 and 3 p.m., $20. Every Friday, Saturday and Sunday.",
      "url": "",
      "src": "Weekly regular"
-    },
-    {
-     "s": 1801947600000,
-     "e": 1801962000000,
-     "t": "Cinema Saturday Feature Films",
-     "loc": "Ogden Valley Library @ 131 S 7400 E, Huntsville, UT 84317",
-     "allDay": false,
-     "desc": "Kids, bring your parents Saturdays and come watch recent Cinema, family friendly, films.",
-     "url": ""
     },
     {
      "s": 1801949400000,
@@ -808,6 +880,15 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1802536200000,
+     "e": 1802539800000,
+     "t": "Zumba at the Library",
+     "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
+     "allDay": false,
+     "desc": "Free, no sign-up. A Latin dance fitness class with a certified instructor, in the library auditorium. https://weberpl.events.mylibrary.digital/event?id=427061",
+     "url": "https://weberpl.events.mylibrary.digital/event?id=427061"
+    },
+    {
      "s": 1802548800000,
      "e": 1802556000000,
      "t": "New World Distillery tasting tour",
@@ -816,15 +897,6 @@
      "desc": "Tours at 1 and 3 p.m., $20. Every Friday, Saturday and Sunday.",
      "url": "",
      "src": "Weekly regular"
-    },
-    {
-     "s": 1802552400000,
-     "e": 1802566800000,
-     "t": "Cinema Saturday Feature Films",
-     "loc": "Ogden Valley Library @ 131 S 7400 E, Huntsville, UT 84317",
-     "allDay": false,
-     "desc": "Kids, bring your parents Saturdays and come watch recent Cinema, family friendly, films.",
-     "url": ""
     },
     {
      "s": 1802554200000,
@@ -862,6 +934,15 @@
      "allDay": false,
      "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing. https://www.snowbasin.com/events/cinnabar-apres-music/",
      "url": "https://www.snowbasin.com/events/cinnabar-apres-music/"
+    },
+    {
+     "s": 1802741400000,
+     "e": 1802745000000,
+     "t": "Chess Club at the Library",
+     "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
+     "allDay": false,
+     "desc": "Free, no sign-up. Friendly games in the library's community room. https://weberpl.events.mylibrary.digital/event?id=427069",
+     "url": "https://weberpl.events.mylibrary.digital/event?id=427069"
     },
     {
      "s": 1802827800000,
@@ -910,6 +991,15 @@
      "url": "https://powdermountain.com/events/timberline-beach-demo-weekend"
     },
     {
+     "s": 1803141000000,
+     "e": 1803144600000,
+     "t": "Zumba at the Library",
+     "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
+     "allDay": false,
+     "desc": "Free, no sign-up. A Latin dance fitness class with a certified instructor, in the library auditorium. https://weberpl.events.mylibrary.digital/event?id=427062",
+     "url": "https://weberpl.events.mylibrary.digital/event?id=427062"
+    },
+    {
      "s": 1803153600000,
      "e": 1803160800000,
      "t": "New World Distillery tasting tour",
@@ -918,15 +1008,6 @@
      "desc": "Tours at 1 and 3 p.m., $20. Every Friday, Saturday and Sunday.",
      "url": "",
      "src": "Weekly regular"
-    },
-    {
-     "s": 1803157200000,
-     "e": 1803171600000,
-     "t": "Cinema Saturday Feature Films",
-     "loc": "Ogden Valley Library @ 131 S 7400 E, Huntsville, UT 84317",
-     "allDay": false,
-     "desc": "Kids, bring your parents Saturdays and come watch recent Cinema, family friendly, films.",
-     "url": ""
     },
     {
      "s": 1803159000000,
@@ -1022,15 +1103,6 @@
      "src": "Weekly regular"
     },
     {
-     "s": 1803762000000,
-     "e": 1803776400000,
-     "t": "Cinema Saturday Feature Films",
-     "loc": "Ogden Valley Library @ 131 S 7400 E, Huntsville, UT 84317",
-     "allDay": false,
-     "desc": "Kids, bring your parents Saturdays and come watch recent Cinema, family friendly, films.",
-     "url": ""
-    },
-    {
      "s": 1803763800000,
      "e": 1803774600000,
      "t": "Free live music at the Cinnabar",
@@ -1059,6 +1131,15 @@
      "url": "https://www.snowbasin.com/events/cinnabar-apres-music/"
     },
     {
+     "s": 1803951000000,
+     "e": 1803954600000,
+     "t": "Chess Club at the Library",
+     "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
+     "allDay": false,
+     "desc": "Free, no sign-up. Friendly games in the library's community room. https://weberpl.events.mylibrary.digital/event?id=477360",
+     "url": "https://weberpl.events.mylibrary.digital/event?id=477360"
+    },
+    {
      "s": 1804122000000,
      "e": 1804131000000,
      "t": "Wednesday Night Hikers",
@@ -1084,15 +1165,6 @@
      "allDay": false,
      "desc": "One class in two sessions, March 6 and 13. $75 for both. Sign up first. https://www.mountainartsandmusic.org/service-page/pottery-coil-pots",
      "url": "https://www.mountainartsandmusic.org/service-page/pottery-coil-pots"
-    },
-    {
-     "s": 1804366800000,
-     "e": 1804381200000,
-     "t": "Cinema Saturday Feature Films",
-     "loc": "Ogden Valley Library @ 131 S 7400 E, Huntsville, UT 84317",
-     "allDay": false,
-     "desc": "Kids, bring your parents Saturdays and come watch recent Cinema, family friendly, films.",
-     "url": ""
     },
     {
      "s": 1804368600000,
@@ -1149,15 +1221,6 @@
      "url": "https://www.mountainartsandmusic.org/service-page/pottery-coil-pots"
     },
     {
-     "s": 1804971600000,
-     "e": 1804986000000,
-     "t": "Cinema Saturday Feature Films",
-     "loc": "Ogden Valley Library @ 131 S 7400 E, Huntsville, UT 84317",
-     "allDay": false,
-     "desc": "Kids, bring your parents Saturdays and come watch recent Cinema, family friendly, films.",
-     "url": ""
-    },
-    {
      "s": 1804973400000,
      "e": 1804984200000,
      "t": "Free live music at the Cinnabar",
@@ -1174,6 +1237,15 @@
      "allDay": false,
      "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing. https://www.snowbasin.com/events/cinnabar-apres-music/",
      "url": "https://www.snowbasin.com/events/cinnabar-apres-music/"
+    },
+    {
+     "s": 1805157000000,
+     "e": 1805160600000,
+     "t": "Chess Club at the Library",
+     "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
+     "allDay": false,
+     "desc": "Free, no sign-up. Friendly games in the library's community room. https://weberpl.events.mylibrary.digital/event?id=477361",
+     "url": "https://weberpl.events.mylibrary.digital/event?id=477361"
     },
     {
      "s": 1805328000000,
@@ -1201,15 +1273,6 @@
      "allDay": true,
      "desc": "The 11th annual snowboard banked slalom. Registration opens in February. The resort lists a 9 AM start. https://powdermountain.com/events/turn-n-burn",
      "url": "https://powdermountain.com/events/turn-n-burn"
-    },
-    {
-     "s": 1805572800000,
-     "e": 1805587200000,
-     "t": "Cinema Saturday Feature Films",
-     "loc": "Ogden Valley Library @ 131 S 7400 E, Huntsville, UT 84317",
-     "allDay": false,
-     "desc": "Kids, bring your parents Saturdays and come watch recent Cinema, family friendly, films.",
-     "url": ""
     },
     {
      "s": 1805574600000,
@@ -1266,15 +1329,6 @@
      "url": "https://powdermountain.com/events/no-joke-tele-race"
     },
     {
-     "s": 1806177600000,
-     "e": 1806192000000,
-     "t": "Cinema Saturday Feature Films",
-     "loc": "Ogden Valley Library @ 131 S 7400 E, Huntsville, UT 84317",
-     "allDay": false,
-     "desc": "Kids, bring your parents Saturdays and come watch recent Cinema, family friendly, films.",
-     "url": ""
-    },
-    {
      "s": 1806537600000,
      "e": 1806546600000,
      "t": "Wednesday Night Hikers",
@@ -1293,15 +1347,6 @@
      "url": "https://www.mountainartsandmusic.org/workshops"
     },
     {
-     "s": 1806782400000,
-     "e": 1806796800000,
-     "t": "Cinema Saturday Feature Films",
-     "loc": "Ogden Valley Library @ 131 S 7400 E, Huntsville, UT 84317",
-     "allDay": false,
-     "desc": "Kids, bring your parents Saturdays and come watch recent Cinema, family friendly, films.",
-     "url": ""
-    },
-    {
      "s": 1807142400000,
      "e": 1807151400000,
      "t": "Wednesday Night Hikers",
@@ -1318,15 +1363,6 @@
      "allDay": true,
      "desc": "A Western-themed end-of-season party on the hill. The resort lists a 9 AM start. https://powdermountain.com/events/yeehaw-thaw",
      "url": "https://powdermountain.com/events/yeehaw-thaw"
-    },
-    {
-     "s": 1807387200000,
-     "e": 1807401600000,
-     "t": "Cinema Saturday Feature Films",
-     "loc": "Ogden Valley Library @ 131 S 7400 E, Huntsville, UT 84317",
-     "allDay": false,
-     "desc": "Kids, bring your parents Saturdays and come watch recent Cinema, family friendly, films.",
-     "url": ""
     },
     {
      "s": 1807650000000,
@@ -1356,15 +1392,6 @@
      "url": "https://www.mountainartsandmusic.org/workshops"
     },
     {
-     "s": 1807992000000,
-     "e": 1808006400000,
-     "t": "Cinema Saturday Feature Films",
-     "loc": "Ogden Valley Library @ 131 S 7400 E, Huntsville, UT 84317",
-     "allDay": false,
-     "desc": "Kids, bring your parents Saturdays and come watch recent Cinema, family friendly, films.",
-     "url": ""
-    },
-    {
      "s": 1808352000000,
      "e": 1808361000000,
      "t": "Wednesday Night Hikers",
@@ -1372,15 +1399,6 @@
      "allDay": false,
      "desc": "Weekly hiking events that vary slightly with the seasons. Please check https://www.meetup.com/webercountyoutdoors/ for details",
      "url": "https://www.meetup.com/webercountyoutdoors/"
-    },
-    {
-     "s": 1808596800000,
-     "e": 1808611200000,
-     "t": "Cinema Saturday Feature Films",
-     "loc": "Ogden Valley Library @ 131 S 7400 E, Huntsville, UT 84317",
-     "allDay": false,
-     "desc": "Kids, bring your parents Saturdays and come watch recent Cinema, family friendly, films.",
-     "url": ""
     },
     {
      "s": 1808859600000,
@@ -1411,15 +1429,6 @@
      "src": "Huntsville Town"
     },
     {
-     "s": 1809201600000,
-     "e": 1809216000000,
-     "t": "Cinema Saturday Feature Films",
-     "loc": "Ogden Valley Library @ 131 S 7400 E, Huntsville, UT 84317",
-     "allDay": false,
-     "desc": "Kids, bring your parents Saturdays and come watch recent Cinema, family friendly, films.",
-     "url": ""
-    },
-    {
      "s": 1809561600000,
      "e": 1809570600000,
      "t": "Wednesday Night Hikers",
@@ -1427,15 +1436,6 @@
      "allDay": false,
      "desc": "Weekly hiking events that vary slightly with the seasons. Please check https://www.meetup.com/webercountyoutdoors/ for details",
      "url": "https://www.meetup.com/webercountyoutdoors/"
-    },
-    {
-     "s": 1809806400000,
-     "e": 1809820800000,
-     "t": "Cinema Saturday Feature Films",
-     "loc": "Ogden Valley Library @ 131 S 7400 E, Huntsville, UT 84317",
-     "allDay": false,
-     "desc": "Kids, bring your parents Saturdays and come watch recent Cinema, family friendly, films.",
-     "url": ""
     },
     {
      "s": 1810166400000,
@@ -1447,15 +1447,6 @@
      "url": "https://www.meetup.com/webercountyoutdoors/"
     },
     {
-     "s": 1810411200000,
-     "e": 1810425600000,
-     "t": "Cinema Saturday Feature Films",
-     "loc": "Ogden Valley Library @ 131 S 7400 E, Huntsville, UT 84317",
-     "allDay": false,
-     "desc": "Kids, bring your parents Saturdays and come watch recent Cinema, family friendly, films.",
-     "url": ""
-    },
-    {
      "s": 1810771200000,
      "e": 1810780200000,
      "t": "Wednesday Night Hikers",
@@ -1463,15 +1454,6 @@
      "allDay": false,
      "desc": "Weekly hiking events that vary slightly with the seasons. Please check https://www.meetup.com/webercountyoutdoors/ for details",
      "url": "https://www.meetup.com/webercountyoutdoors/"
-    },
-    {
-     "s": 1811016000000,
-     "e": 1811030400000,
-     "t": "Cinema Saturday Feature Films",
-     "loc": "Ogden Valley Library @ 131 S 7400 E, Huntsville, UT 84317",
-     "allDay": false,
-     "desc": "Kids, bring your parents Saturdays and come watch recent Cinema, family friendly, films.",
-     "url": ""
     },
     {
      "s": 1811376000000,
@@ -1483,15 +1465,6 @@
      "url": "https://www.meetup.com/webercountyoutdoors/"
     },
     {
-     "s": 1811620800000,
-     "e": 1811635200000,
-     "t": "Cinema Saturday Feature Films",
-     "loc": "Ogden Valley Library @ 131 S 7400 E, Huntsville, UT 84317",
-     "allDay": false,
-     "desc": "Kids, bring your parents Saturdays and come watch recent Cinema, family friendly, films.",
-     "url": ""
-    },
-    {
      "s": 1811980800000,
      "e": 1811989800000,
      "t": "Wednesday Night Hikers",
@@ -1499,15 +1472,6 @@
      "allDay": false,
      "desc": "Weekly hiking events that vary slightly with the seasons. Please check https://www.meetup.com/webercountyoutdoors/ for details",
      "url": "https://www.meetup.com/webercountyoutdoors/"
-    },
-    {
-     "s": 1812225600000,
-     "e": 1812240000000,
-     "t": "Cinema Saturday Feature Films",
-     "loc": "Ogden Valley Library @ 131 S 7400 E, Huntsville, UT 84317",
-     "allDay": false,
-     "desc": "Kids, bring your parents Saturdays and come watch recent Cinema, family friendly, films.",
-     "url": ""
     },
     {
      "s": 1812585600000,
@@ -1519,15 +1483,6 @@
      "url": "https://www.meetup.com/webercountyoutdoors/"
     },
     {
-     "s": 1812830400000,
-     "e": 1812844800000,
-     "t": "Cinema Saturday Feature Films",
-     "loc": "Ogden Valley Library @ 131 S 7400 E, Huntsville, UT 84317",
-     "allDay": false,
-     "desc": "Kids, bring your parents Saturdays and come watch recent Cinema, family friendly, films.",
-     "url": ""
-    },
-    {
      "s": 1813190400000,
      "e": 1813199400000,
      "t": "Wednesday Night Hikers",
@@ -1537,15 +1492,6 @@
      "url": "https://www.meetup.com/webercountyoutdoors/"
     },
     {
-     "s": 1813435200000,
-     "e": 1813449600000,
-     "t": "Cinema Saturday Feature Films",
-     "loc": "Ogden Valley Library @ 131 S 7400 E, Huntsville, UT 84317",
-     "allDay": false,
-     "desc": "Kids, bring your parents Saturdays and come watch recent Cinema, family friendly, films.",
-     "url": ""
-    },
-    {
      "s": 1813795200000,
      "e": 1813804200000,
      "t": "Wednesday Night Hikers",
@@ -1553,15 +1499,6 @@
      "allDay": false,
      "desc": "Weekly hiking events that vary slightly with the seasons. Please check https://www.meetup.com/webercountyoutdoors/ for details",
      "url": "https://www.meetup.com/webercountyoutdoors/"
-    },
-    {
-     "s": 1814040000000,
-     "e": 1814054400000,
-     "t": "Cinema Saturday Feature Films",
-     "loc": "Ogden Valley Library @ 131 S 7400 E, Huntsville, UT 84317",
-     "allDay": false,
-     "desc": "Kids, bring your parents Saturdays and come watch recent Cinema, family friendly, films.",
-     "url": ""
     }
    ]
   },
