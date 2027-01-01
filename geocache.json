@@ -1246,5 +1246,18 @@
  "Earl's Plaza, Snowbasin, Utah": null,
  "South Entrance, by the yurt, Utah": null,
  "Sundown Base Area, Powder Mountain, Utah": null,
- "Golden Spike Event Center 1000 1200 West Street Ogden, UT 84404": null
+ "Golden Spike Event Center 1000 1200 West Street Ogden, UT 84404": null,
+ "The Cinnabar, Earl's Lodge, Snowbasin, Huntsville, UT": null,
+ "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317": null,
+ "North Fork Park, Liberty, UT": {
+  "lat": 41.3867,
+  "lng": -111.92494,
+  "county": "Weber"
+ },
+ "Timberline, Powder Mountain, Eden, UT": null,
+ "Powder Mountain, Eden, UT": {
+  "lat": 41.30654,
+  "lng": -111.82863,
+  "county": "Weber"
+ }
 }
