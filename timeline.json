@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:45:19.395Z",
+ "updated": "2027-01-01T16:00:31.279Z",
  "items": [
   {
    "t": 1798818319395,
@@ -563,8 +563,6 @@
   },
   "al": {},
   "cond": {
-   "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (NB)#624": "Wet · None",
-   "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (SB)#677": "Wet · None",
    "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (NB)#444": "Wet · None",
    "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB)#457": "Slushy · None",
    "US-89 (I-84 Uintah Junction to WB/BE County Line) (NB)#459": "Wet · None",
@@ -584,7 +582,9 @@
    "I-84 (SR-167 Mountain Green to SR-66 Morgan) (EB)#669": "Wet · None",
    "SR-226 (SR-167 Trappers Loop to Snowbasin) (EB)#687": "Slushy · None",
    "SR-39 (SR-203 Harrison Blvd to SR-167 Trappers Loop) (WB)#691": "Wet · None",
-   "SR-226 (SR-167 Trappers Loop to Snowbasin) (WB)#696": "Slushy · None"
+   "SR-226 (SR-167 Trappers Loop to Snowbasin) (WB)#696": "Slushy · None",
+   "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (NB)#624": "Wet · None",
+   "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (SB)#677": "Wet · None"
   },
   "pass": {},
   "ice": {
