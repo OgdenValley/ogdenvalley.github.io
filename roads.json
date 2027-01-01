@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T04:15:20.771Z",
+ "updated": "2027-01-01T04:17:24.756Z",
  "source": "Utah Department of Transportation (UDOT Traffic)",
  "link": "https://udottraffic.utah.gov/",
  "status": {
@@ -17,13 +17,13 @@
    "sub": "traffic incident",
    "road": "SR 158",
    "dir": "SB",
-   "desc": "Crash, SR-158 at MP 9 (Weber County). No Lanes Blocked.",
+   "desc": "Crash, SR-158 at MP 9 (Weber County). Closed. SR-158 SB: Closed. SR-158 NB: Closed.",
    "loc": "",
    "county": "Weber",
-   "full": false,
-   "severity": "Minor",
-   "reported": 1798776703000,
-   "updated": 1798776703000,
+   "full": true,
+   "severity": "Major",
+   "reported": 1798776934000,
+   "updated": 1798776895000,
    "ends": null,
    "lat": 41.3571929931641,
    "lng": -111.789405822754,
@@ -41,7 +41,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1793628000000,
-   "updated": 1798776816000,
+   "updated": 1798776935000,
    "ends": 1806714000000,
    "lat": 41.2544212341309,
    "lng": -111.85994720459,
@@ -59,7 +59,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1798776816000,
+   "updated": 1798776935000,
    "ends": 1825135140000,
    "lat": 41.1372184753418,
    "lng": -111.862312316895,
@@ -77,7 +77,7 @@
    "full": false,
    "severity": "Unknown",
    "reported": 1772434800000,
-   "updated": 1798776816000,
+   "updated": 1798776935000,
    "ends": 1825135140000,
    "lat": 41.1396598815918,
    "lng": -111.853317260742,
@@ -265,10 +265,10 @@
  "alerts": [],
  "plows": [
   {
-   "bearing": "258",
-   "lat": 41.349324,
-   "lng": -111.818665,
-   "updated": 1798776576000
+   "bearing": "163",
+   "lat": 41.321095,
+   "lng": -111.829903,
+   "updated": 1798776880000
   }
  ],
  "stations": [
@@ -296,13 +296,13 @@
   },
   {
    "name": "I-84 @ Weber Canyon",
-   "air": 41.48,
-   "surface": 43.7,
+   "air": 39.37,
+   "surface": 43.5,
    "status": "Wet",
-   "gust": 20.17,
+   "gust": 11.18,
    "lat": 41.1379,
    "lng": -111.8868,
-   "updated": 1798776000000,
+   "updated": 1798776600000,
    "ice": false
   },
   {
@@ -329,13 +329,13 @@
   },
   {
    "name": "SR-167 @ Trappers Loop",
-   "air": 35.4,
-   "surface": 34.7,
+   "air": 35.28,
+   "surface": 34.5,
    "status": "Wet",
-   "gust": 19.07,
+   "gust": 12.93,
    "lat": 41.2058,
    "lng": -111.8166,
-   "updated": 1798776000000,
+   "updated": 1798776600000,
    "ice": false
   },
   {
