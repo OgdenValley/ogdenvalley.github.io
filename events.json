@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:36:31.729Z",
+ "updated": "2027-01-01T15:51:12.028Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -28,9 +28,8 @@
      "t": "Free live music at the Cinnabar",
      "loc": "The Cinnabar, Earl's Lodge, Snowbasin, Huntsville, UT",
      "allDay": false,
-     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing.",
-     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing. https://www.snowbasin.com/events/cinnabar-apres-music/",
+     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/"
     },
     {
      "s": 1798840800000,
@@ -47,9 +46,8 @@
      "t": "Sender's Rail Jam",
      "loc": "Nordic Valley, 3567 Nordic Valley Way, Eden, UT 84310",
      "allDay": false,
-     "desc": "CHECK BEFORE YOU GO: Nordic Valley cancelled night skiing on December 31 because of rain and is deciding day by day. See their snow report or call 801-745-3511. If it runs: skiers and riders go for Best Trick and Most Creative. Free.",
-     "url": "https://www.nordicvalley.ski/event/senders-rail-jam/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "CHECK BEFORE YOU GO: Nordic Valley cancelled night skiing on December 31 because of rain and is deciding day by day. See their snow report or call 801-745-3511. If it runs: skiers and riders go for Best Trick and Most Creative. Free. https://www.nordicvalley.ski/event/senders-rail-jam/",
+     "url": "https://www.nordicvalley.ski/event/senders-rail-jam/"
     },
     {
      "s": 1798920000000,
@@ -76,9 +74,8 @@
      "t": "Free live music at the Cinnabar",
      "loc": "The Cinnabar, Earl's Lodge, Snowbasin, Huntsville, UT",
      "allDay": false,
-     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing.",
-     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing. https://www.snowbasin.com/events/cinnabar-apres-music/",
+     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/"
     },
     {
      "s": 1798927200000,
@@ -105,9 +102,8 @@
      "t": "Free live music at the Cinnabar",
      "loc": "The Cinnabar, Earl's Lodge, Snowbasin, Huntsville, UT",
      "allDay": false,
-     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing.",
-     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing. https://www.snowbasin.com/events/cinnabar-apres-music/",
+     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/"
     },
     {
      "s": 1799096400000,
@@ -115,9 +111,8 @@
      "t": "Home School Art Lessons (4 weeks)",
      "loc": "Mountain Arts & Music Art Space, 2595 N Hwy 162, Eden, UT 84310",
      "allDay": false,
-     "desc": "Ages 8 to 12. Mondays, January 4 to 25, 2 to 3:30 PM. $80 for all four, supplies included. Sign up first.",
-     "url": "https://www.mountainartsandmusic.org/service-page/home-school-art-lessons",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Ages 8 to 12. Mondays, January 4 to 25, 2 to 3:30 PM. $80 for all four, supplies included. Sign up first. https://www.mountainartsandmusic.org/service-page/home-school-art-lessons",
+     "url": "https://www.mountainartsandmusic.org/service-page/home-school-art-lessons"
     },
     {
      "s": 1799197200000,
@@ -135,9 +130,8 @@
      "t": "Kids Rail Jam",
      "loc": "Nordic Valley, 3567 Nordic Valley Way, Eden, UT 84310",
      "allDay": false,
-     "desc": "Free, no sign-up. Young skiers and snowboarders try the rails, every other Wednesday. Conditions permitting, so check with the resort first.",
-     "url": "https://www.nordicvalley.ski/events/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free, no sign-up. Young skiers and snowboarders try the rails, every other Wednesday. Conditions permitting, so check with the resort first. https://www.nordicvalley.ski/events/",
+     "url": "https://www.nordicvalley.ski/events/"
     },
     {
      "s": 1799271000000,
@@ -145,9 +139,17 @@
      "t": "STEAM Club at the Library",
      "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
      "allDay": false,
-     "desc": "Ages 5 to 12. The end time isn't posted here, so check the library's calendar.",
-     "url": "https://weberpl.events.mylibrary.digital/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Ages 5 to 12. The end time isn't posted here, so check the library's calendar. https://weberpl.events.mylibrary.digital/",
+     "url": "https://weberpl.events.mylibrary.digital/"
+    },
+    {
+     "s": 1799283600000,
+     "e": 1799287200000,
+     "t": "Snowflakes at the Library",
+     "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
+     "allDay": false,
+     "desc": "Ages 3 to 7. The end time isn't posted here, so check the library's calendar. https://weberpl.events.mylibrary.digital/",
+     "url": "https://weberpl.events.mylibrary.digital/"
     },
     {
      "s": 1799283600000,
@@ -157,16 +159,6 @@
      "allDay": false,
      "desc": "Weekly hiking events that vary slightly with the seasons. Please check https://www.meetup.com/webercountyoutdoors/ for details",
      "url": "https://www.meetup.com/webercountyoutdoors/"
-    },
-    {
-     "s": 1799283600000,
-     "e": 1799287200000,
-     "t": "Snowflakes at the Library",
-     "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
-     "allDay": false,
-     "desc": "Ages 3 to 7. The end time isn't posted here, so check the library's calendar.",
-     "url": "https://weberpl.events.mylibrary.digital/",
-     "src": "Ogden Valley Information and Events"
     },
     {
      "s": 1799370000000,
@@ -184,9 +176,8 @@
      "t": "Music Jam",
      "loc": "Mountain Arts & Music Art Space, 2595 N Hwy 162, Eden, UT 84310",
      "allDay": false,
-     "desc": "Free. Musicians of every level play and share songs, 1st and 3rd Thursdays from 6:30 PM until they're done.",
-     "url": "https://www.mountainartsandmusic.org/workshops",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free. Musicians of every level play and share songs, 1st and 3rd Thursdays from 6:30 PM until they're done. https://www.mountainartsandmusic.org/workshops",
+     "url": "https://www.mountainartsandmusic.org/workshops"
     },
     {
      "s": 1799438400000,
@@ -204,9 +195,8 @@
      "t": "Friday Night Under the Lights",
      "loc": "Nordic Valley, 3567 Nordic Valley Way, Eden, UT 84310",
      "allDay": false,
-     "desc": "Free night park session off the Bridger lift, Fridays 6:30 to 8 PM. No sign-up. Conditions permitting, so check with the resort first.",
-     "url": "https://www.nordicvalley.ski/events/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free night park session off the Bridger lift, Fridays 6:30 to 8 PM. No sign-up. Conditions permitting, so check with the resort first. https://www.nordicvalley.ski/events/",
+     "url": "https://www.nordicvalley.ski/events/"
     },
     {
      "s": 1799515800000,
@@ -214,9 +204,8 @@
      "t": "Family Yoga at the Library",
      "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
      "allDay": false,
-     "desc": "At the Ogden Valley Library. The end time isn't posted here, so check the library's calendar.",
-     "url": "https://weberpl.events.mylibrary.digital/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "At the Ogden Valley Library. The end time isn't posted here, so check the library's calendar. https://weberpl.events.mylibrary.digital/",
+     "url": "https://weberpl.events.mylibrary.digital/"
     },
     {
      "s": 1799524800000,
@@ -243,9 +232,8 @@
      "t": "Glow Party at the Library",
      "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
      "allDay": false,
-     "desc": "A glow-themed party at the Ogden Valley Library. Check the library's calendar for ages and details.",
-     "url": "https://weberpl.events.mylibrary.digital/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "A glow-themed party at the Ogden Valley Library. Check the library's calendar for ages and details. https://weberpl.events.mylibrary.digital/",
+     "url": "https://weberpl.events.mylibrary.digital/"
     },
     {
      "s": 1799530200000,
@@ -253,9 +241,8 @@
      "t": "Free live music at the Cinnabar",
      "loc": "The Cinnabar, Earl's Lodge, Snowbasin, Huntsville, UT",
      "allDay": false,
-     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing.",
-     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing. https://www.snowbasin.com/events/cinnabar-apres-music/",
+     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/"
     },
     {
      "s": 1799546400000,
@@ -263,9 +250,8 @@
      "t": "Loribella & The King in Concert",
      "loc": "Mountain Arts & Music Art Space, 2595 N Hwy 162, Eden, UT 84310",
      "allDay": false,
-     "desc": "A Valley singer-songwriter and guitarist King Thurber play bluesy rock. $20.",
-     "url": "https://www.mountainartsandmusic.org/event-details/loribella-the-king-in-concert",
-     "src": "Ogden Valley Information and Events"
+     "desc": "A Valley singer-songwriter and guitarist King Thurber play bluesy rock. $20. https://www.mountainartsandmusic.org/event-details/loribella-the-king-in-concert",
+     "url": "https://www.mountainartsandmusic.org/event-details/loribella-the-king-in-concert"
     },
     {
      "s": 1799598600000,
@@ -273,9 +259,8 @@
      "t": "Ogden Nordic Learn to Ski Day",
      "loc": "North Fork Park, Liberty, UT",
      "allDay": false,
-     "desc": "One-hour beginner classes at 9:30, 10 and 10:30. Includes a day pass. Classes fill up, so sign up first. Depends on snow. Their site lists January 10 but shows both Saturday and Sunday; January 10 is a Sunday, so confirm when you sign up.",
-     "url": "https://www.ogdennordic.com/event",
-     "src": "Ogden Valley Information and Events"
+     "desc": "One-hour beginner classes at 9:30, 10 and 10:30. Includes a day pass. Classes fill up, so sign up first. Depends on snow. Their site lists January 10 but shows both Saturday and Sunday; January 10 is a Sunday, so confirm when you sign up. https://www.ogdennordic.com/event",
+     "url": "https://www.ogdennordic.com/event"
     },
     {
      "s": 1799611200000,
@@ -293,9 +278,8 @@
      "t": "Free live music at the Cinnabar",
      "loc": "The Cinnabar, Earl's Lodge, Snowbasin, Huntsville, UT",
      "allDay": false,
-     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing.",
-     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing. https://www.snowbasin.com/events/cinnabar-apres-music/",
+     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/"
     },
     {
      "s": 1799622000000,
@@ -303,9 +287,8 @@
      "t": "Charcoal Portrait Workshop",
      "loc": "Mountain Arts & Music Art Space, 2595 N Hwy 162, Eden, UT 84310",
      "allDay": false,
-     "desc": "Learn the grid method for drawing a portrait. $35. Sign up first.",
-     "url": "https://www.mountainartsandmusic.org/service-page/grid-method-charcoal-portraits",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Learn the grid method for drawing a portrait. $35. Sign up first. https://www.mountainartsandmusic.org/service-page/grid-method-charcoal-portraits",
+     "url": "https://www.mountainartsandmusic.org/service-page/grid-method-charcoal-portraits"
     },
     {
      "s": 1799791200000,
@@ -313,9 +296,8 @@
      "t": "Open Studio",
      "loc": "Mountain Arts & Music Art Space, 2595 N Hwy 162, Eden, UT 84310",
      "allDay": false,
-     "desc": "Free. Bring your own art project, or use the watercolors there. 2nd and 4th Tuesdays.",
-     "url": "https://www.mountainartsandmusic.org/workshops",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free. Bring your own art project, or use the watercolors there. 2nd and 4th Tuesdays. https://www.mountainartsandmusic.org/workshops",
+     "url": "https://www.mountainartsandmusic.org/workshops"
     },
     {
      "s": 1799875800000,
@@ -323,9 +305,8 @@
      "t": "Adults Rail Jam",
      "loc": "Nordic Valley, 3567 Nordic Valley Way, Eden, UT 84310",
      "allDay": false,
-     "desc": "Free, no sign-up. A terrain park session for adults, every other Wednesday. Conditions permitting, so check with the resort first.",
-     "url": "https://www.nordicvalley.ski/events/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free, no sign-up. A terrain park session for adults, every other Wednesday. Conditions permitting, so check with the resort first. https://www.nordicvalley.ski/events/",
+     "url": "https://www.nordicvalley.ski/events/"
     },
     {
      "s": 1799888400000,
@@ -352,9 +333,8 @@
      "t": "Christmas Tree Burning Party",
      "loc": "Timberline, Powder Mountain, Eden, UT",
      "allDay": false,
-     "desc": "A bonfire of old Christmas trees at Timberline, starting at 4:30 PM. The end time isn't posted. Tree drop-off details are still to come from the resort.",
-     "url": "https://powdermountain.com/events/christmas-tree-burning-party",
-     "src": "Ogden Valley Information and Events"
+     "desc": "A bonfire of old Christmas trees at Timberline, starting at 4:30 PM. The end time isn't posted. Tree drop-off details are still to come from the resort. https://powdermountain.com/events/christmas-tree-burning-party",
+     "url": "https://powdermountain.com/events/christmas-tree-burning-party"
     },
     {
      "s": 1800063000000,
@@ -362,9 +342,8 @@
      "t": "Friday Night Under the Lights",
      "loc": "Nordic Valley, 3567 Nordic Valley Way, Eden, UT 84310",
      "allDay": false,
-     "desc": "Free night park session off the Bridger lift, Fridays 6:30 to 8 PM. No sign-up. Conditions permitting, so check with the resort first.",
-     "url": "https://www.nordicvalley.ski/events/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free night park session off the Bridger lift, Fridays 6:30 to 8 PM. No sign-up. Conditions permitting, so check with the resort first. https://www.nordicvalley.ski/events/",
+     "url": "https://www.nordicvalley.ski/events/"
     },
     {
      "s": 1800129600000,
@@ -391,9 +370,17 @@
      "t": "Free live music at the Cinnabar",
      "loc": "The Cinnabar, Earl's Lodge, Snowbasin, Huntsville, UT",
      "allDay": false,
-     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing.",
-     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing. https://www.snowbasin.com/events/cinnabar-apres-music/",
+     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/"
+    },
+    {
+     "s": 1800216000000,
+     "e": 1800220500000,
+     "t": "Cross-Country Cross Training Series",
+     "loc": "North Fork Park, Liberty, UT",
+     "allDay": false,
+     "desc": "Three lessons for runners, cyclists and other athletes: January 17, January 31 and February 14, 1 PM. Limited to 15. Sign up first. https://www.ogdennordic.com/event",
+     "url": "https://www.ogdennordic.com/event"
     },
     {
      "s": 1800216000000,
@@ -406,24 +393,13 @@
      "src": "Weekly regular"
     },
     {
-     "s": 1800216000000,
-     "e": 1800220500000,
-     "t": "Cross-Country Cross Training Series",
-     "loc": "North Fork Park, Liberty, UT",
-     "allDay": false,
-     "desc": "Three lessons for runners, cyclists and other athletes: January 17, January 31 and February 14, 1 PM. Limited to 15. Sign up first.",
-     "url": "https://www.ogdennordic.com/event",
-     "src": "Ogden Valley Information and Events"
-    },
-    {
      "s": 1800219600000,
      "e": 1800226800000,
      "t": "Little Artists Paint Party",
      "loc": "Mountain Arts & Music Art Space, 2595 N Hwy 162, Eden, UT 84310",
      "allDay": false,
-     "desc": "Kids make an acrylic painting. $20. Sign up first.",
-     "url": "https://www.mountainartsandmusic.org/service-page/little-artists-paint-party-january-17",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Kids make an acrylic painting. $20. Sign up first. https://www.mountainartsandmusic.org/service-page/little-artists-paint-party-january-17",
+     "url": "https://www.mountainartsandmusic.org/service-page/little-artists-paint-party-january-17"
     },
     {
      "s": 1800221400000,
@@ -431,9 +407,8 @@
      "t": "Free live music at the Cinnabar",
      "loc": "The Cinnabar, Earl's Lodge, Snowbasin, Huntsville, UT",
      "allDay": false,
-     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing.",
-     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing. https://www.snowbasin.com/events/cinnabar-apres-music/",
+     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/"
     },
     {
      "s": 1800307800000,
@@ -441,9 +416,8 @@
      "t": "Free live music at the Cinnabar",
      "loc": "The Cinnabar, Earl's Lodge, Snowbasin, Huntsville, UT",
      "allDay": false,
-     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing.",
-     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing. https://www.snowbasin.com/events/cinnabar-apres-music/",
+     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/"
     },
     {
      "s": 1800480600000,
@@ -451,9 +425,8 @@
      "t": "Kids Rail Jam",
      "loc": "Nordic Valley, 3567 Nordic Valley Way, Eden, UT 84310",
      "allDay": false,
-     "desc": "Free, no sign-up. Young skiers and snowboarders try the rails, every other Wednesday. Conditions permitting, so check with the resort first.",
-     "url": "https://www.nordicvalley.ski/events/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free, no sign-up. Young skiers and snowboarders try the rails, every other Wednesday. Conditions permitting, so check with the resort first. https://www.nordicvalley.ski/events/",
+     "url": "https://www.nordicvalley.ski/events/"
     },
     {
      "s": 1800493200000,
@@ -470,9 +443,8 @@
      "t": "Acrylics Paint Party",
      "loc": "Mountain Arts & Music Art Space, 2595 N Hwy 162, Eden, UT 84310",
      "allDay": false,
-     "desc": "A two-hour winter painting class. $35. Sign up first.",
-     "url": "https://www.mountainartsandmusic.org/service-page/acrylics-paint-party-january-20",
-     "src": "Ogden Valley Information and Events"
+     "desc": "A two-hour winter painting class. $35. Sign up first. https://www.mountainartsandmusic.org/service-page/acrylics-paint-party-january-20",
+     "url": "https://www.mountainartsandmusic.org/service-page/acrylics-paint-party-january-20"
     },
     {
      "s": 1800581400000,
@@ -480,9 +452,8 @@
      "t": "Music Jam",
      "loc": "Mountain Arts & Music Art Space, 2595 N Hwy 162, Eden, UT 84310",
      "allDay": false,
-     "desc": "Free. Musicians of every level play and share songs, 1st and 3rd Thursdays from 6:30 PM until they're done.",
-     "url": "https://www.mountainartsandmusic.org/workshops",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free. Musicians of every level play and share songs, 1st and 3rd Thursdays from 6:30 PM until they're done. https://www.mountainartsandmusic.org/workshops",
+     "url": "https://www.mountainartsandmusic.org/workshops"
     },
     {
      "s": 1800601200000,
@@ -490,9 +461,8 @@
      "t": "IFSA Juniors 3* Freeride Competition",
      "loc": "Powder Mountain, Eden, UT",
      "allDay": true,
-     "desc": "Three days, January 22 to 24. Young big-mountain skiers and riders compete. The resort lists a 9 AM start.",
-     "url": "https://powdermountain.com/events/ifsa-juniors-3-freeride-competition",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Three days, January 22 to 24. Young big-mountain skiers and riders compete. The resort lists a 9 AM start. https://powdermountain.com/events/ifsa-juniors-3-freeride-competition",
+     "url": "https://powdermountain.com/events/ifsa-juniors-3-freeride-competition"
     },
     {
      "s": 1800648000000,
@@ -510,9 +480,8 @@
      "t": "Friday Night Under the Lights",
      "loc": "Nordic Valley, 3567 Nordic Valley Way, Eden, UT 84310",
      "allDay": false,
-     "desc": "Free night park session off the Bridger lift, Fridays 6:30 to 8 PM. No sign-up. Conditions permitting, so check with the resort first.",
-     "url": "https://www.nordicvalley.ski/events/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free night park session off the Bridger lift, Fridays 6:30 to 8 PM. No sign-up. Conditions permitting, so check with the resort first. https://www.nordicvalley.ski/events/",
+     "url": "https://www.nordicvalley.ski/events/"
     },
     {
      "s": 1800734400000,
@@ -539,9 +508,8 @@
      "t": "Free live music at the Cinnabar",
      "loc": "The Cinnabar, Earl's Lodge, Snowbasin, Huntsville, UT",
      "allDay": false,
-     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing.",
-     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing. https://www.snowbasin.com/events/cinnabar-apres-music/",
+     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/"
     },
     {
      "s": 1800752400000,
@@ -549,9 +517,8 @@
      "t": "Moonlight Glide",
      "loc": "North Fork Park, Liberty, UT",
      "allDay": false,
-     "desc": "Hot chocolate, treats and a fire pit. Bring your own gear and a headlamp. Trail pass required. Depends on snow. The end time isn't posted.",
-     "url": "https://www.ogdennordic.com/event",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Hot chocolate, treats and a fire pit. Bring your own gear and a headlamp. Trail pass required. Depends on snow. The end time isn't posted. https://www.ogdennordic.com/event",
+     "url": "https://www.ogdennordic.com/event"
     },
     {
      "s": 1800820800000,
@@ -569,9 +536,8 @@
      "t": "Free live music at the Cinnabar",
      "loc": "The Cinnabar, Earl's Lodge, Snowbasin, Huntsville, UT",
      "allDay": false,
-     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing.",
-     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing. https://www.snowbasin.com/events/cinnabar-apres-music/",
+     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/"
     },
     {
      "s": 1801000800000,
@@ -579,9 +545,8 @@
      "t": "Open Studio",
      "loc": "Mountain Arts & Music Art Space, 2595 N Hwy 162, Eden, UT 84310",
      "allDay": false,
-     "desc": "Free. Bring your own art project, or use the watercolors there. 2nd and 4th Tuesdays.",
-     "url": "https://www.mountainartsandmusic.org/workshops",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free. Bring your own art project, or use the watercolors there. 2nd and 4th Tuesdays. https://www.mountainartsandmusic.org/workshops",
+     "url": "https://www.mountainartsandmusic.org/workshops"
     },
     {
      "s": 1801085400000,
@@ -589,9 +554,8 @@
      "t": "Adults Rail Jam",
      "loc": "Nordic Valley, 3567 Nordic Valley Way, Eden, UT 84310",
      "allDay": false,
-     "desc": "Free, no sign-up. A terrain park session for adults, every other Wednesday. Conditions permitting, so check with the resort first.",
-     "url": "https://www.nordicvalley.ski/events/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free, no sign-up. A terrain park session for adults, every other Wednesday. Conditions permitting, so check with the resort first. https://www.nordicvalley.ski/events/",
+     "url": "https://www.nordicvalley.ski/events/"
     },
     {
      "s": 1801098000000,
@@ -608,9 +572,8 @@
      "t": "Community Talk: Regenerative Agriculture",
      "loc": "Mountain Arts & Music Art Space, 2595 N Hwy 162, Eden, UT 84310",
      "allDay": false,
-     "desc": "Free talk with Chris Argyle about projects here in the Valley, with time for questions.",
-     "url": "https://www.mountainartsandmusic.org/service-page/community-talk-regenerative-agriculture-januray-27",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free talk with Chris Argyle about projects here in the Valley, with time for questions. https://www.mountainartsandmusic.org/service-page/community-talk-regenerative-agriculture-januray-27",
+     "url": "https://www.mountainartsandmusic.org/service-page/community-talk-regenerative-agriculture-januray-27"
     },
     {
      "s": 1801184400000,
@@ -618,9 +581,8 @@
      "t": "Ski Lifts & Goggles Watercolor Workshop",
      "loc": "Mountain Arts & Music Art Space, 2595 N Hwy 162, Eden, UT 84310",
      "allDay": false,
-     "desc": "A two-hour watercolor class. $35. Sign up first.",
-     "url": "https://www.mountainartsandmusic.org/service-page/ski-lifts-goggles-watercolor-workshop",
-     "src": "Ogden Valley Information and Events"
+     "desc": "A two-hour watercolor class. $35. Sign up first. https://www.mountainartsandmusic.org/service-page/ski-lifts-goggles-watercolor-workshop",
+     "url": "https://www.mountainartsandmusic.org/service-page/ski-lifts-goggles-watercolor-workshop"
     },
     {
      "s": 1801252800000,
@@ -638,9 +600,8 @@
      "t": "Friday Night Under the Lights",
      "loc": "Nordic Valley, 3567 Nordic Valley Way, Eden, UT 84310",
      "allDay": false,
-     "desc": "Free night park session off the Bridger lift, Fridays 6:30 to 8 PM. No sign-up. Conditions permitting, so check with the resort first.",
-     "url": "https://www.nordicvalley.ski/events/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free night park session off the Bridger lift, Fridays 6:30 to 8 PM. No sign-up. Conditions permitting, so check with the resort first. https://www.nordicvalley.ski/events/",
+     "url": "https://www.nordicvalley.ski/events/"
     },
     {
      "s": 1801292400000,
@@ -648,9 +609,8 @@
      "t": "Grom Fest",
      "loc": "Powder Mountain, Eden, UT",
      "allDay": true,
-     "desc": "The 19th annual friendly slalom and terrain park competition for ages 5 to 12. The resort lists a 9 AM start.",
-     "url": "https://powdermountain.com/events/grom-fest",
-     "src": "Ogden Valley Information and Events"
+     "desc": "The 19th annual friendly slalom and terrain park competition for ages 5 to 12. The resort lists a 9 AM start. https://powdermountain.com/events/grom-fest",
+     "url": "https://powdermountain.com/events/grom-fest"
     },
     {
      "s": 1801324800000,
@@ -658,9 +618,8 @@
      "t": "Fat Bike Clinic",
      "loc": "North Fork Park, Liberty, UT",
      "allDay": false,
-     "desc": "Clinics at 9 and 11 AM for beginner to intermediate riders, with free pancakes. Sign up first. Depends on snow. The end time isn't posted.",
-     "url": "https://www.ogdennordic.com/event",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Clinics at 9 and 11 AM for beginner to intermediate riders, with free pancakes. Sign up first. Depends on snow. The end time isn't posted. https://www.ogdennordic.com/event",
+     "url": "https://www.ogdennordic.com/event"
     },
     {
      "s": 1801328400000,
@@ -668,9 +627,8 @@
      "t": "Pottery: Little Lidded Gift Containers",
      "loc": "Mountain Arts & Music Art Space, 2595 N Hwy 162, Eden, UT 84310",
      "allDay": false,
-     "desc": "One class in two sessions, January 30 and February 6. $75 for both. Sign up first.",
-     "url": "https://www.mountainartsandmusic.org/service-page/pottery-little-lidded-gift-containers",
-     "src": "Ogden Valley Information and Events"
+     "desc": "One class in two sessions, January 30 and February 6. $75 for both. Sign up first. https://www.mountainartsandmusic.org/service-page/pottery-little-lidded-gift-containers",
+     "url": "https://www.mountainartsandmusic.org/service-page/pottery-little-lidded-gift-containers"
     },
     {
      "s": 1801339200000,
@@ -697,9 +655,17 @@
      "t": "Free live music at the Cinnabar",
      "loc": "The Cinnabar, Earl's Lodge, Snowbasin, Huntsville, UT",
      "allDay": false,
-     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing.",
-     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing. https://www.snowbasin.com/events/cinnabar-apres-music/",
+     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/"
+    },
+    {
+     "s": 1801425600000,
+     "e": 1801430100000,
+     "t": "Cross-Country Cross Training Series",
+     "loc": "North Fork Park, Liberty, UT",
+     "allDay": false,
+     "desc": "Three lessons for runners, cyclists and other athletes: January 17, January 31 and February 14, 1 PM. Limited to 15. Sign up first. https://www.ogdennordic.com/event",
+     "url": "https://www.ogdennordic.com/event"
     },
     {
      "s": 1801425600000,
@@ -712,24 +678,13 @@
      "src": "Weekly regular"
     },
     {
-     "s": 1801425600000,
-     "e": 1801430100000,
-     "t": "Cross-Country Cross Training Series",
-     "loc": "North Fork Park, Liberty, UT",
-     "allDay": false,
-     "desc": "Three lessons for runners, cyclists and other athletes: January 17, January 31 and February 14, 1 PM. Limited to 15. Sign up first.",
-     "url": "https://www.ogdennordic.com/event",
-     "src": "Ogden Valley Information and Events"
-    },
-    {
      "s": 1801690200000,
      "e": 1801695600000,
      "t": "Kids Rail Jam",
      "loc": "Nordic Valley, 3567 Nordic Valley Way, Eden, UT 84310",
      "allDay": false,
-     "desc": "Free, no sign-up. Young skiers and snowboarders try the rails, every other Wednesday. Conditions permitting, so check with the resort first.",
-     "url": "https://www.nordicvalley.ski/events/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free, no sign-up. Young skiers and snowboarders try the rails, every other Wednesday. Conditions permitting, so check with the resort first. https://www.nordicvalley.ski/events/",
+     "url": "https://www.nordicvalley.ski/events/"
     },
     {
      "s": 1801702800000,
@@ -746,9 +701,8 @@
      "t": "Music Jam",
      "loc": "Mountain Arts & Music Art Space, 2595 N Hwy 162, Eden, UT 84310",
      "allDay": false,
-     "desc": "Free. Musicians of every level play and share songs, 1st and 3rd Thursdays from 6:30 PM until they're done.",
-     "url": "https://www.mountainartsandmusic.org/workshops",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free. Musicians of every level play and share songs, 1st and 3rd Thursdays from 6:30 PM until they're done. https://www.mountainartsandmusic.org/workshops",
+     "url": "https://www.mountainartsandmusic.org/workshops"
     },
     {
      "s": 1801857600000,
@@ -761,14 +715,22 @@
      "src": "Weekly regular"
     },
     {
+     "s": 1801877400000,
+     "e": 1801882800000,
+     "t": "Friday Night Under the Lights",
+     "loc": "Nordic Valley, 3567 Nordic Valley Way, Eden, UT 84310",
+     "allDay": false,
+     "desc": "Free night park session off the Bridger lift, Fridays 6:30 to 8 PM. No sign-up. Conditions permitting, so check with the resort first. https://www.nordicvalley.ski/events/",
+     "url": "https://www.nordicvalley.ski/events/"
+    },
+    {
      "s": 1801933200000,
      "e": 1801940400000,
      "t": "Pottery: Little Lidded Gift Containers",
      "loc": "Mountain Arts & Music Art Space, 2595 N Hwy 162, Eden, UT 84310",
      "allDay": false,
-     "desc": "One class in two sessions, January 30 and February 6. $75 for both. Sign up first.",
-     "url": "https://www.mountainartsandmusic.org/service-page/pottery-little-lidded-gift-containers",
-     "src": "Ogden Valley Information and Events"
+     "desc": "One class in two sessions, January 30 and February 6. $75 for both. Sign up first. https://www.mountainartsandmusic.org/service-page/pottery-little-lidded-gift-containers",
+     "url": "https://www.mountainartsandmusic.org/service-page/pottery-little-lidded-gift-containers"
     },
     {
      "s": 1801944000000,
@@ -795,9 +757,8 @@
      "t": "Free live music at the Cinnabar",
      "loc": "The Cinnabar, Earl's Lodge, Snowbasin, Huntsville, UT",
      "allDay": false,
-     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing.",
-     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing. https://www.snowbasin.com/events/cinnabar-apres-music/",
+     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/"
     },
     {
      "s": 1802030400000,
@@ -815,9 +776,8 @@
      "t": "Free live music at the Cinnabar",
      "loc": "The Cinnabar, Earl's Lodge, Snowbasin, Huntsville, UT",
      "allDay": false,
-     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing.",
-     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing. https://www.snowbasin.com/events/cinnabar-apres-music/",
+     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/"
     },
     {
      "s": 1802210400000,
@@ -825,9 +785,8 @@
      "t": "Open Studio",
      "loc": "Mountain Arts & Music Art Space, 2595 N Hwy 162, Eden, UT 84310",
      "allDay": false,
-     "desc": "Free. Bring your own art project, or use the watercolors there. 2nd and 4th Tuesdays.",
-     "url": "https://www.mountainartsandmusic.org/workshops",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free. Bring your own art project, or use the watercolors there. 2nd and 4th Tuesdays. https://www.mountainartsandmusic.org/workshops",
+     "url": "https://www.mountainartsandmusic.org/workshops"
     },
     {
      "s": 1802307600000,
@@ -873,9 +832,17 @@
      "t": "Free live music at the Cinnabar",
      "loc": "The Cinnabar, Earl's Lodge, Snowbasin, Huntsville, UT",
      "allDay": false,
-     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing.",
-     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing. https://www.snowbasin.com/events/cinnabar-apres-music/",
+     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/"
+    },
+    {
+     "s": 1802635200000,
+     "e": 1802639700000,
+     "t": "Cross-Country Cross Training Series",
+     "loc": "North Fork Park, Liberty, UT",
+     "allDay": false,
+     "desc": "Three lessons for runners, cyclists and other athletes: January 17, January 31 and February 14, 1 PM. Limited to 15. Sign up first. https://www.ogdennordic.com/event",
+     "url": "https://www.ogdennordic.com/event"
     },
     {
      "s": 1802635200000,
@@ -888,24 +855,13 @@
      "src": "Weekly regular"
     },
     {
-     "s": 1802635200000,
-     "e": 1802639700000,
-     "t": "Cross-Country Cross Training Series",
-     "loc": "North Fork Park, Liberty, UT",
-     "allDay": false,
-     "desc": "Three lessons for runners, cyclists and other athletes: January 17, January 31 and February 14, 1 PM. Limited to 15. Sign up first.",
-     "url": "https://www.ogdennordic.com/event",
-     "src": "Ogden Valley Information and Events"
-    },
-    {
      "s": 1802727000000,
      "e": 1802737800000,
      "t": "Free live music at the Cinnabar",
      "loc": "The Cinnabar, Earl's Lodge, Snowbasin, Huntsville, UT",
      "allDay": false,
-     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing.",
-     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing. https://www.snowbasin.com/events/cinnabar-apres-music/",
+     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/"
     },
     {
      "s": 1802827800000,
@@ -913,9 +869,8 @@
      "t": "Creative Writing: Getting Started",
      "loc": "Mountain Arts & Music Art Space, 2595 N Hwy 162, Eden, UT 84310",
      "allDay": false,
-     "desc": "Help getting started with fiction or true stories. $20. Sign up first.",
-     "url": "https://www.mountainartsandmusic.org/service-page/creative-writing-getting-started-getting-inspiration",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Help getting started with fiction or true stories. $20. Sign up first. https://www.mountainartsandmusic.org/service-page/creative-writing-getting-started-getting-inspiration",
+     "url": "https://www.mountainartsandmusic.org/service-page/creative-writing-getting-started-getting-inspiration"
     },
     {
      "s": 1802912400000,
@@ -932,9 +887,8 @@
      "t": "Music Jam",
      "loc": "Mountain Arts & Music Art Space, 2595 N Hwy 162, Eden, UT 84310",
      "allDay": false,
-     "desc": "Free. Musicians of every level play and share songs, 1st and 3rd Thursdays from 6:30 PM until they're done.",
-     "url": "https://www.mountainartsandmusic.org/workshops",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free. Musicians of every level play and share songs, 1st and 3rd Thursdays from 6:30 PM until they're done. https://www.mountainartsandmusic.org/workshops",
+     "url": "https://www.mountainartsandmusic.org/workshops"
     },
     {
      "s": 1803067200000,
@@ -952,9 +906,8 @@
      "t": "Timberline Beach Demo Weekend",
      "loc": "Powder Mountain, Eden, UT",
      "allDay": true,
-     "desc": "Free ski and snowboard demos at Timberline, Saturday and Sunday. The resort lists a 9 AM start.",
-     "url": "https://powdermountain.com/events/timberline-beach-demo-weekend",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free ski and snowboard demos at Timberline, Saturday and Sunday. The resort lists a 9 AM start. https://powdermountain.com/events/timberline-beach-demo-weekend",
+     "url": "https://powdermountain.com/events/timberline-beach-demo-weekend"
     },
     {
      "s": 1803153600000,
@@ -981,9 +934,8 @@
      "t": "Free live music at the Cinnabar",
      "loc": "The Cinnabar, Earl's Lodge, Snowbasin, Huntsville, UT",
      "allDay": false,
-     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing.",
-     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing. https://www.snowbasin.com/events/cinnabar-apres-music/",
+     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/"
     },
     {
      "s": 1803162600000,
@@ -991,9 +943,8 @@
      "t": "Timberline Après Bingo",
      "loc": "Timberline, Powder Mountain, Eden, UT",
      "allDay": false,
-     "desc": "Bingo with ski and snowboard prizes, starting at 3:30 PM. The end time isn't posted.",
-     "url": "https://powdermountain.com/events/timberline-apres-bingo",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Bingo with ski and snowboard prizes, starting at 3:30 PM. The end time isn't posted. https://powdermountain.com/events/timberline-apres-bingo",
+     "url": "https://powdermountain.com/events/timberline-apres-bingo"
     },
     {
      "s": 1803171600000,
@@ -1001,9 +952,8 @@
      "t": "Moonlight Glide",
      "loc": "North Fork Park, Liberty, UT",
      "allDay": false,
-     "desc": "Hot chocolate, treats and a fire pit. Bring your own gear and a headlamp. Trail pass required. Depends on snow. The end time isn't posted.",
-     "url": "https://www.ogdennordic.com/event",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Hot chocolate, treats and a fire pit. Bring your own gear and a headlamp. Trail pass required. Depends on snow. The end time isn't posted. https://www.ogdennordic.com/event",
+     "url": "https://www.ogdennordic.com/event"
     },
     {
      "s": 1803240000000,
@@ -1021,9 +971,8 @@
      "t": "Free live music at the Cinnabar",
      "loc": "The Cinnabar, Earl's Lodge, Snowbasin, Huntsville, UT",
      "allDay": false,
-     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing.",
-     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing. https://www.snowbasin.com/events/cinnabar-apres-music/",
+     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/"
     },
     {
      "s": 1803420000000,
@@ -1031,9 +980,8 @@
      "t": "Open Studio",
      "loc": "Mountain Arts & Music Art Space, 2595 N Hwy 162, Eden, UT 84310",
      "allDay": false,
-     "desc": "Free. Bring your own art project, or use the watercolors there. 2nd and 4th Tuesdays.",
-     "url": "https://www.mountainartsandmusic.org/workshops",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free. Bring your own art project, or use the watercolors there. 2nd and 4th Tuesdays. https://www.mountainartsandmusic.org/workshops",
+     "url": "https://www.mountainartsandmusic.org/workshops"
     },
     {
      "s": 1803517200000,
@@ -1060,9 +1008,8 @@
      "t": "Knucklehead Rail Jam",
      "loc": "Powder Mountain, Eden, UT",
      "allDay": false,
-     "desc": "Ages 13 and up. Check-in 9 to 10 AM, rail jam at 11:15. Free to enter with a day or season pass; helmets required. The end time isn't posted.",
-     "url": "https://powdermountain.com/events/knucklehead-rail-jam",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Ages 13 and up. Check-in 9 to 10 AM, rail jam at 11:15. Free to enter with a day or season pass; helmets required. The end time isn't posted. https://powdermountain.com/events/knucklehead-rail-jam",
+     "url": "https://powdermountain.com/events/knucklehead-rail-jam"
     },
     {
      "s": 1803758400000,
@@ -1089,9 +1036,8 @@
      "t": "Free live music at the Cinnabar",
      "loc": "The Cinnabar, Earl's Lodge, Snowbasin, Huntsville, UT",
      "allDay": false,
-     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing.",
-     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing. https://www.snowbasin.com/events/cinnabar-apres-music/",
+     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/"
     },
     {
      "s": 1803844800000,
@@ -1109,9 +1055,8 @@
      "t": "Free live music at the Cinnabar",
      "loc": "The Cinnabar, Earl's Lodge, Snowbasin, Huntsville, UT",
      "allDay": false,
-     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing.",
-     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing. https://www.snowbasin.com/events/cinnabar-apres-music/",
+     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/"
     },
     {
      "s": 1804122000000,
@@ -1128,9 +1073,8 @@
      "t": "Music Jam",
      "loc": "Mountain Arts & Music Art Space, 2595 N Hwy 162, Eden, UT 84310",
      "allDay": false,
-     "desc": "Free. Musicians of every level play and share songs, 1st and 3rd Thursdays from 6:30 PM until they're done.",
-     "url": "https://www.mountainartsandmusic.org/workshops",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free. Musicians of every level play and share songs, 1st and 3rd Thursdays from 6:30 PM until they're done. https://www.mountainartsandmusic.org/workshops",
+     "url": "https://www.mountainartsandmusic.org/workshops"
     },
     {
      "s": 1804352400000,
@@ -1138,9 +1082,8 @@
      "t": "Pottery: Coil Pots",
      "loc": "Mountain Arts & Music Art Space, 2595 N Hwy 162, Eden, UT 84310",
      "allDay": false,
-     "desc": "One class in two sessions, March 6 and 13. $75 for both. Sign up first.",
-     "url": "https://www.mountainartsandmusic.org/service-page/pottery-coil-pots",
-     "src": "Ogden Valley Information and Events"
+     "desc": "One class in two sessions, March 6 and 13. $75 for both. Sign up first. https://www.mountainartsandmusic.org/service-page/pottery-coil-pots",
+     "url": "https://www.mountainartsandmusic.org/service-page/pottery-coil-pots"
     },
     {
      "s": 1804366800000,
@@ -1157,9 +1100,8 @@
      "t": "Free live music at the Cinnabar",
      "loc": "The Cinnabar, Earl's Lodge, Snowbasin, Huntsville, UT",
      "allDay": false,
-     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing.",
-     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing. https://www.snowbasin.com/events/cinnabar-apres-music/",
+     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/"
     },
     {
      "s": 1804455000000,
@@ -1167,9 +1109,8 @@
      "t": "Free live music at the Cinnabar",
      "loc": "The Cinnabar, Earl's Lodge, Snowbasin, Huntsville, UT",
      "allDay": false,
-     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing.",
-     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing. https://www.snowbasin.com/events/cinnabar-apres-music/",
+     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/"
     },
     {
      "s": 1804629600000,
@@ -1177,9 +1118,8 @@
      "t": "Open Studio",
      "loc": "Mountain Arts & Music Art Space, 2595 N Hwy 162, Eden, UT 84310",
      "allDay": false,
-     "desc": "Free. Bring your own art project, or use the watercolors there. 2nd and 4th Tuesdays.",
-     "url": "https://www.mountainartsandmusic.org/workshops",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free. Bring your own art project, or use the watercolors there. 2nd and 4th Tuesdays. https://www.mountainartsandmusic.org/workshops",
+     "url": "https://www.mountainartsandmusic.org/workshops"
     },
     {
      "s": 1804726800000,
@@ -1196,9 +1136,8 @@
      "t": "IFSA Juniors 2* Freeride Competition",
      "loc": "Powder Mountain, Eden, UT",
      "allDay": true,
-     "desc": "Two days, March 13 and 14. The resort lists a 9 AM start.",
-     "url": "https://powdermountain.com/events/ifsa-juniors-2-freeride-competition",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Two days, March 13 and 14. The resort lists a 9 AM start. https://powdermountain.com/events/ifsa-juniors-2-freeride-competition",
+     "url": "https://powdermountain.com/events/ifsa-juniors-2-freeride-competition"
     },
     {
      "s": 1804957200000,
@@ -1206,9 +1145,8 @@
      "t": "Pottery: Coil Pots",
      "loc": "Mountain Arts & Music Art Space, 2595 N Hwy 162, Eden, UT 84310",
      "allDay": false,
-     "desc": "One class in two sessions, March 6 and 13. $75 for both. Sign up first.",
-     "url": "https://www.mountainartsandmusic.org/service-page/pottery-coil-pots",
-     "src": "Ogden Valley Information and Events"
+     "desc": "One class in two sessions, March 6 and 13. $75 for both. Sign up first. https://www.mountainartsandmusic.org/service-page/pottery-coil-pots",
+     "url": "https://www.mountainartsandmusic.org/service-page/pottery-coil-pots"
     },
     {
      "s": 1804971600000,
@@ -1225,9 +1163,17 @@
      "t": "Free live music at the Cinnabar",
      "loc": "The Cinnabar, Earl's Lodge, Snowbasin, Huntsville, UT",
      "allDay": false,
-     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing.",
-     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing. https://www.snowbasin.com/events/cinnabar-apres-music/",
+     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/"
+    },
+    {
+     "s": 1805056200000,
+     "e": 1805067000000,
+     "t": "Free Sunday live music at the Cinnabar",
+     "loc": "The Cinnabar, Earl's Lodge, Snowbasin, Huntsville, UT",
+     "allDay": false,
+     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing. https://www.snowbasin.com/events/cinnabar-apres-music/",
+     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/"
     },
     {
      "s": 1805328000000,
@@ -1244,9 +1190,8 @@
      "t": "Music Jam",
      "loc": "Mountain Arts & Music Art Space, 2595 N Hwy 162, Eden, UT 84310",
      "allDay": false,
-     "desc": "Free. Musicians of every level play and share songs, 1st and 3rd Thursdays from 6:30 PM until they're done.",
-     "url": "https://www.mountainartsandmusic.org/workshops",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free. Musicians of every level play and share songs, 1st and 3rd Thursdays from 6:30 PM until they're done. https://www.mountainartsandmusic.org/workshops",
+     "url": "https://www.mountainartsandmusic.org/workshops"
     },
     {
      "s": 1805522400000,
@@ -1254,9 +1199,8 @@
      "t": "Turn N Burn",
      "loc": "Powder Mountain, Eden, UT",
      "allDay": true,
-     "desc": "The 11th annual snowboard banked slalom. Registration opens in February. The resort lists a 9 AM start.",
-     "url": "https://powdermountain.com/events/turn-n-burn",
-     "src": "Ogden Valley Information and Events"
+     "desc": "The 11th annual snowboard banked slalom. Registration opens in February. The resort lists a 9 AM start. https://powdermountain.com/events/turn-n-burn",
+     "url": "https://powdermountain.com/events/turn-n-burn"
     },
     {
      "s": 1805572800000,
@@ -1273,9 +1217,8 @@
      "t": "Free live music at the Cinnabar",
      "loc": "The Cinnabar, Earl's Lodge, Snowbasin, Huntsville, UT",
      "allDay": false,
-     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing.",
-     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing. https://www.snowbasin.com/events/cinnabar-apres-music/",
+     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/"
     },
     {
      "s": 1805661000000,
@@ -1283,9 +1226,8 @@
      "t": "Free live music at the Cinnabar",
      "loc": "The Cinnabar, Earl's Lodge, Snowbasin, Huntsville, UT",
      "allDay": false,
-     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing.",
-     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free live music after skiing, 2:30 to 5:30 PM. Snowbasin's page lists who's playing. https://www.snowbasin.com/events/cinnabar-apres-music/",
+     "url": "https://www.snowbasin.com/events/cinnabar-apres-music/"
     },
     {
      "s": 1805835600000,
@@ -1293,9 +1235,8 @@
      "t": "Open Studio",
      "loc": "Mountain Arts & Music Art Space, 2595 N Hwy 162, Eden, UT 84310",
      "allDay": false,
-     "desc": "Free. Bring your own art project, or use the watercolors there. 2nd and 4th Tuesdays.",
-     "url": "https://www.mountainartsandmusic.org/workshops",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free. Bring your own art project, or use the watercolors there. 2nd and 4th Tuesdays. https://www.mountainartsandmusic.org/workshops",
+     "url": "https://www.mountainartsandmusic.org/workshops"
     },
     {
      "s": 1805932800000,
@@ -1312,9 +1253,8 @@
      "t": "TetraSki Express International Championship",
      "loc": "Powder Mountain, Eden, UT",
      "allDay": true,
-     "desc": "Adaptive skiers from around the world compete. The resort lists a 9 AM start.",
-     "url": "https://powdermountain.com/events/tetraski-express-international-championship",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Adaptive skiers from around the world compete. The resort lists a 9 AM start. https://powdermountain.com/events/tetraski-express-international-championship",
+     "url": "https://powdermountain.com/events/tetraski-express-international-championship"
     },
     {
      "s": 1806127200000,
@@ -1322,9 +1262,8 @@
      "t": "No Joke Tele Race",
      "loc": "Powder Mountain, Eden, UT",
      "allDay": true,
-     "desc": "A banked slalom for telemark skiers, costumes encouraged. The resort lists a 9 AM start.",
-     "url": "https://powdermountain.com/events/no-joke-tele-race",
-     "src": "Ogden Valley Information and Events"
+     "desc": "A banked slalom for telemark skiers, costumes encouraged. The resort lists a 9 AM start. https://powdermountain.com/events/no-joke-tele-race",
+     "url": "https://powdermountain.com/events/no-joke-tele-race"
     },
     {
      "s": 1806177600000,
@@ -1350,9 +1289,8 @@
      "t": "Music Jam",
      "loc": "Mountain Arts & Music Art Space, 2595 N Hwy 162, Eden, UT 84310",
      "allDay": false,
-     "desc": "Free. Musicians of every level play and share songs, 1st and 3rd Thursdays from 6:30 PM until they're done.",
-     "url": "https://www.mountainartsandmusic.org/workshops",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free. Musicians of every level play and share songs, 1st and 3rd Thursdays from 6:30 PM until they're done. https://www.mountainartsandmusic.org/workshops",
+     "url": "https://www.mountainartsandmusic.org/workshops"
     },
     {
      "s": 1806782400000,
@@ -1378,9 +1316,8 @@
      "t": "Yeehaw Thaw",
      "loc": "Powder Mountain, Eden, UT",
      "allDay": true,
-     "desc": "A Western-themed end-of-season party on the hill. The resort lists a 9 AM start.",
-     "url": "https://powdermountain.com/events/yeehaw-thaw",
-     "src": "Ogden Valley Information and Events"
+     "desc": "A Western-themed end-of-season party on the hill. The resort lists a 9 AM start. https://powdermountain.com/events/yeehaw-thaw",
+     "url": "https://powdermountain.com/events/yeehaw-thaw"
     },
     {
      "s": 1807387200000,
@@ -1397,9 +1334,8 @@
      "t": "Open Studio",
      "loc": "Mountain Arts & Music Art Space, 2595 N Hwy 162, Eden, UT 84310",
      "allDay": false,
-     "desc": "Free. Bring your own art project, or use the watercolors there. 2nd and 4th Tuesdays.",
-     "url": "https://www.mountainartsandmusic.org/workshops",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free. Bring your own art project, or use the watercolors there. 2nd and 4th Tuesdays. https://www.mountainartsandmusic.org/workshops",
+     "url": "https://www.mountainartsandmusic.org/workshops"
     },
     {
      "s": 1807747200000,
@@ -1416,9 +1352,8 @@
      "t": "Music Jam",
      "loc": "Mountain Arts & Music Art Space, 2595 N Hwy 162, Eden, UT 84310",
      "allDay": false,
-     "desc": "Free. Musicians of every level play and share songs, 1st and 3rd Thursdays from 6:30 PM until they're done.",
-     "url": "https://www.mountainartsandmusic.org/workshops",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free. Musicians of every level play and share songs, 1st and 3rd Thursdays from 6:30 PM until they're done. https://www.mountainartsandmusic.org/workshops",
+     "url": "https://www.mountainartsandmusic.org/workshops"
     },
     {
      "s": 1807992000000,
@@ -1453,9 +1388,8 @@
      "t": "Open Studio",
      "loc": "Mountain Arts & Music Art Space, 2595 N Hwy 162, Eden, UT 84310",
      "allDay": false,
-     "desc": "Free. Bring your own art project, or use the watercolors there. 2nd and 4th Tuesdays.",
-     "url": "https://www.mountainartsandmusic.org/workshops",
-     "src": "Ogden Valley Information and Events"
+     "desc": "Free. Bring your own art project, or use the watercolors there. 2nd and 4th Tuesdays. https://www.mountainartsandmusic.org/workshops",
+     "url": "https://www.mountainartsandmusic.org/workshops"
     },
     {
      "s": 1808956800000,
