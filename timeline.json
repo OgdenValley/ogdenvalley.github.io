@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:45:19.437Z",
+ "updated": "2027-01-02T04:10:21.509Z",
  "items": [
   {
    "t": 1798859118942,
@@ -462,13 +462,6 @@
    "text": "Winter Weather Advisory until Fri 5:00 AM · Wasatch Mountains I-80 North; Wasatch Mountains South of I-80; Western Uinta Mountains",
    "kind": "weather",
    "link": "https://www.weather.gov/slc/"
-  },
-  {
-   "t": 1798776620099,
-   "src": "UDOT",
-   "text": "Crash or incident: SR 158. Crash, SB SR-158 MP 10. No Lanes Blocked.",
-   "kind": "crash",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
