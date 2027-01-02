@@ -1,14 +1,14 @@
 {
- "updated": "2027-01-01T21:05:14.538Z",
+ "updated": "2027-01-02T02:25:17.792Z",
  "weather": [
   {
    "event": "Winter Weather Advisory",
    "severity": "Moderate",
-   "headline": "Winter Weather Advisory issued January 1 at 5:09AM MST until January 3 at 5:00AM MST by NWS Salt Lake City UT",
-   "area": "Wasatch Mountains I-80 North; Wasatch Mountains South of I-80; Western Uinta Mountains",
+   "headline": "Winter Weather Advisory issued January 1 at 7:21PM MST until January 3 at 5:00AM MST by NWS Salt Lake City UT",
+   "area": "Wasatch Mountains I-80 North; Wasatch Mountains South of I-80; Western Uinta Mountains; Wasatch Plateau/Book Cliffs",
    "starts": "2027-01-01T23:00:00-07:00",
    "ends": "2027-01-03T05:00:00-07:00",
-   "text": "* WHAT...Snow expected. Total snow accumulations between 6 and 12\ninches, locally up to 18 inches upper Cottonwoods. Winds gusting as\nhigh as 60 mph.\n\n* WHERE...The Wasatch Mountains and Western Uinta Mountains.\n\n* WHEN...From 11 PM this evening to 5 AM MST Sunday.\n\n* IMPACTS...Winter driving conditions can be expected. Traction law\nrestrictions may be enacted.\n\n* ADDITIONAL DETAILS...Periods of snow will redevelop tonight, with\nthe heaviest snowfall rates expected to begin midday Saturday.",
+   "text": "* WHAT...Snow expected. Total snow accumulations between 6 and 12\ninches, locally up to 18 inches upper Cottonwoods. Winds gusting as\nhigh as 60 mph.\n\n* WHERE...The Wasatch Mountains, Western Uinta Mountains, and Wasatch\nPlateau/Book Cliffs.\n\n* WHEN...From 11 PM this evening to 5 AM MST Sunday.\n\n* IMPACTS...Winter driving conditions can be expected. Traction law\nrestrictions may be enacted.\n\n* ADDITIONAL DETAILS...Periods of snow will redevelop tonight. The\nheaviest snowfall is expected between roughly 9 AM MST and 9 PM MST\nSaturday.",
    "instruction": "Slow down and use caution while traveling. For winter road conditions\nfrom the Utah Department of Transportation, visit\nhttp://www.udottraffic.utah.gov.\n\nFor graphical depictions of the snowfall forecast, including Official\nNWS Forecast, High End Amount, and Low End Amount, visit\nweather.gov/slc/winter.",
    "link": "https://forecast.weather.gov/MapClick.php?lat=41.3013&lon=-111.8219",
    "source": "National Weather Service"
