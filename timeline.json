@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T04:10:21.509Z",
+ "updated": "2027-01-02T04:25:27.942Z",
  "items": [
   {
    "t": 1798859118942,
@@ -455,13 +455,6 @@
    "text": "Cleared: SR 158. Crash, SR-158 at MP 9 (Weber County). No Lanes Blocked. SR-158 SB: No Lanes Blocked. SR-158 NB: No Lanes Blocked..",
    "kind": "clear",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798777223775,
-   "src": "National Weather Service",
-   "text": "Winter Weather Advisory until Fri 5:00 AM · Wasatch Mountains I-80 North; Wasatch Mountains South of I-80; Western Uinta Mountains",
-   "kind": "weather",
-   "link": "https://www.weather.gov/slc/"
   }
  ],
  "seen": {
