@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:05:18.943Z",
+ "updated": "2027-01-02T03:40:31.020Z",
  "items": [
   {
    "t": 1798859118942,
@@ -552,13 +552,6 @@
    "src": "UDOT",
    "text": "SR-226 (SR-167 Trappers Loop to Snowbasin) (WB): Slushy · None (Snow)",
    "kind": "winter",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798774822412,
-   "src": "UDOT",
-   "text": "US-89 (I-84 Uintah Junction to WB/BE County Line) (NB): Dry · None (Fair)",
-   "kind": "road",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
