@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:17:15.541Z",
+ "updated": "2027-01-02T07:17:16.077Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -117,15 +117,6 @@
     },
     {
      "s": 1799271000000,
-     "e": 1799276400000,
-     "t": "Kids Rail Jam",
-     "loc": "Nordic Valley, 3567 Nordic Valley Way, Eden, UT 84310",
-     "allDay": false,
-     "desc": "Free, no sign-up. Young skiers and snowboarders try the rails, every other Wednesday. Conditions permitting, so check with the resort first. https://www.nordicvalley.ski/events/",
-     "url": "https://www.nordicvalley.ski/events/"
-    },
-    {
-     "s": 1799271000000,
      "e": 1799274600000,
      "t": "STEAM Club at the Library",
      "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
@@ -134,13 +125,13 @@
      "url": "https://weberpl.events.mylibrary.digital/"
     },
     {
-     "s": 1799283600000,
-     "e": 1799287200000,
-     "t": "Snowflakes at the Library",
-     "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
+     "s": 1799271000000,
+     "e": 1799276400000,
+     "t": "Kids Rail Jam",
+     "loc": "Nordic Valley, 3567 Nordic Valley Way, Eden, UT 84310",
      "allDay": false,
-     "desc": "Ages 3 to 7. The end time isn't posted here, so check the library's calendar. https://weberpl.events.mylibrary.digital/",
-     "url": "https://weberpl.events.mylibrary.digital/"
+     "desc": "Free, no sign-up. Young skiers and snowboarders try the rails, every other Wednesday. Conditions permitting, so check with the resort first. https://www.nordicvalley.ski/events/",
+     "url": "https://www.nordicvalley.ski/events/"
     },
     {
      "s": 1799283600000,
@@ -150,6 +141,15 @@
      "allDay": false,
      "desc": "Weekly hiking events that vary slightly with the seasons. Please check https://www.meetup.com/webercountyoutdoors/ for details",
      "url": "https://www.meetup.com/webercountyoutdoors/"
+    },
+    {
+     "s": 1799283600000,
+     "e": 1799287200000,
+     "t": "Snowflakes at the Library",
+     "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
+     "allDay": false,
+     "desc": "Ages 3 to 7. The end time isn't posted here, so check the library's calendar. https://weberpl.events.mylibrary.digital/",
+     "url": "https://weberpl.events.mylibrary.digital/"
     },
     {
      "s": 1799370000000,
@@ -1517,16 +1517,6 @@
      "src": "Ogden Area Events (Visit Ogden)"
     },
     {
-     "s": 1795849200000,
-     "e": 1798786800000,
-     "t": "Christmas Village",
-     "loc": "Municipal Gardens, 2500 Grant Ave, Ogden, UT",
-     "allDay": true,
-     "desc": "Ogden City’s Christmas Village illuminates downtown Ogden with its magnificent festive lights every year from the Saturday after Thanksgiving through January 1st.\n\nLights are turned on daily at 5 p.m. They are turned off at 10 p.m. Sunday through Thursday and at midnight on Friday and Saturday. Lights are on Christmas Eve, Christmas Day, and New Years.Enjoy the stage entertainment Monday- Saturday 6-8 pm\nSanta visits the Christmas Village Monday through Friday from 6pm to 9pm, and on Saturday from 5pm to 9pm. Starting November 28th through December 23rd.\n*Opening Day, Santa will be in his cast",
-     "url": "https://www.ogdencity.com/452/Christmas-Village",
-     "src": "Ogden Area Events (Visit Ogden)"
-    },
-    {
      "s": 1795915800000,
      "e": 1798862400000,
      "t": "Ogden's Christmas Village (open daily)",
@@ -1535,16 +1525,6 @@
      "desc": "Free. Lighted cottages and displays around the Municipal Building, Nov. 28 through Jan. 1.",
      "url": "https://visitogden.com/events/signature/christmas-village",
      "src": "Visit Ogden Christmas Village page and Ogden City Christmas Village page, checked Nov. 27, 2026"
-    },
-    {
-     "s": 1798774200000,
-     "e": 1798786800000,
-     "t": "Country Dancing",
-     "loc": "Neptune Skating Center, 2770 Washington Blvd., Ogden",
-     "allDay": false,
-     "desc": "Swing and line dancing, lessons 8:30-9 p.m., $6, all ages. Every Monday, Wednesday and Thursday.",
-     "url": "",
-     "src": "Weekly regular"
     },
     {
      "s": 1798849800000,
@@ -3469,16 +3449,6 @@
     "allDay": true,
     "desc": "Community Art Show is hosted quarterly at Ogden’s Historic Union Station, welcoming artists of all skill levels and people of all backgrounds.\n\nThis initiative is designed to build the confidence and resumes of local creatives. Community members will have the opportunity to experience art in a safe and comfortable setting.\n\nCommunity Art Show focuses will rotate, highlighting a new genre and/or theme with each new show.",
     "url": "https://www.ogdencity.gov/2581/Community-Art-Show",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1795849200000,
-    "e": 1798786800000,
-    "t": "Christmas Village",
-    "loc": "Municipal Gardens, 2500 Grant Ave, Ogden, UT",
-    "allDay": true,
-    "desc": "Ogden City’s Christmas Village illuminates downtown Ogden with its magnificent festive lights every year from the Saturday after Thanksgiving through January 1st.\n\nLights are turned on daily at 5 p.m. They are turned off at 10 p.m. Sunday through Thursday and at midnight on Friday and Saturday. Lights are on Christmas Eve, Christmas Day, and New Years.Enjoy the stage entertainment Monday- Saturday 6-8 pm\nSanta visits the Christmas Village Monday through Friday from 6pm to 9pm, and on Saturday from 5pm to 9pm. Starting November 28th through December 23rd.\n*Opening Day, Santa will be in his cast",
-    "url": "https://www.ogdencity.com/452/Christmas-Village",
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
