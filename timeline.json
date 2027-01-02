@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:16:32.588Z",
+ "updated": "2027-01-02T07:40:29.047Z",
  "items": [
   {
    "t": 1798874123504,
@@ -364,13 +364,6 @@
    "text": "SR-158 @ MP 11.5 Powder Mountain: pavement 28°F, snow. Watch for ice.",
    "kind": "winter",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798789228488,
-   "src": "National Weather Service",
-   "text": "Winter Weather Advisory until Fri 5:00 AM · Wasatch Mountains I-80 North; Wasatch Mountains South of I-80; Western Uinta Mountains",
-   "kind": "weather",
-   "link": "https://www.weather.gov/slc/"
   }
  ],
  "seen": {
