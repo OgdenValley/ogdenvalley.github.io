@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:05:19.402Z",
+ "updated": "2027-01-02T05:10:17.335Z",
  "place": "Eden, Liberty and Huntsville area",
  "days": [
   {
@@ -7,48 +7,48 @@
    "label": "Fri",
    "md": "Jan 1",
    "high": null,
-   "low": 34,
-   "pop": 24,
-   "short": "Mostly Cloudy then Slight Chance Rain And Snow",
-   "both": "Mostly Cloudy then Slight Chance Rain And Snow",
+   "low": 35,
+   "pop": 26,
+   "short": "Mostly Cloudy then Chance Rain And Snow",
+   "both": "Mostly Cloudy then Chance Rain And Snow",
    "snow": true,
-   "wind": "13 mph"
+   "wind": "9 to 13 mph"
   },
   {
    "date": "2027-01-02",
    "label": "Sat",
    "md": "Jan 2",
-   "high": 43,
-   "low": 17,
-   "pop": 100,
+   "high": 42,
+   "low": 16,
+   "pop": 99,
    "short": "Rain And Snow",
-   "both": "Rain And Snow / Rain And Snow",
+   "both": "Rain And Snow / Light Snow",
    "snow": true,
-   "wind": "2 to 10 mph"
+   "wind": "3 to 13 mph"
   },
   {
    "date": "2027-01-03",
    "label": "Sun",
    "md": "Jan 3",
    "high": 34,
-   "low": 21,
+   "low": 22,
    "pop": 94,
    "short": "Partly Sunny then Light Snow",
    "both": "Partly Sunny then Light Snow / Light Snow",
    "snow": true,
-   "wind": "3 mph"
+   "wind": "1 to 5 mph"
   },
   {
    "date": "2027-01-04",
    "label": "Mon",
    "md": "Jan 4",
    "high": 35,
-   "low": 19,
-   "pop": 49,
-   "short": "Chance Light Snow then Partly Sunny",
-   "both": "Chance Light Snow then Partly Sunny / Chance Light Snow",
+   "low": 20,
+   "pop": 34,
+   "short": "Chance Light Snow",
+   "both": "Chance Light Snow / Chance Light Snow",
    "snow": true,
-   "wind": "2 mph"
+   "wind": "0 to 3 mph"
   },
   {
    "date": "2027-01-05",
@@ -87,7 +87,7 @@
    "wind": "1 to 5 mph"
   }
  ],
- "today": "Tonight: A slight chance of rain and snow after 5am. Mostly cloudy. Low around 34, with temperatures rising to around 39 overnight. East southeast wind around 13 mph. Chance of precipitation is 20%.",
+ "today": "Tonight: A chance of rain and snow after 5am. Mostly cloudy. Low around 35, with temperatures rising to around 40 overnight. East wind 9 to 13 mph. Chance of precipitation is 30%.",
  "valleySnowDays": [
   "Fri",
   "Sat",
@@ -97,9 +97,9 @@
   "Wed",
   "Thu"
  ],
- "snowLevelFt": 2000,
+ "snowLevelFt": 2200,
  "snowInches48": 3,
- "forecastIssued": "2027-01-02T03:41:31+00:00",
+ "forecastIssued": "2027-01-02T04:01:39+00:00",
  "link": "https://forecast.weather.gov/MapClick.php?lat=41.3013&lon=-111.8219",
  "source": "National Weather Service Salt Lake City",
  "status": {
