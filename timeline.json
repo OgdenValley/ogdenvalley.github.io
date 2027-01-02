@@ -1,6 +1,20 @@
 {
- "updated": "2027-01-01T23:00:59.385Z",
+ "updated": "2027-01-02T01:10:39.131Z",
  "items": [
+  {
+   "t": 1798852239131,
+   "src": "UDOT",
+   "text": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB): Unknown · Unknown (Unknown)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
+  {
+   "t": 1798852239131,
+   "src": "UDOT",
+   "text": "SR-158 (SR-39 Pineview Dam to Powder Mountain) (NB): Unknown · Unknown (Unknown)",
+   "kind": "road",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1798844459384,
    "src": "UDOT",
@@ -546,20 +560,6 @@
    "text": "US-89 (I-15 Farmington to SR-193 Layton) (SB): Dry · None (Fair)",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798774822412,
-   "src": "UDOT",
-   "text": "I-84 (I-15 Riverdale to US-89 Uintah Junction) (WB): Dry · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798774822412,
-   "src": "UDOT",
-   "text": "US-89 (I-15 Farmington to SR-193 Layton) (NB): Dry · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
@@ -570,14 +570,12 @@
   },
   "al": {},
   "cond": {
-   "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB)#457": "Wet · None",
    "US-89 (I-84 Uintah Junction to WB/BE County Line) (NB)#459": "Dry · None",
    "I-84 (I-15 Riverdale to US-89 Uintah Junction) (EB)#492": "Dry · None",
    "US-89 (I-84 Uintah Junction to WB/BE County Line) (SB)#499": "Dry · None",
    "US-89 (I-15 Farmington to SR-193 Layton) (SB)#502": "Dry · None",
    "I-84 (I-15 Riverdale to US-89 Uintah Junction) (WB)#560": "Dry · None",
    "US-89 (I-15 Farmington to SR-193 Layton) (NB)#579": "Dry · None",
-   "SR-158 (SR-39 Pineview Dam to Powder Mountain) (NB)#656": "Wet · None",
    "SR-167 Trappers Loop (I-84 Mountain Green to SR-39) (NB)#444": "Dry · None",
    "US-89 (SR-193 Layton to I-84 Uintah Junction) (SB)#464": "Dry · None",
    "SR-39 (SR-203 Harrison Blvd to SR-167 Trappers Loop) (EB)#543": "Dry · None",
@@ -591,7 +589,9 @@
    "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (SB)#677": "Dry · None",
    "SR-226 (SR-167 Trappers Loop to Snowbasin) (EB)#687": "Dry · None",
    "SR-39 (SR-203 Harrison Blvd to SR-167 Trappers Loop) (WB)#691": "Dry · None",
-   "SR-226 (SR-167 Trappers Loop to Snowbasin) (WB)#696": "Dry · None"
+   "SR-226 (SR-167 Trappers Loop to Snowbasin) (WB)#696": "Dry · None",
+   "SR-158 (SR-39 Pineview Dam to Powder Mountain) (SB)#457": "Unknown · Unknown",
+   "SR-158 (SR-39 Pineview Dam to Powder Mountain) (NB)#656": "Unknown · Unknown"
   },
   "pass": {},
   "ice": {
