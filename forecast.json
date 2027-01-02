@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:49:44.529Z",
+ "updated": "2027-01-02T00:50:16.437Z",
  "place": "Eden, Liberty and Huntsville area",
  "days": [
   {
@@ -9,10 +9,10 @@
    "high": 45,
    "low": 34,
    "pop": 24,
-   "short": "Partly Sunny",
-   "both": "Partly Sunny / Mostly Cloudy then Slight Chance Rain And Snow",
+   "short": "Mostly Cloudy",
+   "both": "Mostly Cloudy / Mostly Cloudy then Slight Chance Rain And Snow",
    "snow": true,
-   "wind": "14 mph"
+   "wind": "5 to 14 mph"
   },
   {
    "date": "2027-01-02",
@@ -87,7 +87,7 @@
    "wind": "1 to 5 mph"
   }
  ],
- "today": "New Year's Day: Partly sunny. High near 45, with temperatures falling to around 43 in the afternoon. East southeast wind around 14 mph.",
+ "today": "New Year's Day: Mostly cloudy. High near 45, with temperatures falling to around 43 in the afternoon. East southeast wind 5 to 14 mph.",
  "valleySnowDays": [
   "Fri",
   "Sat",
