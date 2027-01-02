@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T08:25:16.142Z",
+ "updated": "2027-01-02T09:40:17.022Z",
  "weather": [
   {
    "event": "Winter Weather Advisory",
@@ -19,6 +19,6 @@
  "status": {
   "weather": "ok",
   "fires": "ok",
-  "Ogden City Alerts": "ok"
+  "Ogden City Alerts": "failed"
  }
 }
