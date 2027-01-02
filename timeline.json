@@ -1,6 +1,13 @@
 {
- "updated": "2027-01-02T01:10:39.131Z",
+ "updated": "2027-01-02T01:17:35.860Z",
  "items": [
+  {
+   "t": 1798852655859,
+   "src": "Utah Air Quality",
+   "text": "Weber County forecast: Friday good · Saturday good · Sunday good",
+   "kind": "air",
+   "link": "https://air.utah.gov/forecast.php?id=hv"
+  },
   {
    "t": 1798852239131,
    "src": "UDOT",
@@ -553,13 +560,6 @@
    "text": "US-89 (I-84 Uintah Junction to WB/BE County Line) (SB): Dry · None (Fair)",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798774822412,
-   "src": "UDOT",
-   "text": "US-89 (I-15 Farmington to SR-193 Layton) (SB): Dry · None (Fair)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
@@ -609,6 +609,6 @@
   "nws": {
    "Winter Weather Advisory|2027-01-01T23:00:00-07:00|2027-01-03T05:00:00-07:00": 1
   },
-  "air": "January 1, 2027 8:19 AM|Good/Unrestricted,Good/Unrestricted,Good/Unrestricted"
+  "air": "January 1, 2027 5:55 PM|Good/Unrestricted,Good/Unrestricted,Good/Unrestricted"
  }
 }
