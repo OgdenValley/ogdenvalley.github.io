@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:15:23.505Z",
+ "updated": "2027-01-02T07:16:32.588Z",
  "items": [
   {
    "t": 1798874123504,
@@ -367,13 +367,6 @@
   },
   {
    "t": 1798789228488,
-   "src": "National Weather Service",
-   "text": "Winter Weather Advisory until Fri 5:00 AM · Wasatch Mountains I-80 North; Wasatch Mountains South of I-80; Western Uinta Mountains",
-   "kind": "weather",
-   "link": "https://www.weather.gov/slc/"
-  },
-  {
-   "t": 1798787731647,
    "src": "National Weather Service",
    "text": "Winter Weather Advisory until Fri 5:00 AM · Wasatch Mountains I-80 North; Wasatch Mountains South of I-80; Western Uinta Mountains",
    "kind": "weather",
