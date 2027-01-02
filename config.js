@@ -608,7 +608,7 @@ window.OVE.monthly = [
         month: "January 2027",
         theme: "Snow Day in the Valley",
         deadline: "January 28",
-        lastWinner: { name: "Danica Mickelson Zindel", title: "Wolf Creek", image: "photo-2026-11-danica-mickelson-zindel-wolf-creek.jpg", marked: "photo-2026-11-danica-mickelson-zindel-wolf-creek-winner.jpg", month: "November 2026" },
+        lastWinner: { name: "Wes Belt", title: "Moon and fire clouds", image: "photo-2026-12-wes-belt-moon-and-fire-clouds.jpg", marked: "photo-2026-12-wes-belt-moon-and-fire-clouds-winner.jpg", month: "December 2026" },
         votePost: "",
         entries: []
       }
