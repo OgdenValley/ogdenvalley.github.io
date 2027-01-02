@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:17:18.728Z",
+ "updated": "2027-01-02T06:40:44.132Z",
  "place": "Eden, Liberty and Huntsville area",
  "days": [
   {
@@ -98,7 +98,7 @@
   "Thu"
  ],
  "snowLevelFt": 2200,
- "snowInches48": 3.3,
+ "snowInches48": 3.1,
  "forecastIssued": "2027-01-02T04:01:39+00:00",
  "link": "https://forecast.weather.gov/MapClick.php?lat=41.3013&lon=-111.8219",
  "source": "National Weather Service Salt Lake City",
