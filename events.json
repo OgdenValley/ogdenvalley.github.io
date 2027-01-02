@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:36:20.234Z",
+ "updated": "2027-01-02T00:17:15.670Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -135,6 +135,15 @@
     },
     {
      "s": 1799271000000,
+     "e": 1799274600000,
+     "t": "STEAM Club at the Library",
+     "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
+     "allDay": false,
+     "desc": "Ages 5 to 12. The end time isn't posted here, so check the library's calendar. https://weberpl.events.mylibrary.digital/",
+     "url": "https://weberpl.events.mylibrary.digital/"
+    },
+    {
+     "s": 1799271000000,
      "e": 1799276400000,
      "t": "Kids Rail Jam",
      "loc": "Nordic Valley, 3567 Nordic Valley Way, Eden, UT 84310",
@@ -143,12 +152,12 @@
      "url": "https://www.nordicvalley.ski/events/"
     },
     {
-     "s": 1799271000000,
-     "e": 1799274600000,
-     "t": "STEAM Club at the Library",
+     "s": 1799283600000,
+     "e": 1799287200000,
+     "t": "Snowflakes at the Library",
      "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
      "allDay": false,
-     "desc": "Ages 5 to 12. The end time isn't posted here, so check the library's calendar. https://weberpl.events.mylibrary.digital/",
+     "desc": "Ages 3 to 7. The end time isn't posted here, so check the library's calendar. https://weberpl.events.mylibrary.digital/",
      "url": "https://weberpl.events.mylibrary.digital/"
     },
     {
@@ -159,15 +168,6 @@
      "allDay": false,
      "desc": "Weekly hiking events that vary slightly with the seasons. Please check https://www.meetup.com/webercountyoutdoors/ for details",
      "url": "https://www.meetup.com/webercountyoutdoors/"
-    },
-    {
-     "s": 1799283600000,
-     "e": 1799287200000,
-     "t": "Snowflakes at the Library",
-     "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
-     "allDay": false,
-     "desc": "Ages 3 to 7. The end time isn't posted here, so check the library's calendar. https://weberpl.events.mylibrary.digital/",
-     "url": "https://weberpl.events.mylibrary.digital/"
     },
     {
      "s": 1799370000000,
@@ -1494,6 +1494,15 @@
     {
      "s": 1813795200000,
      "e": 1813804200000,
+     "t": "Wednesday Night Hikers",
+     "loc": "Varies",
+     "allDay": false,
+     "desc": "Weekly hiking events that vary slightly with the seasons. Please check https://www.meetup.com/webercountyoutdoors/ for details",
+     "url": "https://www.meetup.com/webercountyoutdoors/"
+    },
+    {
+     "s": 1814400000000,
+     "e": 1814409000000,
      "t": "Wednesday Night Hikers",
      "loc": "Varies",
      "allDay": false,
