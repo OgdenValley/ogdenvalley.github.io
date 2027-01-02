@@ -1,6 +1,13 @@
 {
- "updated": "2027-01-02T06:05:36.545Z",
+ "updated": "2027-01-02T06:15:21.601Z",
  "items": [
+  {
+   "t": 1798870521600,
+   "src": "UDOT road sensor",
+   "text": "SR-39 @ MP 14 Pineview Dam: pavement 32°F, damp. Watch for ice.",
+   "kind": "winter",
+   "link": "https://udottraffic.utah.gov/"
+  },
   {
    "t": 1798859118942,
    "src": "UDOT",
@@ -364,76 +371,6 @@
    "text": "Winter Weather Advisory until Fri 5:00 AM · Wasatch Mountains I-80 North; Wasatch Mountains South of I-80; Western Uinta Mountains",
    "kind": "weather",
    "link": "https://www.weather.gov/slc/"
-  },
-  {
-   "t": 1798784119016,
-   "src": "UDOT",
-   "text": "US-89 (I-15 Farmington to SR-193 Layton) (SB): Wet · None (Rain)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798784119016,
-   "src": "UDOT",
-   "text": "I-84 (I-15 Riverdale to US-89 Uintah Junction) (WB): Wet · None (Rain)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798784119016,
-   "src": "UDOT",
-   "text": "US-89 (I-15 Farmington to SR-193 Layton) (NB): Wet · None (Rain)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798784119016,
-   "src": "UDOT",
-   "text": "US-89 (SR-193 Layton to I-84 Uintah Junction) (NB): Wet · None (Rain)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798784119016,
-   "src": "UDOT",
-   "text": "I-84 (US-89 Uintah Junction to SR-167 Mountain Green) (EB): Wet · None (Rain)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798784119016,
-   "src": "UDOT",
-   "text": "I-84 (US-89 Uintah Junction to SR-167 Mountain Green) (WB): Wet · None (Rain)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798784119016,
-   "src": "UDOT",
-   "text": "US-89 (I-84 Uintah Junction to WB/BE County Line) (NB): Wet · None (Rain)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798784119016,
-   "src": "UDOT",
-   "text": "US-89 (SR-193 Layton to I-84 Uintah Junction) (SB): Wet · None (Rain)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798784119016,
-   "src": "UDOT",
-   "text": "I-84 (I-15 Riverdale to US-89 Uintah Junction) (EB): Wet · None (Rain)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798784119016,
-   "src": "UDOT",
-   "text": "US-89 (I-84 Uintah Junction to WB/BE County Line) (SB): Wet · None (Rain)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
   }
  ],
  "seen": {
@@ -475,7 +412,7 @@
    "North Ogden Divide": 0,
    "SR-158 @ MP 11.5 Powder Mountain": 1,
    "SR-167 @ Trappers Loop": 0,
-   "SR-39 @ MP 14 Pineview Dam": 0,
+   "SR-39 @ MP 14 Pineview Dam": 1,
    "SR-39 @ MP 17.5 Huntsville": 0,
    "SR-39 @ MP 46 Monte Cristo": 0,
    "US-89 @ MP 406 Weber River": 0
