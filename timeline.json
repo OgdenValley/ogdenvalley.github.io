@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T04:25:27.942Z",
+ "updated": "2027-01-02T05:45:18.639Z",
  "items": [
   {
    "t": 1798859118942,
@@ -447,13 +447,6 @@
    "src": "UDOT",
    "text": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (SB): Wet · None (Snow)",
    "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798782317349,
-   "src": "UDOT",
-   "text": "Cleared: SR 158. Crash, SR-158 at MP 9 (Weber County). No Lanes Blocked. SR-158 SB: No Lanes Blocked. SR-158 NB: No Lanes Blocked..",
-   "kind": "clear",
    "link": "https://udottraffic.utah.gov/"
   }
  ],
