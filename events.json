@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:17:15.477Z",
+ "updated": "2027-01-02T06:10:21.026Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -117,15 +117,6 @@
     },
     {
      "s": 1799271000000,
-     "e": 1799276400000,
-     "t": "Kids Rail Jam",
-     "loc": "Nordic Valley, 3567 Nordic Valley Way, Eden, UT 84310",
-     "allDay": false,
-     "desc": "Free, no sign-up. Young skiers and snowboarders try the rails, every other Wednesday. Conditions permitting, so check with the resort first. https://www.nordicvalley.ski/events/",
-     "url": "https://www.nordicvalley.ski/events/"
-    },
-    {
-     "s": 1799271000000,
      "e": 1799274600000,
      "t": "STEAM Club at the Library",
      "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
@@ -134,13 +125,13 @@
      "url": "https://weberpl.events.mylibrary.digital/"
     },
     {
-     "s": 1799283600000,
-     "e": 1799287200000,
-     "t": "Snowflakes at the Library",
-     "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
+     "s": 1799271000000,
+     "e": 1799276400000,
+     "t": "Kids Rail Jam",
+     "loc": "Nordic Valley, 3567 Nordic Valley Way, Eden, UT 84310",
      "allDay": false,
-     "desc": "Ages 3 to 7. The end time isn't posted here, so check the library's calendar. https://weberpl.events.mylibrary.digital/",
-     "url": "https://weberpl.events.mylibrary.digital/"
+     "desc": "Free, no sign-up. Young skiers and snowboarders try the rails, every other Wednesday. Conditions permitting, so check with the resort first. https://www.nordicvalley.ski/events/",
+     "url": "https://www.nordicvalley.ski/events/"
     },
     {
      "s": 1799283600000,
@@ -150,6 +141,15 @@
      "allDay": false,
      "desc": "Weekly hiking events that vary slightly with the seasons. Please check https://www.meetup.com/webercountyoutdoors/ for details",
      "url": "https://www.meetup.com/webercountyoutdoors/"
+    },
+    {
+     "s": 1799283600000,
+     "e": 1799287200000,
+     "t": "Snowflakes at the Library",
+     "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
+     "allDay": false,
+     "desc": "Ages 3 to 7. The end time isn't posted here, so check the library's calendar. https://weberpl.events.mylibrary.digital/",
+     "url": "https://weberpl.events.mylibrary.digital/"
     },
     {
      "s": 1799370000000,
@@ -1545,16 +1545,6 @@
      "desc": "Swing and line dancing, lessons 8:30-9 p.m., $6, all ages. Every Monday, Wednesday and Thursday.",
      "url": "",
      "src": "Weekly regular"
-    },
-    {
-     "s": 1798777800000,
-     "e": 1798781400000,
-     "t": "New Years Eve Morning Sound Bath",
-     "loc": "The Jungle Room Plant + Candle Co., 2232 Washington Blvd., Ogden, UT 84401",
-     "allDay": false,
-     "desc": "NYE Morning Sound Bath\nThursday, December 31, 2026\n9:30 A.M. - 10:30 A.M.\n\nJoin us for one of our favorite yearly traditions in the serene environment of our plant shop for a beautiful experience this New Year’s Eve. Surrounded by green plants, glowing lights, and soothing energy, we’ll reflect on the year past and set intentions for the year ahead. This class will leave you feeling ready to welcome the new year's opportunities.\n\nWHAT TO EXPECT\n️ -Doors open at 9:00 a.m.\n-A guided breathwork accompanied by sound bath to release the old and welcome the new\n️ -A calming atmosphere filled with po",
-     "url": "https://www.thejungleroomplants.com/events",
-     "src": "Ogden Area Events (Visit Ogden)"
     },
     {
      "s": 1798849800000,
@@ -3489,16 +3479,6 @@
     "allDay": true,
     "desc": "Ogden City’s Christmas Village illuminates downtown Ogden with its magnificent festive lights every year from the Saturday after Thanksgiving through January 1st.\n\nLights are turned on daily at 5 p.m. They are turned off at 10 p.m. Sunday through Thursday and at midnight on Friday and Saturday. Lights are on Christmas Eve, Christmas Day, and New Years.Enjoy the stage entertainment Monday- Saturday 6-8 pm\nSanta visits the Christmas Village Monday through Friday from 6pm to 9pm, and on Saturday from 5pm to 9pm. Starting November 28th through December 23rd.\n*Opening Day, Santa will be in his cast",
     "url": "https://www.ogdencity.com/452/Christmas-Village",
-    "src": "Ogden Area Events (Visit Ogden)"
-   },
-   {
-    "s": 1798777800000,
-    "e": 1798781400000,
-    "t": "New Years Eve Morning Sound Bath",
-    "loc": "The Jungle Room Plant + Candle Co., 2232 Washington Blvd., Ogden, UT 84401",
-    "allDay": false,
-    "desc": "NYE Morning Sound Bath\nThursday, December 31, 2026\n9:30 A.M. - 10:30 A.M.\n\nJoin us for one of our favorite yearly traditions in the serene environment of our plant shop for a beautiful experience this New Year’s Eve. Surrounded by green plants, glowing lights, and soothing energy, we’ll reflect on the year past and set intentions for the year ahead. This class will leave you feeling ready to welcome the new year's opportunities.\n\nWHAT TO EXPECT\n️ -Doors open at 9:00 a.m.\n-A guided breathwork accompanied by sound bath to release the old and welcome the new\n️ -A calming atmosphere filled with po",
-    "url": "https://www.thejungleroomplants.com/events",
     "src": "Ogden Area Events (Visit Ogden)"
    },
    {
