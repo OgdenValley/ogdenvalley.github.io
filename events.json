@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:17:16.077Z",
+ "updated": "2027-01-02T08:17:16.504Z",
  "calendars": {
   "ov": {
    "name": "Ogden Valley",
@@ -117,21 +117,21 @@
     },
     {
      "s": 1799271000000,
-     "e": 1799274600000,
-     "t": "STEAM Club at the Library",
-     "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
-     "allDay": false,
-     "desc": "Ages 5 to 12. The end time isn't posted here, so check the library's calendar. https://weberpl.events.mylibrary.digital/",
-     "url": "https://weberpl.events.mylibrary.digital/"
-    },
-    {
-     "s": 1799271000000,
      "e": 1799276400000,
      "t": "Kids Rail Jam",
      "loc": "Nordic Valley, 3567 Nordic Valley Way, Eden, UT 84310",
      "allDay": false,
      "desc": "Free, no sign-up. Young skiers and snowboarders try the rails, every other Wednesday. Conditions permitting, so check with the resort first. https://www.nordicvalley.ski/events/",
      "url": "https://www.nordicvalley.ski/events/"
+    },
+    {
+     "s": 1799271000000,
+     "e": 1799274600000,
+     "t": "STEAM Club at the Library",
+     "loc": "Ogden Valley Library, 131 S 7400 E, Huntsville, UT 84317",
+     "allDay": false,
+     "desc": "Ages 5 to 12. The end time isn't posted here, so check the library's calendar. https://weberpl.events.mylibrary.digital/",
+     "url": "https://weberpl.events.mylibrary.digital/"
     },
     {
      "s": 1799283600000,
