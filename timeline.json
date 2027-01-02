@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:45:18.639Z",
+ "updated": "2027-01-02T06:05:36.545Z",
  "items": [
   {
    "t": 1798859118942,
@@ -432,20 +432,6 @@
    "t": 1798784119016,
    "src": "UDOT",
    "text": "US-89 (I-84 Uintah Junction to WB/BE County Line) (SB): Wet · None (Rain)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798783521279,
-   "src": "UDOT",
-   "text": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (NB): Wet · None (Snow)",
-   "kind": "road",
-   "link": "https://udottraffic.utah.gov/"
-  },
-  {
-   "t": 1798783521279,
-   "src": "UDOT",
-   "text": "SR-39 (SR-167 Trappers Loop to Monte Cristo Closure Gate) (SB): Wet · None (Snow)",
    "kind": "road",
    "link": "https://udottraffic.utah.gov/"
   }
