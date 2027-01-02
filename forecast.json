@@ -1,19 +1,7 @@
 {
- "updated": "2027-01-02T07:30:26.433Z",
+ "updated": "2027-01-02T07:35:27.557Z",
  "place": "Eden, Liberty and Huntsville area",
  "days": [
-  {
-   "date": "2027-01-01",
-   "label": "Fri",
-   "md": "Jan 1",
-   "high": null,
-   "low": 35,
-   "pop": 26,
-   "short": "Mostly Cloudy then Chance Rain And Snow",
-   "both": "Mostly Cloudy then Chance Rain And Snow",
-   "snow": true,
-   "wind": "10 mph"
-  },
   {
    "date": "2027-01-02",
    "label": "Sat",
@@ -85,20 +73,32 @@
    "both": "Rain And Snow Likely / Rain And Snow",
    "snow": true,
    "wind": "5 mph"
+  },
+  {
+   "date": "2027-01-08",
+   "label": "Fri",
+   "md": "Jan 8",
+   "high": 39,
+   "low": null,
+   "pop": 20,
+   "short": "Slight Chance Light Snow",
+   "both": "Slight Chance Light Snow",
+   "snow": true,
+   "wind": "2 mph"
   }
  ],
- "today": "Tonight: A chance of rain and snow after 5am. Mostly cloudy. Low around 35, with temperatures rising to around 40 overnight. East wind around 10 mph. Chance of precipitation is 30%.",
+ "today": "Overnight: A chance of rain and snow after 5am. Mostly cloudy. Low around 35, with temperatures rising to around 40 overnight. East wind around 10 mph. Chance of precipitation is 30%.",
  "valleySnowDays": [
-  "Fri",
   "Sat",
   "Sun",
   "Mon",
   "Tue",
-  "Thu"
+  "Thu",
+  "Fri"
  ],
  "snowLevelFt": 2200,
  "snowInches48": 3.3,
- "forecastIssued": "2027-01-02T06:31:36+00:00",
+ "forecastIssued": "2027-01-02T06:51:40+00:00",
  "link": "https://forecast.weather.gov/MapClick.php?lat=41.3013&lon=-111.8219",
  "source": "National Weather Service Salt Lake City",
  "status": {
